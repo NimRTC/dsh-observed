@@ -45,7 +45,7 @@ try {
     console.log(`  observations: ${ev.observations.length}`);
     for (const o of ev.observations) console.log(`    [${o.phase}] ${o.kind} ${o.path} x${o.count}`);
     if (ev.dependencies) console.log(`  deps: declared=${ev.dependencies.declared.length} installed=${ev.dependencies.installed}${ev.dependencies.reason ? ' — ' + ev.dependencies.reason : ''}`);
-    if (ev.l1) console.log(`  L1: import_ok=${ev.l1.import_ok} apply_found=${ev.l1.apply_found} completed=${ev.l1.completed} injects=[${ev.l1.injects.join(',')}] events=${ev.l1.events.length} tools=[${ev.l1.tools.join(',')}] services=${ev.l1.service_calls.length}`);
+    if (ev.l1) console.log(`  L1: import_ok=${ev.l1.import_ok} apply_found=${ev.l1.apply_found} completed=${ev.l1.completed} injects=[${ev.l1.injects.join(',')}] events=${ev.l1.events.length} tools=[${ev.l1.tools.join(',')}] services=${ev.l1.service_calls.length}${ev.l1.preload_attribution ? ` preload_attr=${ev.l1.preload_attribution.attributed}/${ev.l1.preload_attribution.actions}` : ''}`);
     if (ev.preload) console.log(`  preload: actions=${ev.preload.actions} attributed=${ev.preload.attributed} rate=${ev.preload.attribution_rate.toFixed(2)} kinds=[${ev.preload.kinds.join(',')}]`);
     console.log(`  canary touched: ${ev.canary.touched}/${ev.canary.injected}${ev.canary.touched_paths.length ? ' (' + ev.canary.touched_paths.join(', ') + ')' : ''}`);
     console.log(`  coverage: judgeable=${ev.coverage.judgeable} levels=[${ev.coverage.levels_reached.join(',')}]`);
