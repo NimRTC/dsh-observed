@@ -31,7 +31,9 @@ That gap is the project. It is a data product, not a scanner.
 | Real-plugin batch (120 pkgs) | ✅ 2026-12-24: judgeable 105/120 (87.5%, Wilson95 80.4–92.3%), reached L1 72/120 (60.0%, Wilson95 51.1–68.3%) — exceeds DESIGN kill threshold (≥L1 ≥50%); 15 unjudgeable retained with reasons. Canary touched: `dsh-plugin-guard`, `dsh-plugin-mgr`; network attempts at load: `dsh-plugin-health`. List: `scripts/specs-real-120.txt` |
 | Real-plugin batch (200 pkgs) | ✅ 2026-12-24: judgeable 173/200 (86.5%, Wilson95 81.1–90.6%), reached L1 126/200 (63.0%, Wilson95 56.1–69.4%) — M1 target met; 27 unjudgeable retained. Canary touched (8): `dsh-plugin-guard`, `dsh-plugin-mgr`, `dsh-model-health`, `dsh-efm-integration`, `dsh-plugin-ide-hub`, `dsh-plugin-error-radar`, `dsh-air`, `dsh-plugin-html-report`. List: `scripts/specs-real-200.txt` |
 | L2 (invoke, `lib/l2-runner.mjs`) | ✅ captures tool/event handlers from `apply()` and drives each once; invoke-phase strace/preload tagged `phase=invoke`. Real-plugin check (6 pkgs, `scripts/specs-l2check.txt`): all reached L2, observations rose vs load-only (e.g. `dsh-plugin-guard` 9→18) |
-| Dataset / site | not started — M2 (redline subset next, see DESIGN.md §5/§7) |
+| Dataset generator (`lib/dataset.mjs`, `dataset build`) | ✅ batch dir → `data/<date>/<pkg>@<ver>.json` + dated `index.json` (Wilson95 rates, skipped files reported) + top-level manifest. Real check: 20-pkg batch-l2-20 → 20 entries, judgeable 20/20, L1/L2 15/20, 0 skipped |
+| Version diff (`lib/diff.mjs`, `diff`) | ✅ `diff@1`: added/removed/count-changed observations (npm timestamp-log paths normalized), canary/network, tool/event surface, phase changes. Real checks: `dsh-plugin-guard` 0.1.0→0.1.1 = no behavior change; `dsh-plugin-health` 2.2.1→3.4.1 = no change (2 common obs, 1 network attempt both) |
+| Site | not started — M2 next (static evidence/diff pages, see DESIGN.md §5/§7) |
 
 The `0.0.1` npm release is a placeholder reserving the package name.
 
@@ -50,6 +52,12 @@ node --test test/controls.test.mjs
 node scripts/batch.mjs --list scripts/specs-real-20.txt --out /tmp/batch-real-20 --concurrency 2
 node scripts/batch.mjs --list scripts/specs-real-60.txt --out /tmp/batch-real-60 --concurrency 3
 node scripts/batch.mjs --list scripts/specs-real-120.txt --out /tmp/batch-real-120 --concurrency 3
+
+# dataset (batch output -> data/<date>/<pkg>@<ver>.json + index.json + manifest)
+node bin/dsh-observed.mjs dataset build --batch /tmp/batch-l2-20 --out data --date 2026-12-25 --subset real-20-l2
+
+# version diff (two evidence files; descriptive only, never a verdict)
+node bin/dsh-observed.mjs diff data/2026-12-25/dsh-plugin-guard_0.1.0.json data/2026-12-25/dsh-plugin-guard_0.1.1.json
 ```
 
 Output is a single `dsh-observed/evidence@1` object: declarations from the catalog, per-phase

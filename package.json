@@ -6,7 +6,7 @@
     "dsh-observed": "bin/dsh-observed.mjs"
   },
   "scripts": {
-    "test": "node --test test/parse.test.mjs test/controls.test.mjs"
+    "test": "node --test test/parse.test.mjs test/controls.test.mjs test/dataset-diff.test.mjs"
   },
   "description": "Declaration vs behavior evidence layer for DeepSeek Harness (dsh) plugins. Runs plugins in a bwrap+strace sandbox (install/load phases) with planted canary credentials and emits dsh-observed/evidence@1. See DESIGN.md.",
   "license": "MIT",

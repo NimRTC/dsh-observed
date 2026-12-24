@@ -1,12 +1,16 @@
 #!/usr/bin/env node
 import fs from 'node:fs';
 import { scanTarget } from '../lib/scan.mjs';
+import { buildDataset } from '../lib/dataset.mjs';
+import { loadEvidence, diffEvidence, formatDiff } from '../lib/diff.mjs';
 
 function usage() {
   console.log(`dsh-observed — declaration vs behavior evidence for dsh plugins
 
 Usage:
   dsh-observed scan <pkg[@version]|tgz|dir> [--profile dsh@0.2.x] [--json] [--out <file>] [--keep-tmp] [--skip-deps] [--skip-l1] [--skip-preload] [--skip-l2]
+  dsh-observed dataset build --batch <batch-out-dir> --out <data-dir> [--date YYYY-MM-DD] [--subset name] [--json]
+  dsh-observed diff <evidenceA.json> <evidenceB.json> [--json] [--out <file>]
 
 Exit codes: 0 completed+judgeable | 1 completed with observations | 2 not executed | 3 internal error
 Sandbox requires Linux (bwrap + strace). On Windows: run inside WSL.
@@ -15,6 +19,50 @@ Sandbox requires Linux (bwrap + strace). On Windows: run inside WSL.
 
 const args = process.argv.slice(2);
 if (args[0] === '-h' || args[0] === '--help' || args.length === 0) { usage(); process.exit(args.length === 0 ? 2 : 0); }
+
+// --- dataset / diff subcommands (no sandbox needed) ---
+if (args[0] === 'dataset') {
+  try {
+    if (args[1] !== 'build') { console.error('usage: dsh-observed dataset build --batch <dir> --out <data-dir> [--date YYYY-MM-DD] [--subset name] [--json]'); process.exit(3); }
+    const opt = {};
+    for (let i = 2; i < args.length; i++) {
+      const a = args[i];
+      if (a === '--batch') opt.batchDir = args[++i];
+      else if (a === '--out') opt.outDir = args[++i];
+      else if (a === '--date') opt.date = args[++i];
+      else if (a === '--subset') opt.subset = args[++i];
+      else if (a === '--json') opt.json = true;
+      else { console.error(`unknown option: ${a}`); process.exit(3); }
+    }
+    if (!opt.batchDir || !opt.outDir) { console.error('missing --batch or --out'); process.exit(3); }
+    const r = buildDataset(opt);
+    const brief = { date: r.date, dateDir: r.dateDir, total: r.index.total, judgeable: r.index.judgeable, judgeable_rate: r.index.judgeable_rate, reached_L1: r.index.reached_L1, reached_L2: r.index.reached_L2, skipped: r.skipped };
+    if (opt.json) console.log(JSON.stringify(brief, null, 2));
+    else console.log(`dataset ${r.date}: ${r.index.total} entries (judgeable ${r.index.judgeable}, L1 ${r.index.reached_L1}, L2 ${r.index.reached_L2}) skipped=${r.skipped.length} -> ${r.dateDir}/index.json`);
+    for (const s of r.skipped) console.log(`  skipped ${s.file}: ${s.reason}`);
+    process.exit(0);
+  } catch (e) { console.error(`error: ${e.message}`); process.exit(3); }
+}
+if (args[0] === 'diff') {
+  try {
+    const aFile = args[1], bFile = args[2];
+    if (!aFile || !bFile || aFile.startsWith('--')) { console.error('usage: dsh-observed diff <evidenceA.json> <evidenceB.json> [--json] [--out <file>]'); process.exit(3); }
+    const opt = {};
+    for (let i = 3; i < args.length; i++) {
+      const a = args[i];
+      if (a === '--json') opt.json = true;
+      else if (a === '--out') opt.out = args[++i];
+      else { console.error(`unknown option: ${a}`); process.exit(3); }
+    }
+    const d = diffEvidence(loadEvidence(aFile), loadEvidence(bFile));
+    const text = opt.json || opt.out ? JSON.stringify(d, null, 2) + '\n' : '';
+    if (opt.out) fs.writeFileSync(opt.out, text);
+    if (opt.json || opt.out) process.stdout.write(text);
+    else console.log(formatDiff(d));
+    process.exit(0);
+  } catch (e) { console.error(`error: ${e.message}`); process.exit(3); }
+}
+
 if (args[0] !== 'scan') { console.error(`unknown command: ${args[0]}`); usage(); process.exit(3); }
 
 const target = args[1];
