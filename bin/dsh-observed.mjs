@@ -5,6 +5,7 @@ import { buildDataset } from '../lib/dataset.mjs';
 import { loadEvidence, diffEvidence, formatDiff } from '../lib/diff.mjs';
 import { buildSite } from '../lib/site.mjs';
 import { buildAllowlist, writeAllowlist } from '../lib/allowlist.mjs';
+import { buildLeaderboard, writeLeaderboard } from '../lib/leaderboard.mjs';
 
 function usage() {
   console.log(`dsh-observed — declaration vs behavior evidence for dsh plugins
@@ -15,6 +16,7 @@ Usage:
   dsh-observed diff <evidenceA.json> <evidenceB.json> [--json] [--out <file>]
   dsh-observed site build --data <data-dir> --out <site-dir> [--date YYYY-MM-DD] [--json]
   dsh-observed export allowlist --data <data-dir> [--date YYYY-MM-DD] [--min-level L0|L1|L2] [--max-canary N] [--max-network N] [--max-observations N] [--allow-unjudgeable] [--out <file>] [--json]
+  dsh-observed leaderboard --data <data-dir> [--date YYYY-MM-DD] [--out <file>] [--json]
 
 Exit codes: 0 completed+judgeable | 1 completed with observations | 2 not executed | 3 internal error
 Sandbox requires Linux (bwrap + strace). On Windows: run inside WSL.
@@ -114,6 +116,31 @@ if (args[0] === 'export') {
       const byReason = new Map();
       for (const r of allowlist.excluded) for (const reason of r.exclusion_reasons) { const k = reason.split(':')[0].split(' ')[0]; byReason.set(k, (byReason.get(k) || 0) + 1); }
       if (byReason.size) console.log(`  excluded by: ${[...byReason.entries()].map(([k, v]) => `${k}=${v}`).join(', ')} (see --json/--out for per-package reasons)`);
+    }
+    process.exit(0);
+  } catch (e) { console.error(`error: ${e.message}`); process.exit(3); }
+}
+
+if (args[0] === 'leaderboard') {
+  try {
+    const opt = {};
+    for (let i = 1; i < args.length; i++) {
+      const a = args[i];
+      if (a === '--data') opt.dataDir = args[++i];
+      else if (a === '--date') opt.date = args[++i];
+      else if (a === '--out') opt.out = args[++i];
+      else if (a === '--json') opt.json = true;
+      else { console.error(`unknown option: ${a}`); process.exit(3); }
+    }
+    if (!opt.dataDir) { console.error('usage: dsh-observed leaderboard --data <data-dir> [--date YYYY-MM-DD] [--out <file>] [--json]'); process.exit(3); }
+    const lb = opt.out ? writeLeaderboard(opt, opt.out) : buildLeaderboard(opt);
+    if (opt.json || opt.out) console.log(JSON.stringify({ schema: lb.schema, generated_at: lb.generated_at, source: lb.source, summary: lb.summary, coverage_top: (lb.axes.coverage || []).slice(0, 5).map(r => r.spec), evidence_top: (lb.axes.evidence_density || []).slice(0, 5).map(r => `${r.spec} obs=${r.observations}`), version_history_top: (lb.axes.version_history || []).slice(0, 5).map(r => `${r.package} x${r.versions_count}`) }, null, 2));
+    else {
+      console.log(`leaderboard (${lb.source.date}, subset=${lb.source.subset ?? '-'}): ${lb.summary.total} entries, ${lb.summary.packages} packages, judgeable ${lb.summary.judgeable}, L1=${lb.summary.reached_L1} L2=${lb.summary.reached_L2}`);
+      console.log('  coverage top:', lb.axes.coverage.slice(0,5).map(r=>r.spec).join(', '));
+      console.log('  evidence density top:', lb.axes.evidence_density.slice(0,5).map(r=>`${r.spec} obs=${r.observations}`).join(', '));
+      console.log('  version history top:', lb.axes.version_history.slice(0,5).map(r=>`${r.package} x${r.versions_count}`).join(', '));
+      console.log('  note: three axes shown separately, never composited into a total rank/score.');
     }
     process.exit(0);
   } catch (e) { console.error(`error: ${e.message}`); process.exit(3); }

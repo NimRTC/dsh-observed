@@ -1,12 +1,12 @@
 {
   "name": "dsh-observed",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "type": "module",
   "bin": {
     "dsh-observed": "bin/dsh-observed.mjs"
   },
   "scripts": {
-    "test": "node --test test/parse.test.mjs test/controls.test.mjs test/dataset-diff.test.mjs test/allowlist.test.mjs"
+    "test": "node --test test/parse.test.mjs test/controls.test.mjs test/dataset-diff.test.mjs test/allowlist.test.mjs test/leaderboard.test.mjs"
   },
   "description": "Declaration vs behavior evidence layer for DeepSeek Harness (dsh) plugins. Runs plugins in a bwrap+strace sandbox (install/load phases) with planted canary credentials and emits dsh-observed/evidence@1. See DESIGN.md.",
   "license": "MIT",

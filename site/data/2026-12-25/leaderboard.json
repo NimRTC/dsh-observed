@@ -1,0 +1,5941 @@
+{
+  "schema": "dsh-observed/leaderboard@1",
+  "generated_at": "2026-12-24T22:32:49.680Z",
+  "source": {
+    "data_dir": "data",
+    "date": "2026-12-25",
+    "subset": "redline-head-120-pairs",
+    "total": 132
+  },
+  "summary": {
+    "total": 132,
+    "packages": 120,
+    "judgeable": 117,
+    "judgeable_rate": 0.8863636363636364,
+    "judgeable_wilson95": [
+      0.8327342916161931,
+      0.9432527096562007
+    ],
+    "reached_L1": 78,
+    "reached_L2": 77,
+    "packages_with_canary_touch": [
+      "@copylee/dsh-academic@0.5.4",
+      "@lemoncat7/dsh-partner@2.29.3",
+      "@lemoncat7/dsh-ssh@1.25.0",
+      "@xiaoso/dsh-workflow-lite@0.16.0",
+      "dsh-ai4scholar@0.8.10",
+      "dsh-comfyui@0.5.5",
+      "dsh-config-manager@0.17.0",
+      "dsh-harness-together@0.1.24",
+      "dsh-image-gen@0.14.1",
+      "dsh-image-gen@0.14.2",
+      "dsh-metaontic-image@0.0.11",
+      "dsh-plotfig@0.7.13",
+      "dsh-skill-mcp-panel@2.4.3",
+      "dsh-ssh-ops@0.4.17",
+      "dsh-super-code@0.5.8",
+      "dsh-vision-router@3.6.2",
+      "dsh-vision-router@3.7.0",
+      "google-trends-for-agent@0.2.72"
+    ],
+    "packages_with_network": [
+      "@goodandready/dsh-key-limits@0.2.40",
+      "@goodandready/dsh-subscriptions@0.9.26",
+      "@kenz1117/dsh-ui-usage-billing@1.8.17",
+      "dsh-blender-plugin@3.0.6",
+      "dsh-comfyui@0.5.5",
+      "dsh-free-search@1.4.6",
+      "dsh-free-search@1.4.7",
+      "dsh-github-console@0.14.0",
+      "dsh-nvidia-models-panel@1.3.40",
+      "dsh-unthrottle@1.14.0"
+    ]
+  },
+  "axes": {
+    "coverage": [
+      {
+        "package": "@240xu/dsh-websearch",
+        "version": "2.45.12",
+        "spec": "@240xu/dsh-websearch@2.45.12",
+        "file": "_240xu_dsh-websearch_2.45.12.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:03:54.046Z"
+      },
+      {
+        "package": "@anysearch/anysearch-dsh",
+        "version": "0.2.0",
+        "spec": "@anysearch/anysearch-dsh@0.2.0",
+        "file": "_anysearch_anysearch-dsh_0.2.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:02:45.716Z"
+      },
+      {
+        "package": "@contexera/dsh-agent-team",
+        "version": "0.3.1",
+        "spec": "@contexera/dsh-agent-team@0.3.1",
+        "file": "_contexera_dsh-agent-team_0.3.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:27:05.171Z"
+      },
+      {
+        "package": "@copylee/dsh-academic",
+        "version": "0.5.4",
+        "spec": "@copylee/dsh-academic@0.5.4",
+        "file": "_copylee_dsh-academic_0.5.4.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 16,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:20:36.739Z"
+      },
+      {
+        "package": "@dougen/dsh-deepseek-usage",
+        "version": "0.24.0",
+        "spec": "@dougen/dsh-deepseek-usage@0.24.0",
+        "file": "_dougen_dsh-deepseek-usage_0.24.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:07:45.276Z"
+      },
+      {
+        "package": "@dsh-mobile/mobile-remote",
+        "version": "3.7.0",
+        "spec": "@dsh-mobile/mobile-remote@3.7.0",
+        "file": "_dsh-mobile_mobile-remote_3.7.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 21,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:08:23.858Z"
+      },
+      {
+        "package": "@gehennawu/dsh-service",
+        "version": "2.3.0",
+        "spec": "@gehennawu/dsh-service@2.3.0",
+        "file": "_gehennawu_dsh-service_2.3.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 14,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:15.081Z"
+      },
+      {
+        "package": "@goodandready/dsh-gitea",
+        "version": "0.7.65",
+        "spec": "@goodandready/dsh-gitea@0.7.65",
+        "file": "_goodandready_dsh-gitea_0.7.65.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 3,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:21:14.697Z"
+      },
+      {
+        "package": "@goodandready/dsh-image-gen",
+        "version": "0.12.50",
+        "spec": "@goodandready/dsh-image-gen@0.12.50",
+        "file": "_goodandready_dsh-image-gen_0.12.50.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:11:39.700Z"
+      },
+      {
+        "package": "@goodandready/dsh-key-limits",
+        "version": "0.2.40",
+        "spec": "@goodandready/dsh-key-limits@0.2.40",
+        "file": "_goodandready_dsh-key-limits_0.2.40.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 7,
+        "canary_touched": 0,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:19:46.668Z"
+      },
+      {
+        "package": "@goodandready/dsh-lanmode",
+        "version": "0.8.67",
+        "spec": "@goodandready/dsh-lanmode@0.8.67",
+        "file": "_goodandready_dsh-lanmode_0.8.67.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:26:08.256Z"
+      },
+      {
+        "package": "@goodandready/dsh-model-sync",
+        "version": "0.5.40",
+        "spec": "@goodandready/dsh-model-sync@0.5.40",
+        "file": "_goodandready_dsh-model-sync_0.5.40.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:10:06.102Z"
+      },
+      {
+        "package": "@goodandready/dsh-subscriptions",
+        "version": "0.9.26",
+        "spec": "@goodandready/dsh-subscriptions@0.9.26",
+        "file": "_goodandready_dsh-subscriptions_0.9.26.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 11,
+        "canary_touched": 0,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:06:36.722Z"
+      },
+      {
+        "package": "@goodandready/dsh-voice",
+        "version": "0.10.8",
+        "spec": "@goodandready/dsh-voice@0.10.8",
+        "file": "_goodandready_dsh-voice_0.10.8.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:18:36.069Z"
+      },
+      {
+        "package": "@hyzyn/dsh-tty",
+        "version": "0.42.6",
+        "spec": "@hyzyn/dsh-tty@0.42.6",
+        "file": "_hyzyn_dsh-tty_0.42.6.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 4,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:22:09.860Z"
+      },
+      {
+        "package": "@islibaodong/dsh-login",
+        "version": "0.3.31",
+        "spec": "@islibaodong/dsh-login@0.3.31",
+        "file": "_islibaodong_dsh-login_0.3.31.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:10.077Z"
+      },
+      {
+        "package": "@kadaliao/dsh-images",
+        "version": "0.13.2",
+        "spec": "@kadaliao/dsh-images@0.13.2",
+        "file": "_kadaliao_dsh-images_0.13.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:09:09.441Z"
+      },
+      {
+        "package": "@keenable/dsh-keenable",
+        "version": "0.1.2",
+        "spec": "@keenable/dsh-keenable@0.1.2",
+        "file": "_keenable_dsh-keenable_0.1.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:25:15.268Z"
+      },
+      {
+        "package": "@kenz1117/dsh-engram",
+        "version": "0.13.22",
+        "spec": "@kenz1117/dsh-engram@0.13.22",
+        "file": "_kenz1117_dsh-engram_0.13.22.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 28,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:10:52.588Z"
+      },
+      {
+        "package": "@kenz1117/dsh-ui-usage-billing",
+        "version": "1.8.17",
+        "spec": "@kenz1117/dsh-ui-usage-billing@1.8.17",
+        "file": "_kenz1117_dsh-ui-usage-billing_1.8.17.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 0,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:05:43.036Z"
+      },
+      {
+        "package": "@kidli1412/dsh-session-cost",
+        "version": "0.4.2",
+        "spec": "@kidli1412/dsh-session-cost@0.4.2",
+        "file": "_kidli1412_dsh-session-cost_0.4.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:25:01.162Z"
+      },
+      {
+        "package": "@mars-sea/dsh-commandcode-provider",
+        "version": "0.21.5",
+        "spec": "@mars-sea/dsh-commandcode-provider@0.21.5",
+        "file": "_mars-sea_dsh-commandcode-provider_0.21.5.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:04:17.705Z"
+      },
+      {
+        "package": "@morehao/dsh-github-trending",
+        "version": "0.9.37",
+        "spec": "@morehao/dsh-github-trending@0.9.37",
+        "file": "_morehao_dsh-github-trending_0.9.37.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 7,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:25:55.438Z"
+      },
+      {
+        "package": "@soffits/dsh-telegram-bot",
+        "version": "0.25.0",
+        "spec": "@soffits/dsh-telegram-bot@0.25.0",
+        "file": "_soffits_dsh-telegram-bot_0.25.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:07:33.784Z"
+      },
+      {
+        "package": "@twinsearth/w2m-dsh-plugin",
+        "version": "3.10.1",
+        "spec": "@twinsearth/w2m-dsh-plugin@3.10.1",
+        "file": "_twinsearth_w2m-dsh-plugin_3.10.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 4,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:07:34.365Z"
+      },
+      {
+        "package": "@v587d/capital-generation",
+        "version": "2.42.2",
+        "spec": "@v587d/capital-generation@2.42.2",
+        "file": "_v587d_capital-generation_2.42.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:09:20.728Z"
+      },
+      {
+        "package": "@ychris12138/dsh-usage-stats",
+        "version": "0.3.9",
+        "spec": "@ychris12138/dsh-usage-stats@0.3.9",
+        "file": "_ychris12138_dsh-usage-stats_0.3.9.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:19.062Z"
+      },
+      {
+        "package": "@zhangxij/dsh-plugin-studio",
+        "version": "0.10.45",
+        "spec": "@zhangxij/dsh-plugin-studio@0.10.45",
+        "file": "_zhangxij_dsh-plugin-studio_0.10.45.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:08:56.782Z"
+      },
+      {
+        "package": "@zoraxylia/dsh-codex-adapter",
+        "version": "0.2.37",
+        "spec": "@zoraxylia/dsh-codex-adapter@0.2.37",
+        "file": "_zoraxylia_dsh-codex-adapter_0.2.37.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:06:18.077Z"
+      },
+      {
+        "package": "balance-dsh",
+        "version": "2.4.9",
+        "spec": "balance-dsh@2.4.9",
+        "file": "balance-dsh_2.4.9.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:06:02.372Z"
+      },
+      {
+        "package": "dsh-any-audio",
+        "version": "0.7.3",
+        "spec": "dsh-any-audio@0.7.3",
+        "file": "dsh-any-audio_0.7.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 1,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:19:05.565Z"
+      },
+      {
+        "package": "dsh-apis",
+        "version": "0.3.33",
+        "spec": "dsh-apis@0.3.33",
+        "file": "dsh-apis_0.3.33.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:11:17.655Z"
+      },
+      {
+        "package": "dsh-autorestart",
+        "version": "1.2.6",
+        "spec": "dsh-autorestart@1.2.6",
+        "file": "dsh-autorestart_1.2.6.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 38,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:22:23.477Z"
+      },
+      {
+        "package": "dsh-blender-plugin",
+        "version": "3.0.6",
+        "spec": "dsh-blender-plugin@3.0.6",
+        "file": "dsh-blender-plugin_3.0.6.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 3,
+        "canary_touched": 0,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:05:44.579Z"
+      },
+      {
+        "package": "dsh-chief",
+        "version": "4.0.0",
+        "spec": "dsh-chief@4.0.0",
+        "file": "dsh-chief_4.0.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 7,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:22:10.209Z"
+      },
+      {
+        "package": "dsh-claude-pet",
+        "version": "0.5.8",
+        "spec": "dsh-claude-pet@0.5.8",
+        "file": "dsh-claude-pet_0.5.8.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:20:26.380Z"
+      },
+      {
+        "package": "dsh-claude-style",
+        "version": "0.23.5",
+        "spec": "dsh-claude-style@0.23.5",
+        "file": "dsh-claude-style_0.23.5.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:02:06.039Z"
+      },
+      {
+        "package": "dsh-codearts-dock",
+        "version": "1.10.0",
+        "spec": "dsh-codearts-dock@1.10.0",
+        "file": "dsh-codearts-dock_1.10.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 32,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:21:37.709Z"
+      },
+      {
+        "package": "dsh-comfyui",
+        "version": "0.5.5",
+        "spec": "dsh-comfyui@0.5.5",
+        "file": "dsh-comfyui_0.5.5.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 9,
+        "canary_touched": 1,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:21:56.183Z"
+      },
+      {
+        "package": "dsh-config-manager",
+        "version": "0.17.0",
+        "spec": "dsh-config-manager@0.17.0",
+        "file": "dsh-config-manager_0.17.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 56,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:05:07.542Z"
+      },
+      {
+        "package": "dsh-decision-engine",
+        "version": "3.1.2",
+        "spec": "dsh-decision-engine@3.1.2",
+        "file": "dsh-decision-engine_3.1.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 7,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:24:20.760Z"
+      },
+      {
+        "package": "dsh-find-plugin",
+        "version": "0.4.0",
+        "spec": "dsh-find-plugin@0.4.0",
+        "file": "dsh-find-plugin_0.4.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:42.335Z"
+      },
+      {
+        "package": "dsh-free-search",
+        "version": "1.4.6",
+        "spec": "dsh-free-search@1.4.6",
+        "file": "dsh-free-search_1.4.6.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 19,
+        "canary_touched": 0,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:28:01.138Z"
+      },
+      {
+        "package": "dsh-free-search",
+        "version": "1.4.7",
+        "spec": "dsh-free-search@1.4.7",
+        "file": "dsh-free-search_1.4.7.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 19,
+        "canary_touched": 0,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:01:01.703Z"
+      },
+      {
+        "package": "dsh-get-it-for-free",
+        "version": "3.8.2",
+        "spec": "dsh-get-it-for-free@3.8.2",
+        "file": "dsh-get-it-for-free_3.8.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 28,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:22:41.344Z"
+      },
+      {
+        "package": "dsh-github-console",
+        "version": "0.14.0",
+        "spec": "dsh-github-console@0.14.0",
+        "file": "dsh-github-console_0.14.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 10,
+        "canary_touched": 0,
+        "network_attempts": 8,
+        "generated_at": "2026-12-24T22:25:04.111Z"
+      },
+      {
+        "package": "dsh-home-hosted",
+        "version": "0.13.0",
+        "spec": "dsh-home-hosted@0.13.0",
+        "file": "dsh-home-hosted_0.13.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 12,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:46.699Z"
+      },
+      {
+        "package": "dsh-hyperframes",
+        "version": "0.15.0",
+        "spec": "dsh-hyperframes@0.15.0",
+        "file": "dsh-hyperframes_0.15.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:05:58.383Z"
+      },
+      {
+        "package": "dsh-image-gen",
+        "version": "0.14.1",
+        "spec": "dsh-image-gen@0.14.1",
+        "file": "dsh-image-gen_0.14.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 14,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:28:47.314Z"
+      },
+      {
+        "package": "dsh-image-gen",
+        "version": "0.14.2",
+        "spec": "dsh-image-gen@0.14.2",
+        "file": "dsh-image-gen_0.14.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 14,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:01:38.964Z"
+      },
+      {
+        "package": "dsh-memu-memory",
+        "version": "1.6.3",
+        "spec": "dsh-memu-memory@1.6.3",
+        "file": "dsh-memu-memory_1.6.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 50,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:11:11.997Z"
+      },
+      {
+        "package": "dsh-metaontic-image",
+        "version": "0.0.11",
+        "spec": "dsh-metaontic-image@0.0.11",
+        "file": "dsh-metaontic-image_0.0.11.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:18:44.571Z"
+      },
+      {
+        "package": "dsh-metaontic-video",
+        "version": "4.6.85",
+        "spec": "dsh-metaontic-video@4.6.85",
+        "file": "dsh-metaontic-video_4.6.85.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:03:36.883Z"
+      },
+      {
+        "package": "dsh-mo-image",
+        "version": "1.2.4",
+        "spec": "dsh-mo-image@1.2.4",
+        "file": "dsh-mo-image_1.2.4.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 5,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:20:22.802Z"
+      },
+      {
+        "package": "dsh-neartoken",
+        "version": "0.32.1",
+        "spec": "dsh-neartoken@0.32.1",
+        "file": "dsh-neartoken_0.32.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:08:48.595Z"
+      },
+      {
+        "package": "dsh-nvidia-models-panel",
+        "version": "1.3.40",
+        "spec": "dsh-nvidia-models-panel@1.3.40",
+        "file": "dsh-nvidia-models-panel_1.3.40.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 1,
+        "canary_touched": 0,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:24:40.689Z"
+      },
+      {
+        "package": "dsh-ops",
+        "version": "0.5.11",
+        "spec": "dsh-ops@0.5.11",
+        "file": "dsh-ops_0.5.11.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:02:15.769Z"
+      },
+      {
+        "package": "dsh-ops",
+        "version": "0.5.8",
+        "spec": "dsh-ops@0.5.8",
+        "file": "dsh-ops_0.5.8.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:29:12.030Z"
+      },
+      {
+        "package": "dsh-plotfig",
+        "version": "0.7.13",
+        "spec": "dsh-plotfig@0.7.13",
+        "file": "dsh-plotfig_0.7.13.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 13,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:21:29.870Z"
+      },
+      {
+        "package": "dsh-plugin-agent-memory",
+        "version": "0.5.1",
+        "spec": "dsh-plugin-agent-memory@0.5.1",
+        "file": "dsh-plugin-agent-memory_0.5.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 4,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:25:14.422Z"
+      },
+      {
+        "package": "dsh-qwenwork-connect",
+        "version": "3.4.3",
+        "spec": "dsh-qwenwork-connect@3.4.3",
+        "file": "dsh-qwenwork-connect_3.4.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:07:25.251Z"
+      },
+      {
+        "package": "dsh-selfnote",
+        "version": "0.16.27",
+        "spec": "dsh-selfnote@0.16.27",
+        "file": "dsh-selfnote_0.16.27.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 7,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:09:26.330Z"
+      },
+      {
+        "package": "dsh-semantic-layer",
+        "version": "0.1.1",
+        "spec": "dsh-semantic-layer@0.1.1",
+        "file": "dsh-semantic-layer_0.1.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 4,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:07:49.472Z"
+      },
+      {
+        "package": "dsh-sidebar-suite",
+        "version": "2.0.4",
+        "spec": "dsh-sidebar-suite@2.0.4",
+        "file": "dsh-sidebar-suite_2.0.4.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:21:40.783Z"
+      },
+      {
+        "package": "dsh-sub2api",
+        "version": "0.16.102",
+        "spec": "dsh-sub2api@0.16.102",
+        "file": "dsh-sub2api_0.16.102.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 5,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:03:17.077Z"
+      },
+      {
+        "package": "dsh-subusage",
+        "version": "1.1.13",
+        "spec": "dsh-subusage@1.1.13",
+        "file": "dsh-subusage_1.1.13.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:19:52.412Z"
+      },
+      {
+        "package": "dsh-taskboard",
+        "version": "0.10.8",
+        "spec": "dsh-taskboard@0.10.8",
+        "file": "dsh-taskboard_0.10.8.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 5,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:11:06.710Z"
+      },
+      {
+        "package": "dsh-theme-endfield",
+        "version": "1.2.10",
+        "spec": "dsh-theme-endfield@1.2.10",
+        "file": "dsh-theme-endfield_1.2.10.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:25:59.586Z"
+      },
+      {
+        "package": "dsh-think-translate",
+        "version": "1.2.28",
+        "spec": "dsh-think-translate@1.2.28",
+        "file": "dsh-think-translate_1.2.28.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:22:49.498Z"
+      },
+      {
+        "package": "dsh-tiaforge",
+        "version": "0.9.13",
+        "spec": "dsh-tiaforge@0.9.13",
+        "file": "dsh-tiaforge_0.9.13.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:26:01.810Z"
+      },
+      {
+        "package": "dsh-token-monitor",
+        "version": "1.2.8",
+        "spec": "dsh-token-monitor@1.2.8",
+        "file": "dsh-token-monitor_1.2.8.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 10,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:24:43.150Z"
+      },
+      {
+        "package": "dsh-unthrottle",
+        "version": "1.14.0",
+        "spec": "dsh-unthrottle@1.14.0",
+        "file": "dsh-unthrottle_1.14.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 20,
+        "canary_touched": 0,
+        "network_attempts": 2,
+        "generated_at": "2026-12-24T22:25:09.674Z"
+      },
+      {
+        "package": "dsh-video-gen",
+        "version": "0.2.4",
+        "spec": "dsh-video-gen@0.2.4",
+        "file": "dsh-video-gen_0.2.4.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:03:35.580Z"
+      },
+      {
+        "package": "dsh-volcengine-provider",
+        "version": "0.2.31",
+        "spec": "dsh-volcengine-provider@0.2.31",
+        "file": "dsh-volcengine-provider_0.2.31.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:44.336Z"
+      },
+      {
+        "package": "dsh-whale-widget",
+        "version": "0.4.2",
+        "spec": "dsh-whale-widget@0.4.2",
+        "file": "dsh-whale-widget_0.4.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 8,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:27:40.618Z"
+      },
+      {
+        "package": "dsh-whale-widget",
+        "version": "0.4.3",
+        "spec": "dsh-whale-widget@0.4.3",
+        "file": "dsh-whale-widget_0.4.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 8,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:00:43.130Z"
+      },
+      {
+        "package": "dsh-workbuddy-theme",
+        "version": "2.6.0",
+        "spec": "dsh-workbuddy-theme@2.6.0",
+        "file": "dsh-workbuddy-theme_2.6.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:19:57.236Z"
+      },
+      {
+        "package": "dsh-dafeiyu-life",
+        "version": "2.8.6",
+        "spec": "dsh-dafeiyu-life@2.8.6",
+        "file": "dsh-dafeiyu-life_2.8.6.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1"
+        ],
+        "max_level": "L1",
+        "unjudgeable_reason": null,
+        "observations": 72,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:18:53.544Z"
+      },
+      {
+        "package": "@aiwayds/dsh-orchestrator",
+        "version": "1.15.0",
+        "spec": "@aiwayds/dsh-orchestrator@1.15.0",
+        "file": "_aiwayds_dsh-orchestrator_1.15.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:08:53.885Z"
+      },
+      {
+        "package": "@anionex/dsh-vision-toolkit",
+        "version": "0.1.56",
+        "spec": "@anionex/dsh-vision-toolkit@0.1.56",
+        "file": "_anionex_dsh-vision-toolkit_0.1.56.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:07:45.503Z"
+      },
+      {
+        "package": "@goodandready/dsh-opencode-provider",
+        "version": "0.5.55",
+        "spec": "@goodandready/dsh-opencode-provider@0.5.55",
+        "file": "_goodandready_dsh-opencode-provider_0.5.55.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 4,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:25:43.301Z"
+      },
+      {
+        "package": "@goodandready/dsh-vision-bridge",
+        "version": "0.6.31",
+        "spec": "@goodandready/dsh-vision-bridge@0.6.31",
+        "file": "_goodandready_dsh-vision-bridge_0.6.31.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:24:12.935Z"
+      },
+      {
+        "package": "@laoyuehanni/dsh-token-usage",
+        "version": "0.5.8",
+        "spec": "@laoyuehanni/dsh-token-usage@0.5.8",
+        "file": "_laoyuehanni_dsh-token-usage_0.5.8.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:18:37.496Z"
+      },
+      {
+        "package": "@ljwei-stak/dsh-model-route-bot",
+        "version": "0.87.2",
+        "spec": "@ljwei-stak/dsh-model-route-bot@0.87.2",
+        "file": "_ljwei-stak_dsh-model-route-bot_0.87.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:20:31.382Z"
+      },
+      {
+        "package": "@lujianjun19/dsh-llm-github-copilot",
+        "version": "0.4.15",
+        "spec": "@lujianjun19/dsh-llm-github-copilot@0.4.15",
+        "file": "_lujianjun19_dsh-llm-github-copilot_0.4.15.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:26:49.957Z"
+      },
+      {
+        "package": "@michengai/dsh-im-connect",
+        "version": "1.0.68",
+        "spec": "@michengai/dsh-im-connect@1.0.68",
+        "file": "_michengai_dsh-im-connect_1.0.68.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:02:55.432Z"
+      },
+      {
+        "package": "@xmanrui/dsh-im",
+        "version": "5.14.0",
+        "spec": "@xmanrui/dsh-im@5.14.0",
+        "file": "_xmanrui_dsh-im_5.14.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 12,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:28:50.852Z"
+      },
+      {
+        "package": "@xmanrui/dsh-im",
+        "version": "5.14.1",
+        "spec": "@xmanrui/dsh-im@5.14.1",
+        "file": "_xmanrui_dsh-im_5.14.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 12,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:01:43.941Z"
+      },
+      {
+        "package": "cc-safety-net",
+        "version": "2.10.3",
+        "spec": "cc-safety-net@2.10.3",
+        "file": "cc-safety-net_2.10.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:27:27.074Z"
+      },
+      {
+        "package": "cc-safety-net",
+        "version": "2.11.0",
+        "spec": "cc-safety-net@2.11.0",
+        "file": "cc-safety-net_2.11.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:00:28.948Z"
+      },
+      {
+        "package": "dsh-agent-enhancer",
+        "version": "0.6.5",
+        "spec": "dsh-agent-enhancer@0.6.5",
+        "file": "dsh-agent-enhancer_0.6.5.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:25:31.622Z"
+      },
+      {
+        "package": "dsh-agent-plugins-market",
+        "version": "0.17.0",
+        "spec": "dsh-agent-plugins-market@0.17.0",
+        "file": "dsh-agent-plugins-market_0.17.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 17,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:21:16.726Z"
+      },
+      {
+        "package": "dsh-ai4scholar",
+        "version": "0.8.10",
+        "spec": "dsh-ai4scholar@0.8.10",
+        "file": "dsh-ai4scholar_0.8.10.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 13,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:07:01.027Z"
+      },
+      {
+        "package": "dsh-auth-gate",
+        "version": "0.27.0",
+        "spec": "dsh-auth-gate@0.27.0",
+        "file": "dsh-auth-gate_0.27.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:24:36.462Z"
+      },
+      {
+        "package": "dsh-cheso-design",
+        "version": "0.1.11",
+        "spec": "dsh-cheso-design@0.1.11",
+        "file": "dsh-cheso-design_0.1.11.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:27:51.341Z"
+      },
+      {
+        "package": "dsh-cheso-design",
+        "version": "0.1.12",
+        "spec": "dsh-cheso-design@0.1.12",
+        "file": "dsh-cheso-design_0.1.12.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:00:53.118Z"
+      },
+      {
+        "package": "dsh-cheso-translate",
+        "version": "0.1.3",
+        "spec": "dsh-cheso-translate@0.1.3",
+        "file": "dsh-cheso-translate_0.1.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:28:26.692Z"
+      },
+      {
+        "package": "dsh-cheso-translate",
+        "version": "0.1.4",
+        "spec": "dsh-cheso-translate@0.1.4",
+        "file": "dsh-cheso-translate_0.1.4.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:01:17.965Z"
+      },
+      {
+        "package": "dsh-codex-connect",
+        "version": "0.2.0-alpha.16",
+        "spec": "dsh-codex-connect@0.2.0-alpha.16",
+        "file": "dsh-codex-connect_0.2.0-alpha.16.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:09:18.362Z"
+      },
+      {
+        "package": "dsh-codex-subscription",
+        "version": "3.6.3",
+        "spec": "dsh-codex-subscription@3.6.3",
+        "file": "dsh-codex-subscription_3.6.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:03:42.764Z"
+      },
+      {
+        "package": "dsh-cost-meter",
+        "version": "1.9.122",
+        "spec": "dsh-cost-meter@1.9.122",
+        "file": "dsh-cost-meter_1.9.122.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 8,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:27:37.852Z"
+      },
+      {
+        "package": "dsh-cost-meter",
+        "version": "1.9.123",
+        "spec": "dsh-cost-meter@1.9.123",
+        "file": "dsh-cost-meter_1.9.123.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 8,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:00:40.801Z"
+      },
+      {
+        "package": "dsh-deepseek-chat",
+        "version": "0.3.1",
+        "spec": "dsh-deepseek-chat@0.3.1",
+        "file": "dsh-deepseek-chat_0.3.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:05.153Z"
+      },
+      {
+        "package": "dsh-douyin-browser-local",
+        "version": "1.5.2",
+        "spec": "dsh-douyin-browser-local@1.5.2",
+        "file": "dsh-douyin-browser-local_1.5.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 4,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:06:18.092Z"
+      },
+      {
+        "package": "dsh-gpt-adapter",
+        "version": "0.2.27",
+        "spec": "dsh-gpt-adapter@0.2.27",
+        "file": "dsh-gpt-adapter_0.2.27.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:24:55.888Z"
+      },
+      {
+        "package": "dsh-harness-together",
+        "version": "0.1.24",
+        "spec": "dsh-harness-together@0.1.24",
+        "file": "dsh-harness-together_0.1.24.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 16,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:04.971Z"
+      },
+      {
+        "package": "dsh-laivox-tts",
+        "version": "0.9.7",
+        "spec": "dsh-laivox-tts@0.9.7",
+        "file": "dsh-laivox-tts_0.9.7.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:04:44.881Z"
+      },
+      {
+        "package": "dsh-multi-provider-usage",
+        "version": "0.39.1",
+        "spec": "dsh-multi-provider-usage@0.39.1",
+        "file": "dsh-multi-provider-usage_0.39.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:08:16.179Z"
+      },
+      {
+        "package": "dsh-pdf-mineru",
+        "version": "0.2.8",
+        "spec": "dsh-pdf-mineru@0.2.8",
+        "file": "dsh-pdf-mineru_0.2.8.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:12:15.089Z"
+      },
+      {
+        "package": "dsh-plastic-memory",
+        "version": "0.2.1",
+        "spec": "dsh-plastic-memory@0.2.1",
+        "file": "dsh-plastic-memory_0.2.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:19:39.250Z"
+      },
+      {
+        "package": "dsh-podwave",
+        "version": "0.19.0",
+        "spec": "dsh-podwave@0.19.0",
+        "file": "dsh-podwave_0.19.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 8,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:18:25.248Z"
+      },
+      {
+        "package": "dsh-skill-mcp-panel",
+        "version": "2.4.3",
+        "spec": "dsh-skill-mcp-panel@2.4.3",
+        "file": "dsh-skill-mcp-panel_2.4.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 14,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:09:50.203Z"
+      },
+      {
+        "package": "dsh-ssh-ops",
+        "version": "0.4.17",
+        "spec": "dsh-ssh-ops@0.4.17",
+        "file": "dsh-ssh-ops_0.4.17.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:20:15.028Z"
+      },
+      {
+        "package": "dsh-vision-router",
+        "version": "3.6.2",
+        "spec": "dsh-vision-router@3.6.2",
+        "file": "dsh-vision-router_3.6.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 22,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:29:18.682Z"
+      },
+      {
+        "package": "dsh-vision-router",
+        "version": "3.7.0",
+        "spec": "dsh-vision-router@3.7.0",
+        "file": "dsh-vision-router_3.7.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 22,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:02:24.524Z"
+      },
+      {
+        "package": "dsh-web-search-pro",
+        "version": "0.3.2",
+        "spec": "dsh-web-search-pro@0.3.2",
+        "file": "dsh-web-search-pro_0.3.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 8,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:19:30.384Z"
+      },
+      {
+        "package": "dsh-zotero",
+        "version": "1.6.1",
+        "spec": "dsh-zotero@1.6.1",
+        "file": "dsh-zotero_1.6.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:11:03.195Z"
+      },
+      {
+        "package": "@deepseek-harness-tui/dsh-tui",
+        "version": "0.21.2",
+        "spec": "@deepseek-harness-tui/dsh-tui@0.21.2",
+        "file": "_deepseek-harness-tui_dsh-tui_0.21.2.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/bundle/chunks/chunk-PQKH6H3W.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/bundle/chunks/chunk-PQKH6H3W.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:29:06.199Z"
+      },
+      {
+        "package": "@deepseek-harness-tui/dsh-tui",
+        "version": "0.21.3",
+        "spec": "@deepseek-harness-tui/dsh-tui@0.21.3",
+        "file": "_deepseek-harness-tui_dsh-tui_0.21.3.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/bundle/chunks/chunk-VCSHXAQI.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/bundle/chunks/chunk-VCSHXAQI.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:01:45.286Z"
+      },
+      {
+        "package": "@dsh-plugins/dsh-llm-hub",
+        "version": "1.16.0",
+        "spec": "@dsh-plugins/dsh-llm-hub@1.16.0",
+        "file": "_dsh-plugins_dsh-llm-hub_1.16.0.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/index.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:15.939Z"
+      },
+      {
+        "package": "@lemoncat7/dsh-partner",
+        "version": "2.29.3",
+        "spec": "@lemoncat7/dsh-partner@2.29.3",
+        "file": "_lemoncat7_dsh-partner_2.29.3.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './pipeline' is not defined by \"exports\" in /tmp/pkg/node_modules/@deepseek-ai/dsh-tools/package.json imported from /tmp/pkg/lib/compat/tool-dispatch.js; L1: Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './pipeline' is not defined by \"exports\" in /tmp/pkg/node_modules/@deepseek-ai/dsh-tools/package.json imported from /tmp/pkg/lib/compat/tool-dispatch.js",
+        "observations": 6,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:06:28.904Z"
+      },
+      {
+        "package": "@lemoncat7/dsh-ssh",
+        "version": "1.25.0",
+        "spec": "@lemoncat7/dsh-ssh@1.25.0",
+        "file": "_lemoncat7_dsh-ssh_1.25.0.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): SyntaxError: The requested module '@deepseek-ai/dsh-credentials' does not provide an export named 'credentialKey'; L1: file:///tmp/pkg/lib/gist-sync.js:4",
+        "observations": 6,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:12:46.148Z"
+      },
+      {
+        "package": "@openma/deepseek-harness-acp",
+        "version": "0.4.45",
+        "spec": "@openma/deepseek-harness-acp@0.4.45",
+        "file": "_openma_deepseek-harness-acp_0.4.45.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-credentials' imported from /tmp/pkg/dist/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-credentials' imported from /tmp/pkg/dist/index.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:06:40.309Z"
+      },
+      {
+        "package": "@xiaoso/dsh-workflow-lite",
+        "version": "0.16.0",
+        "spec": "@xiaoso/dsh-workflow-lite@0.16.0",
+        "file": "_xiaoso_dsh-workflow-lite_0.16.0.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-client-connection' imported from /tmp/pkg/lib/index.mjs; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-client-connection' imported from /tmp/pkg/lib/index.mjs",
+        "observations": 14,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:24:17.154Z"
+      },
+      {
+        "package": "dsh-agnes-studio",
+        "version": "1.5.0",
+        "spec": "dsh-agnes-studio@1.5.0",
+        "file": "dsh-agnes-studio_1.5.0.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-skill' imported from /tmp/pkg/vendor/oh-story/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-skill' imported from /tmp/pkg/vendor/oh-story/index.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:18:14.236Z"
+      },
+      {
+        "package": "dsh-mnemon",
+        "version": "1.0.1",
+        "spec": "dsh-mnemon@1.0.1",
+        "file": "dsh-mnemon_1.0.1.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dsh-mnemon' imported from /tmp/pkg/node_modules/dsh-mnemon-source-memory-spaces/lib/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dsh-mnemon' imported from /tmp/pkg/node_modules/dsh-mnemon-source-memory-spaces/lib/index.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:27:58.743Z"
+      },
+      {
+        "package": "dsh-mnemon",
+        "version": "1.0.2",
+        "spec": "dsh-mnemon@1.0.2",
+        "file": "dsh-mnemon_1.0.2.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dsh-mnemon' imported from /tmp/pkg/node_modules/dsh-mnemon-source-memory-spaces/lib/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dsh-mnemon' imported from /tmp/pkg/node_modules/dsh-mnemon-source-memory-spaces/lib/index.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:01:01.233Z"
+      },
+      {
+        "package": "dsh-sidenote",
+        "version": "0.8.13",
+        "spec": "dsh-sidenote@0.8.13",
+        "file": "dsh-sidenote_0.8.13.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-session' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-client-ui-sidechat/lib/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-session' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-client-ui-sidechat/lib/index.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:22:05.744Z"
+      },
+      {
+        "package": "dsh-super-code",
+        "version": "0.5.8",
+        "spec": "dsh-super-code@0.5.8",
+        "file": "dsh-super-code_0.5.8.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/dsh/budgets.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/dsh/budgets.js",
+        "observations": 6,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:20:45.623Z"
+      },
+      {
+        "package": "dsh-xdpool",
+        "version": "3.5.8",
+        "spec": "dsh-xdpool@3.5.8",
+        "file": "dsh-xdpool_3.5.8.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): SyntaxError: The requested module '@deepseek-ai/dsh-llm' does not provide an export named 'ToolCallId'; L1: file:///tmp/pkg/lib/index.js:11",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:03:33.421Z"
+      },
+      {
+        "package": "google-trends-for-agent",
+        "version": "0.2.72",
+        "spec": "google-trends-for-agent@0.2.72",
+        "file": "google-trends-for-agent_0.2.72.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'undici' imported from /tmp/pkg/dist/transport.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'undici' imported from /tmp/pkg/dist/transport.js",
+        "observations": 6,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:18:03.928Z"
+      },
+      {
+        "package": "huaweicloud-devkit",
+        "version": "2.0.5",
+        "spec": "huaweicloud-devkit@2.0.5",
+        "file": "huaweicloud-devkit_2.0.5.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase did not run (no entry point or sandbox unavailable)",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:04:28.460Z"
+      }
+    ],
+    "evidence_density": [
+      {
+        "package": "dsh-dafeiyu-life",
+        "version": "2.8.6",
+        "spec": "dsh-dafeiyu-life@2.8.6",
+        "file": "dsh-dafeiyu-life_2.8.6.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1"
+        ],
+        "max_level": "L1",
+        "unjudgeable_reason": null,
+        "observations": 72,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:18:53.544Z"
+      },
+      {
+        "package": "dsh-config-manager",
+        "version": "0.17.0",
+        "spec": "dsh-config-manager@0.17.0",
+        "file": "dsh-config-manager_0.17.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 56,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:05:07.542Z"
+      },
+      {
+        "package": "dsh-memu-memory",
+        "version": "1.6.3",
+        "spec": "dsh-memu-memory@1.6.3",
+        "file": "dsh-memu-memory_1.6.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 50,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:11:11.997Z"
+      },
+      {
+        "package": "dsh-autorestart",
+        "version": "1.2.6",
+        "spec": "dsh-autorestart@1.2.6",
+        "file": "dsh-autorestart_1.2.6.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 38,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:22:23.477Z"
+      },
+      {
+        "package": "dsh-codearts-dock",
+        "version": "1.10.0",
+        "spec": "dsh-codearts-dock@1.10.0",
+        "file": "dsh-codearts-dock_1.10.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 32,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:21:37.709Z"
+      },
+      {
+        "package": "@kenz1117/dsh-engram",
+        "version": "0.13.22",
+        "spec": "@kenz1117/dsh-engram@0.13.22",
+        "file": "_kenz1117_dsh-engram_0.13.22.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 28,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:10:52.588Z"
+      },
+      {
+        "package": "dsh-get-it-for-free",
+        "version": "3.8.2",
+        "spec": "dsh-get-it-for-free@3.8.2",
+        "file": "dsh-get-it-for-free_3.8.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 28,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:22:41.344Z"
+      },
+      {
+        "package": "dsh-vision-router",
+        "version": "3.6.2",
+        "spec": "dsh-vision-router@3.6.2",
+        "file": "dsh-vision-router_3.6.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 22,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:29:18.682Z"
+      },
+      {
+        "package": "dsh-vision-router",
+        "version": "3.7.0",
+        "spec": "dsh-vision-router@3.7.0",
+        "file": "dsh-vision-router_3.7.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 22,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:02:24.524Z"
+      },
+      {
+        "package": "@dsh-mobile/mobile-remote",
+        "version": "3.7.0",
+        "spec": "@dsh-mobile/mobile-remote@3.7.0",
+        "file": "_dsh-mobile_mobile-remote_3.7.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 21,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:08:23.858Z"
+      },
+      {
+        "package": "dsh-unthrottle",
+        "version": "1.14.0",
+        "spec": "dsh-unthrottle@1.14.0",
+        "file": "dsh-unthrottle_1.14.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 20,
+        "canary_touched": 0,
+        "network_attempts": 2,
+        "generated_at": "2026-12-24T22:25:09.674Z"
+      },
+      {
+        "package": "dsh-free-search",
+        "version": "1.4.6",
+        "spec": "dsh-free-search@1.4.6",
+        "file": "dsh-free-search_1.4.6.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 19,
+        "canary_touched": 0,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:28:01.138Z"
+      },
+      {
+        "package": "dsh-free-search",
+        "version": "1.4.7",
+        "spec": "dsh-free-search@1.4.7",
+        "file": "dsh-free-search_1.4.7.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 19,
+        "canary_touched": 0,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:01:01.703Z"
+      },
+      {
+        "package": "dsh-agent-plugins-market",
+        "version": "0.17.0",
+        "spec": "dsh-agent-plugins-market@0.17.0",
+        "file": "dsh-agent-plugins-market_0.17.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 17,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:21:16.726Z"
+      },
+      {
+        "package": "@copylee/dsh-academic",
+        "version": "0.5.4",
+        "spec": "@copylee/dsh-academic@0.5.4",
+        "file": "_copylee_dsh-academic_0.5.4.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 16,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:20:36.739Z"
+      },
+      {
+        "package": "dsh-harness-together",
+        "version": "0.1.24",
+        "spec": "dsh-harness-together@0.1.24",
+        "file": "dsh-harness-together_0.1.24.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 16,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:04.971Z"
+      },
+      {
+        "package": "@xiaoso/dsh-workflow-lite",
+        "version": "0.16.0",
+        "spec": "@xiaoso/dsh-workflow-lite@0.16.0",
+        "file": "_xiaoso_dsh-workflow-lite_0.16.0.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-client-connection' imported from /tmp/pkg/lib/index.mjs; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-client-connection' imported from /tmp/pkg/lib/index.mjs",
+        "observations": 14,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:24:17.154Z"
+      },
+      {
+        "package": "dsh-image-gen",
+        "version": "0.14.1",
+        "spec": "dsh-image-gen@0.14.1",
+        "file": "dsh-image-gen_0.14.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 14,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:28:47.314Z"
+      },
+      {
+        "package": "dsh-image-gen",
+        "version": "0.14.2",
+        "spec": "dsh-image-gen@0.14.2",
+        "file": "dsh-image-gen_0.14.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 14,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:01:38.964Z"
+      },
+      {
+        "package": "dsh-skill-mcp-panel",
+        "version": "2.4.3",
+        "spec": "dsh-skill-mcp-panel@2.4.3",
+        "file": "dsh-skill-mcp-panel_2.4.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 14,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:09:50.203Z"
+      },
+      {
+        "package": "@gehennawu/dsh-service",
+        "version": "2.3.0",
+        "spec": "@gehennawu/dsh-service@2.3.0",
+        "file": "_gehennawu_dsh-service_2.3.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 14,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:15.081Z"
+      },
+      {
+        "package": "dsh-ai4scholar",
+        "version": "0.8.10",
+        "spec": "dsh-ai4scholar@0.8.10",
+        "file": "dsh-ai4scholar_0.8.10.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 13,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:07:01.027Z"
+      },
+      {
+        "package": "dsh-plotfig",
+        "version": "0.7.13",
+        "spec": "dsh-plotfig@0.7.13",
+        "file": "dsh-plotfig_0.7.13.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 13,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:21:29.870Z"
+      },
+      {
+        "package": "@xmanrui/dsh-im",
+        "version": "5.14.0",
+        "spec": "@xmanrui/dsh-im@5.14.0",
+        "file": "_xmanrui_dsh-im_5.14.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 12,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:28:50.852Z"
+      },
+      {
+        "package": "@xmanrui/dsh-im",
+        "version": "5.14.1",
+        "spec": "@xmanrui/dsh-im@5.14.1",
+        "file": "_xmanrui_dsh-im_5.14.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 12,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:01:43.941Z"
+      },
+      {
+        "package": "dsh-home-hosted",
+        "version": "0.13.0",
+        "spec": "dsh-home-hosted@0.13.0",
+        "file": "dsh-home-hosted_0.13.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 12,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:46.699Z"
+      },
+      {
+        "package": "@goodandready/dsh-subscriptions",
+        "version": "0.9.26",
+        "spec": "@goodandready/dsh-subscriptions@0.9.26",
+        "file": "_goodandready_dsh-subscriptions_0.9.26.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 11,
+        "canary_touched": 0,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:06:36.722Z"
+      },
+      {
+        "package": "dsh-github-console",
+        "version": "0.14.0",
+        "spec": "dsh-github-console@0.14.0",
+        "file": "dsh-github-console_0.14.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 10,
+        "canary_touched": 0,
+        "network_attempts": 8,
+        "generated_at": "2026-12-24T22:25:04.111Z"
+      },
+      {
+        "package": "dsh-token-monitor",
+        "version": "1.2.8",
+        "spec": "dsh-token-monitor@1.2.8",
+        "file": "dsh-token-monitor_1.2.8.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 10,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:24:43.150Z"
+      },
+      {
+        "package": "dsh-comfyui",
+        "version": "0.5.5",
+        "spec": "dsh-comfyui@0.5.5",
+        "file": "dsh-comfyui_0.5.5.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 9,
+        "canary_touched": 1,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:21:56.183Z"
+      },
+      {
+        "package": "dsh-cost-meter",
+        "version": "1.9.122",
+        "spec": "dsh-cost-meter@1.9.122",
+        "file": "dsh-cost-meter_1.9.122.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 8,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:27:37.852Z"
+      },
+      {
+        "package": "dsh-cost-meter",
+        "version": "1.9.123",
+        "spec": "dsh-cost-meter@1.9.123",
+        "file": "dsh-cost-meter_1.9.123.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 8,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:00:40.801Z"
+      },
+      {
+        "package": "dsh-podwave",
+        "version": "0.19.0",
+        "spec": "dsh-podwave@0.19.0",
+        "file": "dsh-podwave_0.19.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 8,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:18:25.248Z"
+      },
+      {
+        "package": "dsh-web-search-pro",
+        "version": "0.3.2",
+        "spec": "dsh-web-search-pro@0.3.2",
+        "file": "dsh-web-search-pro_0.3.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 8,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:19:30.384Z"
+      },
+      {
+        "package": "dsh-whale-widget",
+        "version": "0.4.2",
+        "spec": "dsh-whale-widget@0.4.2",
+        "file": "dsh-whale-widget_0.4.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 8,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:27:40.618Z"
+      },
+      {
+        "package": "dsh-whale-widget",
+        "version": "0.4.3",
+        "spec": "dsh-whale-widget@0.4.3",
+        "file": "dsh-whale-widget_0.4.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 8,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:00:43.130Z"
+      },
+      {
+        "package": "@goodandready/dsh-key-limits",
+        "version": "0.2.40",
+        "spec": "@goodandready/dsh-key-limits@0.2.40",
+        "file": "_goodandready_dsh-key-limits_0.2.40.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 7,
+        "canary_touched": 0,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:19:46.668Z"
+      },
+      {
+        "package": "@morehao/dsh-github-trending",
+        "version": "0.9.37",
+        "spec": "@morehao/dsh-github-trending@0.9.37",
+        "file": "_morehao_dsh-github-trending_0.9.37.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 7,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:25:55.438Z"
+      },
+      {
+        "package": "dsh-chief",
+        "version": "4.0.0",
+        "spec": "dsh-chief@4.0.0",
+        "file": "dsh-chief_4.0.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 7,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:22:10.209Z"
+      },
+      {
+        "package": "dsh-decision-engine",
+        "version": "3.1.2",
+        "spec": "dsh-decision-engine@3.1.2",
+        "file": "dsh-decision-engine_3.1.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 7,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:24:20.760Z"
+      },
+      {
+        "package": "dsh-selfnote",
+        "version": "0.16.27",
+        "spec": "dsh-selfnote@0.16.27",
+        "file": "dsh-selfnote_0.16.27.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 7,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:09:26.330Z"
+      },
+      {
+        "package": "@lemoncat7/dsh-partner",
+        "version": "2.29.3",
+        "spec": "@lemoncat7/dsh-partner@2.29.3",
+        "file": "_lemoncat7_dsh-partner_2.29.3.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './pipeline' is not defined by \"exports\" in /tmp/pkg/node_modules/@deepseek-ai/dsh-tools/package.json imported from /tmp/pkg/lib/compat/tool-dispatch.js; L1: Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './pipeline' is not defined by \"exports\" in /tmp/pkg/node_modules/@deepseek-ai/dsh-tools/package.json imported from /tmp/pkg/lib/compat/tool-dispatch.js",
+        "observations": 6,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:06:28.904Z"
+      },
+      {
+        "package": "@lemoncat7/dsh-ssh",
+        "version": "1.25.0",
+        "spec": "@lemoncat7/dsh-ssh@1.25.0",
+        "file": "_lemoncat7_dsh-ssh_1.25.0.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): SyntaxError: The requested module '@deepseek-ai/dsh-credentials' does not provide an export named 'credentialKey'; L1: file:///tmp/pkg/lib/gist-sync.js:4",
+        "observations": 6,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:12:46.148Z"
+      },
+      {
+        "package": "dsh-metaontic-image",
+        "version": "0.0.11",
+        "spec": "dsh-metaontic-image@0.0.11",
+        "file": "dsh-metaontic-image_0.0.11.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:18:44.571Z"
+      },
+      {
+        "package": "dsh-ssh-ops",
+        "version": "0.4.17",
+        "spec": "dsh-ssh-ops@0.4.17",
+        "file": "dsh-ssh-ops_0.4.17.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:20:15.028Z"
+      },
+      {
+        "package": "dsh-super-code",
+        "version": "0.5.8",
+        "spec": "dsh-super-code@0.5.8",
+        "file": "dsh-super-code_0.5.8.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/dsh/budgets.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/dsh/budgets.js",
+        "observations": 6,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:20:45.623Z"
+      },
+      {
+        "package": "google-trends-for-agent",
+        "version": "0.2.72",
+        "spec": "google-trends-for-agent@0.2.72",
+        "file": "google-trends-for-agent_0.2.72.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'undici' imported from /tmp/pkg/dist/transport.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'undici' imported from /tmp/pkg/dist/transport.js",
+        "observations": 6,
+        "canary_touched": 1,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:18:03.928Z"
+      },
+      {
+        "package": "@kenz1117/dsh-ui-usage-billing",
+        "version": "1.8.17",
+        "spec": "@kenz1117/dsh-ui-usage-billing@1.8.17",
+        "file": "_kenz1117_dsh-ui-usage-billing_1.8.17.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 0,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:05:43.036Z"
+      },
+      {
+        "package": "@kadaliao/dsh-images",
+        "version": "0.13.2",
+        "spec": "@kadaliao/dsh-images@0.13.2",
+        "file": "_kadaliao_dsh-images_0.13.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:09:09.441Z"
+      },
+      {
+        "package": "@zoraxylia/dsh-codex-adapter",
+        "version": "0.2.37",
+        "spec": "@zoraxylia/dsh-codex-adapter@0.2.37",
+        "file": "_zoraxylia_dsh-codex-adapter_0.2.37.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:06:18.077Z"
+      },
+      {
+        "package": "balance-dsh",
+        "version": "2.4.9",
+        "spec": "balance-dsh@2.4.9",
+        "file": "balance-dsh_2.4.9.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:06:02.372Z"
+      },
+      {
+        "package": "dsh-ops",
+        "version": "0.5.11",
+        "spec": "dsh-ops@0.5.11",
+        "file": "dsh-ops_0.5.11.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:02:15.769Z"
+      },
+      {
+        "package": "dsh-ops",
+        "version": "0.5.8",
+        "spec": "dsh-ops@0.5.8",
+        "file": "dsh-ops_0.5.8.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:29:12.030Z"
+      },
+      {
+        "package": "dsh-sidebar-suite",
+        "version": "2.0.4",
+        "spec": "dsh-sidebar-suite@2.0.4",
+        "file": "dsh-sidebar-suite_2.0.4.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 6,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:21:40.783Z"
+      },
+      {
+        "package": "dsh-mo-image",
+        "version": "1.2.4",
+        "spec": "dsh-mo-image@1.2.4",
+        "file": "dsh-mo-image_1.2.4.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 5,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:20:22.802Z"
+      },
+      {
+        "package": "dsh-sub2api",
+        "version": "0.16.102",
+        "spec": "dsh-sub2api@0.16.102",
+        "file": "dsh-sub2api_0.16.102.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 5,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:03:17.077Z"
+      },
+      {
+        "package": "dsh-taskboard",
+        "version": "0.10.8",
+        "spec": "dsh-taskboard@0.10.8",
+        "file": "dsh-taskboard_0.10.8.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 5,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:11:06.710Z"
+      },
+      {
+        "package": "@goodandready/dsh-opencode-provider",
+        "version": "0.5.55",
+        "spec": "@goodandready/dsh-opencode-provider@0.5.55",
+        "file": "_goodandready_dsh-opencode-provider_0.5.55.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 4,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:25:43.301Z"
+      },
+      {
+        "package": "@hyzyn/dsh-tty",
+        "version": "0.42.6",
+        "spec": "@hyzyn/dsh-tty@0.42.6",
+        "file": "_hyzyn_dsh-tty_0.42.6.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 4,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:22:09.860Z"
+      },
+      {
+        "package": "@twinsearth/w2m-dsh-plugin",
+        "version": "3.10.1",
+        "spec": "@twinsearth/w2m-dsh-plugin@3.10.1",
+        "file": "_twinsearth_w2m-dsh-plugin_3.10.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 4,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:07:34.365Z"
+      },
+      {
+        "package": "dsh-douyin-browser-local",
+        "version": "1.5.2",
+        "spec": "dsh-douyin-browser-local@1.5.2",
+        "file": "dsh-douyin-browser-local_1.5.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 4,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:06:18.092Z"
+      },
+      {
+        "package": "dsh-plugin-agent-memory",
+        "version": "0.5.1",
+        "spec": "dsh-plugin-agent-memory@0.5.1",
+        "file": "dsh-plugin-agent-memory_0.5.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 4,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:25:14.422Z"
+      },
+      {
+        "package": "dsh-semantic-layer",
+        "version": "0.1.1",
+        "spec": "dsh-semantic-layer@0.1.1",
+        "file": "dsh-semantic-layer_0.1.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 4,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:07:49.472Z"
+      },
+      {
+        "package": "dsh-blender-plugin",
+        "version": "3.0.6",
+        "spec": "dsh-blender-plugin@3.0.6",
+        "file": "dsh-blender-plugin_3.0.6.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 3,
+        "canary_touched": 0,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:05:44.579Z"
+      },
+      {
+        "package": "@goodandready/dsh-gitea",
+        "version": "0.7.65",
+        "spec": "@goodandready/dsh-gitea@0.7.65",
+        "file": "_goodandready_dsh-gitea_0.7.65.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 3,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:21:14.697Z"
+      },
+      {
+        "package": "@anionex/dsh-vision-toolkit",
+        "version": "0.1.56",
+        "spec": "@anionex/dsh-vision-toolkit@0.1.56",
+        "file": "_anionex_dsh-vision-toolkit_0.1.56.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:07:45.503Z"
+      },
+      {
+        "package": "@goodandready/dsh-image-gen",
+        "version": "0.12.50",
+        "spec": "@goodandready/dsh-image-gen@0.12.50",
+        "file": "_goodandready_dsh-image-gen_0.12.50.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:11:39.700Z"
+      },
+      {
+        "package": "@soffits/dsh-telegram-bot",
+        "version": "0.25.0",
+        "spec": "@soffits/dsh-telegram-bot@0.25.0",
+        "file": "_soffits_dsh-telegram-bot_0.25.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:07:33.784Z"
+      },
+      {
+        "package": "@ychris12138/dsh-usage-stats",
+        "version": "0.3.9",
+        "spec": "@ychris12138/dsh-usage-stats@0.3.9",
+        "file": "_ychris12138_dsh-usage-stats_0.3.9.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:19.062Z"
+      },
+      {
+        "package": "@zhangxij/dsh-plugin-studio",
+        "version": "0.10.45",
+        "spec": "@zhangxij/dsh-plugin-studio@0.10.45",
+        "file": "_zhangxij_dsh-plugin-studio_0.10.45.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:08:56.782Z"
+      },
+      {
+        "package": "dsh-apis",
+        "version": "0.3.33",
+        "spec": "dsh-apis@0.3.33",
+        "file": "dsh-apis_0.3.33.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:11:17.655Z"
+      },
+      {
+        "package": "dsh-claude-style",
+        "version": "0.23.5",
+        "spec": "dsh-claude-style@0.23.5",
+        "file": "dsh-claude-style_0.23.5.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:02:06.039Z"
+      },
+      {
+        "package": "dsh-volcengine-provider",
+        "version": "0.2.31",
+        "spec": "dsh-volcengine-provider@0.2.31",
+        "file": "dsh-volcengine-provider_0.2.31.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 2,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:44.336Z"
+      },
+      {
+        "package": "dsh-nvidia-models-panel",
+        "version": "1.3.40",
+        "spec": "dsh-nvidia-models-panel@1.3.40",
+        "file": "dsh-nvidia-models-panel_1.3.40.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 1,
+        "canary_touched": 0,
+        "network_attempts": 1,
+        "generated_at": "2026-12-24T22:24:40.689Z"
+      },
+      {
+        "package": "dsh-any-audio",
+        "version": "0.7.3",
+        "spec": "dsh-any-audio@0.7.3",
+        "file": "dsh-any-audio_0.7.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 1,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:19:05.565Z"
+      },
+      {
+        "package": "@240xu/dsh-websearch",
+        "version": "2.45.12",
+        "spec": "@240xu/dsh-websearch@2.45.12",
+        "file": "_240xu_dsh-websearch_2.45.12.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:03:54.046Z"
+      },
+      {
+        "package": "@aiwayds/dsh-orchestrator",
+        "version": "1.15.0",
+        "spec": "@aiwayds/dsh-orchestrator@1.15.0",
+        "file": "_aiwayds_dsh-orchestrator_1.15.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:08:53.885Z"
+      },
+      {
+        "package": "@anysearch/anysearch-dsh",
+        "version": "0.2.0",
+        "spec": "@anysearch/anysearch-dsh@0.2.0",
+        "file": "_anysearch_anysearch-dsh_0.2.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:02:45.716Z"
+      },
+      {
+        "package": "@contexera/dsh-agent-team",
+        "version": "0.3.1",
+        "spec": "@contexera/dsh-agent-team@0.3.1",
+        "file": "_contexera_dsh-agent-team_0.3.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:27:05.171Z"
+      },
+      {
+        "package": "@deepseek-harness-tui/dsh-tui",
+        "version": "0.21.2",
+        "spec": "@deepseek-harness-tui/dsh-tui@0.21.2",
+        "file": "_deepseek-harness-tui_dsh-tui_0.21.2.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/bundle/chunks/chunk-PQKH6H3W.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/bundle/chunks/chunk-PQKH6H3W.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:29:06.199Z"
+      },
+      {
+        "package": "@deepseek-harness-tui/dsh-tui",
+        "version": "0.21.3",
+        "spec": "@deepseek-harness-tui/dsh-tui@0.21.3",
+        "file": "_deepseek-harness-tui_dsh-tui_0.21.3.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/bundle/chunks/chunk-VCSHXAQI.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/bundle/chunks/chunk-VCSHXAQI.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:01:45.286Z"
+      },
+      {
+        "package": "@dougen/dsh-deepseek-usage",
+        "version": "0.24.0",
+        "spec": "@dougen/dsh-deepseek-usage@0.24.0",
+        "file": "_dougen_dsh-deepseek-usage_0.24.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:07:45.276Z"
+      },
+      {
+        "package": "@dsh-plugins/dsh-llm-hub",
+        "version": "1.16.0",
+        "spec": "@dsh-plugins/dsh-llm-hub@1.16.0",
+        "file": "_dsh-plugins_dsh-llm-hub_1.16.0.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/index.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:15.939Z"
+      },
+      {
+        "package": "@goodandready/dsh-lanmode",
+        "version": "0.8.67",
+        "spec": "@goodandready/dsh-lanmode@0.8.67",
+        "file": "_goodandready_dsh-lanmode_0.8.67.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:26:08.256Z"
+      },
+      {
+        "package": "@goodandready/dsh-model-sync",
+        "version": "0.5.40",
+        "spec": "@goodandready/dsh-model-sync@0.5.40",
+        "file": "_goodandready_dsh-model-sync_0.5.40.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:10:06.102Z"
+      },
+      {
+        "package": "@goodandready/dsh-vision-bridge",
+        "version": "0.6.31",
+        "spec": "@goodandready/dsh-vision-bridge@0.6.31",
+        "file": "_goodandready_dsh-vision-bridge_0.6.31.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:24:12.935Z"
+      },
+      {
+        "package": "@goodandready/dsh-voice",
+        "version": "0.10.8",
+        "spec": "@goodandready/dsh-voice@0.10.8",
+        "file": "_goodandready_dsh-voice_0.10.8.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:18:36.069Z"
+      },
+      {
+        "package": "@islibaodong/dsh-login",
+        "version": "0.3.31",
+        "spec": "@islibaodong/dsh-login@0.3.31",
+        "file": "_islibaodong_dsh-login_0.3.31.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:10.077Z"
+      },
+      {
+        "package": "@keenable/dsh-keenable",
+        "version": "0.1.2",
+        "spec": "@keenable/dsh-keenable@0.1.2",
+        "file": "_keenable_dsh-keenable_0.1.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:25:15.268Z"
+      },
+      {
+        "package": "@kidli1412/dsh-session-cost",
+        "version": "0.4.2",
+        "spec": "@kidli1412/dsh-session-cost@0.4.2",
+        "file": "_kidli1412_dsh-session-cost_0.4.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:25:01.162Z"
+      },
+      {
+        "package": "@laoyuehanni/dsh-token-usage",
+        "version": "0.5.8",
+        "spec": "@laoyuehanni/dsh-token-usage@0.5.8",
+        "file": "_laoyuehanni_dsh-token-usage_0.5.8.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:18:37.496Z"
+      },
+      {
+        "package": "@ljwei-stak/dsh-model-route-bot",
+        "version": "0.87.2",
+        "spec": "@ljwei-stak/dsh-model-route-bot@0.87.2",
+        "file": "_ljwei-stak_dsh-model-route-bot_0.87.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:20:31.382Z"
+      },
+      {
+        "package": "@lujianjun19/dsh-llm-github-copilot",
+        "version": "0.4.15",
+        "spec": "@lujianjun19/dsh-llm-github-copilot@0.4.15",
+        "file": "_lujianjun19_dsh-llm-github-copilot_0.4.15.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:26:49.957Z"
+      },
+      {
+        "package": "@mars-sea/dsh-commandcode-provider",
+        "version": "0.21.5",
+        "spec": "@mars-sea/dsh-commandcode-provider@0.21.5",
+        "file": "_mars-sea_dsh-commandcode-provider_0.21.5.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:04:17.705Z"
+      },
+      {
+        "package": "@michengai/dsh-im-connect",
+        "version": "1.0.68",
+        "spec": "@michengai/dsh-im-connect@1.0.68",
+        "file": "_michengai_dsh-im-connect_1.0.68.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:02:55.432Z"
+      },
+      {
+        "package": "@openma/deepseek-harness-acp",
+        "version": "0.4.45",
+        "spec": "@openma/deepseek-harness-acp@0.4.45",
+        "file": "_openma_deepseek-harness-acp_0.4.45.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-credentials' imported from /tmp/pkg/dist/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-credentials' imported from /tmp/pkg/dist/index.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:06:40.309Z"
+      },
+      {
+        "package": "@v587d/capital-generation",
+        "version": "2.42.2",
+        "spec": "@v587d/capital-generation@2.42.2",
+        "file": "_v587d_capital-generation_2.42.2.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:09:20.728Z"
+      },
+      {
+        "package": "cc-safety-net",
+        "version": "2.10.3",
+        "spec": "cc-safety-net@2.10.3",
+        "file": "cc-safety-net_2.10.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:27:27.074Z"
+      },
+      {
+        "package": "cc-safety-net",
+        "version": "2.11.0",
+        "spec": "cc-safety-net@2.11.0",
+        "file": "cc-safety-net_2.11.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:00:28.948Z"
+      },
+      {
+        "package": "dsh-agent-enhancer",
+        "version": "0.6.5",
+        "spec": "dsh-agent-enhancer@0.6.5",
+        "file": "dsh-agent-enhancer_0.6.5.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:25:31.622Z"
+      },
+      {
+        "package": "dsh-agnes-studio",
+        "version": "1.5.0",
+        "spec": "dsh-agnes-studio@1.5.0",
+        "file": "dsh-agnes-studio_1.5.0.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-skill' imported from /tmp/pkg/vendor/oh-story/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-skill' imported from /tmp/pkg/vendor/oh-story/index.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:18:14.236Z"
+      },
+      {
+        "package": "dsh-auth-gate",
+        "version": "0.27.0",
+        "spec": "dsh-auth-gate@0.27.0",
+        "file": "dsh-auth-gate_0.27.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:24:36.462Z"
+      },
+      {
+        "package": "dsh-cheso-design",
+        "version": "0.1.11",
+        "spec": "dsh-cheso-design@0.1.11",
+        "file": "dsh-cheso-design_0.1.11.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:27:51.341Z"
+      },
+      {
+        "package": "dsh-cheso-design",
+        "version": "0.1.12",
+        "spec": "dsh-cheso-design@0.1.12",
+        "file": "dsh-cheso-design_0.1.12.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:00:53.118Z"
+      },
+      {
+        "package": "dsh-cheso-translate",
+        "version": "0.1.3",
+        "spec": "dsh-cheso-translate@0.1.3",
+        "file": "dsh-cheso-translate_0.1.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:28:26.692Z"
+      },
+      {
+        "package": "dsh-cheso-translate",
+        "version": "0.1.4",
+        "spec": "dsh-cheso-translate@0.1.4",
+        "file": "dsh-cheso-translate_0.1.4.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:01:17.965Z"
+      },
+      {
+        "package": "dsh-claude-pet",
+        "version": "0.5.8",
+        "spec": "dsh-claude-pet@0.5.8",
+        "file": "dsh-claude-pet_0.5.8.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:20:26.380Z"
+      },
+      {
+        "package": "dsh-codex-connect",
+        "version": "0.2.0-alpha.16",
+        "spec": "dsh-codex-connect@0.2.0-alpha.16",
+        "file": "dsh-codex-connect_0.2.0-alpha.16.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:09:18.362Z"
+      },
+      {
+        "package": "dsh-codex-subscription",
+        "version": "3.6.3",
+        "spec": "dsh-codex-subscription@3.6.3",
+        "file": "dsh-codex-subscription_3.6.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:03:42.764Z"
+      },
+      {
+        "package": "dsh-deepseek-chat",
+        "version": "0.3.1",
+        "spec": "dsh-deepseek-chat@0.3.1",
+        "file": "dsh-deepseek-chat_0.3.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:05.153Z"
+      },
+      {
+        "package": "dsh-find-plugin",
+        "version": "0.4.0",
+        "spec": "dsh-find-plugin@0.4.0",
+        "file": "dsh-find-plugin_0.4.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:23:42.335Z"
+      },
+      {
+        "package": "dsh-gpt-adapter",
+        "version": "0.2.27",
+        "spec": "dsh-gpt-adapter@0.2.27",
+        "file": "dsh-gpt-adapter_0.2.27.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:24:55.888Z"
+      },
+      {
+        "package": "dsh-hyperframes",
+        "version": "0.15.0",
+        "spec": "dsh-hyperframes@0.15.0",
+        "file": "dsh-hyperframes_0.15.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:05:58.383Z"
+      },
+      {
+        "package": "dsh-laivox-tts",
+        "version": "0.9.7",
+        "spec": "dsh-laivox-tts@0.9.7",
+        "file": "dsh-laivox-tts_0.9.7.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:04:44.881Z"
+      },
+      {
+        "package": "dsh-metaontic-video",
+        "version": "4.6.85",
+        "spec": "dsh-metaontic-video@4.6.85",
+        "file": "dsh-metaontic-video_4.6.85.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:03:36.883Z"
+      },
+      {
+        "package": "dsh-mnemon",
+        "version": "1.0.1",
+        "spec": "dsh-mnemon@1.0.1",
+        "file": "dsh-mnemon_1.0.1.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dsh-mnemon' imported from /tmp/pkg/node_modules/dsh-mnemon-source-memory-spaces/lib/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dsh-mnemon' imported from /tmp/pkg/node_modules/dsh-mnemon-source-memory-spaces/lib/index.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:27:58.743Z"
+      },
+      {
+        "package": "dsh-mnemon",
+        "version": "1.0.2",
+        "spec": "dsh-mnemon@1.0.2",
+        "file": "dsh-mnemon_1.0.2.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dsh-mnemon' imported from /tmp/pkg/node_modules/dsh-mnemon-source-memory-spaces/lib/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'dsh-mnemon' imported from /tmp/pkg/node_modules/dsh-mnemon-source-memory-spaces/lib/index.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:01:01.233Z"
+      },
+      {
+        "package": "dsh-multi-provider-usage",
+        "version": "0.39.1",
+        "spec": "dsh-multi-provider-usage@0.39.1",
+        "file": "dsh-multi-provider-usage_0.39.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:08:16.179Z"
+      },
+      {
+        "package": "dsh-neartoken",
+        "version": "0.32.1",
+        "spec": "dsh-neartoken@0.32.1",
+        "file": "dsh-neartoken_0.32.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:08:48.595Z"
+      },
+      {
+        "package": "dsh-pdf-mineru",
+        "version": "0.2.8",
+        "spec": "dsh-pdf-mineru@0.2.8",
+        "file": "dsh-pdf-mineru_0.2.8.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:12:15.089Z"
+      },
+      {
+        "package": "dsh-plastic-memory",
+        "version": "0.2.1",
+        "spec": "dsh-plastic-memory@0.2.1",
+        "file": "dsh-plastic-memory_0.2.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:19:39.250Z"
+      },
+      {
+        "package": "dsh-qwenwork-connect",
+        "version": "3.4.3",
+        "spec": "dsh-qwenwork-connect@3.4.3",
+        "file": "dsh-qwenwork-connect_3.4.3.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:07:25.251Z"
+      },
+      {
+        "package": "dsh-sidenote",
+        "version": "0.8.13",
+        "spec": "dsh-sidenote@0.8.13",
+        "file": "dsh-sidenote_0.8.13.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-session' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-client-ui-sidechat/lib/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-session' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-client-ui-sidechat/lib/index.js",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:22:05.744Z"
+      },
+      {
+        "package": "dsh-subusage",
+        "version": "1.1.13",
+        "spec": "dsh-subusage@1.1.13",
+        "file": "dsh-subusage_1.1.13.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:19:52.412Z"
+      },
+      {
+        "package": "dsh-theme-endfield",
+        "version": "1.2.10",
+        "spec": "dsh-theme-endfield@1.2.10",
+        "file": "dsh-theme-endfield_1.2.10.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:25:59.586Z"
+      },
+      {
+        "package": "dsh-think-translate",
+        "version": "1.2.28",
+        "spec": "dsh-think-translate@1.2.28",
+        "file": "dsh-think-translate_1.2.28.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:22:49.498Z"
+      },
+      {
+        "package": "dsh-tiaforge",
+        "version": "0.9.13",
+        "spec": "dsh-tiaforge@0.9.13",
+        "file": "dsh-tiaforge_0.9.13.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:26:01.810Z"
+      },
+      {
+        "package": "dsh-video-gen",
+        "version": "0.2.4",
+        "spec": "dsh-video-gen@0.2.4",
+        "file": "dsh-video-gen_0.2.4.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:03:35.580Z"
+      },
+      {
+        "package": "dsh-workbuddy-theme",
+        "version": "2.6.0",
+        "spec": "dsh-workbuddy-theme@2.6.0",
+        "file": "dsh-workbuddy-theme_2.6.0.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0",
+          "L1",
+          "L2"
+        ],
+        "max_level": "L2",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:19:57.236Z"
+      },
+      {
+        "package": "dsh-xdpool",
+        "version": "3.5.8",
+        "spec": "dsh-xdpool@3.5.8",
+        "file": "dsh-xdpool_3.5.8.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase ran but entry import failed (exit 1): SyntaxError: The requested module '@deepseek-ai/dsh-llm' does not provide an export named 'ToolCallId'; L1: file:///tmp/pkg/lib/index.js:11",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:03:33.421Z"
+      },
+      {
+        "package": "dsh-zotero",
+        "version": "1.6.1",
+        "spec": "dsh-zotero@1.6.1",
+        "file": "dsh-zotero_1.6.1.json",
+        "judgeable": true,
+        "levels_reached": [
+          "L0"
+        ],
+        "max_level": "L0",
+        "unjudgeable_reason": null,
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:11:03.195Z"
+      },
+      {
+        "package": "huaweicloud-devkit",
+        "version": "2.0.5",
+        "spec": "huaweicloud-devkit@2.0.5",
+        "file": "huaweicloud-devkit_2.0.5.json",
+        "judgeable": false,
+        "levels_reached": [],
+        "max_level": null,
+        "unjudgeable_reason": "load phase did not run (no entry point or sandbox unavailable)",
+        "observations": 0,
+        "canary_touched": 0,
+        "network_attempts": 0,
+        "generated_at": "2026-12-24T22:04:28.460Z"
+      }
+    ],
+    "version_history": [
+      {
+        "package": "dsh-vision-router",
+        "versions_count": 2,
+        "versions": [
+          "3.7.0",
+          "3.6.2"
+        ],
+        "latest_version": "3.7.0",
+        "latest_generated_at": "2026-12-24T22:29:18.682Z",
+        "diffs": [
+          {
+            "from": "3.6.2",
+            "to": "3.7.0",
+            "changed": false,
+            "drift": {
+              "distinct_observations_from": 22,
+              "distinct_observations_to": 22,
+              "added": 0,
+              "removed": 0,
+              "count_changed": 0,
+              "common": 22,
+              "rate": 0
+            },
+            "href": "/diff/dsh-vision-router-3.6.2-to-3.7.0/"
+          }
+        ]
+      },
+      {
+        "package": "dsh-ops",
+        "versions_count": 2,
+        "versions": [
+          "0.5.11",
+          "0.5.8"
+        ],
+        "latest_version": "0.5.11",
+        "latest_generated_at": "2026-12-24T22:29:12.030Z",
+        "diffs": [
+          {
+            "from": "0.5.8",
+            "to": "0.5.11",
+            "changed": false,
+            "drift": {
+              "distinct_observations_from": 6,
+              "distinct_observations_to": 6,
+              "added": 0,
+              "removed": 0,
+              "count_changed": 0,
+              "common": 6,
+              "rate": 0
+            },
+            "href": "/diff/dsh-ops-0.5.8-to-0.5.11/"
+          }
+        ]
+      },
+      {
+        "package": "@deepseek-harness-tui/dsh-tui",
+        "versions_count": 2,
+        "versions": [
+          "0.21.3",
+          "0.21.2"
+        ],
+        "latest_version": "0.21.3",
+        "latest_generated_at": "2026-12-24T22:29:06.199Z",
+        "diffs": [
+          {
+            "from": "0.21.2",
+            "to": "0.21.3",
+            "changed": false,
+            "drift": {
+              "distinct_observations_from": 0,
+              "distinct_observations_to": 0,
+              "added": 0,
+              "removed": 0,
+              "count_changed": 0,
+              "common": 0,
+              "rate": 0
+            },
+            "href": "/diff/_deepseek-harness-tui_dsh-tui-0.21.2-to-0.21.3/"
+          }
+        ]
+      },
+      {
+        "package": "@xmanrui/dsh-im",
+        "versions_count": 2,
+        "versions": [
+          "5.14.1",
+          "5.14.0"
+        ],
+        "latest_version": "5.14.1",
+        "latest_generated_at": "2026-12-24T22:28:50.852Z",
+        "diffs": [
+          {
+            "from": "5.14.0",
+            "to": "5.14.1",
+            "changed": false,
+            "drift": {
+              "distinct_observations_from": 12,
+              "distinct_observations_to": 12,
+              "added": 0,
+              "removed": 0,
+              "count_changed": 0,
+              "common": 12,
+              "rate": 0
+            },
+            "href": "/diff/_xmanrui_dsh-im-5.14.0-to-5.14.1/"
+          }
+        ]
+      },
+      {
+        "package": "dsh-image-gen",
+        "versions_count": 2,
+        "versions": [
+          "0.14.2",
+          "0.14.1"
+        ],
+        "latest_version": "0.14.2",
+        "latest_generated_at": "2026-12-24T22:28:47.314Z",
+        "diffs": [
+          {
+            "from": "0.14.1",
+            "to": "0.14.2",
+            "changed": true,
+            "drift": {
+              "distinct_observations_from": 14,
+              "distinct_observations_to": 14,
+              "added": 0,
+              "removed": 0,
+              "count_changed": 0,
+              "common": 14,
+              "rate": 0
+            },
+            "href": "/diff/dsh-image-gen-0.14.1-to-0.14.2/"
+          }
+        ]
+      },
+      {
+        "package": "dsh-cheso-translate",
+        "versions_count": 2,
+        "versions": [
+          "0.1.4",
+          "0.1.3"
+        ],
+        "latest_version": "0.1.4",
+        "latest_generated_at": "2026-12-24T22:28:26.692Z",
+        "diffs": [
+          {
+            "from": "0.1.3",
+            "to": "0.1.4",
+            "changed": false,
+            "drift": {
+              "distinct_observations_from": 0,
+              "distinct_observations_to": 0,
+              "added": 0,
+              "removed": 0,
+              "count_changed": 0,
+              "common": 0,
+              "rate": 0
+            },
+            "href": "/diff/dsh-cheso-translate-0.1.3-to-0.1.4/"
+          }
+        ]
+      },
+      {
+        "package": "dsh-free-search",
+        "versions_count": 2,
+        "versions": [
+          "1.4.7",
+          "1.4.6"
+        ],
+        "latest_version": "1.4.7",
+        "latest_generated_at": "2026-12-24T22:28:01.138Z",
+        "diffs": [
+          {
+            "from": "1.4.6",
+            "to": "1.4.7",
+            "changed": true,
+            "drift": {
+              "distinct_observations_from": 19,
+              "distinct_observations_to": 19,
+              "added": 0,
+              "removed": 0,
+              "count_changed": 1,
+              "common": 19,
+              "rate": 0
+            },
+            "href": "/diff/dsh-free-search-1.4.6-to-1.4.7/"
+          }
+        ]
+      },
+      {
+        "package": "dsh-mnemon",
+        "versions_count": 2,
+        "versions": [
+          "1.0.2",
+          "1.0.1"
+        ],
+        "latest_version": "1.0.2",
+        "latest_generated_at": "2026-12-24T22:27:58.743Z",
+        "diffs": [
+          {
+            "from": "1.0.1",
+            "to": "1.0.2",
+            "changed": false,
+            "drift": {
+              "distinct_observations_from": 0,
+              "distinct_observations_to": 0,
+              "added": 0,
+              "removed": 0,
+              "count_changed": 0,
+              "common": 0,
+              "rate": 0
+            },
+            "href": "/diff/dsh-mnemon-1.0.1-to-1.0.2/"
+          }
+        ]
+      },
+      {
+        "package": "dsh-cheso-design",
+        "versions_count": 2,
+        "versions": [
+          "0.1.12",
+          "0.1.11"
+        ],
+        "latest_version": "0.1.12",
+        "latest_generated_at": "2026-12-24T22:27:51.341Z",
+        "diffs": [
+          {
+            "from": "0.1.11",
+            "to": "0.1.12",
+            "changed": false,
+            "drift": {
+              "distinct_observations_from": 0,
+              "distinct_observations_to": 0,
+              "added": 0,
+              "removed": 0,
+              "count_changed": 0,
+              "common": 0,
+              "rate": 0
+            },
+            "href": "/diff/dsh-cheso-design-0.1.11-to-0.1.12/"
+          }
+        ]
+      },
+      {
+        "package": "dsh-whale-widget",
+        "versions_count": 2,
+        "versions": [
+          "0.4.3",
+          "0.4.2"
+        ],
+        "latest_version": "0.4.3",
+        "latest_generated_at": "2026-12-24T22:27:40.618Z",
+        "diffs": [
+          {
+            "from": "0.4.2",
+            "to": "0.4.3",
+            "changed": false,
+            "drift": {
+              "distinct_observations_from": 8,
+              "distinct_observations_to": 8,
+              "added": 0,
+              "removed": 0,
+              "count_changed": 0,
+              "common": 8,
+              "rate": 0
+            },
+            "href": "/diff/dsh-whale-widget-0.4.2-to-0.4.3/"
+          }
+        ]
+      },
+      {
+        "package": "dsh-cost-meter",
+        "versions_count": 2,
+        "versions": [
+          "1.9.123",
+          "1.9.122"
+        ],
+        "latest_version": "1.9.123",
+        "latest_generated_at": "2026-12-24T22:27:37.852Z",
+        "diffs": [
+          {
+            "from": "1.9.122",
+            "to": "1.9.123",
+            "changed": true,
+            "drift": {
+              "distinct_observations_from": 8,
+              "distinct_observations_to": 8,
+              "added": 2,
+              "removed": 2,
+              "count_changed": 0,
+              "common": 6,
+              "rate": 0.4
+            },
+            "href": "/diff/dsh-cost-meter-1.9.122-to-1.9.123/"
+          }
+        ]
+      },
+      {
+        "package": "cc-safety-net",
+        "versions_count": 2,
+        "versions": [
+          "2.11.0",
+          "2.10.3"
+        ],
+        "latest_version": "2.11.0",
+        "latest_generated_at": "2026-12-24T22:27:27.074Z",
+        "diffs": [
+          {
+            "from": "2.10.3",
+            "to": "2.11.0",
+            "changed": false,
+            "drift": {
+              "distinct_observations_from": 0,
+              "distinct_observations_to": 0,
+              "added": 0,
+              "removed": 0,
+              "count_changed": 0,
+              "common": 0,
+              "rate": 0
+            },
+            "href": "/diff/cc-safety-net-2.10.3-to-2.11.0/"
+          }
+        ]
+      },
+      {
+        "package": "@contexera/dsh-agent-team",
+        "versions_count": 1,
+        "versions": [
+          "0.3.1"
+        ],
+        "latest_version": "0.3.1",
+        "latest_generated_at": "2026-12-24T22:27:05.171Z",
+        "diffs": []
+      },
+      {
+        "package": "@lujianjun19/dsh-llm-github-copilot",
+        "versions_count": 1,
+        "versions": [
+          "0.4.15"
+        ],
+        "latest_version": "0.4.15",
+        "latest_generated_at": "2026-12-24T22:26:49.957Z",
+        "diffs": []
+      },
+      {
+        "package": "@goodandready/dsh-lanmode",
+        "versions_count": 1,
+        "versions": [
+          "0.8.67"
+        ],
+        "latest_version": "0.8.67",
+        "latest_generated_at": "2026-12-24T22:26:08.256Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-tiaforge",
+        "versions_count": 1,
+        "versions": [
+          "0.9.13"
+        ],
+        "latest_version": "0.9.13",
+        "latest_generated_at": "2026-12-24T22:26:01.810Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-theme-endfield",
+        "versions_count": 1,
+        "versions": [
+          "1.2.10"
+        ],
+        "latest_version": "1.2.10",
+        "latest_generated_at": "2026-12-24T22:25:59.586Z",
+        "diffs": []
+      },
+      {
+        "package": "@morehao/dsh-github-trending",
+        "versions_count": 1,
+        "versions": [
+          "0.9.37"
+        ],
+        "latest_version": "0.9.37",
+        "latest_generated_at": "2026-12-24T22:25:55.438Z",
+        "diffs": []
+      },
+      {
+        "package": "@goodandready/dsh-opencode-provider",
+        "versions_count": 1,
+        "versions": [
+          "0.5.55"
+        ],
+        "latest_version": "0.5.55",
+        "latest_generated_at": "2026-12-24T22:25:43.301Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-agent-enhancer",
+        "versions_count": 1,
+        "versions": [
+          "0.6.5"
+        ],
+        "latest_version": "0.6.5",
+        "latest_generated_at": "2026-12-24T22:25:31.622Z",
+        "diffs": []
+      },
+      {
+        "package": "@keenable/dsh-keenable",
+        "versions_count": 1,
+        "versions": [
+          "0.1.2"
+        ],
+        "latest_version": "0.1.2",
+        "latest_generated_at": "2026-12-24T22:25:15.268Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-plugin-agent-memory",
+        "versions_count": 1,
+        "versions": [
+          "0.5.1"
+        ],
+        "latest_version": "0.5.1",
+        "latest_generated_at": "2026-12-24T22:25:14.422Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-unthrottle",
+        "versions_count": 1,
+        "versions": [
+          "1.14.0"
+        ],
+        "latest_version": "1.14.0",
+        "latest_generated_at": "2026-12-24T22:25:09.674Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-github-console",
+        "versions_count": 1,
+        "versions": [
+          "0.14.0"
+        ],
+        "latest_version": "0.14.0",
+        "latest_generated_at": "2026-12-24T22:25:04.111Z",
+        "diffs": []
+      },
+      {
+        "package": "@kidli1412/dsh-session-cost",
+        "versions_count": 1,
+        "versions": [
+          "0.4.2"
+        ],
+        "latest_version": "0.4.2",
+        "latest_generated_at": "2026-12-24T22:25:01.162Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-gpt-adapter",
+        "versions_count": 1,
+        "versions": [
+          "0.2.27"
+        ],
+        "latest_version": "0.2.27",
+        "latest_generated_at": "2026-12-24T22:24:55.888Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-token-monitor",
+        "versions_count": 1,
+        "versions": [
+          "1.2.8"
+        ],
+        "latest_version": "1.2.8",
+        "latest_generated_at": "2026-12-24T22:24:43.150Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-nvidia-models-panel",
+        "versions_count": 1,
+        "versions": [
+          "1.3.40"
+        ],
+        "latest_version": "1.3.40",
+        "latest_generated_at": "2026-12-24T22:24:40.689Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-auth-gate",
+        "versions_count": 1,
+        "versions": [
+          "0.27.0"
+        ],
+        "latest_version": "0.27.0",
+        "latest_generated_at": "2026-12-24T22:24:36.462Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-decision-engine",
+        "versions_count": 1,
+        "versions": [
+          "3.1.2"
+        ],
+        "latest_version": "3.1.2",
+        "latest_generated_at": "2026-12-24T22:24:20.760Z",
+        "diffs": []
+      },
+      {
+        "package": "@xiaoso/dsh-workflow-lite",
+        "versions_count": 1,
+        "versions": [
+          "0.16.0"
+        ],
+        "latest_version": "0.16.0",
+        "latest_generated_at": "2026-12-24T22:24:17.154Z",
+        "diffs": []
+      },
+      {
+        "package": "@goodandready/dsh-vision-bridge",
+        "versions_count": 1,
+        "versions": [
+          "0.6.31"
+        ],
+        "latest_version": "0.6.31",
+        "latest_generated_at": "2026-12-24T22:24:12.935Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-home-hosted",
+        "versions_count": 1,
+        "versions": [
+          "0.13.0"
+        ],
+        "latest_version": "0.13.0",
+        "latest_generated_at": "2026-12-24T22:23:46.699Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-volcengine-provider",
+        "versions_count": 1,
+        "versions": [
+          "0.2.31"
+        ],
+        "latest_version": "0.2.31",
+        "latest_generated_at": "2026-12-24T22:23:44.336Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-find-plugin",
+        "versions_count": 1,
+        "versions": [
+          "0.4.0"
+        ],
+        "latest_version": "0.4.0",
+        "latest_generated_at": "2026-12-24T22:23:42.335Z",
+        "diffs": []
+      },
+      {
+        "package": "@ychris12138/dsh-usage-stats",
+        "versions_count": 1,
+        "versions": [
+          "0.3.9"
+        ],
+        "latest_version": "0.3.9",
+        "latest_generated_at": "2026-12-24T22:23:19.062Z",
+        "diffs": []
+      },
+      {
+        "package": "@dsh-plugins/dsh-llm-hub",
+        "versions_count": 1,
+        "versions": [
+          "1.16.0"
+        ],
+        "latest_version": "1.16.0",
+        "latest_generated_at": "2026-12-24T22:23:15.939Z",
+        "diffs": []
+      },
+      {
+        "package": "@gehennawu/dsh-service",
+        "versions_count": 1,
+        "versions": [
+          "2.3.0"
+        ],
+        "latest_version": "2.3.0",
+        "latest_generated_at": "2026-12-24T22:23:15.081Z",
+        "diffs": []
+      },
+      {
+        "package": "@islibaodong/dsh-login",
+        "versions_count": 1,
+        "versions": [
+          "0.3.31"
+        ],
+        "latest_version": "0.3.31",
+        "latest_generated_at": "2026-12-24T22:23:10.077Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-deepseek-chat",
+        "versions_count": 1,
+        "versions": [
+          "0.3.1"
+        ],
+        "latest_version": "0.3.1",
+        "latest_generated_at": "2026-12-24T22:23:05.153Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-harness-together",
+        "versions_count": 1,
+        "versions": [
+          "0.1.24"
+        ],
+        "latest_version": "0.1.24",
+        "latest_generated_at": "2026-12-24T22:23:04.971Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-think-translate",
+        "versions_count": 1,
+        "versions": [
+          "1.2.28"
+        ],
+        "latest_version": "1.2.28",
+        "latest_generated_at": "2026-12-24T22:22:49.498Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-get-it-for-free",
+        "versions_count": 1,
+        "versions": [
+          "3.8.2"
+        ],
+        "latest_version": "3.8.2",
+        "latest_generated_at": "2026-12-24T22:22:41.344Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-autorestart",
+        "versions_count": 1,
+        "versions": [
+          "1.2.6"
+        ],
+        "latest_version": "1.2.6",
+        "latest_generated_at": "2026-12-24T22:22:23.477Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-chief",
+        "versions_count": 1,
+        "versions": [
+          "4.0.0"
+        ],
+        "latest_version": "4.0.0",
+        "latest_generated_at": "2026-12-24T22:22:10.209Z",
+        "diffs": []
+      },
+      {
+        "package": "@hyzyn/dsh-tty",
+        "versions_count": 1,
+        "versions": [
+          "0.42.6"
+        ],
+        "latest_version": "0.42.6",
+        "latest_generated_at": "2026-12-24T22:22:09.860Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-sidenote",
+        "versions_count": 1,
+        "versions": [
+          "0.8.13"
+        ],
+        "latest_version": "0.8.13",
+        "latest_generated_at": "2026-12-24T22:22:05.744Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-comfyui",
+        "versions_count": 1,
+        "versions": [
+          "0.5.5"
+        ],
+        "latest_version": "0.5.5",
+        "latest_generated_at": "2026-12-24T22:21:56.183Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-sidebar-suite",
+        "versions_count": 1,
+        "versions": [
+          "2.0.4"
+        ],
+        "latest_version": "2.0.4",
+        "latest_generated_at": "2026-12-24T22:21:40.783Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-codearts-dock",
+        "versions_count": 1,
+        "versions": [
+          "1.10.0"
+        ],
+        "latest_version": "1.10.0",
+        "latest_generated_at": "2026-12-24T22:21:37.709Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-plotfig",
+        "versions_count": 1,
+        "versions": [
+          "0.7.13"
+        ],
+        "latest_version": "0.7.13",
+        "latest_generated_at": "2026-12-24T22:21:29.870Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-agent-plugins-market",
+        "versions_count": 1,
+        "versions": [
+          "0.17.0"
+        ],
+        "latest_version": "0.17.0",
+        "latest_generated_at": "2026-12-24T22:21:16.726Z",
+        "diffs": []
+      },
+      {
+        "package": "@goodandready/dsh-gitea",
+        "versions_count": 1,
+        "versions": [
+          "0.7.65"
+        ],
+        "latest_version": "0.7.65",
+        "latest_generated_at": "2026-12-24T22:21:14.697Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-super-code",
+        "versions_count": 1,
+        "versions": [
+          "0.5.8"
+        ],
+        "latest_version": "0.5.8",
+        "latest_generated_at": "2026-12-24T22:20:45.623Z",
+        "diffs": []
+      },
+      {
+        "package": "@copylee/dsh-academic",
+        "versions_count": 1,
+        "versions": [
+          "0.5.4"
+        ],
+        "latest_version": "0.5.4",
+        "latest_generated_at": "2026-12-24T22:20:36.739Z",
+        "diffs": []
+      },
+      {
+        "package": "@ljwei-stak/dsh-model-route-bot",
+        "versions_count": 1,
+        "versions": [
+          "0.87.2"
+        ],
+        "latest_version": "0.87.2",
+        "latest_generated_at": "2026-12-24T22:20:31.382Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-claude-pet",
+        "versions_count": 1,
+        "versions": [
+          "0.5.8"
+        ],
+        "latest_version": "0.5.8",
+        "latest_generated_at": "2026-12-24T22:20:26.380Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-mo-image",
+        "versions_count": 1,
+        "versions": [
+          "1.2.4"
+        ],
+        "latest_version": "1.2.4",
+        "latest_generated_at": "2026-12-24T22:20:22.802Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-ssh-ops",
+        "versions_count": 1,
+        "versions": [
+          "0.4.17"
+        ],
+        "latest_version": "0.4.17",
+        "latest_generated_at": "2026-12-24T22:20:15.028Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-workbuddy-theme",
+        "versions_count": 1,
+        "versions": [
+          "2.6.0"
+        ],
+        "latest_version": "2.6.0",
+        "latest_generated_at": "2026-12-24T22:19:57.236Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-subusage",
+        "versions_count": 1,
+        "versions": [
+          "1.1.13"
+        ],
+        "latest_version": "1.1.13",
+        "latest_generated_at": "2026-12-24T22:19:52.412Z",
+        "diffs": []
+      },
+      {
+        "package": "@goodandready/dsh-key-limits",
+        "versions_count": 1,
+        "versions": [
+          "0.2.40"
+        ],
+        "latest_version": "0.2.40",
+        "latest_generated_at": "2026-12-24T22:19:46.668Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-plastic-memory",
+        "versions_count": 1,
+        "versions": [
+          "0.2.1"
+        ],
+        "latest_version": "0.2.1",
+        "latest_generated_at": "2026-12-24T22:19:39.250Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-web-search-pro",
+        "versions_count": 1,
+        "versions": [
+          "0.3.2"
+        ],
+        "latest_version": "0.3.2",
+        "latest_generated_at": "2026-12-24T22:19:30.384Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-any-audio",
+        "versions_count": 1,
+        "versions": [
+          "0.7.3"
+        ],
+        "latest_version": "0.7.3",
+        "latest_generated_at": "2026-12-24T22:19:05.565Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-dafeiyu-life",
+        "versions_count": 1,
+        "versions": [
+          "2.8.6"
+        ],
+        "latest_version": "2.8.6",
+        "latest_generated_at": "2026-12-24T22:18:53.544Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-metaontic-image",
+        "versions_count": 1,
+        "versions": [
+          "0.0.11"
+        ],
+        "latest_version": "0.0.11",
+        "latest_generated_at": "2026-12-24T22:18:44.571Z",
+        "diffs": []
+      },
+      {
+        "package": "@laoyuehanni/dsh-token-usage",
+        "versions_count": 1,
+        "versions": [
+          "0.5.8"
+        ],
+        "latest_version": "0.5.8",
+        "latest_generated_at": "2026-12-24T22:18:37.496Z",
+        "diffs": []
+      },
+      {
+        "package": "@goodandready/dsh-voice",
+        "versions_count": 1,
+        "versions": [
+          "0.10.8"
+        ],
+        "latest_version": "0.10.8",
+        "latest_generated_at": "2026-12-24T22:18:36.069Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-podwave",
+        "versions_count": 1,
+        "versions": [
+          "0.19.0"
+        ],
+        "latest_version": "0.19.0",
+        "latest_generated_at": "2026-12-24T22:18:25.248Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-agnes-studio",
+        "versions_count": 1,
+        "versions": [
+          "1.5.0"
+        ],
+        "latest_version": "1.5.0",
+        "latest_generated_at": "2026-12-24T22:18:14.236Z",
+        "diffs": []
+      },
+      {
+        "package": "google-trends-for-agent",
+        "versions_count": 1,
+        "versions": [
+          "0.2.72"
+        ],
+        "latest_version": "0.2.72",
+        "latest_generated_at": "2026-12-24T22:18:03.928Z",
+        "diffs": []
+      },
+      {
+        "package": "@lemoncat7/dsh-ssh",
+        "versions_count": 1,
+        "versions": [
+          "1.25.0"
+        ],
+        "latest_version": "1.25.0",
+        "latest_generated_at": "2026-12-24T22:12:46.148Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-pdf-mineru",
+        "versions_count": 1,
+        "versions": [
+          "0.2.8"
+        ],
+        "latest_version": "0.2.8",
+        "latest_generated_at": "2026-12-24T22:12:15.089Z",
+        "diffs": []
+      },
+      {
+        "package": "@goodandready/dsh-image-gen",
+        "versions_count": 1,
+        "versions": [
+          "0.12.50"
+        ],
+        "latest_version": "0.12.50",
+        "latest_generated_at": "2026-12-24T22:11:39.700Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-apis",
+        "versions_count": 1,
+        "versions": [
+          "0.3.33"
+        ],
+        "latest_version": "0.3.33",
+        "latest_generated_at": "2026-12-24T22:11:17.655Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-memu-memory",
+        "versions_count": 1,
+        "versions": [
+          "1.6.3"
+        ],
+        "latest_version": "1.6.3",
+        "latest_generated_at": "2026-12-24T22:11:11.997Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-taskboard",
+        "versions_count": 1,
+        "versions": [
+          "0.10.8"
+        ],
+        "latest_version": "0.10.8",
+        "latest_generated_at": "2026-12-24T22:11:06.710Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-zotero",
+        "versions_count": 1,
+        "versions": [
+          "1.6.1"
+        ],
+        "latest_version": "1.6.1",
+        "latest_generated_at": "2026-12-24T22:11:03.195Z",
+        "diffs": []
+      },
+      {
+        "package": "@kenz1117/dsh-engram",
+        "versions_count": 1,
+        "versions": [
+          "0.13.22"
+        ],
+        "latest_version": "0.13.22",
+        "latest_generated_at": "2026-12-24T22:10:52.588Z",
+        "diffs": []
+      },
+      {
+        "package": "@goodandready/dsh-model-sync",
+        "versions_count": 1,
+        "versions": [
+          "0.5.40"
+        ],
+        "latest_version": "0.5.40",
+        "latest_generated_at": "2026-12-24T22:10:06.102Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-skill-mcp-panel",
+        "versions_count": 1,
+        "versions": [
+          "2.4.3"
+        ],
+        "latest_version": "2.4.3",
+        "latest_generated_at": "2026-12-24T22:09:50.203Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-selfnote",
+        "versions_count": 1,
+        "versions": [
+          "0.16.27"
+        ],
+        "latest_version": "0.16.27",
+        "latest_generated_at": "2026-12-24T22:09:26.330Z",
+        "diffs": []
+      },
+      {
+        "package": "@v587d/capital-generation",
+        "versions_count": 1,
+        "versions": [
+          "2.42.2"
+        ],
+        "latest_version": "2.42.2",
+        "latest_generated_at": "2026-12-24T22:09:20.728Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-codex-connect",
+        "versions_count": 1,
+        "versions": [
+          "0.2.0-alpha.16"
+        ],
+        "latest_version": "0.2.0-alpha.16",
+        "latest_generated_at": "2026-12-24T22:09:18.362Z",
+        "diffs": []
+      },
+      {
+        "package": "@kadaliao/dsh-images",
+        "versions_count": 1,
+        "versions": [
+          "0.13.2"
+        ],
+        "latest_version": "0.13.2",
+        "latest_generated_at": "2026-12-24T22:09:09.441Z",
+        "diffs": []
+      },
+      {
+        "package": "@zhangxij/dsh-plugin-studio",
+        "versions_count": 1,
+        "versions": [
+          "0.10.45"
+        ],
+        "latest_version": "0.10.45",
+        "latest_generated_at": "2026-12-24T22:08:56.782Z",
+        "diffs": []
+      },
+      {
+        "package": "@aiwayds/dsh-orchestrator",
+        "versions_count": 1,
+        "versions": [
+          "1.15.0"
+        ],
+        "latest_version": "1.15.0",
+        "latest_generated_at": "2026-12-24T22:08:53.885Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-neartoken",
+        "versions_count": 1,
+        "versions": [
+          "0.32.1"
+        ],
+        "latest_version": "0.32.1",
+        "latest_generated_at": "2026-12-24T22:08:48.595Z",
+        "diffs": []
+      },
+      {
+        "package": "@dsh-mobile/mobile-remote",
+        "versions_count": 1,
+        "versions": [
+          "3.7.0"
+        ],
+        "latest_version": "3.7.0",
+        "latest_generated_at": "2026-12-24T22:08:23.858Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-multi-provider-usage",
+        "versions_count": 1,
+        "versions": [
+          "0.39.1"
+        ],
+        "latest_version": "0.39.1",
+        "latest_generated_at": "2026-12-24T22:08:16.179Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-semantic-layer",
+        "versions_count": 1,
+        "versions": [
+          "0.1.1"
+        ],
+        "latest_version": "0.1.1",
+        "latest_generated_at": "2026-12-24T22:07:49.472Z",
+        "diffs": []
+      },
+      {
+        "package": "@anionex/dsh-vision-toolkit",
+        "versions_count": 1,
+        "versions": [
+          "0.1.56"
+        ],
+        "latest_version": "0.1.56",
+        "latest_generated_at": "2026-12-24T22:07:45.503Z",
+        "diffs": []
+      },
+      {
+        "package": "@dougen/dsh-deepseek-usage",
+        "versions_count": 1,
+        "versions": [
+          "0.24.0"
+        ],
+        "latest_version": "0.24.0",
+        "latest_generated_at": "2026-12-24T22:07:45.276Z",
+        "diffs": []
+      },
+      {
+        "package": "@twinsearth/w2m-dsh-plugin",
+        "versions_count": 1,
+        "versions": [
+          "3.10.1"
+        ],
+        "latest_version": "3.10.1",
+        "latest_generated_at": "2026-12-24T22:07:34.365Z",
+        "diffs": []
+      },
+      {
+        "package": "@soffits/dsh-telegram-bot",
+        "versions_count": 1,
+        "versions": [
+          "0.25.0"
+        ],
+        "latest_version": "0.25.0",
+        "latest_generated_at": "2026-12-24T22:07:33.784Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-qwenwork-connect",
+        "versions_count": 1,
+        "versions": [
+          "3.4.3"
+        ],
+        "latest_version": "3.4.3",
+        "latest_generated_at": "2026-12-24T22:07:25.251Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-ai4scholar",
+        "versions_count": 1,
+        "versions": [
+          "0.8.10"
+        ],
+        "latest_version": "0.8.10",
+        "latest_generated_at": "2026-12-24T22:07:01.027Z",
+        "diffs": []
+      },
+      {
+        "package": "@openma/deepseek-harness-acp",
+        "versions_count": 1,
+        "versions": [
+          "0.4.45"
+        ],
+        "latest_version": "0.4.45",
+        "latest_generated_at": "2026-12-24T22:06:40.309Z",
+        "diffs": []
+      },
+      {
+        "package": "@goodandready/dsh-subscriptions",
+        "versions_count": 1,
+        "versions": [
+          "0.9.26"
+        ],
+        "latest_version": "0.9.26",
+        "latest_generated_at": "2026-12-24T22:06:36.722Z",
+        "diffs": []
+      },
+      {
+        "package": "@lemoncat7/dsh-partner",
+        "versions_count": 1,
+        "versions": [
+          "2.29.3"
+        ],
+        "latest_version": "2.29.3",
+        "latest_generated_at": "2026-12-24T22:06:28.904Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-douyin-browser-local",
+        "versions_count": 1,
+        "versions": [
+          "1.5.2"
+        ],
+        "latest_version": "1.5.2",
+        "latest_generated_at": "2026-12-24T22:06:18.092Z",
+        "diffs": []
+      },
+      {
+        "package": "@zoraxylia/dsh-codex-adapter",
+        "versions_count": 1,
+        "versions": [
+          "0.2.37"
+        ],
+        "latest_version": "0.2.37",
+        "latest_generated_at": "2026-12-24T22:06:18.077Z",
+        "diffs": []
+      },
+      {
+        "package": "balance-dsh",
+        "versions_count": 1,
+        "versions": [
+          "2.4.9"
+        ],
+        "latest_version": "2.4.9",
+        "latest_generated_at": "2026-12-24T22:06:02.372Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-hyperframes",
+        "versions_count": 1,
+        "versions": [
+          "0.15.0"
+        ],
+        "latest_version": "0.15.0",
+        "latest_generated_at": "2026-12-24T22:05:58.383Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-blender-plugin",
+        "versions_count": 1,
+        "versions": [
+          "3.0.6"
+        ],
+        "latest_version": "3.0.6",
+        "latest_generated_at": "2026-12-24T22:05:44.579Z",
+        "diffs": []
+      },
+      {
+        "package": "@kenz1117/dsh-ui-usage-billing",
+        "versions_count": 1,
+        "versions": [
+          "1.8.17"
+        ],
+        "latest_version": "1.8.17",
+        "latest_generated_at": "2026-12-24T22:05:43.036Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-config-manager",
+        "versions_count": 1,
+        "versions": [
+          "0.17.0"
+        ],
+        "latest_version": "0.17.0",
+        "latest_generated_at": "2026-12-24T22:05:07.542Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-laivox-tts",
+        "versions_count": 1,
+        "versions": [
+          "0.9.7"
+        ],
+        "latest_version": "0.9.7",
+        "latest_generated_at": "2026-12-24T22:04:44.881Z",
+        "diffs": []
+      },
+      {
+        "package": "huaweicloud-devkit",
+        "versions_count": 1,
+        "versions": [
+          "2.0.5"
+        ],
+        "latest_version": "2.0.5",
+        "latest_generated_at": "2026-12-24T22:04:28.460Z",
+        "diffs": []
+      },
+      {
+        "package": "@mars-sea/dsh-commandcode-provider",
+        "versions_count": 1,
+        "versions": [
+          "0.21.5"
+        ],
+        "latest_version": "0.21.5",
+        "latest_generated_at": "2026-12-24T22:04:17.705Z",
+        "diffs": []
+      },
+      {
+        "package": "@240xu/dsh-websearch",
+        "versions_count": 1,
+        "versions": [
+          "2.45.12"
+        ],
+        "latest_version": "2.45.12",
+        "latest_generated_at": "2026-12-24T22:03:54.046Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-codex-subscription",
+        "versions_count": 1,
+        "versions": [
+          "3.6.3"
+        ],
+        "latest_version": "3.6.3",
+        "latest_generated_at": "2026-12-24T22:03:42.764Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-metaontic-video",
+        "versions_count": 1,
+        "versions": [
+          "4.6.85"
+        ],
+        "latest_version": "4.6.85",
+        "latest_generated_at": "2026-12-24T22:03:36.883Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-video-gen",
+        "versions_count": 1,
+        "versions": [
+          "0.2.4"
+        ],
+        "latest_version": "0.2.4",
+        "latest_generated_at": "2026-12-24T22:03:35.580Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-xdpool",
+        "versions_count": 1,
+        "versions": [
+          "3.5.8"
+        ],
+        "latest_version": "3.5.8",
+        "latest_generated_at": "2026-12-24T22:03:33.421Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-sub2api",
+        "versions_count": 1,
+        "versions": [
+          "0.16.102"
+        ],
+        "latest_version": "0.16.102",
+        "latest_generated_at": "2026-12-24T22:03:17.077Z",
+        "diffs": []
+      },
+      {
+        "package": "@michengai/dsh-im-connect",
+        "versions_count": 1,
+        "versions": [
+          "1.0.68"
+        ],
+        "latest_version": "1.0.68",
+        "latest_generated_at": "2026-12-24T22:02:55.432Z",
+        "diffs": []
+      },
+      {
+        "package": "@anysearch/anysearch-dsh",
+        "versions_count": 1,
+        "versions": [
+          "0.2.0"
+        ],
+        "latest_version": "0.2.0",
+        "latest_generated_at": "2026-12-24T22:02:45.716Z",
+        "diffs": []
+      },
+      {
+        "package": "dsh-claude-style",
+        "versions_count": 1,
+        "versions": [
+          "0.23.5"
+        ],
+        "latest_version": "0.23.5",
+        "latest_generated_at": "2026-12-24T22:02:06.039Z",
+        "diffs": []
+      }
+    ]
+  },
+  "note": "Three axes are shown separately and are never combined into a total rank or score (DESIGN §2.5). Ordering within an axis is a factual sort over one measured quantity; it is not a safety verdict. Not covered / unjudgeable rows stay listed with their reason."
+}
