@@ -25,6 +25,7 @@ Sandbox requires Linux (bwrap + strace). On Windows: run inside WSL.
 
 const args = process.argv.slice(2);
 if (args[0] === '-h' || args[0] === '--help' || args.length === 0) { usage(); process.exit(args.length === 0 ? 2 : 0); }
+if (args.includes('-h') || args.includes('--help')) { usage(); process.exit(0); }
 
 // --- dataset / diff subcommands (no sandbox needed) ---
 if (args[0] === 'dataset') {
