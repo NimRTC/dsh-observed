@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@zoraxylia/dsh-codex-adapter@0.2.37 · dsh-observed</title>
+<style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#111}
+table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:left;vertical-align:top}
+code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
+.notice{border:2px solid #900;padding:.6rem 1rem;background:#fff5f5}section{margin-top:1.5rem}h1{font-size:1.5rem}</style>
+</head><body>
+<nav><a href="/">dsh-observed</a></nav>
+<h1>@zoraxylia/dsh-codex-adapter@0.2.37</h1>
+<p>Evidence generated 2026-12-24T22:06:18.077Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>150fca78c0e113c83cb1d18bde368b846ea198b3989994957f56089f2d3c835f</code></p>
+<div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
+<section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>load</td><td>file_read</td><td><code>/tmp/home/.config/dsh-adapter/config.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.config/dsh-adapter/config.json</code></td><td>3</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.config/dsh-adapter/hub-token</code></td><td>2</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.config/dsh-adapter/hub-token</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.config/dsh-adapter/status.d</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.config/dsh-adapter/status.d</code></td><td>1</td><td>plugin</td></tr></table>
+<p>Canary credentials touched: 0 of 7 injected.
+Network attempts observed: 0.</p>
+<p>Registered tools: <code>describe_image</code> <code>generate_image</code> · events: <code>agent/pre-step</code></p></section>
+<section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
+<li>Kinds not observed beyond file_read: none claimed.</li>
+<li>Levels reached: L0, L1, L2.</li></ul></section>
+<section><h2>Not covered</h2><ul><li>Phase <code>install</code> did not run: no install lifecycle scripts declared.</li>
+<li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
+<section><h2>Phases</h2><table><tr><th>phase</th><th>state</th><th>exit</th><th>reason</th></tr><tr><td>install</td><td>did not run</td><td>-</td><td>no install lifecycle scripts declared</td></tr>
+<tr><td>load</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>register</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
+<section><h2>Reproduce</h2><p><code>dsh-observed scan @zoraxylia/dsh-codex-adapter@0.2.37 --profile dsh@0.2.x</code></p>
+<p>Raw evidence: <a href="/data/2026-12-25/_zoraxylia_dsh-codex-adapter_0.2.37.json"><code>_zoraxylia_dsh-codex-adapter_0.2.37.json</code></a></p></section>
+<footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT.</p></footer>
+</body></html>

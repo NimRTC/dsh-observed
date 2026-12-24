@@ -7,6 +7,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { buildDataset, readDatasetIndex, safeName } from '../lib/dataset.mjs';
 import { diffEvidence, formatDiff, normalizeObsPath } from '../lib/diff.mjs';
+import { buildSite } from '../lib/site.mjs';
 
 function ev(package_, version, over = {}) {
   return {
@@ -140,4 +141,35 @@ test('diffEvidence: different packages flagged, not rejected', () => {
   const d = diffEvidence(ev('dsh-a', '1.0.0'), ev('dsh-b', '2.0.0'));
   assert.equal(d.same_package, false);
   assert.match(formatDiff(d), /different packages/);
+});
+
+test('buildSite: index + evidence pages with three sections, diff page for multi-version pkg', () => {
+  const batch = tmpdir(), data = tmpdir(), site = tmpdir();
+  const a1 = ev('dsh-a', '1.0.0', { observations: [{ kind: 'file_read', phase: 'load', path: '/tmp/home/.npmrc', count: 1, verdict: 'plugin' }], canary: { injected: 7, touched: 1, touched_paths: ['/tmp/home/.npmrc'] } });
+  const a2 = ev('dsh-a', '1.1.0', { observations: [{ kind: 'network_attempt', phase: 'invoke', path: 'example.com:443', count: 1, verdict: 'plugin' }] });
+  const b1 = ev('dsh-b', '2.0.0', { coverage: { judgeable: false, levels_reached: ['L0'], unjudgeable_reason: 'ERR_MODULE_NOT_FOUND' } });
+  fs.writeFileSync(path.join(batch, 'a1.json'), JSON.stringify(a1));
+  fs.writeFileSync(path.join(batch, 'a2.json'), JSON.stringify(a2));
+  fs.writeFileSync(path.join(batch, 'b1.json'), JSON.stringify(b1));
+  buildDataset({ batchDir: batch, outDir: data, date: '2026-12-25', subset: 'test' });
+  const r = buildSite({ dataDir: data, outDir: site });
+  assert.equal(r.total, 3);
+  assert.equal(r.pages, 3);
+  assert.equal(r.diffs, 1);
+  const idx = fs.readFileSync(path.join(site, 'index.html'), 'utf8');
+  assert.match(idx, /dsh-observed/);
+  assert.match(idx, /judgeable: 2\/3|66\.7%/);
+  assert.match(idx, /Not covered|not a safety verdict/i);
+  const pageA2 = fs.readFileSync(path.join(site, 'p', 'dsh-a_1.1.0', 'index.html'), 'utf8');
+  assert.match(pageA2, /Observed/);
+  assert.match(pageA2, /Not observed/);
+  assert.match(pageA2, /Not covered/);
+  assert.match(pageA2, /network_attempt|example\.com/);
+  assert.match(pageA2, /dsh-observed scan dsh-a@1\.1\.0/);
+  const pageB = fs.readFileSync(path.join(site, 'p', 'dsh-b_2.0.0', 'index.html'), 'utf8');
+  assert.match(pageB, /ERR_MODULE_NOT_FOUND/);
+  const diffIndex = fs.readFileSync(path.join(site, 'diff', 'index.html'), 'utf8');
+  assert.match(diffIndex, /dsh-a/);
+  assert.ok(fs.existsSync(path.join(site, 'data', '2026-12-25', 'dsh-a_1.0.0.json')));
+  assert.ok(fs.existsSync(path.join(site, 'data', '2026-12-25', 'index.json')));
 });

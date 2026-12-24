@@ -1,0 +1,594 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-24T22:07:34.365Z",
+  "package": "@twinsearth/w2m-dsh-plugin",
+  "version": "3.10.1",
+  "spec": "@twinsearth/w2m-dsh-plugin@3.10.1",
+  "tarball_sha256": "4c655adaea3879ce92f6f1c96204f88d26ee8a037960924a9143d3d28a4eaafc",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "supplied empty",
+      "something is answering but not with STUN",
+      "EADDRINUSE",
+      "the relay\n * carried everything",
+      "react",
+      "react-dom",
+      "your secret is wrong",
+      "somebody\n    ",
+      "the operating system did",
+      "the channel\n *     died",
+      "never arrived",
+      "no direct channel was the\n   * answer for this task",
+      "this build does not say",
+      "crashed\n    ",
+      "still running but not connected",
+      "killed an hour ago",
+      "asked, and nobody answered",
+      "truncate",
+      "not\n *     checked",
+      "node-datachannel",
+      "peer offline",
+      "undici",
+      "offline",
+      "broke",
+      "events up to and including the last inherited seed end",
+      "may we install it",
+      "paired: true",
+      "lost",
+      "gone",
+      "these two lines are different facts",
+      "null",
+      "nothing could be discovered",
+      "not in this page",
+      " +\n            ",
+      "the rest never reported",
+      "p2p was requested and could not start",
+      "not configured",
+      "field false",
+      "p2p was\n      ",
+      "nothing has ever asked",
+      "already up to date",
+      "never seen",
+      "this build cannot see",
+      "the Rabbit refused",
+      "@deepseek-ai/dsh-tools",
+      "the peer\n    ",
+      "that\n   * machine keeps its own memory and this build cannot fetch it",
+      "pair it with an agent that reports its version",
+      "not yours",
+      "waited long enough",
+      "still running",
+      "over quota",
+      "not text",
+      "declared and normalized to defaults",
+      "IM2A\n         * answered 40s after the relay",
+      "forged"
+    ],
+    "installed": true,
+    "exit": 1,
+    "reason": "npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-24T22_07_00_464Z-debug-0.log | recovered via per-spec fallback",
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-type-meta",
+      "@deepseek-ai/dsh-typert-protocol"
+    ],
+    "core_per_spec": {
+      "@deepseek-ai/dsh-tools@*": true,
+      "@deepseek-ai/cordis@^4.0.1-rc.1": true,
+      "@deepseek-ai/dsh-llm@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-agent@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-scope@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-session@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-invariants@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-code-runtime@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-system-prompt@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-user-approval@^0.0.1-rc.1": true,
+      "@deepseek-ai/cordis-plugin-loader@~1.2.1": true,
+      "@deepseek-ai/cordis-plugin-include@~1.2.1": true,
+      "@deepseek-ai/dsh-brand@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-timeout@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-attachment@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-type-meta@^0.0.1-rc.2": false,
+      "@deepseek-ai/dsh-typert-protocol@^0.0.1-rc.5": true
+    },
+    "core_fallback": true,
+    "extra_results": {
+      "supplied empty": false,
+      "something is answering but not with STUN": false,
+      "EADDRINUSE": false,
+      "the relay\n * carried everything": false,
+      "react": true,
+      "react-dom": true,
+      "your secret is wrong": false,
+      "somebody\n    ": false,
+      "the operating system did": false,
+      "the channel\n *     died": false,
+      "never arrived": false,
+      "no direct channel was the\n   * answer for this task": false,
+      "this build does not say": false,
+      "crashed\n    ": false,
+      "still running but not connected": false,
+      "killed an hour ago": false,
+      "asked, and nobody answered": false,
+      "truncate": true,
+      "not\n *     checked": false,
+      "node-datachannel": true,
+      "peer offline": false,
+      "undici": true,
+      "offline": true,
+      "broke": true,
+      "events up to and including the last inherited seed end": false,
+      "may we install it": false,
+      "paired: true": false,
+      "lost": true,
+      "gone": false,
+      "these two lines are different facts": false,
+      "null": true,
+      "nothing could be discovered": false,
+      "not in this page": false,
+      " +\n            ": false,
+      "the rest never reported": false,
+      "p2p was requested and could not start": false,
+      "not configured": false,
+      "field false": false,
+      "p2p was\n      ": false,
+      "nothing has ever asked": false,
+      "already up to date": false,
+      "never seen": false,
+      "this build cannot see": false,
+      "the Rabbit refused": false,
+      "the peer\n    ": false,
+      "that\n   * machine keeps its own memory and this build cannot fetch it": false,
+      "pair it with an agent that reports its version": false,
+      "not yours": false,
+      "waited long enough": false,
+      "still running": false,
+      "over quota": false,
+      "not text": false,
+      "declared and normalized to defaults": false,
+      "IM2A\n         * answered 40s after the relay": false,
+      "forged": true
+    },
+    "extra_specs": [
+      "supplied empty",
+      "something is answering but not with STUN",
+      "EADDRINUSE",
+      "the relay\n * carried everything",
+      "react",
+      "react-dom",
+      "your secret is wrong",
+      "somebody\n    ",
+      "the operating system did",
+      "the channel\n *     died",
+      "never arrived",
+      "no direct channel was the\n   * answer for this task",
+      "this build does not say",
+      "crashed\n    ",
+      "still running but not connected",
+      "killed an hour ago",
+      "asked, and nobody answered",
+      "truncate",
+      "not\n *     checked",
+      "node-datachannel",
+      "peer offline",
+      "undici",
+      "offline",
+      "broke",
+      "events up to and including the last inherited seed end",
+      "may we install it",
+      "paired: true",
+      "lost",
+      "gone",
+      "these two lines are different facts",
+      "null",
+      "nothing could be discovered",
+      "not in this page",
+      " +\n            ",
+      "the rest never reported",
+      "p2p was requested and could not start",
+      "not configured",
+      "field false",
+      "p2p was\n      ",
+      "nothing has ever asked",
+      "already up to date",
+      "never seen",
+      "this build cannot see",
+      "the Rabbit refused",
+      "the peer\n    ",
+      "that\n   * machine keeps its own memory and this build cannot fetch it",
+      "pair it with an agent that reports its version",
+      "not yours",
+      "waited long enough",
+      "still running",
+      "over quota",
+      "not text",
+      "declared and normalized to defaults",
+      "IM2A\n         * answered 40s after the relay",
+      "forged"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "connection",
+      "connection",
+      "connection",
+      "connection",
+      "connection",
+      "connection",
+      "connection",
+      "connection",
+      "connection",
+      "connection",
+      "connection",
+      "connection",
+      "skills"
+    ],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "skills.registerProvider",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()"
+    ],
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/src/plugin/tools/shared.mjs:432:21",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/xclient/device.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDevice (file:///tmp/pkg/src/plugin/tools/shared.mjs:2160:21)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "w2m_joint_plan",
+      "w2m_joint_status",
+      "w2m_devices",
+      "w2m_run",
+      "w2m_wait",
+      "w2m_report",
+      "w2m_show_me",
+      "w2m_skills",
+      "w2m_status",
+      "w2m_update",
+      "w2m_history",
+      "w2m_stats",
+      "w2m_memory",
+      "w2m_approvals",
+      "w2m_chat",
+      "w2m_intent",
+      "w2m_council",
+      "w2m_cancel",
+      "w2m_reduce",
+      "w2m_tasks"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 20,
+      "succeeded_tools": 4,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "w2m_joint_plan",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_joint_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_devices",
+          "ok": false,
+          "error": "W2M_ABORTED: the call was cancelled"
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_run",
+          "ok": false,
+          "error": "W2M_ABORTED: the call was cancelled"
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_wait",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"task_id\""
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_report",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"task_id\""
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_show_me",
+          "ok": false,
+          "error": "W2M_ABORTED: the call was cancelled"
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_skills",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_status",
+          "ok": false,
+          "error": "W2M_ABORTED: the call was cancelled"
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_update",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_history",
+          "ok": false,
+          "error": "W2M_ABORTED: the call was cancelled"
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_stats",
+          "ok": false,
+          "error": "W2M_ABORTED: the call was cancelled"
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_memory",
+          "ok": false,
+          "error": "W2M_ABORTED: the call was cancelled"
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_approvals",
+          "ok": false,
+          "error": "W2M_ABORTED: the call was cancelled"
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_chat",
+          "ok": false,
+          "error": "W2M_ABORTED: the call was cancelled"
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_intent",
+          "ok": false,
+          "error": "W2M_ABORTED: the call was cancelled"
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_council",
+          "ok": false,
+          "error": "W2M_ABORTED: the call was cancelled"
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_cancel",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"task_id\""
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_reduce",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"task_id\"; missing required property \"reducer_machine_id\"; missing required property \"reduce_argv\""
+        },
+        {
+          "kind": "tool",
+          "name": "w2m_tasks",
+          "ok": false,
+          "error": "W2M_ABORTED: the call was cancelled"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 3,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/src/plugin/tools/shared.mjs:432:21",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/xclient/device.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDevice (file:///tmp/pkg/src/plugin/tools/shared.mjs:2160:21)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 13,
+      "events": 0,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 2,
+      "attributed": 2
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 223
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 20,
+      "tools_succeeded": 4,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/xclient/ask-store.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/xclient/ask-store.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/xclient/device.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/xclient/device.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": []
+  },
+  "network": {
+    "attempts": [],
+    "execs": []
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan @twinsearth/w2m-dsh-plugin@3.10.1 --profile dsh@0.2.x"
+}

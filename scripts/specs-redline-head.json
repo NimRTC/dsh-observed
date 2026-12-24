@@ -1,0 +1,1295 @@
+{
+  "catalog_updated": "2026-12-23",
+  "catalog_name": "awesome-dsh-plugin",
+  "total_candidates": 1297,
+  "npm_candidates": 776,
+  "selected": 60,
+  "specs": [
+    {
+      "spec": "cc-safety-net@2.11.0",
+      "npm": "cc-safety-net",
+      "version": "2.11.0",
+      "downloads": 226832,
+      "stars": 2280,
+      "category": "security",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/kenryu42/cc-safety-net/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-cheso-design@0.1.12",
+      "npm": "dsh-cheso-design",
+      "version": "0.1.12",
+      "downloads": 226357,
+      "stars": 180,
+      "category": "tools",
+      "capabilities": [
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-design/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-cost-meter@1.9.123",
+      "npm": "dsh-cost-meter",
+      "version": "1.9.123",
+      "downloads": 223789,
+      "stars": 872,
+      "category": "usage",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/Han-1413141/dsh-cost-meter/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-free-search@1.4.7",
+      "npm": "dsh-free-search",
+      "version": "1.4.7",
+      "downloads": 180222,
+      "stars": 2476,
+      "category": "browser",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/DDDMUC/dsh-free-search/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-whale-widget@0.4.3",
+      "npm": "dsh-whale-widget",
+      "version": "0.4.3",
+      "downloads": 159097,
+      "stars": 7725,
+      "category": "ui",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/MeteorNOX/DeepSeek-Balance-Whale-Widget/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-mnemon@1.0.2",
+      "npm": "dsh-mnemon",
+      "version": "1.0.2",
+      "downloads": 157492,
+      "stars": 1319,
+      "category": "memory",
+      "capabilities": [
+        "shell",
+        "dynamic-code",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "subagent",
+        "host-runtime"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/omdsh-dev/dsh-mnemon/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-cheso-translate@0.1.4",
+      "npm": "dsh-cheso-translate",
+      "version": "0.1.4",
+      "downloads": 145689,
+      "stars": 1,
+      "category": "tools",
+      "capabilities": [
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-translate/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-ops@0.5.11",
+      "npm": "dsh-ops",
+      "version": "0.5.11",
+      "downloads": 137618,
+      "stars": 6543,
+      "category": "tools",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access",
+        "uses literal IP 2.56.0.2 for network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/T-Auto/dsh-ops/",
+      "tarball": null
+    },
+    {
+      "spec": "@xmanrui/dsh-im@5.14.1",
+      "npm": "@xmanrui/dsh-im",
+      "version": "5.14.1",
+      "downloads": 114819,
+      "stars": 4190,
+      "category": "notify",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/xmanrui/dsh-im/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-image-gen@0.14.2",
+      "npm": "dsh-image-gen",
+      "version": "0.14.2",
+      "downloads": 113663,
+      "stars": 2212,
+      "category": "workflow",
+      "capabilities": [
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/shanliuling/dsh-image-gen/",
+      "tarball": null
+    },
+    {
+      "spec": "@deepseek-harness-tui/dsh-tui@0.21.3",
+      "npm": "@deepseek-harness-tui/dsh-tui",
+      "version": "0.21.3",
+      "downloads": 67784,
+      "stars": 9371,
+      "category": "ui",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "host-runtime"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/ccch1mneyyy/dsh-TUI/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-vision-router@3.7.0",
+      "npm": "dsh-vision-router",
+      "version": "3.7.0",
+      "downloads": 67549,
+      "stars": 1332,
+      "category": "vision",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/ysr666/dsh-vision-router/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-claude-style@0.23.5",
+      "npm": "dsh-claude-style",
+      "version": "0.23.5",
+      "downloads": 55938,
+      "stars": 915,
+      "category": "theme",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/Nwflower/dsh-claude-style/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-codex-subscription@3.6.3",
+      "npm": "dsh-codex-subscription",
+      "version": "3.6.3",
+      "downloads": 44455,
+      "stars": 652,
+      "category": "model",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/WSL043/dsh-codex-subscription/",
+      "tarball": null
+    },
+    {
+      "spec": "@anysearch/anysearch-dsh@0.2.0",
+      "npm": "@anysearch/anysearch-dsh",
+      "version": "0.2.0",
+      "downloads": 32585,
+      "stars": 696,
+      "category": "tools",
+      "capabilities": [
+        "network",
+        "credentials"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/anysearch-team/anysearch-dsh/",
+      "tarball": null
+    },
+    {
+      "spec": "@michengai/dsh-im-connect@1.0.68",
+      "npm": "@michengai/dsh-im-connect",
+      "version": "1.0.68",
+      "downloads": 29735,
+      "stars": 163,
+      "category": "notify",
+      "capabilities": [
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "host-runtime"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access",
+        "uses literal IP 198.18.0.0 for network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/MichengAI/dsh-im-connect/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-sub2api@0.16.102",
+      "npm": "dsh-sub2api",
+      "version": "0.16.102",
+      "downloads": 28309,
+      "stars": 24,
+      "category": "model",
+      "capabilities": [
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/pscly/dsh-sub2api/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-xdpool@3.5.8",
+      "npm": "dsh-xdpool",
+      "version": "3.5.8",
+      "downloads": 28044,
+      "stars": 766,
+      "category": "model",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access",
+        "uses plaintext http:// to ip-api.com"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/XDTrees/dsh-xdpool/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-video-gen@0.2.4",
+      "npm": "dsh-video-gen",
+      "version": "0.2.4",
+      "downloads": 23207,
+      "stars": 0,
+      "category": "vision",
+      "capabilities": [
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "host-runtime"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/Yang-wudi/dsh-video-gen/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-metaontic-video@4.6.85",
+      "npm": "dsh-metaontic-video",
+      "version": "4.6.85",
+      "downloads": 22451,
+      "stars": 11,
+      "category": "workflow",
+      "capabilities": [
+        "shell",
+        "dynamic-code",
+        "fs-write",
+        "fs-read",
+        "network",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/wxsimon2022/dsh-metaontic-video/",
+      "tarball": null
+    },
+    {
+      "spec": "@240xu/dsh-websearch@2.45.12",
+      "npm": "@240xu/dsh-websearch",
+      "version": "2.45.12",
+      "downloads": 21689,
+      "stars": 13,
+      "category": "browser",
+      "capabilities": [
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/240xu/dsh-websearch/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-config-manager@0.17.0",
+      "npm": "dsh-config-manager",
+      "version": "0.17.0",
+      "downloads": 19765,
+      "stars": 460,
+      "category": "tools",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "host-runtime"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/xiajiajun516/dsh-config-manager/",
+      "tarball": null
+    },
+    {
+      "spec": "@mars-sea/dsh-commandcode-provider@0.21.5",
+      "npm": "@mars-sea/dsh-commandcode-provider",
+      "version": "0.21.5",
+      "downloads": 18036,
+      "stars": 521,
+      "category": "model",
+      "capabilities": [
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/Mars-Sea/dsh-commandcode-provider/",
+      "tarball": null
+    },
+    {
+      "spec": "@kenz1117/dsh-ui-usage-billing@1.8.17",
+      "npm": "@kenz1117/dsh-ui-usage-billing",
+      "version": "1.8.17",
+      "downloads": 17521,
+      "stars": 116,
+      "category": "usage",
+      "capabilities": [
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "host-runtime"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/kenz1117/dsh-ui-usage-billing/",
+      "tarball": null
+    },
+    {
+      "spec": "huaweicloud-devkit@2.0.5",
+      "npm": "huaweicloud-devkit",
+      "version": "2.0.5",
+      "downloads": 15572,
+      "stars": 72,
+      "category": "dev",
+      "capabilities": [
+        "shell",
+        "dynamic-code",
+        "fs-write",
+        "fs-read",
+        "network",
+        "env"
+      ],
+      "redlines": [
+        "runs code at install time (postinstall)",
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/huaweicloud/huaweicloud-devkit/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-laivox-tts@0.9.7",
+      "npm": "dsh-laivox-tts",
+      "version": "0.9.7",
+      "downloads": 15561,
+      "stars": 2,
+      "category": "voice",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/xiaolai181/dsh_laivox_tts/",
+      "tarball": null
+    },
+    {
+      "spec": "@lemoncat7/dsh-partner@2.29.3",
+      "npm": "@lemoncat7/dsh-partner",
+      "version": "2.29.3",
+      "downloads": 15337,
+      "stars": 4,
+      "category": "workflow",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access",
+        "uses plaintext http:// to chromium:9222"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/lemoncat7/dsh-partner/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-blender-plugin@3.0.6",
+      "npm": "dsh-blender-plugin",
+      "version": "3.0.6",
+      "downloads": 15049,
+      "stars": 2601,
+      "category": "tools",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/sixtysevenlf/dsh-blender-plugin/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-hyperframes@0.15.0",
+      "npm": "dsh-hyperframes",
+      "version": "0.15.0",
+      "downloads": 14949,
+      "stars": 47,
+      "category": "skill",
+      "capabilities": [
+        "shell",
+        "dynamic-code",
+        "fs-write",
+        "fs-read",
+        "network",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/STARDUSTLC666/dsh-hyperframes/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-douyin-browser-local@1.5.2",
+      "npm": "dsh-douyin-browser-local",
+      "version": "1.5.2",
+      "downloads": 13498,
+      "stars": 122,
+      "category": "browser",
+      "capabilities": [
+        "shell",
+        "dynamic-code",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/LockyBee/dsh-douyin-agent/",
+      "tarball": null
+    },
+    {
+      "spec": "balance-dsh@2.4.9",
+      "npm": "balance-dsh",
+      "version": "2.4.9",
+      "downloads": 13408,
+      "stars": 6,
+      "category": "usage",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/Rannist/balance-dsh/",
+      "tarball": null
+    },
+    {
+      "spec": "@zoraxylia/dsh-codex-adapter@0.2.37",
+      "npm": "@zoraxylia/dsh-codex-adapter",
+      "version": "0.2.37",
+      "downloads": 13224,
+      "stars": 6,
+      "category": "agi",
+      "capabilities": [
+        "shell",
+        "dynamic-code",
+        "fs-write",
+        "fs-read",
+        "network",
+        "env",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/zx-yk/dsh-codex-adapter/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-ai4scholar@0.8.10",
+      "npm": "dsh-ai4scholar",
+      "version": "0.8.10",
+      "downloads": 13126,
+      "stars": 55,
+      "category": "tools",
+      "capabilities": [
+        "shell",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "host-runtime"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/literaf/dsh-ai4scholar/",
+      "tarball": null
+    },
+    {
+      "spec": "@goodandready/dsh-subscriptions@0.9.26",
+      "npm": "@goodandready/dsh-subscriptions",
+      "version": "0.9.26",
+      "downloads": 13078,
+      "stars": 32,
+      "category": "model",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "host-runtime",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/GooDAnDReaDY/dsh-subscriptions/",
+      "tarball": null
+    },
+    {
+      "spec": "@anionex/dsh-vision-toolkit@0.1.56",
+      "npm": "@anionex/dsh-vision-toolkit",
+      "version": "0.1.56",
+      "downloads": 12519,
+      "stars": 961,
+      "category": "vision",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "host-runtime"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/Anionex/dsh-vision-toolkit/",
+      "tarball": null
+    },
+    {
+      "spec": "@openma/deepseek-harness-acp@0.4.45",
+      "npm": "@openma/deepseek-harness-acp",
+      "version": "0.4.45",
+      "downloads": 12272,
+      "stars": 82,
+      "category": "notify",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "subagent",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/openma-ai/deepseek-harness-acp/",
+      "tarball": null
+    },
+    {
+      "spec": "@twinsearth/w2m-dsh-plugin@3.10.1",
+      "npm": "@twinsearth/w2m-dsh-plugin",
+      "version": "3.10.1",
+      "downloads": 12124,
+      "stars": 3,
+      "category": "remote",
+      "capabilities": [
+        "shell",
+        "dynamic-code",
+        "fs-write",
+        "fs-read",
+        "network",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access",
+        "uses plaintext http:// to 202.182.123.154:8787",
+        "uses literal IP 202.182.123.154 for network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/TwinsEarth/dsh-windows2macos/",
+      "tarball": "https://github.com/TwinsEarth/dsh-windows2macos/releases/download/v0.1.2/twinsearth-w2m-dsh-plugin-0.1.2.tgz"
+    },
+    {
+      "spec": "dsh-qwenwork-connect@3.4.3",
+      "npm": "dsh-qwenwork-connect",
+      "version": "3.4.3",
+      "downloads": 12010,
+      "stars": 6,
+      "category": "model",
+      "capabilities": [
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "host-runtime",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/AlaIchhe/dsh-qwenwork-connect/",
+      "tarball": null
+    },
+    {
+      "spec": "@soffits/dsh-telegram-bot@0.25.0",
+      "npm": "@soffits/dsh-telegram-bot",
+      "version": "0.25.0",
+      "downloads": 11908,
+      "stars": 2,
+      "category": "remote",
+      "capabilities": [
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access",
+        "uses literal IP 149.154.166.110 for network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/soffits/dsh-telegram-bot/",
+      "tarball": null
+    },
+    {
+      "spec": "@dougen/dsh-deepseek-usage@0.24.0",
+      "npm": "@dougen/dsh-deepseek-usage",
+      "version": "0.24.0",
+      "downloads": 11468,
+      "stars": 14,
+      "category": "usage",
+      "capabilities": [
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "host-runtime"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/dougen/dsh-deepseek-usage/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-semantic-layer@0.1.1",
+      "npm": "dsh-semantic-layer",
+      "version": "0.1.1",
+      "downloads": 11404,
+      "stars": 2,
+      "category": "tools",
+      "capabilities": [
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/data-ai-platform/dsh-semantic-layer/",
+      "tarball": null
+    },
+    {
+      "spec": "@dsh-mobile/mobile-remote@3.7.0",
+      "npm": "@dsh-mobile/mobile-remote",
+      "version": "3.7.0",
+      "downloads": 11339,
+      "stars": 4,
+      "category": "remote",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access",
+        "uses plaintext http:// to placeholder",
+        "uses literal IP 1.3.101.110 for network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/GamePlayer-1001/DSH-Mobile-Agent-Remote/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-multi-provider-usage@0.39.1",
+      "npm": "dsh-multi-provider-usage",
+      "version": "0.39.1",
+      "downloads": 11196,
+      "stars": 1,
+      "category": "usage",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/wjw1-Evan/dsh-provider-usage/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-neartoken@0.32.1",
+      "npm": "dsh-neartoken",
+      "version": "0.32.1",
+      "downloads": 10980,
+      "stars": 5,
+      "category": "model",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "host-runtime",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/HuanLinOTO/dsh-neartoken/",
+      "tarball": null
+    },
+    {
+      "spec": "@aiwayds/dsh-orchestrator@1.15.0",
+      "npm": "@aiwayds/dsh-orchestrator",
+      "version": "1.15.0",
+      "downloads": 10707,
+      "stars": 10,
+      "category": "workflow",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/fan56/dsh-orchestrator/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-codex-connect@0.2.0-alpha.16",
+      "npm": "dsh-codex-connect",
+      "version": "0.2.0-alpha.16",
+      "downloads": 10177,
+      "stars": 202,
+      "category": "model",
+      "capabilities": [
+        "shell",
+        "dynamic-code",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "host-runtime",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/franksong2702/dsh-codex-connect/",
+      "tarball": null
+    },
+    {
+      "spec": "@kadaliao/dsh-images@0.13.2",
+      "npm": "@kadaliao/dsh-images",
+      "version": "0.13.2",
+      "downloads": 10063,
+      "stars": 39,
+      "category": "vision",
+      "capabilities": [
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/kadaliao/dsh-images/",
+      "tarball": null
+    },
+    {
+      "spec": "@zhangxij/dsh-plugin-studio@0.10.45",
+      "npm": "@zhangxij/dsh-plugin-studio",
+      "version": "0.10.45",
+      "downloads": 9933,
+      "stars": 0,
+      "category": "tools",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/zhang-1239/dsh-plugin-studio/",
+      "tarball": null
+    },
+    {
+      "spec": "@v587d/capital-generation@2.42.2",
+      "npm": "@v587d/capital-generation",
+      "version": "2.42.2",
+      "downloads": 9551,
+      "stars": 51,
+      "category": "tools",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/v587d/capital-generation/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-skill-mcp-panel@2.4.3",
+      "npm": "dsh-skill-mcp-panel",
+      "version": "2.4.3",
+      "downloads": 9429,
+      "stars": 307,
+      "category": "dev",
+      "capabilities": [
+        "shell",
+        "dynamic-code",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/Fishquito7/dsh-skill-mcp-panel/",
+      "tarball": "https://github.com/Fishquito7/dsh-skill-mcp-panel/releases/download/v2.0.2/dsh-skill-mcp-panel-2.0.2.tgz"
+    },
+    {
+      "spec": "@kenz1117/dsh-engram@0.13.22",
+      "npm": "@kenz1117/dsh-engram",
+      "version": "0.13.22",
+      "downloads": 9403,
+      "stars": 88,
+      "category": "agi",
+      "capabilities": [
+        "shell",
+        "dynamic-code",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/kenz1117/dsh-engram/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-selfnote@0.16.27",
+      "npm": "dsh-selfnote",
+      "version": "0.16.27",
+      "downloads": 9304,
+      "stars": 1,
+      "category": "memory",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/xyzOvO/dsh-selfnote/",
+      "tarball": "https://github.com/xyzOvO/dsh-selfnote/releases/download/v0.11.1/dsh-selfnote-0.11.1.tgz"
+    },
+    {
+      "spec": "dsh-zotero@1.6.1",
+      "npm": "dsh-zotero",
+      "version": "1.6.1",
+      "downloads": 9295,
+      "stars": 104,
+      "category": "tools",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "host-runtime"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access",
+        "uses plaintext http:// to www.mozilla.org"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/Vncntvx/dsh-zotero/",
+      "tarball": null
+    },
+    {
+      "spec": "@goodandready/dsh-model-sync@0.5.40",
+      "npm": "@goodandready/dsh-model-sync",
+      "version": "0.5.40",
+      "downloads": 9258,
+      "stars": 8,
+      "category": "model",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "host-runtime"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/GooDAnDReaDY/dsh-model-sync/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-memu-memory@1.6.3",
+      "npm": "dsh-memu-memory",
+      "version": "1.6.3",
+      "downloads": 8954,
+      "stars": 20,
+      "category": "memory",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/Tkingxiao/dsh-memu-memory/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-apis@0.3.33",
+      "npm": "dsh-apis",
+      "version": "0.3.33",
+      "downloads": 8926,
+      "stars": 16,
+      "category": "model",
+      "capabilities": [
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/pscly/dsh-api/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-taskboard@0.10.8",
+      "npm": "dsh-taskboard",
+      "version": "0.10.8",
+      "downloads": 8866,
+      "stars": 111,
+      "category": "workflow",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/cloader/dsh-taskboard/",
+      "tarball": null
+    },
+    {
+      "spec": "@goodandready/dsh-image-gen@0.12.50",
+      "npm": "@goodandready/dsh-image-gen",
+      "version": "0.12.50",
+      "downloads": 8863,
+      "stars": 18,
+      "category": "tools",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env",
+        "host-runtime",
+        "llm"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access",
+        "uses literal IP 169.254.169.254 for network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/GooDAnDReaDY/dsh-image-gen/",
+      "tarball": null
+    },
+    {
+      "spec": "@lemoncat7/dsh-ssh@1.25.0",
+      "npm": "@lemoncat7/dsh-ssh",
+      "version": "1.25.0",
+      "downloads": 8746,
+      "stars": 13,
+      "category": "remote",
+      "capabilities": [
+        "shell",
+        "dynamic-code",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access",
+        "uses plaintext http:// to www.eclipse.org"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/lemoncat7/dsh-ssh/",
+      "tarball": null
+    },
+    {
+      "spec": "dsh-pdf-mineru@0.2.8",
+      "npm": "dsh-pdf-mineru",
+      "version": "0.2.8",
+      "downloads": 8534,
+      "stars": 33,
+      "category": "tools",
+      "capabilities": [
+        "shell",
+        "fs-write",
+        "fs-read",
+        "network",
+        "credentials",
+        "env"
+      ],
+      "redlines": [
+        "reads credentials/secrets AND has network access"
+      ],
+      "page": "https://awesome-dsh-plugin.com/p/Yurzi/dsh-pdf-mineru/",
+      "tarball": null
+    }
+  ]
+}

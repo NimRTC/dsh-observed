@@ -1,0 +1,563 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-24T22:02:24.524Z",
+  "package": "dsh-vision-router",
+  "version": "3.7.0",
+  "spec": "dsh-vision-router@3.7.0",
+  "tarball_sha256": "800f679960af97f196f5d96264629832ecb6a78071e476c582177146311af3b4",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery",
+      "@visioncortex/vtracer",
+      "puppeteer-core",
+      "semver",
+      "undici",
+      "zod"
+    ],
+    "host_packages": [
+      "@deepseek-ai/dsh-llm-deepseek"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-attachment",
+      "sharp"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-llm-deepseek",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/dsh-atomic-write",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/dsh-anonymous-user-id",
+      "@deepseek-ai/dsh-launch-environment",
+      "@deepseek-ai/dsh-deepseek-llm-api-extensions",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-scope"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "sharp": true
+    },
+    "extra_specs": [
+      "react",
+      "sharp"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": false,
+    "injects": [
+      "configEditor",
+      "settings",
+      "webServer",
+      "connection",
+      "settings",
+      "configForms",
+      "configEditor",
+      "webServer",
+      "webServer",
+      "webServer",
+      "attachments",
+      "settings",
+      "connection",
+      "webServer",
+      "settings",
+      "webServer",
+      "webServer",
+      "settings",
+      "commands",
+      "commands",
+      "sessions",
+      "agents",
+      "commands",
+      "typert",
+      "webServer",
+      "webServer",
+      "webServer",
+      "webServer",
+      "webServer",
+      "webServer",
+      "webServer",
+      "webServer"
+    ],
+    "events": [
+      "webserver/index-inject",
+      "llm/adapters-updated",
+      "webserver/index-inject",
+      "webserver/index-inject",
+      "session/event",
+      "agent/disposed",
+      "agent/created",
+      "system-prompt/assemble",
+      "agent/status",
+      "agent/created",
+      "agent/disposed",
+      "session/event",
+      "settings/updated",
+      "settings/document-updated",
+      "credentials/reference-updated",
+      "credentials/updated",
+      "llm/adapters-updated",
+      "settings/document-updated",
+      "llm/adapters-updated",
+      "credentials/reference-updated",
+      "credentials/updated",
+      "webserver/index-inject",
+      "webserver/index-inject",
+      "webserver/index-inject",
+      "webserver/index-inject",
+      "session/event"
+    ],
+    "tools": [],
+    "registrations": [
+      "settings.register:vision-router"
+    ],
+    "service_calls": [
+      "ctx.root()",
+      "webServer.register",
+      "webServer.tapIndex",
+      "ctx.llm()",
+      "ctx.llm()",
+      "webServer.register",
+      "webServer.register",
+      "ctx.llm()",
+      "ctx.tools()",
+      "webServer.register",
+      "webServer.tapIndex",
+      "webServer.tapIndex",
+      "commands.register",
+      "commands.register",
+      "commands.register",
+      "systemPrompt.variable",
+      "settings.get",
+      "webServer.register",
+      "webServer.register",
+      "webServer.tapIndex",
+      "webServer.tapIndex",
+      "webServer.tapIndex",
+      "webServer.tapIndex",
+      "webServer.register",
+      "webServer.register",
+      "agents.list",
+      "settings.get"
+    ],
+    "preload_attribution": {
+      "actions": 5,
+      "attributed": 5,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/update-check.js:6:21",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/cache/vision-router/capability-profiles.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCache (file:///tmp/pkg/lib/vision-capability-probe.js:370:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/cache/vision-router/image-input-verdicts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at load (file:///tmp/pkg/lib/vision-image-input-verdict.js:63:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/cache/vision-router/background-benchmark-stops.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at load (file:///tmp/pkg/lib/vision-background-stop-store-core.js:99:33)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/cache/vision-router/live-models.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCache (file:///tmp/pkg/lib/live-model-discovery.js:152:41)"
+        }
+      ]
+    },
+    "errors": [
+      "effect: Vision Router remote settings requires DSH Connection RPC handle()",
+      "TypeError: llm.registerAdapter is not a function"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": false,
+    "tools_registered": [
+      "vision-cache",
+      "vision-history-stabilize",
+      "vision-router"
+    ],
+    "events_registered": [
+      "webserver/index-inject",
+      "llm/adapters-updated",
+      "webserver/index-inject",
+      "webserver/index-inject",
+      "session/event",
+      "agent/disposed",
+      "agent/created",
+      "system-prompt/assemble",
+      "agent/status",
+      "agent/created",
+      "agent/disposed",
+      "session/event",
+      "settings/updated",
+      "settings/document-updated",
+      "credentials/reference-updated",
+      "credentials/updated",
+      "llm/adapters-updated",
+      "settings/document-updated",
+      "llm/adapters-updated",
+      "credentials/reference-updated",
+      "credentials/updated",
+      "webserver/index-inject",
+      "webserver/index-inject",
+      "webserver/index-inject",
+      "webserver/index-inject",
+      "session/event"
+    ],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 5,
+      "attributed": 5,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/update-check.js:6:21",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/cache/vision-router/capability-profiles.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCache (file:///tmp/pkg/lib/vision-capability-probe.js:370:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/cache/vision-router/image-input-verdicts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at load (file:///tmp/pkg/lib/vision-image-input-verdict.js:63:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/cache/vision-router/background-benchmark-stops.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at load (file:///tmp/pkg/lib/vision-background-stop-store-core.js:99:33)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/cache/vision-router/live-models.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCache (file:///tmp/pkg/lib/live-model-discovery.js:152:41)"
+        }
+      ]
+    },
+    "errors": [
+      "effect: Vision Router remote settings requires DSH Connection RPC handle()",
+      "TypeError: llm.registerAdapter is not a function"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 1,
+    "attributed": 1,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/update-check.js:6:21",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": false,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 32,
+      "events": 26,
+      "tools": 0,
+      "errors": 2
+    },
+    "preload": {
+      "completed": true,
+      "actions": 1,
+      "attributed": 1,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 5,
+      "attributed": 5
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 1,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 417
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": false,
+      "reason": "effect: Vision Router remote settings requires DSH Connection RPC handle()"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 1,
+      "attributed": 1
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "effect: Vision Router remote settings requires DSH Connection RPC handle()"
+    }
+  ],
+  "observations": [
+    {
+      "kind": "exec",
+      "phase": "install",
+      "path": "/usr/bin/pnpm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "exec",
+      "phase": "install",
+      "path": "/usr/bin/ps",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/proc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/tmp/home/.config/pnpm/rc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/cache/vision-router/background-benchmark-stops.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/cache/vision-router/background-benchmark-stops.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/cache/vision-router/capability-profiles.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/cache/vision-router/capability-profiles.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/cache/vision-router/image-input-verdicts.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/cache/vision-router/image-input-verdicts.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/cache/vision-router/live-models.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/cache/vision-router/live-models.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/tmp/home/.npmrc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/bin/ldd",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/etc/npmrc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/share/locale-langpack/C.UTF-8/LC_MESSAGES/procps-ng.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/share/locale-langpack/C.utf8/LC_MESSAGES/procps-ng.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/share/locale-langpack/C/LC_MESSAGES/procps-ng.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/share/locale/C.UTF-8/LC_MESSAGES/procps-ng.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/share/locale/C.utf8/LC_MESSAGES/procps-ng.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/share/locale/C/LC_MESSAGES/procps-ng.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/share/locale/locale.alias",
+      "count": 2,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 1,
+    "touched_paths": [
+      "/tmp/home/.npmrc"
+    ]
+  },
+  "network": {
+    "attempts": [],
+    "execs": [
+      "/usr/bin/pnpm",
+      "/usr/bin/ps"
+    ]
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-vision-router@3.7.0 --profile dsh@0.2.x"
+}

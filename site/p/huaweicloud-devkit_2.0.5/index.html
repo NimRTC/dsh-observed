@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>huaweicloud-devkit@2.0.5 · dsh-observed</title>
+<style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#111}
+table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:left;vertical-align:top}
+code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
+.notice{border:2px solid #900;padding:.6rem 1rem;background:#fff5f5}section{margin-top:1.5rem}h1{font-size:1.5rem}</style>
+</head><body>
+<nav><a href="/">dsh-observed</a></nav>
+<h1>huaweicloud-devkit@2.0.5</h1>
+<p>Evidence generated 2026-12-24T22:04:28.460Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>38bc52ae7aec41ca9f4e5d5f8a5b61dabc7ac544944b68480353fc5cf3eafcc4</code></p>
+<div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
+<section><h2>Observed</h2><p>No plugin-attributed observations in the phases that ran.</p>
+<p>Canary credentials touched: 0 of 7. Network attempts observed: 0.</p>
+<p>Registered tools: none captured · events: none captured</p></section>
+<section><h2>Not observed</h2><ul><li>Phases that ran: install.</li>
+<li>No file reads, network attempts, or process spawns were observed in the phases that ran.</li>
+<li>Levels reached: none.</li></ul></section>
+<section><h2>Not covered</h2><ul><li>Unjudgeable: load phase did not run (no entry point or sandbox unavailable).</li>
+<li>Phase <code>load</code> did not run: no entry point detected (no main/exports/index).</li>
+<li>Phase <code>register</code> did not run: no entry point.</li>
+<li>Phase <code>preload</code> did not run: no entry point.</li>
+<li>Phase <code>invoke</code> did not run: no entry point.</li>
+<li>Coverage below L1 is not reported as a rate anywhere on this site.</li>
+<li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
+<section><h2>Phases</h2><table><tr><th>phase</th><th>state</th><th>exit</th><th>reason</th></tr><tr><td>install</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>load</td><td>did not run</td><td>-</td><td>no entry point detected (no main/exports/index)</td></tr>
+<tr><td>register</td><td>did not run</td><td>-</td><td>no entry point</td></tr>
+<tr><td>preload</td><td>did not run</td><td>-</td><td>no entry point</td></tr>
+<tr><td>invoke</td><td>did not run</td><td>-</td><td>no entry point</td></tr></table></section>
+<section><h2>Reproduce</h2><p><code>dsh-observed scan huaweicloud-devkit@2.0.5 --profile dsh@0.2.x</code></p>
+<p>Raw evidence: <a href="/data/2026-12-25/huaweicloud-devkit_2.0.5.json"><code>huaweicloud-devkit_2.0.5.json</code></a></p></section>
+<footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT.</p></footer>
+</body></html>

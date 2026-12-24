@@ -1,0 +1,694 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-24T22:08:23.858Z",
+  "package": "@dsh-mobile/mobile-remote",
+  "version": "3.7.0",
+  "spec": "@dsh-mobile/mobile-remote@3.7.0",
+  "tarball_sha256": "48c9f3d95752f243de8d5cc489e25d0598e822b2746e0f021b98b0eb9536799e",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@noble/ciphers",
+      "multicast-dns",
+      "qrcode"
+    ],
+    "host_packages": [
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "@deepseek-ai/dsh-credentials",
+      "dsh-codex-connect",
+      "react",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-scope",
+      "crypto",
+      "dgram",
+      "timers"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "dsh-codex-connect": true,
+      "react": true,
+      "crypto": true,
+      "dgram": true,
+      "timers": true
+    },
+    "extra_specs": [
+      "dsh-codex-connect",
+      "react",
+      "crypto",
+      "dgram",
+      "timers"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "approval/request",
+      "user-questions/request",
+      "session/event",
+      "agent/status",
+      "session/event",
+      "session/event",
+      "agent/disposed"
+    ],
+    "tools": [],
+    "registrations": [
+      "ctx.provide:mobileActions"
+    ],
+    "service_calls": [
+      "systemPrompt.context",
+      "systemPrompt.context",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "jobs.onJobsChanged",
+      "jobs.onJobDone"
+    ],
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/account-usage-query.js:17:40",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/mobile-remote/auth-token.5.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at resolveAuthToken (file:///tmp/pkg/lib/auto-config.js:56:3)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "phone_add_reminder",
+      "phone_add_event",
+      "phone_set_alarm",
+      "phone_set_timer",
+      "phone_open_link",
+      "toolbox_offer_tool",
+      "phone_screen_observe",
+      "phone_screen_tap",
+      "phone_screen_swipe",
+      "phone_screen_type",
+      "phone_screen_back"
+    ],
+    "events_registered": [
+      "approval/request",
+      "user-questions/request",
+      "session/event",
+      "agent/status",
+      "session/event",
+      "session/event",
+      "agent/disposed"
+    ],
+    "invoke": {
+      "attempted_tools": 11,
+      "succeeded_tools": 0,
+      "attempted_events": 7,
+      "succeeded_events": 5,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "phone_add_reminder",
+          "ok": false,
+          "error": "invalid arguments: title must be a string"
+        },
+        {
+          "kind": "tool",
+          "name": "phone_add_event",
+          "ok": false,
+          "error": "invalid arguments: title must be a string"
+        },
+        {
+          "kind": "tool",
+          "name": "phone_set_alarm",
+          "ok": false,
+          "error": "invalid arguments: time must be HH:MM (24-hour)"
+        },
+        {
+          "kind": "tool",
+          "name": "phone_set_timer",
+          "ok": false,
+          "error": "invalid arguments: seconds must be a whole number from 1 to 86400"
+        },
+        {
+          "kind": "tool",
+          "name": "phone_open_link",
+          "ok": false,
+          "error": "invalid arguments: url must be a string"
+        },
+        {
+          "kind": "tool",
+          "name": "toolbox_offer_tool",
+          "ok": false,
+          "error": "phone not connected: no DSH Mobile app that can install tools is connected to this computer right now. Tell the user to open the app, then try again."
+        },
+        {
+          "kind": "tool",
+          "name": "phone_screen_observe",
+          "ok": false,
+          "error": "phone not connected: no phone with screen control is connected to this computer right now. Tell the user."
+        },
+        {
+          "kind": "tool",
+          "name": "phone_screen_tap",
+          "ok": false,
+          "error": "invalid arguments: x must be a whole number from 0 to 10000"
+        },
+        {
+          "kind": "tool",
+          "name": "phone_screen_swipe",
+          "ok": false,
+          "error": "invalid arguments: x1 must be a whole number from 0 to 10000"
+        },
+        {
+          "kind": "tool",
+          "name": "phone_screen_type",
+          "ok": false,
+          "error": "invalid arguments: text must be a non-empty string"
+        },
+        {
+          "kind": "tool",
+          "name": "phone_screen_back",
+          "ok": false,
+          "error": "phone not connected: no phone with screen control is connected to this computer right now. Tell the user."
+        },
+        {
+          "kind": "event",
+          "name": "approval/request",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "user-questions/request",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/status",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 37,
+      "attributed": 37,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/can-promise.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/qrcode.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/utils.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/error-correction-level.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/bit-buffer.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/bit-matrix.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/alignment-pattern.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/finder-pattern.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/mask-pattern.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/error-correction-code.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/reed-solomon-encoder.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/polynomial.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/version.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/mode.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/format-info.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/segments.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/numeric-data.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/alphanumeric-data.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/byte-data.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 1,
+    "attributed": 1,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/account-usage-query.js:17:40",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 7,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 1,
+      "attributed": 1,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 2,
+      "attributed": 2
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 450
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 1,
+      "attributed": 1
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 11,
+      "tools_succeeded": 0,
+      "events_attempted": 7,
+      "events_succeeded": 5
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/mobile-remote/auth-token",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/mobile-remote/auth-token.5.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/mobile-remote/held-queue.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/mobile-remote/held-queue.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/mobile-remote/keep-awake.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/mobile-remote/live-activity.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/mobile-remote/live-activity.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/mobile-remote/proactive.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/mobile-remote/proactive.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/mobile-remote/push-answers-seen.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/mobile-remote/push-answers-seen.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/mobile-remote/push-registrations.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/mobile-remote/push-registrations.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/mobile-remote/read-notifs.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/mobile-remote/read-notifs.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/mobile-remote/send-receipts.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/mobile-remote/send-receipts.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/mobile-remote/session-activity.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/mobile-remote/session-activity.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/mobile-remote/session-message-time.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/mobile-remote/session-message-time.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": []
+  },
+  "network": {
+    "attempts": [],
+    "execs": []
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan @dsh-mobile/mobile-remote@3.7.0 --profile dsh@0.2.x"
+}

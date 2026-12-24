@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import { scanTarget } from '../lib/scan.mjs';
 import { buildDataset } from '../lib/dataset.mjs';
 import { loadEvidence, diffEvidence, formatDiff } from '../lib/diff.mjs';
+import { buildSite } from '../lib/site.mjs';
 
 function usage() {
   console.log(`dsh-observed — declaration vs behavior evidence for dsh plugins
@@ -11,6 +12,7 @@ Usage:
   dsh-observed scan <pkg[@version]|tgz|dir> [--profile dsh@0.2.x] [--json] [--out <file>] [--keep-tmp] [--skip-deps] [--skip-l1] [--skip-preload] [--skip-l2]
   dsh-observed dataset build --batch <batch-out-dir> --out <data-dir> [--date YYYY-MM-DD] [--subset name] [--json]
   dsh-observed diff <evidenceA.json> <evidenceB.json> [--json] [--out <file>]
+  dsh-observed site build --data <data-dir> --out <site-dir> [--date YYYY-MM-DD] [--json]
 
 Exit codes: 0 completed+judgeable | 1 completed with observations | 2 not executed | 3 internal error
 Sandbox requires Linux (bwrap + strace). On Windows: run inside WSL.
@@ -59,6 +61,26 @@ if (args[0] === 'diff') {
     if (opt.out) fs.writeFileSync(opt.out, text);
     if (opt.json || opt.out) process.stdout.write(text);
     else console.log(formatDiff(d));
+    process.exit(0);
+  } catch (e) { console.error(`error: ${e.message}`); process.exit(3); }
+}
+
+if (args[0] === 'site') {
+  try {
+    if (args[1] !== 'build') { console.error('usage: dsh-observed site build --data <data-dir> --out <site-dir> [--date YYYY-MM-DD] [--json]'); process.exit(3); }
+    const opt = {};
+    for (let i = 2; i < args.length; i++) {
+      const a = args[i];
+      if (a === '--data') opt.dataDir = args[++i];
+      else if (a === '--out') opt.outDir = args[++i];
+      else if (a === '--date') opt.date = args[++i];
+      else if (a === '--json') opt.json = true;
+      else { console.error(`unknown option: ${a}`); process.exit(3); }
+    }
+    if (!opt.dataDir || !opt.outDir) { console.error('missing --data or --out'); process.exit(3); }
+    const r = buildSite(opt);
+    if (opt.json) console.log(JSON.stringify(r, null, 2));
+    else console.log(`site ${r.date}: ${r.total} entries, ${r.pages} evidence pages, ${r.diffs} diff pages -> ${r.outDir}`);
     process.exit(0);
   } catch (e) { console.error(`error: ${e.message}`); process.exit(3); }
 }

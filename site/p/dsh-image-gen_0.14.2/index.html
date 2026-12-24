@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dsh-image-gen@0.14.2 · dsh-observed</title>
+<style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#111}
+table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:left;vertical-align:top}
+code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
+.notice{border:2px solid #900;padding:.6rem 1rem;background:#fff5f5}section{margin-top:1.5rem}h1{font-size:1.5rem}</style>
+</head><body>
+<nav><a href="/">dsh-observed</a></nav>
+<h1>dsh-image-gen@0.14.2</h1>
+<p>Evidence generated 2026-12-24T22:01:38.964Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>0d7f5e7ba6dcd01c43447a17951d727693217aa95e2dee5dd1a40759f9ea9585</code></p>
+<div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
+<section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>install</td><td>exec</td><td><code>/usr/bin/pnpm</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>install</td><td>exec</td><td><code>/usr/bin/ps</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>install</td><td>file_read</td><td><code>/proc</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>install</td><td>file_read</td><td><code>/tmp/home/.config/pnpm/rc</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>install</td><td>file_read</td><td><code>/tmp/home/.npmrc</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>install</td><td>file_read</td><td><code>/usr/bin/ldd</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>install</td><td>file_read</td><td><code>/usr/etc/npmrc</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>install</td><td>file_read</td><td><code>/usr/share/locale-langpack/C.UTF-8/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>install</td><td>file_read</td><td><code>/usr/share/locale-langpack/C.utf8/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>install</td><td>file_read</td><td><code>/usr/share/locale-langpack/C/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>install</td><td>file_read</td><td><code>/usr/share/locale/C.UTF-8/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>install</td><td>file_read</td><td><code>/usr/share/locale/C.utf8/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>install</td><td>file_read</td><td><code>/usr/share/locale/C/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>install</td><td>file_read</td><td><code>/usr/share/locale/locale.alias</code></td><td>2</td><td>plugin</td></tr></table>
+<p>Canary credentials touched: 1 of 7 injected (<code>/tmp/home/.npmrc</code>).
+Network attempts observed: 0.</p>
+<p>Registered tools: <code>plan_video</code> <code>generate_video</code> <code>video_result</code> <code>merge_videos</code> <code>propose_custom_channel</code> <code>canvas_state</code> <code>view_canvas</code> <code>generate_image</code> <code>generate_images</code> <code>edit_image</code> <code>decompose_image_layers</code> <code>find_inspiration</code> · events: <code>tools/result</code> <code>credentials/reference-updated</code> <code>credentials/record-updated</code></p></section>
+<section><h2>Not observed</h2><ul><li>Phases that ran: install, load, register, preload, invoke.</li>
+<li>Kinds not observed beyond exec, file_read: none claimed.</li>
+<li>Levels reached: L0, L1, L2.</li></ul></section>
+<section><h2>Not covered</h2><ul><li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
+<section><h2>Phases</h2><table><tr><th>phase</th><th>state</th><th>exit</th><th>reason</th></tr><tr><td>install</td><td>ran</td><td>1</td><td></td></tr>
+<tr><td>load</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>register</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
+<section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-image-gen@0.14.2 --profile dsh@0.2.x</code></p>
+<p>Raw evidence: <a href="/data/2026-12-25/dsh-image-gen_0.14.2.json"><code>dsh-image-gen_0.14.2.json</code></a></p></section>
+<footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT.</p></footer>
+</body></html>

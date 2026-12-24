@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@mars-sea/dsh-commandcode-provider@0.21.5 · dsh-observed</title>
+<style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#111}
+table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:left;vertical-align:top}
+code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
+.notice{border:2px solid #900;padding:.6rem 1rem;background:#fff5f5}section{margin-top:1.5rem}h1{font-size:1.5rem}</style>
+</head><body>
+<nav><a href="/">dsh-observed</a></nav>
+<h1>@mars-sea/dsh-commandcode-provider@0.21.5</h1>
+<p>Evidence generated 2026-12-24T22:04:17.705Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>5058faa181925c777bacbedd4d1103b62a88b9b28bd19f5d9eeae668a1bf78ee</code></p>
+<div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
+<section><h2>Observed</h2><p>No plugin-attributed observations in the phases that ran.</p>
+<p>Canary credentials touched: 0 of 7. Network attempts observed: 0.</p>
+<p>Registered tools: <code>commandcode</code> · events: <code>agent/request-error</code> <code>session/event</code> <code>agent/status</code> <code>loader/volatile-update</code></p></section>
+<section><h2>Not observed</h2><ul><li>Phases that ran: install, load, register, preload, invoke.</li>
+<li>No file reads, network attempts, or process spawns were observed in the phases that ran.</li>
+<li>Levels reached: L0, L1, L2.</li></ul></section>
+<section><h2>Not covered</h2><ul><li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
+<section><h2>Phases</h2><table><tr><th>phase</th><th>state</th><th>exit</th><th>reason</th></tr><tr><td>install</td><td>ran</td><td>127</td><td></td></tr>
+<tr><td>load</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>register</td><td>ran</td><td>0</td><td>inject: Cannot convert undefined or null to object</td></tr>
+<tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>invoke</td><td>ran</td><td>0</td><td>inject: Cannot convert undefined or null to object</td></tr></table></section>
+<section><h2>Reproduce</h2><p><code>dsh-observed scan @mars-sea/dsh-commandcode-provider@0.21.5 --profile dsh@0.2.x</code></p>
+<p>Raw evidence: <a href="/data/2026-12-25/_mars-sea_dsh-commandcode-provider_0.21.5.json"><code>_mars-sea_dsh-commandcode-provider_0.21.5.json</code></a></p></section>
+<footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT.</p></footer>
+</body></html>

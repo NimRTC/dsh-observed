@@ -1,6 +1,6 @@
 # dsh-observed · 设计文档 v0.2
 
-> 状态：M0 完成、M1 双路线与 200 包批量已落地（2026-12-24：真实插件 200 包 judgeable 173/200=86.5% Wilson95 81.1–90.6%，≥L1 126/200=63.0% Wilson95 56.1–69.4%，超过 §7 kill 门槛 50%，M1 判定率目标达成；未判定 27 包全部保留原因）。M2 进行中：L2 invoke 已落地并在 20 包真实批量复验（judgeable 20/20，≥L2 15/20=75.0%）；数据集生成器（`dataset build` → `data/<date>/` + index/manifest）与版本 diff（`diff` → `diff@1`，npm 时间戳日志路径已归一化）已落地并用真实证据验证（`dsh-plugin-guard` 0.1.0→0.1.1、`dsh-plugin-health` 2.2.1→3.4.1 均无行为变化）。下一步：红线子集精筛跑批产出首发数据集 + 静态证据页。
+> 状态：M0 完成、M1 双路线与 200 包批量已落地（2026-12-24：真实插件 200 包 judgeable 173/200=86.5% Wilson95 81.1–90.6%，≥L1 126/200=63.0% Wilson95 56.1–69.4%，超过 §7 kill 门槛 50%，M1 判定率目标达成；未判定 27 包全部保留原因）。M2 进行中：L2 invoke 已落地并在 20 包真实批量复验（judgeable 20/20，≥L2 15/20=75.0%）；数据集生成器（`dataset build` → `data/<date>/` + index/manifest）与版本 diff（`diff` → `diff@1`，npm 时间戳日志路径已归一化）已落地并用真实证据验证（`dsh-plugin-guard` 0.1.0→0.1.1、`dsh-plugin-health` 2.2.1→3.4.1 均无行为变化）。红线子集首发已达成（2026-12-25）：目录 `reads credentials/secrets AND has network access` 1,297 条（776 有 npm 包）按下载量取头部 60 包全相位扫描，judgeable 53/60=88.3%（Wilson95 80.2–97.2%），≥L1/≥L2 35/60=58.3%；首发数据集 `data/2026-12-25/`（60 份 evidence@1 + index，CC0）与静态站点 `site/`（60 张三段式证据页）已生成并入库。下一步：扩红线头部跑批、双版本 diff 入数据集、M3 CI/allowlist。
 > 日期：2026-12-25（v0.2 修订：竞品事实核查、首发范围收窄、M1 双路线对比、kill 条件）
 > 一句话定位：**dsh 插件生态的「声明 vs 行为」公开证据层** —— 不做判官，只让每次运行都能被复现和核对。
 > 修订依据：`ASSESSMENT.md`（2026-12-25 竞品与可行性评估，含 §7 命名核查：原拟名 `dsh-audit` 因 npm/GitHub 撞名及语义冲突改名为现名）

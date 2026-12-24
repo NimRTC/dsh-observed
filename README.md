@@ -33,7 +33,9 @@ That gap is the project. It is a data product, not a scanner.
 | L2 (invoke, `lib/l2-runner.mjs`) | ✅ captures tool/event handlers from `apply()` and drives each once; invoke-phase strace/preload tagged `phase=invoke`. Real-plugin check (6 pkgs, `scripts/specs-l2check.txt`): all reached L2, observations rose vs load-only (e.g. `dsh-plugin-guard` 9→18) |
 | Dataset generator (`lib/dataset.mjs`, `dataset build`) | ✅ batch dir → `data/<date>/<pkg>@<ver>.json` + dated `index.json` (Wilson95 rates, skipped files reported) + top-level manifest. Real check: 20-pkg batch-l2-20 → 20 entries, judgeable 20/20, L1/L2 15/20, 0 skipped |
 | Version diff (`lib/diff.mjs`, `diff`) | ✅ `diff@1`: added/removed/count-changed observations (npm timestamp-log paths normalized), canary/network, tool/event surface, phase changes. Real checks: `dsh-plugin-guard` 0.1.0→0.1.1 = no behavior change; `dsh-plugin-health` 2.2.1→3.4.1 = no change (2 common obs, 1 network attempt both) |
-| Site | not started — M2 next (static evidence/diff pages, see DESIGN.md §5/§7) |
+| Redline head (60 pkgs) | ✅ 2026-12-25: catalog `reads credentials/secrets AND has network access` (1,297 hits, 776 with npm) sorted by downloads, top 60 scanned full-phase (`scripts/select-redline.mjs`, `scripts/specs-redline-head.txt`): judgeable 53/60 (88.3%, Wilson95 80.2–97.2%), reached L1/L2 35/60 (58.3%). Canary touched (7): `dsh-image-gen`, `dsh-vision-router`, `dsh-config-manager`, `@lemoncat7/dsh-partner`, `dsh-ai4scholar`, `dsh-skill-mcp-panel`, `@lemoncat7/dsh-ssh`; network attempts (4): `dsh-free-search`, `@kenz1117/dsh-ui-usage-billing`, `dsh-blender-plugin`, `@goodandready/dsh-subscriptions`. First dataset: `data/2026-12-25/` (60 evidence files + index, CC0) |
+| Static site (`lib/site.mjs`, `site build`) | ✅ dataset → `site/` index (three-axis coverage, no ranking) + `/p/<pkg>@<ver>/` three-section evidence pages (Observed / Not observed / Not covered + reproduce + raw JSON) + `/diff/` pages for multi-version pairs. Real check: first dataset → 60 evidence pages, 0 diffs yet (single-version subset) |
+| CI / allowlist export | not started — M3 |
 
 The `0.0.1` npm release is a placeholder reserving the package name.
 
@@ -58,6 +60,14 @@ node bin/dsh-observed.mjs dataset build --batch /tmp/batch-l2-20 --out data --da
 
 # version diff (two evidence files; descriptive only, never a verdict)
 node bin/dsh-observed.mjs diff data/2026-12-25/dsh-plugin-guard_0.1.0.json data/2026-12-25/dsh-plugin-guard_0.1.1.json
+
+# static site (dataset -> site/: index + /p/<pkg>/ evidence pages + /diff/)
+node bin/dsh-observed.mjs site build --data data --out site
+
+# redline head subset (catalog: credentials+network redline, by downloads)
+node scripts/select-redline.mjs /tmp/catalog/package/plugins.json 60 scripts/specs-redline-head.txt
+node scripts/batch.mjs --list scripts/specs-redline-head.txt --out /tmp/batch-redline60 --concurrency 3
+node bin/dsh-observed.mjs dataset build --batch /tmp/batch-redline60 --out data --date 2026-12-25 --subset redline-head-60
 ```
 
 Output is a single `dsh-observed/evidence@1` object: declarations from the catalog, per-phase
