@@ -27,7 +27,8 @@ That gap is the project. It is a data product, not a scanner.
 | L1 fake host (`lib/l1-runner.mjs`) | ✅ minimal ctx/Service/Schema stub; `apply()` registration recorded |
 | L1 preload (`lib/preload.mjs`) | ✅ in-process attribution (stack frames under plugin dir = plugin, `node_modules` = dependency); loader reads filtered |
 | Real-plugin batch (20 pkgs) | ✅ 2026-12-24: judgeable 20/20, reached L1 15/20 (75%, Wilson95 53–89%); see `scripts/batch.mjs` |
-| Real-plugin batch (60 pkgs) | ✅ 2026-12-24: judgeable 54/60 (90.0%, Wilson95 79.9–95.3%), reached L1 42/60 (70.0%, Wilson95 57.5–80.1%) — exceeds DESIGN kill threshold (≥L1 ≥50%); 6 unjudgeable retained with reasons |
+| Real-plugin batch (60 pkgs) | ✅ 2026-12-24: judgeable 54/60 (90.0%, Wilson95 79.9–95.3%), reached L1 42/60 (70.0%, Wilson95 57.5–80.1%) |
+| Real-plugin batch (120 pkgs) | ✅ 2026-12-24: judgeable 105/120 (87.5%, Wilson95 80.4–92.3%), reached L1 72/120 (60.0%, Wilson95 51.1–68.3%) — exceeds DESIGN kill threshold (≥L1 ≥50%); 15 unjudgeable retained with reasons. Canary touched: `dsh-plugin-guard`, `dsh-plugin-mgr`; network attempts at load: `dsh-plugin-health`. List: `scripts/specs-real-120.txt` |
 | L2 (invoke) | not implemented — M2 |
 | Dataset / site | not started — M2 (redline 200-pkg batch next, see DESIGN.md §5/§7) |
 
@@ -47,6 +48,7 @@ node --test test/controls.test.mjs
 # batch verification (bounded concurrency; per-package evidence + summary.json/md)
 node scripts/batch.mjs --list scripts/specs-real-20.txt --out /tmp/batch-real-20 --concurrency 2
 node scripts/batch.mjs --list scripts/specs-real-60.txt --out /tmp/batch-real-60 --concurrency 3
+node scripts/batch.mjs --list scripts/specs-real-120.txt --out /tmp/batch-real-120 --concurrency 3
 ```
 
 Output is a single `dsh-observed/evidence@1` object: declarations from the catalog, per-phase
