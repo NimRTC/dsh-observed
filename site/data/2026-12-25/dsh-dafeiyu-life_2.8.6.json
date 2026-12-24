@@ -1,0 +1,1099 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-24T22:18:53.544Z",
+  "package": "dsh-dafeiyu-life",
+  "version": "2.8.6",
+  "spec": "dsh-dafeiyu-life@2.8.6",
+  "tarball_sha256": "5132e93bba4efdc605bbb432c966f51a61ced549cdd0cd68b80bf4694c21ef08",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery",
+      "yaml"
+    ],
+    "host_packages": [
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-llm"
+    ],
+    "installed": true,
+    "exit": 1,
+    "reason": "npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-24T22_18_43_845Z-debug-0.log | recovered via per-spec fallback",
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-type-meta",
+      "@deepseek-ai/dsh-typert-protocol"
+    ],
+    "core_per_spec": {
+      "@deepseek-ai/schemastery@^3.18.1": true,
+      "yaml@^2.8.1": true,
+      "@deepseek-ai/dsh-tools@*": true,
+      "@deepseek-ai/schemastery@*": true,
+      "@deepseek-ai/cordis@^4.0.1-rc.1": true,
+      "@deepseek-ai/dsh-llm@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-agent@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-scope@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-session@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-invariants@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-code-runtime@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-system-prompt@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-user-approval@^0.0.1-rc.1": true,
+      "@deepseek-ai/cordis-plugin-loader@~1.2.1": true,
+      "@deepseek-ai/cordis-plugin-include@~1.2.1": true,
+      "@deepseek-ai/dsh-brand@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-timeout@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-attachment@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-type-meta@^0.0.1-rc.2": false,
+      "@deepseek-ai/dsh-typert-protocol@^0.0.1-rc.5": true
+    },
+    "core_fallback": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "dshGo"
+    ],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [
+      "settings.describe",
+      "settings.describe()",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "ctx.webServer()",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "agentDefaultModel.currentSelection",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "dshGo.panel",
+      "dshGo.panel"
+    ],
+    "preload_attribution": {
+      "actions": 45,
+      "attributed": 45,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/lib/assets/local-vision-selftest-dafeiyu.png",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/local-vision-model-manager.mjs:19:24"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async loadHostDeps (file:///tmp/pkg/lib/hostdeps.mjs:138:19)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/character-identity.json.5.c86e0f90-d5c7-48a0-951e-6daaccce3a06.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at atomic (file:///tmp/pkg/lib/account-binding.mjs:29:7)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/account-binding.json.5.d2a2ec84-e607-4407-92b6-7e174f18d3c5.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at atomic (file:///tmp/pkg/lib/account-binding.mjs:29:7)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/first-start-v1.json.69e5dd7f-5478-454e-9886-e7cf208a2dd7.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at save (file:///tmp/pkg/lib/first-start.mjs:14:5)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at apply (file:///tmp/pkg/index.js:1025:5)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/.bili-duty-video-vision.json.9a52bfbe-31ea-4230-ba38-8cd5121028db.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at syncVideoVisionState (file:///tmp/pkg/index.js:1957:210)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/mcp_server.py.2a7ad47e-408d-47f8-b81b-b3870d404824.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/.shipped-mcp_server.py.sha.47c3fa35-5cfe-4845-86a2-d99c18f1f17e.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/read_action_gate.py.9d3e549e-d86c-4434-ade7-0cd5688fcf8f.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/.shipped-read_action_gate.py.sha.b7dfe53a-52fb-4f7f-b8f2-eb9b2659307c.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/shared_read_budget.py.b8238e9a-d08d-4440-a9ef-d570a39b9622.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/.shipped-shared_read_budget.py.sha.10d88e15-1b6d-4bb0-b5ea-ea91011a7ea4.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/life_metadata_diagnostics.py.b5d8ed5c-671c-43e1-9b97-5ea7a7aee92a.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/.shipped-life_metadata_diagnostics.py.sha.0113da7e-30e4-4d40-8f43-6d461fedcd34.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/outbound_action_gate.py.f97ebdf5-b1c4-44b2-8efd-f3e61ce5b26d.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/.shipped-outbound_action_gate.py.sha.a90a9b88-6eb4-4672-b21a-e72427288595.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/vision_fallback_evidence.py.115c1b47-6478-4991-a8a5-31318ecf9be2.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/.shipped-vision_fallback_evidence.py.sha.ba9ad33c-25c0-48ef-afa0-9d98748d2ea5.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bili-duty/home_recommendations.py.90053007-1467-4c06-a7ba-11a304bb19c2.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": false,
+    "tools_registered": [],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/lib/assets/local-vision-selftest-dafeiyu.png",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/local-vision-model-manager.mjs:19:24"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async loadHostDeps (file:///tmp/pkg/lib/hostdeps.mjs:138:19)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "Error: 共享资料已被其他大肥鱼实例占用，或上次运行尚未安全退出；此端不会启动业务。 请完全退出 DSH 后重启。"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 2,
+    "attributed": 2,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/lib/assets/local-vision-selftest-dafeiyu.png",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/local-vision-model-manager.mjs:19:24"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async loadHostDeps (file:///tmp/pkg/lib/hostdeps.mjs:138:19)",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 0,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 2,
+      "attributed": 2,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 45,
+      "attributed": 45
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 516
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 2,
+      "attributed": 2
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "Error: 共享资料已被其他大肥鱼实例占用，或上次运行尚未安全退出；此端不会启动业务。 请完全退出 DSH 后重启。"
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty.instance.lock",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/bili-duty.instance.lock",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty.offline-reservation.lock",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.bili-duty-paused",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.bili-duty-replies-paused",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.bili-duty-video-vision.json",
+      "count": 35,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.bili-duty-video-vision.json.9a52bfbe-31ea-4230-ba38-8cd5121028db.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.mig-2.0.0",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.owner-todos-write.lock",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.runtime-log-maintenance.lock",
+      "count": 58,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-adaptive_video.py.sha.978966ea-8d92-4e86-96e2-f31e5cf14550.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-asr.py.sha.2deb44a9-48a8-4803-a742-d2cf97c3a193.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-comment_meme_rules_default.json.sha.39463f9e-b11e-464b-b8f6-6bf82ae968d2.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-comment_meme_search.py.sha.898b56db-67d9-4536-801d-fb1ee13bc35e.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-comment_memes.py.sha.ee7c0239-4c5d-4cb1-a664-b8de4c6b6edc.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-favops.py.sha.e1d5fab8-5958-4074-964e-08338c85eac2.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-frame_ocr.py.sha.fcdfd9a6-d7f0-4152-9ed0-1d70d515c985.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-home_recommendations.py.sha.a4824364-9450-4df6-93f0-8cc52cd5aa5c.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-life_metadata_diagnostics.py.sha.0113da7e-30e4-4d40-8f43-6d461fedcd34.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-mcp_server.py.sha.47c3fa35-5cfe-4845-86a2-d99c18f1f17e.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-outbound_action_gate.py.sha.a90a9b88-6eb4-4672-b21a-e72427288595.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-preview_vision.py.sha.998b46ae-9da3-481b-b190-8337c9997fa9.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-read_action_gate.py.sha.b7dfe53a-52fb-4f7f-b8f2-eb9b2659307c.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-shared_read_budget.py.sha.10d88e15-1b6d-4bb0-b5ea-ea91011a7ea4.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-video_heat_signal.py.sha.af7f4235-f3c2-4a2b-83d9-d49b2bdd2323.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-video_traffic.py.sha.20b43e37-244f-4acd-9da0-cdb0490be3c1.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-vision_dsh.py.sha.d914d5d1-8bf4-4154-a685-38bb2bbbe15c.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-vision_fallback_evidence.py.sha.ba9ad33c-25c0-48ef-afa0-9d98748d2ea5.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/account-binding.json.5.d2a2ec84-e607-4407-92b6-7e174f18d3c5.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/accounts/unbound/runtime/dm-detail-queue.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/accounts/unbound/runtime/dm-life-inbox.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/accounts/unbound/runtime/dm-poll-cursor.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/adaptive_video.py.74bc108e-3142-4126-9650-ec50babdc323.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/asr.py.9613b021-0b0b-4f67-9f39-b3b333489418.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/character-identity.json.5.c86e0f90-d5c7-48a0-951e-6daaccce3a06.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/charter.sha256",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/comment_meme_rules_default.json.00522549-1807-4584-b706-e64ea5ebfd51.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/comment_meme_search.py.f9661399-f0c0-4dd5-9154-9f72fcc1c1c5.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/comment_memes.py.61329a3e-a6f0-4ce2-ad1f-9a31a7be81a4.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/comment-ledger-import-v1.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/config.json",
+      "count": 42,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/config.json.000eb6e1-c61f-44c0-a337-facc05b2e5d0.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/duty.log",
+      "count": 27,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/duty.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/favops.py.9114836c-0139-4cca-b9d9-15df3abc6aef.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/first-start-v1.json",
+      "count": 154,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/first-start-v1.json.69e5dd7f-5478-454e-9886-e7cf208a2dd7.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/frame_ocr.py.65f8308d-0c1d-4f22-a58e-b7bc2826a225.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/home_recommendations.py.90053007-1467-4c06-a7ba-11a304bb19c2.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/life_metadata_diagnostics.py.b5d8ed5c-671c-43e1-9b97-5ea7a7aee92a.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/life-memory/episodic.json.75dcb4a0-b42f-4e2b-811d-79605d814f04.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/life-memory/episodic.json.lock",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/local-override.json",
+      "count": 37,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/main-session-recovery-v1.json.lock",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/mcp_server.py.2a7ad47e-408d-47f8-b81b-b3870d404824.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/mention-diagnostics",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/outbound_action_gate.py.f97ebdf5-b1c4-44b2-8efd-f3e61ce5b26d.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/personality-evolution/v1.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/personality-evolution/v1.json.5.1a93f04a0aeda.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/preview_vision.py.50df9682-76b5-4863-916a-1cf2b880db80.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/read_action_gate.py.9d3e549e-d86c-4434-ade7-0cd5688fcf8f.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/runtime-scheduler-snapshot.json.1b4252aa-609e-4e6d-96b0-db3175aff59d.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/seen",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/seen.md",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/shared_read_budget.py.b8238e9a-d08d-4440-a9ef-d570a39b9622.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/video_heat_signal.py.e6273f35-4112-4b5c-96de-3bda758f6594.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/video_traffic.py.39d8ffd9-24c8-4b2b-a1c6-9079faa7855d.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/vision_dsh.py.48af4290-b7e2-40e6-b9e6-8d4c28de2f18.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bili-duty/vision_fallback_evidence.py.115c1b47-6478-4991-a8a5-31318ecf9be2.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/profiles",
+      "count": 10,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/profiles",
+      "count": 3,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": []
+  },
+  "network": {
+    "attempts": [],
+    "execs": []
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-dafeiyu-life@2.8.6 --profile dsh@0.2.x"
+}

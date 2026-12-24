@@ -1,0 +1,12 @@
+cc-safety-net@2.10.3
+dsh-cheso-design@0.1.11
+dsh-cost-meter@1.9.122
+dsh-free-search@1.4.6
+dsh-whale-widget@0.4.2
+dsh-mnemon@1.0.1
+dsh-cheso-translate@0.1.3
+dsh-ops@0.5.8
+@xmanrui/dsh-im@5.14.0
+dsh-image-gen@0.14.1
+@deepseek-harness-tui/dsh-tui@0.21.2
+dsh-vision-router@3.6.2

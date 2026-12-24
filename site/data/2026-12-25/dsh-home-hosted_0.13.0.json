@@ -1,0 +1,592 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-24T22:23:46.699Z",
+  "package": "dsh-home-hosted",
+  "version": "0.13.0",
+  "spec": "dsh-home-hosted@0.13.0",
+  "tarball_sha256": "793b1dbd6beeed5bfc25e84a59e9b1c2689ca60a25942d5fda647bb9f2e6912d",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "home-hosted"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "connection",
+      "tools",
+      "systemPrompt",
+      "connection"
+    ],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [
+      "ctx.reflect()",
+      "tools.register",
+      "tools.register",
+      "systemPrompt.context"
+    ],
+    "preload_attribution": {
+      "actions": 21,
+      "attributed": 21,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readStateFile (file:///tmp/pkg/lib/index.js:203:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readStateFile (file:///tmp/pkg/lib/index.js:203:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at resolveHomeHostedHome (file:///tmp/pkg/lib/index.js:449:11)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.home-hosted/.hh/workspaces.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isHhRoot (file:///tmp/pkg/lib/index.js:312:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.home-hosted/.hh/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isHhRoot (file:///tmp/pkg/lib/index.js:312:54)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.home-hosted/servers.config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at hasLivePanel (file:///tmp/pkg/lib/index.js:466:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.home-hosted/.hh/run.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at hasLivePanel (file:///tmp/pkg/lib/index.js:470:34)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.home-hosted/run.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at hasLivePanel (file:///tmp/pkg/lib/index.js:470:34)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at defaultListDir (file:///tmp/pkg/lib/index.js:1313:17)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/run.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readStateFile (file:///tmp/pkg/lib/index.js:203:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/run.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readStateFile (file:///tmp/pkg/lib/index.js:203:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/workspaces.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readWorkspaces (file:///tmp/pkg/lib/index.js:283:12)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/workspaces.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isHhRoot (file:///tmp/pkg/lib/index.js:312:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isHhRoot (file:///tmp/pkg/lib/index.js:312:54)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/servers.config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:317:101"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.control-secrets.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:317:101"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/run.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:317:101"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.state",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:317:101"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/default/servers.config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readStateFile (file:///tmp/pkg/lib/index.js:203:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/default/servers.config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readStateFile (file:///tmp/pkg/lib/index.js:203:31)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "home_hosted_cli",
+      "home_hosted_api"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 2,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "home_hosted_cli",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"args\""
+        },
+        {
+          "kind": "tool",
+          "name": "home_hosted_api",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"method\"; missing required property \"path\""
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 22,
+      "attributed": 22,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readStateFile (file:///tmp/pkg/lib/index.js:203:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readStateFile (file:///tmp/pkg/lib/index.js:203:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at resolveHomeHostedHome (file:///tmp/pkg/lib/index.js:449:11)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.home-hosted/.hh/workspaces.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isHhRoot (file:///tmp/pkg/lib/index.js:312:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.home-hosted/.hh/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isHhRoot (file:///tmp/pkg/lib/index.js:312:54)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.home-hosted/servers.config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at hasLivePanel (file:///tmp/pkg/lib/index.js:466:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.home-hosted/.hh/run.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at hasLivePanel (file:///tmp/pkg/lib/index.js:470:34)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.home-hosted/run.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at hasLivePanel (file:///tmp/pkg/lib/index.js:470:34)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at defaultListDir (file:///tmp/pkg/lib/index.js:1313:17)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/run.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readStateFile (file:///tmp/pkg/lib/index.js:203:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/run.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readStateFile (file:///tmp/pkg/lib/index.js:203:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/workspaces.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readWorkspaces (file:///tmp/pkg/lib/index.js:283:12)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/workspaces.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isHhRoot (file:///tmp/pkg/lib/index.js:312:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isHhRoot (file:///tmp/pkg/lib/index.js:312:54)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/servers.config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:317:101"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.control-secrets.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:317:101"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/run.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:317:101"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.state",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:317:101"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/default/servers.config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readStateFile (file:///tmp/pkg/lib/index.js:203:31)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 4,
+      "events": 0,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 21,
+      "attributed": 21
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 156
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 2,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/default/servers.config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/default/servers.config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/run.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-home-hosted/panel/.hh/run.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-home-hosted/settings.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-home-hosted/settings.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.home-hosted/.hh/run.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.home-hosted/.hh/run.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.home-hosted/run.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.home-hosted/run.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": []
+  },
+  "network": {
+    "attempts": [],
+    "execs": []
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-home-hosted@0.13.0 --profile dsh@0.2.x"
+}

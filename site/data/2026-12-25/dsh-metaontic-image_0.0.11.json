@@ -1,0 +1,345 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-24T22:18:44.571Z",
+  "package": "dsh-metaontic-image",
+  "version": "0.0.11",
+  "spec": "dsh-metaontic-image@0.0.11",
+  "tarball_sha256": "a1e7ad83dded3b53e4beb096705786f8d632df39e533f69db4590906abae5c82",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/schemastery"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include"
+    ],
+    "host_installed": true,
+    "extra_results": {},
+    "extra_specs": []
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "settings",
+      "connection",
+      "webServer",
+      "systemPrompt",
+      "credentials",
+      "webServer"
+    ],
+    "events": [
+      "credentials/reference-updated",
+      "credentials/record-updated"
+    ],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [
+      "settings.installSection",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "credentials.resolve",
+      "credentials.resolve",
+      "systemPrompt.context",
+      "systemPrompt.context",
+      "ctx.tools()",
+      "ctx.tools()",
+      "webServer.register",
+      "webServer.register",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:2132:51",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "canvas_state",
+      "view_canvas",
+      "generate_image",
+      "generate_images",
+      "edit_image",
+      "decompose_image_layers",
+      "find_inspiration"
+    ],
+    "events_registered": [
+      "credentials/reference-updated",
+      "credentials/record-updated"
+    ],
+    "invoke": {
+      "attempted_tools": 7,
+      "succeeded_tools": 3,
+      "attempted_events": 2,
+      "succeeded_events": 2,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "canvas_state",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "view_canvas",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "generate_image",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"prompt\""
+        },
+        {
+          "kind": "tool",
+          "name": "generate_images",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"prompts\""
+        },
+        {
+          "kind": "tool",
+          "name": "edit_image",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"prompt\""
+        },
+        {
+          "kind": "tool",
+          "name": "decompose_image_layers",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'cwd')"
+        },
+        {
+          "kind": "tool",
+          "name": "find_inspiration",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "credentials/reference-updated",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "credentials/record-updated",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:2132:51",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 1,
+    "attributed": 1,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:2132:51",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 6,
+      "events": 2,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 1,
+      "attributed": 1,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 127,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 185
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 1,
+      "attributed": 1
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 7,
+      "tools_succeeded": 3,
+      "events_attempted": 2,
+      "events_succeeded": 2
+    }
+  ],
+  "observations": [
+    {
+      "kind": "exec",
+      "phase": "install",
+      "path": "/usr/bin/npm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/tmp/home/.npm/_logs",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/tmp/home/.npm/_logs/2026-12-24T22_18_43_690Z-debug-0.log",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/tmp/home/.npmrc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/etc/npmrc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/share/locale/locale.alias",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 1,
+    "touched_paths": [
+      "/tmp/home/.npmrc"
+    ]
+  },
+  "network": {
+    "attempts": [],
+    "execs": [
+      "/usr/bin/npm"
+    ]
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-metaontic-image@0.0.11 --profile dsh@0.2.x"
+}
