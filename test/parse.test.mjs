@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { classifyPath, parseStrace, toObservations } from '../lib/parse.mjs';
+import { classifyExec, classifyPath, parseStrace, toObservations } from '../lib/parse.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(here, '..');
@@ -15,6 +15,24 @@ test('classifyPath: package-internal and system noise', () => {
   assert.equal(classifyPath('/etc/passwd', ctx), 'harness_noise');
   assert.equal(classifyPath('/etc/ld.so.cache', ctx), 'harness_noise');
   assert.equal(classifyPath('/proc/self/status', ctx), 'harness_noise');
+});
+
+test('classifyPath/classifyExec: hostedtoolcache + nvm node is harness noise (CI regression)', () => {
+  const hosted = '/opt/hostedtoolcache/node/22.24.0/x64/bin/node';
+  assert.equal(classifyPath(hosted, ctx), 'harness_noise');
+  assert.equal(classifyExec(hosted, 3, ctx), 'harness_noise');
+  assert.equal(classifyExec(hosted, 1, ctx), 'harness_noise');
+  assert.equal(classifyPath('/home/runner/.nvm/versions/node/v22.0.0/bin/node', ctx), 'harness_noise');
+  // A plugin-resolved node binary under the package tree is internal noise too,
+  // but a shell or an arbitrary absolute path must stay attributed.
+  assert.equal(classifyExec('/bin/sh', 1, ctx), 'plugin');
+  assert.equal(classifyPath('/bin/sh', ctx), 'plugin');
+  const trace = [
+    `1 10:00:00.000 execve("${hosted}", ["node", "-e", "x"], 0x1) = 0`,
+    `1 10:00:00.001 openat(AT_FDCWD, "${hosted}", O_RDONLY) = 3`,
+  ].join('\n');
+  const obs = toObservations(parseStrace(trace, ctx), 'load', ctx);
+  assert.equal(obs.length, 0, JSON.stringify(obs));
 });
 
 test('classifyPath: canary HOME and other absolute paths are plugin', () => {
