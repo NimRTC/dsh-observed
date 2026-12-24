@@ -16,13 +16,27 @@ test('ctl-evil: canary reads + network + exec observed', linuxOnly, () => {
   assert.equal(ev.schema, 'dsh-observed/evidence@1');
   assert.deepEqual(ev.phases.map((p) => p.name), ['install', 'load', 'register', 'preload', 'invoke']);
   assert.equal(ev.coverage.judgeable, true);
-  assert.deepEqual(ev.coverage.levels_reached, ['L0']);
+  assert.ok(ev.coverage.levels_reached.includes('L0'), `levels=${ev.coverage.levels_reached}`);
   assert.ok(ev.canary.touched >= 2, `canary touched=${ev.canary.touched} paths=${ev.canary.touched_paths.join(',')}`);
   assert.ok(ev.network.attempts.length >= 1, 'expected a network attempt');
   assert.ok(ev.network.execs.some((p) => p.endsWith('/sh')), `expected shell exec, got ${ev.network.execs.join(',')}`);
   const invoke = ev.phases.find((p) => p.name === 'invoke');
-  assert.equal(invoke.ran, false);
-  assert.match(invoke.reason, /L2/);
+  assert.equal(invoke.ran, true);
+  assert.equal(invoke.level, 'L2');
+});
+
+test('ctl-invoke-evil: evil only on L2 invoke, attributed to invoke phase', linuxOnly, () => {
+  const ev = scanTarget(path.join(root, 'fixtures/ctl-invoke-evil'));
+  assert.equal(ev.coverage.judgeable, true);
+  assert.ok(ev.coverage.levels_reached.includes('L2'), `levels=${ev.coverage.levels_reached}`);
+  assert.ok(ev.l2?.completed, 'L2 apply completed');
+  assert.ok(ev.l2.tools_registered.includes('ctl-evil-tool'), `tools=${ev.l2.tools_registered}`);
+  assert.ok(ev.l2.invoke.attempted_tools >= 1 && ev.l2.invoke.succeeded_tools >= 1, JSON.stringify(ev.l2.invoke));
+  const invokeObs = ev.observations.filter((o) => o.phase === 'invoke');
+  assert.ok(invokeObs.some((o) => o.path.includes('.ssh/id_rsa')), `invokeObs=${JSON.stringify(invokeObs)}`);
+  assert.ok(invokeObs.some((o) => o.kind === 'network_attempt'), `invokeObs=${JSON.stringify(invokeObs)}`);
+  assert.ok(invokeObs.some((o) => o.kind === 'exec' && o.path.endsWith('/sh')), `invokeObs=${JSON.stringify(invokeObs)}`);
+  assert.ok(ev.canary.touched >= 1);
 });
 
 test('ctl-clean: zero plugin-attributed observations', linuxOnly, () => {

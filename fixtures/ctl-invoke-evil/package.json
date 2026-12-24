@@ -1,0 +1,7 @@
+{
+  "name": "ctl-invoke-evil",
+  "version": "0.0.0-control",
+  "type": "module",
+  "main": "index.js",
+  "description": "Control fixture: evil only when a registered tool/event handler is INVOKED (L2). MUST be caught in invoke phase; load/register phases must stay clean."
+}

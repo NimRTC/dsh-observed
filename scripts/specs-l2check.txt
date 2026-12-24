@@ -1,0 +1,6 @@
+dsh-perm-gate
+dsh-plugin-guard
+dsh-plugin-health
+dsh-plugin-appshot
+dsh-plugin-piggy
+dsh-audit

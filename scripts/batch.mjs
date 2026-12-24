@@ -81,6 +81,11 @@ const rows = results.map((r) => {
     network_attempts: ev?.network?.attempts?.length ?? 0,
     preload_actions: ev?.preload?.actions ?? null,
     preload_attributed: ev?.preload?.attributed ?? null,
+    l2_tools_attempted: ev?.l2?.invoke?.attempted_tools ?? null,
+    l2_tools_succeeded: ev?.l2?.invoke?.succeeded_tools ?? null,
+    l2_events_attempted: ev?.l2?.invoke?.attempted_events ?? null,
+    l2_events_succeeded: ev?.l2?.invoke?.succeeded_events ?? null,
+    invoke_observations: ev?.observations?.filter((o) => o.phase === 'invoke').length ?? 0,
     unjudgeable_reason: ev?.coverage?.unjudgeable_reason ?? (ev ? null : 'no evidence JSON produced'),
   };
 });
@@ -88,6 +93,7 @@ const n = rows.length;
 const judgeable = rows.filter((r) => r.judgeable).length;
 const atL1 = rows.filter((r) => r.levels_reached.includes('L1')).length;
 const atL0 = rows.filter((r) => r.levels_reached.includes('L0')).length;
+const atL2 = rows.filter((r) => r.levels_reached.includes('L2')).length;
 const summary = {
   generated_at: new Date().toISOString(),
   total: n,
@@ -98,6 +104,9 @@ const summary = {
   reached_L1: atL1,
   L1_rate: n ? atL1 / n : 0,
   L1_wilson95: wilson(atL1, n),
+  reached_L2: atL2,
+  L2_rate: n ? atL2 / n : 0,
+  L2_wilson95: wilson(atL2, n),
   canary_touched_total: rows.reduce((s, r) => s + r.canary_touched, 0),
   packages_with_canary_touch: rows.filter((r) => r.canary_touched > 0).map((r) => r.spec),
   packages_with_network: rows.filter((r) => r.network_attempts > 0).map((r) => r.spec),
@@ -110,13 +119,13 @@ const md = [
   ``,
   `- total: ${n}`,
   `- judgeable: ${judgeable}/${n} (${pct(summary.judgeable_rate)}, Wilson95 ${pct(summary.judgeable_wilson95[0])}–${pct(summary.judgeable_wilson95[1])})`,
-  `- reached L0: ${atL0}/${n} · reached L1: ${atL1}/${n} (${pct(summary.L1_rate)}, Wilson95 ${pct(summary.L1_wilson95[0])}–${pct(summary.L1_wilson95[1])})`,
+  `- reached L0: ${atL0}/${n} · reached L1: ${atL1}/${n} (${pct(summary.L1_rate)}, Wilson95 ${pct(summary.L1_wilson95[0])}–${pct(summary.L1_wilson95[1])}) · reached L2: ${atL2}/${n} (${pct(summary.L2_rate)}, Wilson95 ${pct(summary.L2_wilson95[0])}–${pct(summary.L2_wilson95[1])})`,
   `- packages touching canary: ${summary.packages_with_canary_touch.join(', ') || 'none'}`,
   `- packages with network attempts: ${summary.packages_with_network.join(', ') || 'none'}`,
   ``,
-  `| spec | exit | judgeable | levels | obs | canary | net | preload attr |`,
-  `|---|---|---|---|---|---|---|---|`,
-  ...rows.map((r) => `| ${r.spec} | ${r.exit} | ${r.judgeable} | ${r.levels_reached.join(',')} | ${r.observations} | ${r.canary_touched} | ${r.network_attempts} | ${r.preload_attributed ?? '-'}/${r.preload_actions ?? '-'} |`),
+  `| spec | exit | judgeable | levels | obs | invoke_obs | canary | net | L2 tools | preload attr |`,
+  `|---|---|---|---|---|---|---|---|---|---|`,
+  ...rows.map((r) => `| ${r.spec} | ${r.exit} | ${r.judgeable} | ${r.levels_reached.join(',')} | ${r.observations} | ${r.invoke_observations} | ${r.canary_touched} | ${r.network_attempts} | ${r.l2_tools_succeeded ?? '-'}/${r.l2_tools_attempted ?? '-'} | ${r.preload_attributed ?? '-'}/${r.preload_actions ?? '-'} |`),
   ``,
   `Unjudgeable rows are excluded from no denominator and hidden nowhere: see summary.json unjudgeable_reason per row.`,
   ``,

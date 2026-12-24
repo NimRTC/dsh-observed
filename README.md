@@ -22,16 +22,16 @@ That gap is the project. It is a data product, not a scanner.
 |---|---|
 | `DESIGN.md` (design) | v0.2 — competitor facts verified, scope narrowed, two-route L1 plan |
 | `ASSESSMENT.md` (competitive + feasibility) | 2026-12-25 |
-| CLI (`bin/`, `lib/`) | M0+M1 — install/load/register/preload phases, `evidence@1` output |
-| Control fixtures (`fixtures/ctl-evil`, `fixtures/ctl-clean`) | ✅ verified: evil detected, clean zero (7/7 tests) |
+| CLI (`bin/`, `lib/`) | M0+M1+M2(partial) — install/load/register/preload/invoke phases, `evidence@1` output |
+| Control fixtures (`fixtures/ctl-evil`, `fixtures/ctl-clean`, `fixtures/ctl-invoke-evil`) | ✅ verified: evil detected, invoke-evil caught only in invoke phase, clean zero (8/8 tests) |
 | L1 fake host (`lib/l1-runner.mjs`) | ✅ minimal ctx/Service/Schema stub; `apply()` registration recorded |
 | L1 preload (`lib/preload.mjs`) | ✅ in-process attribution (stack frames under plugin dir = plugin, `node_modules` = dependency); loader reads filtered |
 | Real-plugin batch (20 pkgs) | ✅ 2026-12-24: judgeable 20/20, reached L1 15/20 (75%, Wilson95 53–89%); see `scripts/batch.mjs` |
 | Real-plugin batch (60 pkgs) | ✅ 2026-12-24: judgeable 54/60 (90.0%, Wilson95 79.9–95.3%), reached L1 42/60 (70.0%, Wilson95 57.5–80.1%) |
 | Real-plugin batch (120 pkgs) | ✅ 2026-12-24: judgeable 105/120 (87.5%, Wilson95 80.4–92.3%), reached L1 72/120 (60.0%, Wilson95 51.1–68.3%) — exceeds DESIGN kill threshold (≥L1 ≥50%); 15 unjudgeable retained with reasons. Canary touched: `dsh-plugin-guard`, `dsh-plugin-mgr`; network attempts at load: `dsh-plugin-health`. List: `scripts/specs-real-120.txt` |
 | Real-plugin batch (200 pkgs) | ✅ 2026-12-24: judgeable 173/200 (86.5%, Wilson95 81.1–90.6%), reached L1 126/200 (63.0%, Wilson95 56.1–69.4%) — M1 target met; 27 unjudgeable retained. Canary touched (8): `dsh-plugin-guard`, `dsh-plugin-mgr`, `dsh-model-health`, `dsh-efm-integration`, `dsh-plugin-ide-hub`, `dsh-plugin-error-radar`, `dsh-air`, `dsh-plugin-html-report`. List: `scripts/specs-real-200.txt` |
-| L2 (invoke) | not implemented — M2 |
-| Dataset / site | not started — M2 (redline subset + L2 next, see DESIGN.md §5/§7) |
+| L2 (invoke, `lib/l2-runner.mjs`) | ✅ captures tool/event handlers from `apply()` and drives each once; invoke-phase strace/preload tagged `phase=invoke`. Real-plugin check (6 pkgs, `scripts/specs-l2check.txt`): all reached L2, observations rose vs load-only (e.g. `dsh-plugin-guard` 9→18) |
+| Dataset / site | not started — M2 (redline subset next, see DESIGN.md §5/§7) |
 
 The `0.0.1` npm release is a placeholder reserving the package name.
 
