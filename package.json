@@ -1,0 +1,30 @@
+{
+  "name": "dsh-observed",
+  "version": "0.0.1",
+  "description": "Declaration vs behavior evidence layer for DeepSeek Harness (dsh) plugins. Placeholder release reserving the package name; the real CLI lands with the M0 milestone. See DESIGN.md.",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "plugin-audit",
+    "evidence",
+    "sandbox"
+  ],
+  "homepage": "https://github.com/NimRTC/dsh-observed#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NimRTC/dsh-observed.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NimRTC/dsh-observed/issues"
+  },
+  "files": [
+    "README.md",
+    "DESIGN.md",
+    "ASSESSMENT.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
