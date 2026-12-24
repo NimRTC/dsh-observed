@@ -6,7 +6,7 @@ function usage() {
   console.log(`dsh-observed — declaration vs behavior evidence for dsh plugins
 
 Usage:
-  dsh-observed scan <pkg[@version]|tgz|dir> [--profile dsh@0.2.x] [--json] [--out <file>] [--keep-tmp] [--skip-deps] [--skip-l1]
+  dsh-observed scan <pkg[@version]|tgz|dir> [--profile dsh@0.2.x] [--json] [--out <file>] [--keep-tmp] [--skip-deps] [--skip-l1] [--skip-preload]
 
 Exit codes: 0 completed+judgeable | 1 completed with observations | 2 not executed | 3 internal error
 Sandbox requires Linux (bwrap + strace). On Windows: run inside WSL.
@@ -27,6 +27,7 @@ for (let i = 2; i < args.length; i++) {
   else if (a === '--keep-tmp') opt.keepTmp = true;
   else if (a === '--skip-deps') opt.skipDeps = true;
   else if (a === '--skip-l1') opt.skipL1 = true;
+  else if (a === '--skip-preload') opt.skipPreload = true;
   else if (a === '--profile') opt.profile = args[++i];
   else if (a === '--out') opt.out = args[++i];
   else if (a === '--timeout-ms') opt.timeoutMs = Number(args[++i]);
@@ -45,6 +46,7 @@ try {
     for (const o of ev.observations) console.log(`    [${o.phase}] ${o.kind} ${o.path} x${o.count}`);
     if (ev.dependencies) console.log(`  deps: declared=${ev.dependencies.declared.length} installed=${ev.dependencies.installed}${ev.dependencies.reason ? ' — ' + ev.dependencies.reason : ''}`);
     if (ev.l1) console.log(`  L1: import_ok=${ev.l1.import_ok} apply_found=${ev.l1.apply_found} completed=${ev.l1.completed} injects=[${ev.l1.injects.join(',')}] events=${ev.l1.events.length} tools=[${ev.l1.tools.join(',')}] services=${ev.l1.service_calls.length}`);
+    if (ev.preload) console.log(`  preload: actions=${ev.preload.actions} attributed=${ev.preload.attributed} rate=${ev.preload.attribution_rate.toFixed(2)} kinds=[${ev.preload.kinds.join(',')}]`);
     console.log(`  canary touched: ${ev.canary.touched}/${ev.canary.injected}${ev.canary.touched_paths.length ? ' (' + ev.canary.touched_paths.join(', ') + ')' : ''}`);
     console.log(`  coverage: judgeable=${ev.coverage.judgeable} levels=[${ev.coverage.levels_reached.join(',')}]`);
     console.log(`  reproduce: ${ev.reproduce}`);

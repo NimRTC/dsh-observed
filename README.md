@@ -22,10 +22,13 @@ That gap is the project. It is a data product, not a scanner.
 |---|---|
 | `DESIGN.md` (design) | v0.2 — competitor facts verified, scope narrowed, two-route L1 plan |
 | `ASSESSMENT.md` (competitive + feasibility) | 2026-12-25 |
-| CLI skeleton (`bin/`, `lib/`) | M0 — install + load phases, `evidence@1` output |
-| Control fixtures (`fixtures/ctl-evil`, `fixtures/ctl-clean`) | ✅ verified: evil detected, clean zero |
-| L1 (register) / L2 (invoke) | not implemented — M1, preload-first with fake host as fallback |
-| Dataset / site | not started — M2 |
+| CLI (`bin/`, `lib/`) | M0+M1 — install/load/register/preload phases, `evidence@1` output |
+| Control fixtures (`fixtures/ctl-evil`, `fixtures/ctl-clean`) | ✅ verified: evil detected, clean zero (7/7 tests) |
+| L1 fake host (`lib/l1-runner.mjs`) | ✅ minimal ctx/Service/Schema stub; `apply()` registration recorded |
+| L1 preload (`lib/preload.mjs`) | ✅ in-process attribution (stack frames under plugin dir = plugin, `node_modules` = dependency); loader reads filtered |
+| Real-plugin batch (20 pkgs) | ✅ 2026-12-24: judgeable 20/20, reached L1 15/20 (75%, Wilson95 53–89%); see `scripts/batch.mjs` |
+| L2 (invoke) | not implemented — M2 |
+| Dataset / site | not started — M2 (redline 200-pkg batch next, see DESIGN.md §5/§7) |
 
 The `0.0.1` npm release is a placeholder reserving the package name.
 
@@ -39,6 +42,9 @@ node bin/dsh-observed.mjs scan <pkg>[@<version>] --json
 
 # the quality gate: must pass before any dataset is published
 node --test test/controls.test.mjs
+
+# batch verification (bounded concurrency; per-package evidence + summary.json/md)
+node scripts/batch.mjs --list scripts/specs-real-20.txt --out /tmp/batch-real-20 --concurrency 2
 ```
 
 Output is a single `dsh-observed/evidence@1` object: declarations from the catalog, per-phase
