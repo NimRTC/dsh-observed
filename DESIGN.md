@@ -150,7 +150,8 @@ bwrap --unshare-all --die-with-parent \
 
 | 指标 | 定义 | 为什么不用别的词 |
 |---|---|---|
-| `judgeable_rate` | 达到 ≥L1 的包 / 抽样包 | 覆盖率必须公开，藏起来就是骗 |
+| `judgeable_rate` | 达到 ≥L0（入口成功 import）的包 / 抽样包；过程深度另以 `L1_rate` / `L2_rate` 单独报告，judgeable **不**蕴含已达 L1 | 覆盖率必须公开，藏起来就是骗 |
+| `L1_rate` / `L2_rate` | 达到 ≥L1 / ≥L2 的包 / 抽样包 | 区分"能 import"与"注册/调用面被实际行使"，避免以 L0 冒充深测 |
 | `declaration_conflict_rate` | 声明了红线但三相位均未观测到 / 可判定包 | 不叫"假阳性率"，因为没有"恶意"标定集 |
 | `evidence_density` | 每包平均观测条数（去噪后） | 衡量审计深度，不比 star |
 | `drift_rate` | 同包跨版本行为变化比例 | 站点的差异化来源 |
@@ -176,13 +177,13 @@ bwrap --unshare-all --die-with-parent \
 | 阶段 | 内容 | 产出 | 估时 |
 |---|---|---|---|
 | **M0** | CLI 骨架、evidence-v1 schema、单包 scan（L0）、对照实验（`ctl-evil`/`ctl-clean`）自动化测试 | 可 `npx dsh-observed scan <pkg>`（本机锁定 `dsh-observed@0.0.1` 占位已备，npm 发布待账号持有人登录） | 2 天 |
-| **M1** | host profiles（0.1.5/0.2.x/0.4.x）+ L1 双路线对比（fake host vs preload）+ 红线子集头部 200 包跑通 | 路线选型结论；`judgeable_rate` 是否可达 ≥50% | 2 周（v0.2 放宽，原估 1 周偏乐观） |
+| **M1** | host profiles（0.1.5/0.2.x/0.4.x）+ L1 双路线对比（fake host vs preload）+ 红线子集头部 200 包跑通 | 路线选型结论；`L1_rate` 是否可达 ≥50%（`judgeable_rate` 指 ≥L0） | 2 周（v0.2 放宽，原估 1 周偏乐观） |
 | **M2** | L2 调用驱动、首发子集（高下载 × 红线，几百包）跑批、站点 v1（证据页 + diff，不做总榜） | 首发数据集 + 站点 | 2 周 |
 | **M3** | CI 集成、allowlist 导出、周更自动化、版本 diff | 企业可用 | 1 周 |
 
 **Kill 条件（v0.2 新增，任一触发即停线复盘）**：
 
-1. **可判定率门槛**：M1 红线头部 200 包 `judgeable_rate`（≥L1）到不了 50%，且无清晰提升路径 → fake host/preload 路线均不成立，降级为「L0 证据工具」定位，不对外承诺数据集与榜单。
+1. **可判定率门槛**：M1 红线头部 200 包 `L1_rate`（≥L1；`judgeable_rate` 按 ≥L0 计，两者须分开报告）到不了 50%，且无清晰提升路径 → fake host/preload 路线均不成立，降级为「L0 证据工具」定位，不对外承诺数据集与榜单。
 2. **分发门槛**：给 `awesome-dsh-plugin`（27,079★）提分发预研（证据页挂目录站）无回应或被拒，且无替代导流渠道 → 站点不投入榜单 UI，先只做数据集 + 静态证据页；M2 前必须有结论。
 
 首发 bug（M2 完成）前不发任何对外榜单，避免拿 20 个样本的结论去背 17,144 个包的锅。

@@ -36,7 +36,7 @@ function runOne(spec) {
     const outFile = path.join(opt.out, safeName(spec) + '.json');
     const cliArgs = ['bin/dsh-observed.mjs', 'scan', spec, '--json', '--out', outFile];
     if (opt.timeoutMs) cliArgs.push('--timeout-ms', String(opt.timeoutMs));
-    const child = spawn(process.execPath, cliArgs, { cwd: root, stdio: ['ignore', 'pipe', 'pipe'] });
+    const child = spawn(process.execPath, cliArgs, { cwd: root, stdio: ['ignore', 'pipe', 'pipe'], env: { ...process.env, DSH_OBSERVED_CONCURRENCY: String(opt.concurrency) } });
     let stderr = '';
     child.stderr.on('data', (d) => { stderr += d; });
     child.on('error', (e) => resolve({ spec, exit: 3, error: String(e.message || e) }));

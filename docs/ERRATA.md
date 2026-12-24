@@ -17,6 +17,14 @@ Newest first. Every dataset-affecting correction gets an entry, including "no ch
 
 ## Entries
 
+### 2026-12-25 — Dataset 2026-12-25 index recomputed with evidence manifest; subset restored
+- Artifact: `data/2026-12-25/index.json`, `data/2026-12-25/evidence-manifest.txt`, `data/2026-12-25/leaderboard.json`, `site/`
+- Kind: recomputed
+- Trigger: self-review
+- Before → After: `subset: null` → `redline-head-120-pairs`; entries gain `evidence_sha256` (132/132), `scanner_commit`/`scanner_version` stay `null` (rows predate per-row provenance); added `evidence_manifest` (`manifest_sha256` = `86115254a0c1ad2794283feeee7da7934522c66caa15dcd39bb10111aae0ed9f`) and board header/disclaimer alignment. Counts unchanged: total 132, judgeable 117, L1 78, L2 77.
+- Reason: Stage-2 provenance plumbing landed in the scanner/dataset builder; this refresh recomputes index-level hashes over the published evidence bytes without editing any evidence file in place.
+- Follow-up: next full re-scan produces per-row `provenance` (scanner commit, Node/npm, OS/kernel, bwrap/strace, timeouts/concurrency); published rows themselves are superseded then, not edited.
+
 ### 2026-12-25 — Dataset 2026-12-25 published as preview
 - Artifact: `data/2026-12-25/` (132 rows, subset `redline-head-120-pairs`)
 - Kind: clarification

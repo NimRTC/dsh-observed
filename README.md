@@ -38,7 +38,7 @@ That gap is the project. It is a data product, not a scanner.
 | Static site (`lib/site.mjs`, `site build`) | ✅ dataset → `site/` index (three-axis coverage, no ranking) + `/p/<pkg>@<ver>/` three-section evidence pages (Observed / Not observed / Not covered + reproduce + raw JSON) + `/diff/` pages for multi-version pairs. Real check: merged dataset → 132 evidence pages, 12 diff pages |
 | Allowlist export (`lib/allowlist.mjs`, `export allowlist`) | ✅ mechanical filter over observed facts only (default: judgeable + ≥L1 + canary=0 + network=0), excluded packages listed with per-criterion reasons — not a safety verdict. Real check on merged dataset (132): included 62, excluded 70 (`allowlist.json`) |
 | CI (`.github/workflows/ci.yml`) | ✅ ubuntu-22.04 + bwrap/strace + `npm test` (20/20 incl. ctl-evil/ctl-clean/ctl-invoke-evil quality red line) on push/PR |
-| Trust docs (`docs/`, `REPRODUCIBILITY.md`, `DATASET.md`) | ✅ 2026-12-25 — trust model, dispute/errata process, board vocabulary, 10-item publish gate, issue templates. Provenance gaps listed in `docs/EVIDENCE.md` are still open |
+| Trust docs (`docs/`, `REPRODUCIBILITY.md`, `DATASET.md`) | ✅ 2026-12-25 — trust model, dispute/errata process, board vocabulary, 10-item publish gate, issue templates. Per-row provenance (scanner commit/version, Node/npm, OS/kernel, bwrap/strace, timeouts/concurrency) + per-file evidence manifest now generated for new scans; `data/2026-12-25/` rows predate it and say so (see `docs/EVIDENCE.md`, `docs/ERRATA.md`) |
 
 The `0.0.1` npm release is a placeholder reserving the package name.
 

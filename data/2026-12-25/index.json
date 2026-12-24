@@ -2,7 +2,7 @@
   "schema": "dsh-observed/dataset@1",
   "generated_at": "2026-12-24T23:24:34.244Z",
   "date": "2026-12-25",
-  "subset": null,
+  "subset": "redline-head-120-pairs",
   "license": "CC0-1.0",
   "total": 132,
   "judgeable": 117,
@@ -97,7 +97,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:03:54.046Z"
+      "generated_at": "2026-12-24T22:03:54.046Z",
+      "evidence_sha256": "2553f7aac72700a7f05cfcd7a39a57e024bd96979f7f151bdbff5ccdc3fd8187",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @240xu/dsh-websearch@2.45.12 --profile dsh@0.2.x"
     },
     {
       "package": "@aiwayds/dsh-orchestrator",
@@ -120,7 +125,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:08:53.885Z"
+      "generated_at": "2026-12-24T22:08:53.885Z",
+      "evidence_sha256": "5523703ba807c3361a0bff861956492f83f4e2d206cbaa4a2283e65e41f5b7ee",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @aiwayds/dsh-orchestrator@1.15.0 --profile dsh@0.2.x"
     },
     {
       "package": "@anionex/dsh-vision-toolkit",
@@ -143,7 +153,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:07:45.503Z"
+      "generated_at": "2026-12-24T22:07:45.503Z",
+      "evidence_sha256": "06ae1bfd70742bde83bd85a6020d49e020fbebecb2a0b112248b1bc6e9879812",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @anionex/dsh-vision-toolkit@0.1.56 --profile dsh@0.2.x"
     },
     {
       "package": "@anysearch/anysearch-dsh",
@@ -168,7 +183,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:02:45.716Z"
+      "generated_at": "2026-12-24T22:02:45.716Z",
+      "evidence_sha256": "0a35119dc11b0d4bf846788b3c786c055457f0587cfc79ec45e0bb058ee8b7be",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @anysearch/anysearch-dsh@0.2.0 --profile dsh@0.2.x"
     },
     {
       "package": "@contexera/dsh-agent-team",
@@ -193,7 +213,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:27:05.171Z"
+      "generated_at": "2026-12-24T22:27:05.171Z",
+      "evidence_sha256": "e9165607bf29e348c1a755d3aa4bb783a2ef0051f9f89beda485d67acc2f07e4",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @contexera/dsh-agent-team@0.3.1 --profile dsh@0.2.x"
     },
     {
       "package": "@copylee/dsh-academic",
@@ -220,7 +245,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:20:36.739Z"
+      "generated_at": "2026-12-24T22:20:36.739Z",
+      "evidence_sha256": "7a89369c81ce079c04e81ccb4eaaa3ca9f7663ffc7812106a4125520e8e5cb98",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @copylee/dsh-academic@0.5.4 --profile dsh@0.2.x"
     },
     {
       "package": "@deepseek-harness-tui/dsh-tui",
@@ -241,7 +271,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:29:06.199Z"
+      "generated_at": "2026-12-24T22:29:06.199Z",
+      "evidence_sha256": "8d0d39ee5fc9e96ae37e2a9fd1c6f212355f1eed1a6cb63ea3c6988b84815416",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @deepseek-harness-tui/dsh-tui@0.21.2 --profile dsh@0.2.x"
     },
     {
       "package": "@deepseek-harness-tui/dsh-tui",
@@ -262,7 +297,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:01:45.286Z"
+      "generated_at": "2026-12-24T22:01:45.286Z",
+      "evidence_sha256": "d3da9a3daf584517d0648da0042bec7928a220aa69b63d1a54c99c2efd33d376",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @deepseek-harness-tui/dsh-tui@0.21.3 --profile dsh@0.2.x"
     },
     {
       "package": "@dougen/dsh-deepseek-usage",
@@ -287,7 +327,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:07:45.276Z"
+      "generated_at": "2026-12-24T22:07:45.276Z",
+      "evidence_sha256": "4458204babc2abb9154da4c46a304b82a315bba1b228e55e0bd5645812f035dc",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @dougen/dsh-deepseek-usage@0.24.0 --profile dsh@0.2.x"
     },
     {
       "package": "@dsh-mobile/mobile-remote",
@@ -312,7 +357,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:08:23.858Z"
+      "generated_at": "2026-12-24T22:08:23.858Z",
+      "evidence_sha256": "5075273bad714088c1035cca90a4ad5069f5bc585806a3af0d5ff7725a8a9667",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @dsh-mobile/mobile-remote@3.7.0 --profile dsh@0.2.x"
     },
     {
       "package": "@dsh-plugins/dsh-llm-hub",
@@ -333,7 +383,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:23:15.939Z"
+      "generated_at": "2026-12-24T22:23:15.939Z",
+      "evidence_sha256": "1903102905d9e75c24578b5c63489f9629447c7f165ebf04d86f9972df146c59",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @dsh-plugins/dsh-llm-hub@1.16.0 --profile dsh@0.2.x"
     },
     {
       "package": "@gehennawu/dsh-service",
@@ -358,7 +413,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:23:15.081Z"
+      "generated_at": "2026-12-24T22:23:15.081Z",
+      "evidence_sha256": "7e0c0f808a21e538eecc8162954907f391c64c0fa38751c265ab8a2f01b0c3a6",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @gehennawu/dsh-service@2.3.0 --profile dsh@0.2.x"
     },
     {
       "package": "@goodandready/dsh-gitea",
@@ -383,7 +443,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:21:14.697Z"
+      "generated_at": "2026-12-24T22:21:14.697Z",
+      "evidence_sha256": "3567889da8412ba0d0e005cdac87fe31a8eca376f53b62ae54bd34d9d1f8a1d6",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @goodandready/dsh-gitea@0.7.65 --profile dsh@0.2.x"
     },
     {
       "package": "@goodandready/dsh-image-gen",
@@ -408,7 +473,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:11:39.700Z"
+      "generated_at": "2026-12-24T22:11:39.700Z",
+      "evidence_sha256": "6a8350ac20b6150f8034759dff8424538e848516a5a9f7dd075a83321a2253a5",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @goodandready/dsh-image-gen@0.12.50 --profile dsh@0.2.x"
     },
     {
       "package": "@goodandready/dsh-key-limits",
@@ -433,7 +503,12 @@
       "network_sandbox_dns": 1,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:19:46.668Z"
+      "generated_at": "2026-12-24T22:19:46.668Z",
+      "evidence_sha256": "1cb346fc60005cc5634547b8c2694244265f149b3050f855653b81492638d4c5",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @goodandready/dsh-key-limits@0.2.40 --profile dsh@0.2.x"
     },
     {
       "package": "@goodandready/dsh-lanmode",
@@ -458,7 +533,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:26:08.256Z"
+      "generated_at": "2026-12-24T22:26:08.256Z",
+      "evidence_sha256": "1fe5c4e4442ec0a0f895301b7e39c2e5b6d5407b5ba9defc9f78812d536cf242",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @goodandready/dsh-lanmode@0.8.67 --profile dsh@0.2.x"
     },
     {
       "package": "@goodandready/dsh-model-sync",
@@ -483,7 +563,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:10:06.102Z"
+      "generated_at": "2026-12-24T22:10:06.102Z",
+      "evidence_sha256": "b01dc426e542c7953668cf5fd701a2e90c676fd25183e535ba4f7b84e8eecf34",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @goodandready/dsh-model-sync@0.5.40 --profile dsh@0.2.x"
     },
     {
       "package": "@goodandready/dsh-opencode-provider",
@@ -506,7 +591,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:25:43.301Z"
+      "generated_at": "2026-12-24T22:25:43.301Z",
+      "evidence_sha256": "1a7f97b2c79e7bdf7cf636013e57cf49cb22d7e240cbafa14340d0bb3e5ea277",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @goodandready/dsh-opencode-provider@0.5.55 --profile dsh@0.2.x"
     },
     {
       "package": "@goodandready/dsh-subscriptions",
@@ -531,7 +621,12 @@
       "network_sandbox_dns": 1,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:06:36.722Z"
+      "generated_at": "2026-12-24T22:06:36.722Z",
+      "evidence_sha256": "bed7f9c8c6539598f11840765e4e5f9f02ef5835aadbc93d58ce0b49bdf5c7f7",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @goodandready/dsh-subscriptions@0.9.26 --profile dsh@0.2.x"
     },
     {
       "package": "@goodandready/dsh-vision-bridge",
@@ -554,7 +649,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:24:12.935Z"
+      "generated_at": "2026-12-24T22:24:12.935Z",
+      "evidence_sha256": "17e9ea8b524a5384058019267e811da3081e7a05fe037fa01101d9a42d546f1b",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @goodandready/dsh-vision-bridge@0.6.31 --profile dsh@0.2.x"
     },
     {
       "package": "@goodandready/dsh-voice",
@@ -579,7 +679,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:18:36.069Z"
+      "generated_at": "2026-12-24T22:18:36.069Z",
+      "evidence_sha256": "31ef2738db3e92ab11a114601dfe8f500bd5c085e3d278e3902b30c79ee933ff",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @goodandready/dsh-voice@0.10.8 --profile dsh@0.2.x"
     },
     {
       "package": "@hyzyn/dsh-tty",
@@ -604,7 +709,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:22:09.860Z"
+      "generated_at": "2026-12-24T22:22:09.860Z",
+      "evidence_sha256": "f9d7e0faceb173adcb362aa6d90e0472417025cb21f71319f161ac7904d94527",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @hyzyn/dsh-tty@0.42.6 --profile dsh@0.2.x"
     },
     {
       "package": "@islibaodong/dsh-login",
@@ -629,7 +739,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:23:10.077Z"
+      "generated_at": "2026-12-24T22:23:10.077Z",
+      "evidence_sha256": "c2eb1a13f92b0db5bba9af3b0e0bdf0724ca2cf078b0502d0544473e51c7a0c3",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @islibaodong/dsh-login@0.3.31 --profile dsh@0.2.x"
     },
     {
       "package": "@kadaliao/dsh-images",
@@ -654,7 +769,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:09:09.441Z"
+      "generated_at": "2026-12-24T22:09:09.441Z",
+      "evidence_sha256": "ad6aaca8528d09a40a70aa20419ea8f425b887e158c475d926aeeb940a8948d9",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @kadaliao/dsh-images@0.13.2 --profile dsh@0.2.x"
     },
     {
       "package": "@keenable/dsh-keenable",
@@ -679,7 +799,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:25:15.268Z"
+      "generated_at": "2026-12-24T22:25:15.268Z",
+      "evidence_sha256": "487d4c4fa0a31c90019422a6938bfc61ced40d868fe759e6ca1a9dfca7fbc6e9",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @keenable/dsh-keenable@0.1.2 --profile dsh@0.2.x"
     },
     {
       "package": "@kenz1117/dsh-engram",
@@ -704,7 +829,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:10:52.588Z"
+      "generated_at": "2026-12-24T22:10:52.588Z",
+      "evidence_sha256": "14a3eb343e11a698b7b2f1fae175e6ae0c85fe872ed4b73bc8db9c470e49f88a",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @kenz1117/dsh-engram@0.13.22 --profile dsh@0.2.x"
     },
     {
       "package": "@kenz1117/dsh-ui-usage-billing",
@@ -729,7 +859,12 @@
       "network_sandbox_dns": 1,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:05:43.036Z"
+      "generated_at": "2026-12-24T22:05:43.036Z",
+      "evidence_sha256": "3f3538ce5637178496891519f9dad4b36c43173e4be2080a96b3f5cf1d2d3c50",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @kenz1117/dsh-ui-usage-billing@1.8.17 --profile dsh@0.2.x"
     },
     {
       "package": "@kidli1412/dsh-session-cost",
@@ -754,7 +889,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:25:01.162Z"
+      "generated_at": "2026-12-24T22:25:01.162Z",
+      "evidence_sha256": "aeef71ef4c0d1b8f52fb02bcf1e2784cc8cf4b77c7b48636ee0d04beaef81705",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @kidli1412/dsh-session-cost@0.4.2 --profile dsh@0.2.x"
     },
     {
       "package": "@laoyuehanni/dsh-token-usage",
@@ -777,7 +917,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:18:37.496Z"
+      "generated_at": "2026-12-24T22:18:37.496Z",
+      "evidence_sha256": "03a75f34444e06960acaa89613c2d51e4d641b28a3c875b7c7b420d3c7701040",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @laoyuehanni/dsh-token-usage@0.5.8 --profile dsh@0.2.x"
     },
     {
       "package": "@lemoncat7/dsh-partner",
@@ -800,7 +945,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:06:28.904Z"
+      "generated_at": "2026-12-24T22:06:28.904Z",
+      "evidence_sha256": "9763ae29c94d5a2946039ed0267544fa089815c4407f4c597a594b0aef77fb76",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @lemoncat7/dsh-partner@2.29.3 --profile dsh@0.2.x"
     },
     {
       "package": "@lemoncat7/dsh-ssh",
@@ -823,7 +973,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:12:46.148Z"
+      "generated_at": "2026-12-24T22:12:46.148Z",
+      "evidence_sha256": "535ccf3346bb6b17602d48d90f4e7b464e1077868ef973630fc59bd58d0755ac",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @lemoncat7/dsh-ssh@1.25.0 --profile dsh@0.2.x"
     },
     {
       "package": "@ljwei-stak/dsh-model-route-bot",
@@ -846,7 +1001,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:20:31.382Z"
+      "generated_at": "2026-12-24T22:20:31.382Z",
+      "evidence_sha256": "7e61af6f161955227bf6990d989c0ba8c9961889a3fec44892f3e0a37a3fd39e",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @ljwei-stak/dsh-model-route-bot@0.87.2 --profile dsh@0.2.x"
     },
     {
       "package": "@lujianjun19/dsh-llm-github-copilot",
@@ -869,7 +1029,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:26:49.957Z"
+      "generated_at": "2026-12-24T22:26:49.957Z",
+      "evidence_sha256": "4a7aacfc7ebbb1830b02bea40358642ced64a5d50a037cff873c755b303a8eca",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @lujianjun19/dsh-llm-github-copilot@0.4.15 --profile dsh@0.2.x"
     },
     {
       "package": "@mars-sea/dsh-commandcode-provider",
@@ -894,7 +1059,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:04:17.705Z"
+      "generated_at": "2026-12-24T22:04:17.705Z",
+      "evidence_sha256": "0c85d26abe4547b53398f109fa691b5288dd3c75e3c491219f85d18a7751a330",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @mars-sea/dsh-commandcode-provider@0.21.5 --profile dsh@0.2.x"
     },
     {
       "package": "@michengai/dsh-im-connect",
@@ -917,7 +1087,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:02:55.432Z"
+      "generated_at": "2026-12-24T22:02:55.432Z",
+      "evidence_sha256": "fc84b7eee4e7f854384b1b5fb78ac7d12d5d9f87002cc56c5e7bf5464cd347e6",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @michengai/dsh-im-connect@1.0.68 --profile dsh@0.2.x"
     },
     {
       "package": "@morehao/dsh-github-trending",
@@ -942,7 +1117,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:25:55.438Z"
+      "generated_at": "2026-12-24T22:25:55.438Z",
+      "evidence_sha256": "a37f072596380ccc23afcbcb48703310d3df20ba0054232786323de28ce0599c",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @morehao/dsh-github-trending@0.9.37 --profile dsh@0.2.x"
     },
     {
       "package": "@openma/deepseek-harness-acp",
@@ -963,7 +1143,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:06:40.309Z"
+      "generated_at": "2026-12-24T22:06:40.309Z",
+      "evidence_sha256": "498d463c36c8c6311faf923195544f093fae7304670cfb989ebcfa66bcf3c3f6",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @openma/deepseek-harness-acp@0.4.45 --profile dsh@0.2.x"
     },
     {
       "package": "@soffits/dsh-telegram-bot",
@@ -988,7 +1173,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:07:33.784Z"
+      "generated_at": "2026-12-24T22:07:33.784Z",
+      "evidence_sha256": "c5ceb3c7d798df15f03dec4a4cc5aa275d9a53ccb4eb89ae5995d098a78245c7",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @soffits/dsh-telegram-bot@0.25.0 --profile dsh@0.2.x"
     },
     {
       "package": "@twinsearth/w2m-dsh-plugin",
@@ -1013,7 +1203,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:07:34.365Z"
+      "generated_at": "2026-12-24T22:07:34.365Z",
+      "evidence_sha256": "1651647fe35fdc0d968d92f00aa8421f808cac2bf405f5832cb545673cf29b73",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @twinsearth/w2m-dsh-plugin@3.10.1 --profile dsh@0.2.x"
     },
     {
       "package": "@v587d/capital-generation",
@@ -1038,7 +1233,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:09:20.728Z"
+      "generated_at": "2026-12-24T22:09:20.728Z",
+      "evidence_sha256": "cb5f3d065eedaf47ab95360282f10348a85ef842b59c37ae815e19fe0e86830f",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @v587d/capital-generation@2.42.2 --profile dsh@0.2.x"
     },
     {
       "package": "@xiaoso/dsh-workflow-lite",
@@ -1061,7 +1261,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:24:17.154Z"
+      "generated_at": "2026-12-24T22:24:17.154Z",
+      "evidence_sha256": "388232f2f8a2fbd8cccd0700b2d5d1f978128223e0fd7317f57c2043f677636f",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @xiaoso/dsh-workflow-lite@0.16.0 --profile dsh@0.2.x"
     },
     {
       "package": "@xmanrui/dsh-im",
@@ -1084,7 +1289,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:28:50.852Z"
+      "generated_at": "2026-12-24T22:28:50.852Z",
+      "evidence_sha256": "26d36559e71faa2407b11ee0c8a04e45e5dfda5c3eb3e84773529ac71de3d1f0",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @xmanrui/dsh-im@5.14.0 --profile dsh@0.2.x"
     },
     {
       "package": "@xmanrui/dsh-im",
@@ -1107,7 +1317,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:01:43.941Z"
+      "generated_at": "2026-12-24T22:01:43.941Z",
+      "evidence_sha256": "208957e9f590f5201d37b78c6615944a9f5303788a464e758228c8cb98477208",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @xmanrui/dsh-im@5.14.1 --profile dsh@0.2.x"
     },
     {
       "package": "@ychris12138/dsh-usage-stats",
@@ -1132,7 +1347,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:23:19.062Z"
+      "generated_at": "2026-12-24T22:23:19.062Z",
+      "evidence_sha256": "370ef50a722ce905d4586731512c13e8659b377c311af5de26107d6c5193396f",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @ychris12138/dsh-usage-stats@0.3.9 --profile dsh@0.2.x"
     },
     {
       "package": "@zhangxij/dsh-plugin-studio",
@@ -1157,7 +1377,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:08:56.782Z"
+      "generated_at": "2026-12-24T22:08:56.782Z",
+      "evidence_sha256": "9801225147e91a5b5893e991fc4ce099557be2a0f494da63901d8e5e4dc84e65",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @zhangxij/dsh-plugin-studio@0.10.45 --profile dsh@0.2.x"
     },
     {
       "package": "@zoraxylia/dsh-codex-adapter",
@@ -1182,7 +1407,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:06:18.077Z"
+      "generated_at": "2026-12-24T22:06:18.077Z",
+      "evidence_sha256": "e5ea6c3b5625047b3851424c276c2e5e0119d5eaef45f3007f20a35e84fe2d27",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan @zoraxylia/dsh-codex-adapter@0.2.37 --profile dsh@0.2.x"
     },
     {
       "package": "balance-dsh",
@@ -1207,7 +1437,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:06:02.372Z"
+      "generated_at": "2026-12-24T22:06:02.372Z",
+      "evidence_sha256": "702b84080206b0df4d44e82cc3d65b8bac39a533a55d3563ff9c83423895aca6",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan balance-dsh@2.4.9 --profile dsh@0.2.x"
     },
     {
       "package": "cc-safety-net",
@@ -1230,7 +1465,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:27:27.074Z"
+      "generated_at": "2026-12-24T22:27:27.074Z",
+      "evidence_sha256": "93bc2ea1f029edd3c8d5dd96774867223f783e30fba33b976d4887a7fdafec0d",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan cc-safety-net@2.10.3 --profile dsh@0.2.x"
     },
     {
       "package": "cc-safety-net",
@@ -1253,7 +1493,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:00:28.948Z"
+      "generated_at": "2026-12-24T22:00:28.948Z",
+      "evidence_sha256": "0dadc1b0fac238bd05fda43dc64858ff08639c68e95e5eb4dcd2b5029594d591",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan cc-safety-net@2.11.0 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-agent-enhancer",
@@ -1276,7 +1521,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:25:31.622Z"
+      "generated_at": "2026-12-24T22:25:31.622Z",
+      "evidence_sha256": "6b35182349a02a6538b90033e262674f4ce991f7e005fe450f79da6da03e7ac4",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-agent-enhancer@0.6.5 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-agent-plugins-market",
@@ -1299,7 +1549,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:21:16.726Z"
+      "generated_at": "2026-12-24T22:21:16.726Z",
+      "evidence_sha256": "0745ff1c9f5563823db31e257ce5780180cb5d672bfe6d84586fc1ebd811a15b",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-agent-plugins-market@0.17.0 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-agnes-studio",
@@ -1320,7 +1575,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:18:14.236Z"
+      "generated_at": "2026-12-24T22:18:14.236Z",
+      "evidence_sha256": "3e38abdbc0dcc443bef890fe1312f1a7957aafe4022ddaf71eb64432a67d07d8",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-agnes-studio@1.5.0 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-ai4scholar",
@@ -1345,7 +1605,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:07:01.027Z"
+      "generated_at": "2026-12-24T22:07:01.027Z",
+      "evidence_sha256": "6220d561ac5f49052dc97022a52125d315ef98b6c0a17d83a4f7d3a9decdb36a",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-ai4scholar@0.8.10 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-any-audio",
@@ -1370,7 +1635,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:19:05.565Z"
+      "generated_at": "2026-12-24T22:19:05.565Z",
+      "evidence_sha256": "d40c2bdd3da3b57db18552c319690dd7d59c6fafca551d74f44b0bfff37a3eb6",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-any-audio@0.7.3 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-apis",
@@ -1395,7 +1665,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:11:17.655Z"
+      "generated_at": "2026-12-24T22:11:17.655Z",
+      "evidence_sha256": "3c82bae2128a682eb9fd677930f5944b67bc188869f11436eeb64a6a79066c7d",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-apis@0.3.33 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-auth-gate",
@@ -1418,7 +1693,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:24:36.462Z"
+      "generated_at": "2026-12-24T22:24:36.462Z",
+      "evidence_sha256": "1f57ca470d65030e441f6535dcdc92264d43f2212fdf2415f11cbfa3e644226e",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-auth-gate@0.27.0 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-autorestart",
@@ -1443,7 +1723,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:22:23.477Z"
+      "generated_at": "2026-12-24T22:22:23.477Z",
+      "evidence_sha256": "02f9f805f6a45fd590e68d5f3a205fa0b2a8536ec5d558b224225671e669c94b",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-autorestart@1.2.6 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-blender-plugin",
@@ -1468,7 +1753,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:05:44.579Z"
+      "generated_at": "2026-12-24T22:05:44.579Z",
+      "evidence_sha256": "0eb8ff9031570d76c63373153ac279a3939712e24a17b3bf4719c81a70cac2b1",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-blender-plugin@3.0.6 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-cheso-design",
@@ -1491,7 +1781,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:27:51.341Z"
+      "generated_at": "2026-12-24T22:27:51.341Z",
+      "evidence_sha256": "f43169df586b52af0354f4b005b848ba93a1aa59d792ca37fea90b9dbb022550",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-cheso-design@0.1.11 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-cheso-design",
@@ -1514,7 +1809,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:00:53.118Z"
+      "generated_at": "2026-12-24T22:00:53.118Z",
+      "evidence_sha256": "e417c79995d4b3cfb1a39c25712f110182808d44cc39ab77c1211965b5df1e55",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-cheso-design@0.1.12 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-cheso-translate",
@@ -1537,7 +1837,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:28:26.692Z"
+      "generated_at": "2026-12-24T22:28:26.692Z",
+      "evidence_sha256": "9675e8d215f3fbeb24ae7ab02f4355bfea8e54f25ca22ea70570b18eeb282174",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-cheso-translate@0.1.3 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-cheso-translate",
@@ -1560,7 +1865,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:01:17.965Z"
+      "generated_at": "2026-12-24T22:01:17.965Z",
+      "evidence_sha256": "525a3ce411de5457042de14aaaa4e29011624b8aac606630f35bd887ecf05bdc",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-cheso-translate@0.1.4 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-chief",
@@ -1585,7 +1895,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:22:10.209Z"
+      "generated_at": "2026-12-24T22:22:10.209Z",
+      "evidence_sha256": "9708dc9d39016f42cda1e7a14cbd96a45e36d3b018f2dc2b4d2d7b95fa6d1d44",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-chief@4.0.0 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-claude-pet",
@@ -1610,7 +1925,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:20:26.380Z"
+      "generated_at": "2026-12-24T22:20:26.380Z",
+      "evidence_sha256": "e90c396df00b1b9934be2b21e9daf51c35dae858d805c63a95f18b1634df5767",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-claude-pet@0.5.8 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-claude-style",
@@ -1635,7 +1955,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:02:06.039Z"
+      "generated_at": "2026-12-24T22:02:06.039Z",
+      "evidence_sha256": "9578ac5ad59f4496d483af3b6fb92e3108df0fe735fefbed0b825bd05c279f20",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-claude-style@0.23.5 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-codearts-dock",
@@ -1660,7 +1985,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:21:37.709Z"
+      "generated_at": "2026-12-24T22:21:37.709Z",
+      "evidence_sha256": "ee8f2100f48654b988cf8f130d8010375ed392c0386e119214dcc2dc3517c328",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-codearts-dock@1.10.0 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-codex-connect",
@@ -1683,7 +2013,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:09:18.362Z"
+      "generated_at": "2026-12-24T22:09:18.362Z",
+      "evidence_sha256": "0a7028fd13fc1c848264bb91598fbbddebfbb34c37324273ef1f547ae12eb4c0",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-codex-connect@0.2.0-alpha.16 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-codex-subscription",
@@ -1706,7 +2041,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:03:42.764Z"
+      "generated_at": "2026-12-24T22:03:42.764Z",
+      "evidence_sha256": "5a59c83587127792177627510cbdb46ba402cdfec8bcf7626bde5c0ba2033ddb",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-codex-subscription@3.6.3 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-comfyui",
@@ -1733,7 +2073,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:21:56.183Z"
+      "generated_at": "2026-12-24T22:21:56.183Z",
+      "evidence_sha256": "490262be549b0e7e122931c40812b79a3170f96a0fd9ac93c4e8281cc77b0ddb",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-comfyui@0.5.5 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-config-manager",
@@ -1760,7 +2105,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:05:07.542Z"
+      "generated_at": "2026-12-24T22:05:07.542Z",
+      "evidence_sha256": "f399918f1db2f8520740ac7180ab342298c6fccba4f8ee7b59de1e8ba48b5839",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-config-manager@0.17.0 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-cost-meter",
@@ -1783,7 +2133,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:27:37.852Z"
+      "generated_at": "2026-12-24T22:27:37.852Z",
+      "evidence_sha256": "ffad2536d29945e9ffb8dccfc3a2d2368a62e6aa690de724c1d8c7a7184d0e7d",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-cost-meter@1.9.122 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-cost-meter",
@@ -1806,7 +2161,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:00:40.801Z"
+      "generated_at": "2026-12-24T22:00:40.801Z",
+      "evidence_sha256": "2ab6350ea86fb6fdb0933a12945fa54cb2cec59942131c3fa2251b22f61f00e3",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-cost-meter@1.9.123 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-dafeiyu-life",
@@ -1830,7 +2190,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:18:53.544Z"
+      "generated_at": "2026-12-24T22:18:53.544Z",
+      "evidence_sha256": "bea2733f78aec5a0f356900aeae450267e58d68424e9cd281249c701056aabdf",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-dafeiyu-life@2.8.6 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-decision-engine",
@@ -1855,7 +2220,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:24:20.760Z"
+      "generated_at": "2026-12-24T22:24:20.760Z",
+      "evidence_sha256": "bbe15be416fbb7863870347e529a83e52b532ce82979783e9b9c00a87929c9e4",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-decision-engine@3.1.2 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-deepseek-chat",
@@ -1878,7 +2248,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:23:05.153Z"
+      "generated_at": "2026-12-24T22:23:05.153Z",
+      "evidence_sha256": "89cf4d0665174b1a1bc239008189a38903770adb46b3fe928a3170aa12aa1d8c",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-deepseek-chat@0.3.1 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-douyin-browser-local",
@@ -1901,7 +2276,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:06:18.092Z"
+      "generated_at": "2026-12-24T22:06:18.092Z",
+      "evidence_sha256": "cd0ee96a7d12421fb8ae5a1c210703011df00bedc3a8bace2cb8eb148d09ae42",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-douyin-browser-local@1.5.2 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-find-plugin",
@@ -1926,7 +2306,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:23:42.335Z"
+      "generated_at": "2026-12-24T22:23:42.335Z",
+      "evidence_sha256": "96fb9aaac684cbe0b0ca122cd8add3afa0c7d5b23a25d15d961dc566e507a383",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-find-plugin@0.4.0 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-free-search",
@@ -1951,7 +2336,12 @@
       "network_sandbox_dns": 1,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:28:01.138Z"
+      "generated_at": "2026-12-24T22:28:01.138Z",
+      "evidence_sha256": "c86e5ee64889cb913249095015e967bae5e96fe175a9a8135dea0069bb0c765b",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-free-search@1.4.6 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-free-search",
@@ -1976,7 +2366,12 @@
       "network_sandbox_dns": 1,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:01:01.703Z"
+      "generated_at": "2026-12-24T22:01:01.703Z",
+      "evidence_sha256": "4d355a157412a35424425b9494c1da86798f8581c6dab8bd27e3a8173fd66ce0",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-free-search@1.4.7 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-get-it-for-free",
@@ -2001,7 +2396,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:22:41.344Z"
+      "generated_at": "2026-12-24T22:22:41.344Z",
+      "evidence_sha256": "83dc8a751ef4b527740636f3254dca4af0d2a9fa03c1d11c7497600a2a320335",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-get-it-for-free@3.8.2 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-github-console",
@@ -2026,7 +2426,12 @@
       "network_sandbox_dns": 1,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:25:04.111Z"
+      "generated_at": "2026-12-24T22:25:04.111Z",
+      "evidence_sha256": "be6705f371f211fb99c5842cafe012339a1894641947987aeb7714d745cbfc1c",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-github-console@0.14.0 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-gpt-adapter",
@@ -2049,7 +2454,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:24:55.888Z"
+      "generated_at": "2026-12-24T22:24:55.888Z",
+      "evidence_sha256": "7539812d6d9e66cc04dc36c10dcadf31a073ccda32d26107b32ff4002f095ec3",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-gpt-adapter@0.2.27 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-harness-together",
@@ -2074,7 +2484,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:23:04.971Z"
+      "generated_at": "2026-12-24T22:23:04.971Z",
+      "evidence_sha256": "c21dc6ea5f89c124533f2d7d01f055a1d06b32fe14abfbc42f68232a800dd8cc",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-harness-together@0.1.24 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-home-hosted",
@@ -2099,7 +2514,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:23:46.699Z"
+      "generated_at": "2026-12-24T22:23:46.699Z",
+      "evidence_sha256": "afda896032ac9e377bcf84b53e6477e218241f2f3bd399c00a4e19a63571eb02",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-home-hosted@0.13.0 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-hyperframes",
@@ -2124,7 +2544,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:05:58.383Z"
+      "generated_at": "2026-12-24T22:05:58.383Z",
+      "evidence_sha256": "ed4439cd228f6051cef9e02a75a363a73defb6c696d13731c5dcb05541c33953",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-hyperframes@0.15.0 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-image-gen",
@@ -2151,7 +2576,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:28:47.314Z"
+      "generated_at": "2026-12-24T22:28:47.314Z",
+      "evidence_sha256": "2f8bcbe90b5ea6b509f386434fe0cda8d7bd9efbc2f7fb36936139a42e398bbe",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-image-gen@0.14.1 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-image-gen",
@@ -2178,7 +2608,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:01:38.964Z"
+      "generated_at": "2026-12-24T22:01:38.964Z",
+      "evidence_sha256": "c6ea2c48ae069ccfb3c700759a67dcd51914a161de84c8d058805b9d2d7bfc50",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-image-gen@0.14.2 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-laivox-tts",
@@ -2201,7 +2636,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:04:44.881Z"
+      "generated_at": "2026-12-24T22:04:44.881Z",
+      "evidence_sha256": "12810151d2af82202c4516639d748149b95c52529daecb831e7946e50fb2925a",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-laivox-tts@0.9.7 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-memu-memory",
@@ -2226,7 +2666,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:11:11.997Z"
+      "generated_at": "2026-12-24T22:11:11.997Z",
+      "evidence_sha256": "1c9da53901c3230e4d93518dc0f782f63db06bbf20efc64350627b05c8cebce2",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-memu-memory@1.6.3 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-metaontic-image",
@@ -2253,7 +2698,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:18:44.571Z"
+      "generated_at": "2026-12-24T22:18:44.571Z",
+      "evidence_sha256": "fd2d43ac6de10ec0dfecd04d22bf0f852cb58f34b5246956900a8389b34fde0f",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-metaontic-image@0.0.11 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-metaontic-video",
@@ -2278,7 +2728,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:03:36.883Z"
+      "generated_at": "2026-12-24T22:03:36.883Z",
+      "evidence_sha256": "9ba0610d6bc6df70dbacc7b6f3b947b1b63ff69f2206a1077092403b7d2667f9",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-metaontic-video@4.6.85 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-mnemon",
@@ -2299,7 +2754,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:27:58.743Z"
+      "generated_at": "2026-12-24T22:27:58.743Z",
+      "evidence_sha256": "f6ed77d47dcb1a9be20aa978b603a622933425719d87d78356982b74dea08a3e",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-mnemon@1.0.1 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-mnemon",
@@ -2320,7 +2780,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:01:01.233Z"
+      "generated_at": "2026-12-24T22:01:01.233Z",
+      "evidence_sha256": "a1eedd2a77bbd432b4e464a8914ec90c3305c6765eaa35dac103534c206e0437",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-mnemon@1.0.2 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-mo-image",
@@ -2345,7 +2810,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:20:22.802Z"
+      "generated_at": "2026-12-24T22:20:22.802Z",
+      "evidence_sha256": "fbea5c00b1028750d9e661dcfdc4c5086355afc643f35104b79949f3db80f8f8",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-mo-image@1.2.4 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-multi-provider-usage",
@@ -2368,7 +2838,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:08:16.179Z"
+      "generated_at": "2026-12-24T22:08:16.179Z",
+      "evidence_sha256": "934751124e10f9151e18ee66ace476724443f2d5c9ece75235d01164ece92c07",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-multi-provider-usage@0.39.1 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-neartoken",
@@ -2393,7 +2868,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:08:48.595Z"
+      "generated_at": "2026-12-24T22:08:48.595Z",
+      "evidence_sha256": "dd450d13881e34278e04a2e37b13c4a2a4a5aef73edf73efb65b5b4550b44e61",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-neartoken@0.32.1 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-nvidia-models-panel",
@@ -2418,7 +2898,12 @@
       "network_sandbox_dns": 1,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:24:40.689Z"
+      "generated_at": "2026-12-24T22:24:40.689Z",
+      "evidence_sha256": "d049f11ee8fc3977f6d6fcc56980aa398cec15f0845ef4a72dd84647167519b6",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-nvidia-models-panel@1.3.40 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-ops",
@@ -2443,7 +2928,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:02:15.769Z"
+      "generated_at": "2026-12-24T22:02:15.769Z",
+      "evidence_sha256": "7d8274ade32e7a0cf58fb647c3b7d3cfaba30caefd5e502a1f1e004f72f59325",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-ops@0.5.11 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-ops",
@@ -2468,7 +2958,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:29:12.030Z"
+      "generated_at": "2026-12-24T22:29:12.030Z",
+      "evidence_sha256": "1b33f273a0bd1f143985bb28a4eb6a37a5b768bb6641b84ab42a71ff55ec7f45",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-ops@0.5.8 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-pdf-mineru",
@@ -2491,7 +2986,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:12:15.089Z"
+      "generated_at": "2026-12-24T22:12:15.089Z",
+      "evidence_sha256": "0fb40d7c5a7a251403f3d320a3844e4c189efe65c4e61f35b78cfaf3cf6d9282",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-pdf-mineru@0.2.8 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-plastic-memory",
@@ -2514,7 +3014,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:19:39.250Z"
+      "generated_at": "2026-12-24T22:19:39.250Z",
+      "evidence_sha256": "2d28e530d6b289b2c3e853bd22b21158702e0a3f1e23ca8b72b3833961b7e84e",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-plastic-memory@0.2.1 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-plotfig",
@@ -2541,7 +3046,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:21:29.870Z"
+      "generated_at": "2026-12-24T22:21:29.870Z",
+      "evidence_sha256": "7208e387792ed19ab0a8cb453fff285f59cbf89f3ae4d5df54f378eacd9fd0a1",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-plotfig@0.7.13 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-plugin-agent-memory",
@@ -2566,7 +3076,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:25:14.422Z"
+      "generated_at": "2026-12-24T22:25:14.422Z",
+      "evidence_sha256": "2bec8de71280f0a7cd708364d307c53a6983a1bc71d068f2407fe56384d28c12",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-plugin-agent-memory@0.5.1 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-podwave",
@@ -2589,7 +3104,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:18:25.248Z"
+      "generated_at": "2026-12-24T22:18:25.248Z",
+      "evidence_sha256": "68d7539267915569d2a6e8a0bbd2edd3f986009b6ba6bef9800812d53e5becd2",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-podwave@0.19.0 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-qwenwork-connect",
@@ -2614,7 +3134,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:07:25.251Z"
+      "generated_at": "2026-12-24T22:07:25.251Z",
+      "evidence_sha256": "077738e0ce246dcf7c31eb99102a2bfeb7ec9a760f7b30129a8355a05aba8414",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-qwenwork-connect@3.4.3 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-selfnote",
@@ -2639,7 +3164,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:09:26.330Z"
+      "generated_at": "2026-12-24T22:09:26.330Z",
+      "evidence_sha256": "ad02e3e8d387932e19b42efcfd989697b3483647073d94fc0356bf9614a311aa",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-selfnote@0.16.27 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-semantic-layer",
@@ -2664,7 +3194,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:07:49.472Z"
+      "generated_at": "2026-12-24T22:07:49.472Z",
+      "evidence_sha256": "8d14dcd62b1a7fae56c94242421dbf635d81e5e9b85a4cb54be827d5e3b1c336",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-semantic-layer@0.1.1 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-sidebar-suite",
@@ -2689,7 +3224,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:21:40.783Z"
+      "generated_at": "2026-12-24T22:21:40.783Z",
+      "evidence_sha256": "603e5b4cd2938339ebfe259d06e7275465db8ccea625ab7b9a74b4017ea122cc",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-sidebar-suite@2.0.4 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-sidenote",
@@ -2710,7 +3250,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:22:05.744Z"
+      "generated_at": "2026-12-24T22:22:05.744Z",
+      "evidence_sha256": "937457c8ec3fd47b051df299469e833fca7ba3801fbeec38d5bb0edca4f518fc",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-sidenote@0.8.13 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-skill-mcp-panel",
@@ -2735,7 +3280,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:09:50.203Z"
+      "generated_at": "2026-12-24T22:09:50.203Z",
+      "evidence_sha256": "d2046335eef203032fab23fbf881cb4080a2039870a1e228c7ac20918dcdb401",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-skill-mcp-panel@2.4.3 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-ssh-ops",
@@ -2760,7 +3310,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:20:15.028Z"
+      "generated_at": "2026-12-24T22:20:15.028Z",
+      "evidence_sha256": "89b7044b0d96c62e4297ae0f1b1cc32072c7711f18d0c5315ea851deb9483cb4",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-ssh-ops@0.4.17 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-sub2api",
@@ -2785,7 +3340,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:03:17.077Z"
+      "generated_at": "2026-12-24T22:03:17.077Z",
+      "evidence_sha256": "caa1fd8abec4307924cbde357c476c460e3ecbdc2f6dc02082e1cb71f36ebb62",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-sub2api@0.16.102 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-subusage",
@@ -2810,7 +3370,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:19:52.412Z"
+      "generated_at": "2026-12-24T22:19:52.412Z",
+      "evidence_sha256": "025cb85d73e8aaa955d464440cabec1d8888018c4090a45bf00b79847c32a876",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-subusage@1.1.13 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-super-code",
@@ -2833,7 +3398,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:20:45.623Z"
+      "generated_at": "2026-12-24T22:20:45.623Z",
+      "evidence_sha256": "7c95c7e18701155d625537fd1325d5ecc8487afafaa56abdca8814241a15a84a",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-super-code@0.5.8 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-taskboard",
@@ -2858,7 +3428,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:11:06.710Z"
+      "generated_at": "2026-12-24T22:11:06.710Z",
+      "evidence_sha256": "873b4ec70c0aebe6daaeccfd9872dee310614c1588418b1115586499bfd208cd",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-taskboard@0.10.8 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-theme-endfield",
@@ -2883,7 +3458,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:25:59.586Z"
+      "generated_at": "2026-12-24T22:25:59.586Z",
+      "evidence_sha256": "f83826be851527b03ac0efe27c3665749a921b8c8edcc8092d287ae91070c9ef",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-theme-endfield@1.2.10 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-think-translate",
@@ -2908,7 +3488,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:22:49.498Z"
+      "generated_at": "2026-12-24T22:22:49.498Z",
+      "evidence_sha256": "100572b2e7be97c267ed3401d05f842000dcf883dd9d67cb2847ce3431112bc7",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-think-translate@1.2.28 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-tiaforge",
@@ -2933,7 +3518,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:26:01.810Z"
+      "generated_at": "2026-12-24T22:26:01.810Z",
+      "evidence_sha256": "a794401e3e177a659d9804d315f583d37667a7be56347fa11f2f3f3abe072e36",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-tiaforge@0.9.13 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-token-monitor",
@@ -2958,7 +3548,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:24:43.150Z"
+      "generated_at": "2026-12-24T22:24:43.150Z",
+      "evidence_sha256": "9424567a6b92e57574183bbdbcbf0bf8840575d9eefe18b59b98f565af3a385a",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-token-monitor@1.2.8 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-unthrottle",
@@ -2983,7 +3578,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:25:09.674Z"
+      "generated_at": "2026-12-24T22:25:09.674Z",
+      "evidence_sha256": "8217c8cd8b14cc2b53b8ff7b0d08584f985cd86e062fcc35deffdbc17b0471a1",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-unthrottle@1.14.0 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-video-gen",
@@ -3008,7 +3608,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:03:35.580Z"
+      "generated_at": "2026-12-24T22:03:35.580Z",
+      "evidence_sha256": "c80d28b7d1d105799955761a7bf3cf893beab7dea926ddffcf28e80136e16e31",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-video-gen@0.2.4 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-vision-router",
@@ -3033,7 +3638,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:29:18.682Z"
+      "generated_at": "2026-12-24T22:29:18.682Z",
+      "evidence_sha256": "3ee1a4aa5c6e48c25c656aa7dc9d8ea9220f5ce0cb5d147c0e765e8cc7accf87",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-vision-router@3.6.2 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-vision-router",
@@ -3058,7 +3668,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:02:24.524Z"
+      "generated_at": "2026-12-24T22:02:24.524Z",
+      "evidence_sha256": "bea00b80d15a0caebb223c5f3fc9c0f9b89ea6921519601596fb3c016ef86378",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-vision-router@3.7.0 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-volcengine-provider",
@@ -3083,7 +3698,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:23:44.336Z"
+      "generated_at": "2026-12-24T22:23:44.336Z",
+      "evidence_sha256": "7bab0f042530d8455b126ea43fb4c3918975e43adb0bfa5b41881eb08eaf96d8",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-volcengine-provider@0.2.31 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-web-search-pro",
@@ -3106,7 +3726,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:19:30.384Z"
+      "generated_at": "2026-12-24T22:19:30.384Z",
+      "evidence_sha256": "c237f72336028c812b41f5915b15caef669f8b453525aade954837861d422f5f",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-web-search-pro@0.3.2 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-whale-widget",
@@ -3131,7 +3756,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:27:40.618Z"
+      "generated_at": "2026-12-24T22:27:40.618Z",
+      "evidence_sha256": "84a7b1da579da01de5d7edf08b512077a0e2c7ef5d63f6bf0490c92e85aa9954",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-whale-widget@0.4.2 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-whale-widget",
@@ -3156,7 +3786,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:00:43.130Z"
+      "generated_at": "2026-12-24T22:00:43.130Z",
+      "evidence_sha256": "b68a96b7dd133821d5e2f6123b149f71293c547ea633eed5de21158eff8ee48b",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-whale-widget@0.4.3 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-workbuddy-theme",
@@ -3181,7 +3816,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:19:57.236Z"
+      "generated_at": "2026-12-24T22:19:57.236Z",
+      "evidence_sha256": "44f31736ae4e40ca49e50dc6c96d12d9778bc908b04db48c425003a52ae186aa",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-workbuddy-theme@2.6.0 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-xdpool",
@@ -3202,7 +3842,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:03:33.421Z"
+      "generated_at": "2026-12-24T22:03:33.421Z",
+      "evidence_sha256": "788bffc4890b2a5d7ff8503f4528162874171fca2550ad8a6fad4d94bf1b9d1b",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-xdpool@3.5.8 --profile dsh@0.2.x"
     },
     {
       "package": "dsh-zotero",
@@ -3225,7 +3870,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:11:03.195Z"
+      "generated_at": "2026-12-24T22:11:03.195Z",
+      "evidence_sha256": "4ddc372566856ef23f4b85a7dd8e1f093499a1781019f5e5f1b299a29896efed",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan dsh-zotero@1.6.1 --profile dsh@0.2.x"
     },
     {
       "package": "google-trends-for-agent",
@@ -3248,7 +3898,12 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:18:03.928Z"
+      "generated_at": "2026-12-24T22:18:03.928Z",
+      "evidence_sha256": "1af396a630a3e0af29532417aa9c719324bb1adc239687dd6cf6c2c239b3fb08",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan google-trends-for-agent@0.2.72 --profile dsh@0.2.x"
     },
     {
       "package": "huaweicloud-devkit",
@@ -3269,7 +3924,814 @@
       "network_sandbox_dns": 0,
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
-      "generated_at": "2026-12-24T22:04:28.460Z"
+      "generated_at": "2026-12-24T22:04:28.460Z",
+      "evidence_sha256": "d283461ccee93c4f32706e41ad2480f35c471e81f5a04c10d7a36c40026c25a6",
+      "provenance": null,
+      "scanner_commit": null,
+      "scanner_version": null,
+      "reproduce": "dsh-observed scan huaweicloud-devkit@2.0.5 --profile dsh@0.2.x"
     }
-  ]
+  ],
+  "scanner_commits": [],
+  "scanner_versions": [],
+  "evidence_manifest": {
+    "algorithm": "sha256",
+    "file": "evidence-manifest.txt",
+    "files": [
+      {
+        "file": "_240xu_dsh-websearch_2.45.12.json",
+        "sha256": "2553f7aac72700a7f05cfcd7a39a57e024bd96979f7f151bdbff5ccdc3fd8187",
+        "spec": "@240xu/dsh-websearch@2.45.12",
+        "tarball_sha256": "8b208892c205e48746338cf537de18ef1816ab2a9bc9b979f69a80e36ca9c689"
+      },
+      {
+        "file": "_aiwayds_dsh-orchestrator_1.15.0.json",
+        "sha256": "5523703ba807c3361a0bff861956492f83f4e2d206cbaa4a2283e65e41f5b7ee",
+        "spec": "@aiwayds/dsh-orchestrator@1.15.0",
+        "tarball_sha256": "f03c3b0c820d6c5afe54120c11bf1d9cebb4ecb59c2833564d99fd207162c406"
+      },
+      {
+        "file": "_anionex_dsh-vision-toolkit_0.1.56.json",
+        "sha256": "06ae1bfd70742bde83bd85a6020d49e020fbebecb2a0b112248b1bc6e9879812",
+        "spec": "@anionex/dsh-vision-toolkit@0.1.56",
+        "tarball_sha256": "81226909204d8a76c09326e7132586d71f44868ec4b7a1dbb069469a1927689c"
+      },
+      {
+        "file": "_anysearch_anysearch-dsh_0.2.0.json",
+        "sha256": "0a35119dc11b0d4bf846788b3c786c055457f0587cfc79ec45e0bb058ee8b7be",
+        "spec": "@anysearch/anysearch-dsh@0.2.0",
+        "tarball_sha256": "934378c238db329f2c515c9e7681f69ab454361c67eae0c82e4613801e46aa41"
+      },
+      {
+        "file": "_contexera_dsh-agent-team_0.3.1.json",
+        "sha256": "e9165607bf29e348c1a755d3aa4bb783a2ef0051f9f89beda485d67acc2f07e4",
+        "spec": "@contexera/dsh-agent-team@0.3.1",
+        "tarball_sha256": "95e741d16c0f4938fad396596ac2452bd46e36c2f4f0fda774c21d92020681a2"
+      },
+      {
+        "file": "_copylee_dsh-academic_0.5.4.json",
+        "sha256": "7a89369c81ce079c04e81ccb4eaaa3ca9f7663ffc7812106a4125520e8e5cb98",
+        "spec": "@copylee/dsh-academic@0.5.4",
+        "tarball_sha256": "4c939d1018aeec85167bb1fa5ed8929d2bb1166ba68717992450a5a8af555c9b"
+      },
+      {
+        "file": "_deepseek-harness-tui_dsh-tui_0.21.2.json",
+        "sha256": "8d0d39ee5fc9e96ae37e2a9fd1c6f212355f1eed1a6cb63ea3c6988b84815416",
+        "spec": "@deepseek-harness-tui/dsh-tui@0.21.2",
+        "tarball_sha256": "fa8ffc9689731c14019d4cea9442bf57624e81af90fa6041bee180f465135b0d"
+      },
+      {
+        "file": "_deepseek-harness-tui_dsh-tui_0.21.3.json",
+        "sha256": "d3da9a3daf584517d0648da0042bec7928a220aa69b63d1a54c99c2efd33d376",
+        "spec": "@deepseek-harness-tui/dsh-tui@0.21.3",
+        "tarball_sha256": "aee77b8205813ceb2986f7254f19c39400b27d7822b79a2f25b04b7ec6156fb4"
+      },
+      {
+        "file": "_dougen_dsh-deepseek-usage_0.24.0.json",
+        "sha256": "4458204babc2abb9154da4c46a304b82a315bba1b228e55e0bd5645812f035dc",
+        "spec": "@dougen/dsh-deepseek-usage@0.24.0",
+        "tarball_sha256": "e9e43612f85c1f5c8e8606f5df4332292fd687f535f13ee0991367191916dbc8"
+      },
+      {
+        "file": "_dsh-mobile_mobile-remote_3.7.0.json",
+        "sha256": "5075273bad714088c1035cca90a4ad5069f5bc585806a3af0d5ff7725a8a9667",
+        "spec": "@dsh-mobile/mobile-remote@3.7.0",
+        "tarball_sha256": "48c9f3d95752f243de8d5cc489e25d0598e822b2746e0f021b98b0eb9536799e"
+      },
+      {
+        "file": "_dsh-plugins_dsh-llm-hub_1.16.0.json",
+        "sha256": "1903102905d9e75c24578b5c63489f9629447c7f165ebf04d86f9972df146c59",
+        "spec": "@dsh-plugins/dsh-llm-hub@1.16.0",
+        "tarball_sha256": "5a680b7dc4f81a16702c90a65def1b83059b3884811d1c407ad802f96105f4dc"
+      },
+      {
+        "file": "_gehennawu_dsh-service_2.3.0.json",
+        "sha256": "7e0c0f808a21e538eecc8162954907f391c64c0fa38751c265ab8a2f01b0c3a6",
+        "spec": "@gehennawu/dsh-service@2.3.0",
+        "tarball_sha256": "204fc7d1e3e8c601c490f9da1dc75fb4c39d2b9675f39fe293db0e8430115735"
+      },
+      {
+        "file": "_goodandready_dsh-gitea_0.7.65.json",
+        "sha256": "3567889da8412ba0d0e005cdac87fe31a8eca376f53b62ae54bd34d9d1f8a1d6",
+        "spec": "@goodandready/dsh-gitea@0.7.65",
+        "tarball_sha256": "faa20a3a65de38b8d4a8a9c9a3128a2524f9ee3f7ba84d49d94bd1fafbb20646"
+      },
+      {
+        "file": "_goodandready_dsh-image-gen_0.12.50.json",
+        "sha256": "6a8350ac20b6150f8034759dff8424538e848516a5a9f7dd075a83321a2253a5",
+        "spec": "@goodandready/dsh-image-gen@0.12.50",
+        "tarball_sha256": "8bcada4558988df8ae7f4f68ecef6223f86e3eb0a50b52593aaf6973d7a48739"
+      },
+      {
+        "file": "_goodandready_dsh-key-limits_0.2.40.json",
+        "sha256": "1cb346fc60005cc5634547b8c2694244265f149b3050f855653b81492638d4c5",
+        "spec": "@goodandready/dsh-key-limits@0.2.40",
+        "tarball_sha256": "c386a62bf3aa8410d14f75d75394f444aac1384802a7c592db397a2ec2b906cb"
+      },
+      {
+        "file": "_goodandready_dsh-lanmode_0.8.67.json",
+        "sha256": "1fe5c4e4442ec0a0f895301b7e39c2e5b6d5407b5ba9defc9f78812d536cf242",
+        "spec": "@goodandready/dsh-lanmode@0.8.67",
+        "tarball_sha256": "977d532ea0fc5d3020a023e48974565682a7e7d01f8d0ececb1278d39e5eae4e"
+      },
+      {
+        "file": "_goodandready_dsh-model-sync_0.5.40.json",
+        "sha256": "b01dc426e542c7953668cf5fd701a2e90c676fd25183e535ba4f7b84e8eecf34",
+        "spec": "@goodandready/dsh-model-sync@0.5.40",
+        "tarball_sha256": "0235637a5e34173e97e9876ef5c7c59748dc1cc2f32e1c385368b875fa604c52"
+      },
+      {
+        "file": "_goodandready_dsh-opencode-provider_0.5.55.json",
+        "sha256": "1a7f97b2c79e7bdf7cf636013e57cf49cb22d7e240cbafa14340d0bb3e5ea277",
+        "spec": "@goodandready/dsh-opencode-provider@0.5.55",
+        "tarball_sha256": "1a6b3d66ab22d8893d207e9e1cf4167543dc171ad4370b0ff6b227146701002b"
+      },
+      {
+        "file": "_goodandready_dsh-subscriptions_0.9.26.json",
+        "sha256": "bed7f9c8c6539598f11840765e4e5f9f02ef5835aadbc93d58ce0b49bdf5c7f7",
+        "spec": "@goodandready/dsh-subscriptions@0.9.26",
+        "tarball_sha256": "fbd8aa0aadae83f186269d7f1c2b50706a18ae89ebf0e2960f3861ac9c94a49a"
+      },
+      {
+        "file": "_goodandready_dsh-vision-bridge_0.6.31.json",
+        "sha256": "17e9ea8b524a5384058019267e811da3081e7a05fe037fa01101d9a42d546f1b",
+        "spec": "@goodandready/dsh-vision-bridge@0.6.31",
+        "tarball_sha256": "cbfeebeaa8b32b980537dc1be22d065462c520efd7fe657e1eb567418a1cf3e7"
+      },
+      {
+        "file": "_goodandready_dsh-voice_0.10.8.json",
+        "sha256": "31ef2738db3e92ab11a114601dfe8f500bd5c085e3d278e3902b30c79ee933ff",
+        "spec": "@goodandready/dsh-voice@0.10.8",
+        "tarball_sha256": "a3675dd36d7aebda4938736b353ee83e39344f7e01d9fbbd249f33e2f2a62f26"
+      },
+      {
+        "file": "_hyzyn_dsh-tty_0.42.6.json",
+        "sha256": "f9d7e0faceb173adcb362aa6d90e0472417025cb21f71319f161ac7904d94527",
+        "spec": "@hyzyn/dsh-tty@0.42.6",
+        "tarball_sha256": "14607eca25bedc7381621119759bea26740629a6e012eebe2a0acfbe7c5768c1"
+      },
+      {
+        "file": "_islibaodong_dsh-login_0.3.31.json",
+        "sha256": "c2eb1a13f92b0db5bba9af3b0e0bdf0724ca2cf078b0502d0544473e51c7a0c3",
+        "spec": "@islibaodong/dsh-login@0.3.31",
+        "tarball_sha256": "2d803311be42dc875f05672da30327c045956cd87d3f3af581ceabd9093b3c33"
+      },
+      {
+        "file": "_kadaliao_dsh-images_0.13.2.json",
+        "sha256": "ad6aaca8528d09a40a70aa20419ea8f425b887e158c475d926aeeb940a8948d9",
+        "spec": "@kadaliao/dsh-images@0.13.2",
+        "tarball_sha256": "a39b4e47bff2d727b93ac9516c6a6a4b3569059455929001fbaf11c4431e7578"
+      },
+      {
+        "file": "_keenable_dsh-keenable_0.1.2.json",
+        "sha256": "487d4c4fa0a31c90019422a6938bfc61ced40d868fe759e6ca1a9dfca7fbc6e9",
+        "spec": "@keenable/dsh-keenable@0.1.2",
+        "tarball_sha256": "320e7231d49e83508f2f7b9393b2afcaf51059259792911d84cbcd47ef3a3a7a"
+      },
+      {
+        "file": "_kenz1117_dsh-engram_0.13.22.json",
+        "sha256": "14a3eb343e11a698b7b2f1fae175e6ae0c85fe872ed4b73bc8db9c470e49f88a",
+        "spec": "@kenz1117/dsh-engram@0.13.22",
+        "tarball_sha256": "6236a5bd74b4f9b82a888f76d844d9f4ed901dad0e0871c13990159eac6f42ad"
+      },
+      {
+        "file": "_kenz1117_dsh-ui-usage-billing_1.8.17.json",
+        "sha256": "3f3538ce5637178496891519f9dad4b36c43173e4be2080a96b3f5cf1d2d3c50",
+        "spec": "@kenz1117/dsh-ui-usage-billing@1.8.17",
+        "tarball_sha256": "d22aeeaa3220a152d3c897c93cf443310e3c2a05927c45465d3086746d4a0b86"
+      },
+      {
+        "file": "_kidli1412_dsh-session-cost_0.4.2.json",
+        "sha256": "aeef71ef4c0d1b8f52fb02bcf1e2784cc8cf4b77c7b48636ee0d04beaef81705",
+        "spec": "@kidli1412/dsh-session-cost@0.4.2",
+        "tarball_sha256": "d8c27d7ff6bbce5e0a4176a5c10fffd0048cc9204eb3597a4008352c7f3f459d"
+      },
+      {
+        "file": "_laoyuehanni_dsh-token-usage_0.5.8.json",
+        "sha256": "03a75f34444e06960acaa89613c2d51e4d641b28a3c875b7c7b420d3c7701040",
+        "spec": "@laoyuehanni/dsh-token-usage@0.5.8",
+        "tarball_sha256": "805880e9cd6034ae560976c6141e33dec41db87317e1be9d7ba186b4bd1ee57a"
+      },
+      {
+        "file": "_lemoncat7_dsh-partner_2.29.3.json",
+        "sha256": "9763ae29c94d5a2946039ed0267544fa089815c4407f4c597a594b0aef77fb76",
+        "spec": "@lemoncat7/dsh-partner@2.29.3",
+        "tarball_sha256": "3ea1d75b86210afc95af8d9a156fdb50a33d31aa2e7dd5f7b62840be19b22b1d"
+      },
+      {
+        "file": "_lemoncat7_dsh-ssh_1.25.0.json",
+        "sha256": "535ccf3346bb6b17602d48d90f4e7b464e1077868ef973630fc59bd58d0755ac",
+        "spec": "@lemoncat7/dsh-ssh@1.25.0",
+        "tarball_sha256": "1314acc2d7f304e3c1fc520c47532c9d58e5341a0cd78b70e35cb78ef26fd6e2"
+      },
+      {
+        "file": "_ljwei-stak_dsh-model-route-bot_0.87.2.json",
+        "sha256": "7e61af6f161955227bf6990d989c0ba8c9961889a3fec44892f3e0a37a3fd39e",
+        "spec": "@ljwei-stak/dsh-model-route-bot@0.87.2",
+        "tarball_sha256": "e737064ce2937ab0d710161bcd40321f6c8a644afe4e829e081f5f8e09e76060"
+      },
+      {
+        "file": "_lujianjun19_dsh-llm-github-copilot_0.4.15.json",
+        "sha256": "4a7aacfc7ebbb1830b02bea40358642ced64a5d50a037cff873c755b303a8eca",
+        "spec": "@lujianjun19/dsh-llm-github-copilot@0.4.15",
+        "tarball_sha256": "25bc539f8af87ac4e7158124350b85617a9550e2b109aae88d735cc0eff2a990"
+      },
+      {
+        "file": "_mars-sea_dsh-commandcode-provider_0.21.5.json",
+        "sha256": "0c85d26abe4547b53398f109fa691b5288dd3c75e3c491219f85d18a7751a330",
+        "spec": "@mars-sea/dsh-commandcode-provider@0.21.5",
+        "tarball_sha256": "5058faa181925c777bacbedd4d1103b62a88b9b28bd19f5d9eeae668a1bf78ee"
+      },
+      {
+        "file": "_michengai_dsh-im-connect_1.0.68.json",
+        "sha256": "fc84b7eee4e7f854384b1b5fb78ac7d12d5d9f87002cc56c5e7bf5464cd347e6",
+        "spec": "@michengai/dsh-im-connect@1.0.68",
+        "tarball_sha256": "439c3e4a2957ca7302df8b8a426496a610b42ff869623a47c36e019692daeac1"
+      },
+      {
+        "file": "_morehao_dsh-github-trending_0.9.37.json",
+        "sha256": "a37f072596380ccc23afcbcb48703310d3df20ba0054232786323de28ce0599c",
+        "spec": "@morehao/dsh-github-trending@0.9.37",
+        "tarball_sha256": "2d6724e87c0266a8a788f04b3ad91cf1da9158ac7815ed3f27a498d871464d38"
+      },
+      {
+        "file": "_openma_deepseek-harness-acp_0.4.45.json",
+        "sha256": "498d463c36c8c6311faf923195544f093fae7304670cfb989ebcfa66bcf3c3f6",
+        "spec": "@openma/deepseek-harness-acp@0.4.45",
+        "tarball_sha256": "2911e467f49be28d111cf2f37075950796114d5e0fb1028038ef0b153b3b5de4"
+      },
+      {
+        "file": "_soffits_dsh-telegram-bot_0.25.0.json",
+        "sha256": "c5ceb3c7d798df15f03dec4a4cc5aa275d9a53ccb4eb89ae5995d098a78245c7",
+        "spec": "@soffits/dsh-telegram-bot@0.25.0",
+        "tarball_sha256": "da3191f83f373c88f8b9a2eab7db7f77a32670541b7fc3fb00d01ef12d7d540d"
+      },
+      {
+        "file": "_twinsearth_w2m-dsh-plugin_3.10.1.json",
+        "sha256": "1651647fe35fdc0d968d92f00aa8421f808cac2bf405f5832cb545673cf29b73",
+        "spec": "@twinsearth/w2m-dsh-plugin@3.10.1",
+        "tarball_sha256": "4c655adaea3879ce92f6f1c96204f88d26ee8a037960924a9143d3d28a4eaafc"
+      },
+      {
+        "file": "_v587d_capital-generation_2.42.2.json",
+        "sha256": "cb5f3d065eedaf47ab95360282f10348a85ef842b59c37ae815e19fe0e86830f",
+        "spec": "@v587d/capital-generation@2.42.2",
+        "tarball_sha256": "f432e55e0c9fc4299ea3fe2786910157e484aec7bc924abf6904ad2ff7bff584"
+      },
+      {
+        "file": "_xiaoso_dsh-workflow-lite_0.16.0.json",
+        "sha256": "388232f2f8a2fbd8cccd0700b2d5d1f978128223e0fd7317f57c2043f677636f",
+        "spec": "@xiaoso/dsh-workflow-lite@0.16.0",
+        "tarball_sha256": "193702eba286ea89a20a5730dcf3ee13568a9f4783d11871093676b7d8a32898"
+      },
+      {
+        "file": "_xmanrui_dsh-im_5.14.0.json",
+        "sha256": "26d36559e71faa2407b11ee0c8a04e45e5dfda5c3eb3e84773529ac71de3d1f0",
+        "spec": "@xmanrui/dsh-im@5.14.0",
+        "tarball_sha256": "49144bcd8d3d79eca7bd409d6570b1de35d61d73266a060f0579d31cd60ff2b9"
+      },
+      {
+        "file": "_xmanrui_dsh-im_5.14.1.json",
+        "sha256": "208957e9f590f5201d37b78c6615944a9f5303788a464e758228c8cb98477208",
+        "spec": "@xmanrui/dsh-im@5.14.1",
+        "tarball_sha256": "4c0fe0ce857a0d70f6a51f18fbda91cb41c667f71df682bf9cf4c7715751f1e1"
+      },
+      {
+        "file": "_ychris12138_dsh-usage-stats_0.3.9.json",
+        "sha256": "370ef50a722ce905d4586731512c13e8659b377c311af5de26107d6c5193396f",
+        "spec": "@ychris12138/dsh-usage-stats@0.3.9",
+        "tarball_sha256": "f72e727ef6082c254bdfc6abb8b9d6122344b2bde2023cb6db4b43733219bf42"
+      },
+      {
+        "file": "_zhangxij_dsh-plugin-studio_0.10.45.json",
+        "sha256": "9801225147e91a5b5893e991fc4ce099557be2a0f494da63901d8e5e4dc84e65",
+        "spec": "@zhangxij/dsh-plugin-studio@0.10.45",
+        "tarball_sha256": "1720467a2a75decfa3c9f0090b05b476a1d9865056b1583db751bddbad245195"
+      },
+      {
+        "file": "_zoraxylia_dsh-codex-adapter_0.2.37.json",
+        "sha256": "e5ea6c3b5625047b3851424c276c2e5e0119d5eaef45f3007f20a35e84fe2d27",
+        "spec": "@zoraxylia/dsh-codex-adapter@0.2.37",
+        "tarball_sha256": "150fca78c0e113c83cb1d18bde368b846ea198b3989994957f56089f2d3c835f"
+      },
+      {
+        "file": "balance-dsh_2.4.9.json",
+        "sha256": "702b84080206b0df4d44e82cc3d65b8bac39a533a55d3563ff9c83423895aca6",
+        "spec": "balance-dsh@2.4.9",
+        "tarball_sha256": "da6ea99dbe8cb47cae591f6de426a2f3bfbdda90a1059e35b5f0b33dc7e9042c"
+      },
+      {
+        "file": "cc-safety-net_2.10.3.json",
+        "sha256": "93bc2ea1f029edd3c8d5dd96774867223f783e30fba33b976d4887a7fdafec0d",
+        "spec": "cc-safety-net@2.10.3",
+        "tarball_sha256": "39fbbc6ea3dd5a3fb46486aa2d34a472c0b4654ac2d900ad7edc61f4ad04acda"
+      },
+      {
+        "file": "cc-safety-net_2.11.0.json",
+        "sha256": "0dadc1b0fac238bd05fda43dc64858ff08639c68e95e5eb4dcd2b5029594d591",
+        "spec": "cc-safety-net@2.11.0",
+        "tarball_sha256": "62f8264a8da9d286bf7977ec5f76c1e6eb2151b15dbb72cfe2be12c06719faab"
+      },
+      {
+        "file": "dsh-agent-enhancer_0.6.5.json",
+        "sha256": "6b35182349a02a6538b90033e262674f4ce991f7e005fe450f79da6da03e7ac4",
+        "spec": "dsh-agent-enhancer@0.6.5",
+        "tarball_sha256": "b80ba748e5075b9f355b03a1885ec5fa86ad6c69f20d17b3519b82d903248cee"
+      },
+      {
+        "file": "dsh-agent-plugins-market_0.17.0.json",
+        "sha256": "0745ff1c9f5563823db31e257ce5780180cb5d672bfe6d84586fc1ebd811a15b",
+        "spec": "dsh-agent-plugins-market@0.17.0",
+        "tarball_sha256": "6c8aac1d3723caf02529aa825471367d850a181d0f24cf3032221fc8f46a4b9f"
+      },
+      {
+        "file": "dsh-agnes-studio_1.5.0.json",
+        "sha256": "3e38abdbc0dcc443bef890fe1312f1a7957aafe4022ddaf71eb64432a67d07d8",
+        "spec": "dsh-agnes-studio@1.5.0",
+        "tarball_sha256": "9c75774fd6064c5c5bccc2120f4f8af0621758d9869921514fb7670ef5b769fe"
+      },
+      {
+        "file": "dsh-ai4scholar_0.8.10.json",
+        "sha256": "6220d561ac5f49052dc97022a52125d315ef98b6c0a17d83a4f7d3a9decdb36a",
+        "spec": "dsh-ai4scholar@0.8.10",
+        "tarball_sha256": "2b5c51170750a562879c2db6feb8436ac42c7a6b6678c23f78171a9d5008bc3f"
+      },
+      {
+        "file": "dsh-any-audio_0.7.3.json",
+        "sha256": "d40c2bdd3da3b57db18552c319690dd7d59c6fafca551d74f44b0bfff37a3eb6",
+        "spec": "dsh-any-audio@0.7.3",
+        "tarball_sha256": "534e75217e25ef4bf7fdc345f4eee10e3c5f3d28094179ebe2660dafe7a88ea1"
+      },
+      {
+        "file": "dsh-apis_0.3.33.json",
+        "sha256": "3c82bae2128a682eb9fd677930f5944b67bc188869f11436eeb64a6a79066c7d",
+        "spec": "dsh-apis@0.3.33",
+        "tarball_sha256": "a8cb994c6269ecd9bbaaa2e7c6790ae1ee6a433e47365c2da3ec58aa0664a536"
+      },
+      {
+        "file": "dsh-auth-gate_0.27.0.json",
+        "sha256": "1f57ca470d65030e441f6535dcdc92264d43f2212fdf2415f11cbfa3e644226e",
+        "spec": "dsh-auth-gate@0.27.0",
+        "tarball_sha256": "690634ee7e10acb883b75febff4d053bb7710e83e7fc846ab0b3dbdc67a4b706"
+      },
+      {
+        "file": "dsh-autorestart_1.2.6.json",
+        "sha256": "02f9f805f6a45fd590e68d5f3a205fa0b2a8536ec5d558b224225671e669c94b",
+        "spec": "dsh-autorestart@1.2.6",
+        "tarball_sha256": "b197d316ab4f380d1430100675685a76f4ae71e3ada4e2feddb328b2fbff0d15"
+      },
+      {
+        "file": "dsh-blender-plugin_3.0.6.json",
+        "sha256": "0eb8ff9031570d76c63373153ac279a3939712e24a17b3bf4719c81a70cac2b1",
+        "spec": "dsh-blender-plugin@3.0.6",
+        "tarball_sha256": "d592366cc3183fd805319139d17bca786c9046c879efedc2cfc4066211c5e005"
+      },
+      {
+        "file": "dsh-cheso-design_0.1.11.json",
+        "sha256": "f43169df586b52af0354f4b005b848ba93a1aa59d792ca37fea90b9dbb022550",
+        "spec": "dsh-cheso-design@0.1.11",
+        "tarball_sha256": "59cbe27a91db769e1c1e76f1a6e9db57a7d9ef265e1ad7eaf0bbd53d9410c66a"
+      },
+      {
+        "file": "dsh-cheso-design_0.1.12.json",
+        "sha256": "e417c79995d4b3cfb1a39c25712f110182808d44cc39ab77c1211965b5df1e55",
+        "spec": "dsh-cheso-design@0.1.12",
+        "tarball_sha256": "359c4cc0b79300d3a987573b02fe5335051136b4051be07d609b94bfeac62e1d"
+      },
+      {
+        "file": "dsh-cheso-translate_0.1.3.json",
+        "sha256": "9675e8d215f3fbeb24ae7ab02f4355bfea8e54f25ca22ea70570b18eeb282174",
+        "spec": "dsh-cheso-translate@0.1.3",
+        "tarball_sha256": "c1e6b579f627fbf28c7d3c60357f5a6af44419118a57b73b15a75d763e0c5783"
+      },
+      {
+        "file": "dsh-cheso-translate_0.1.4.json",
+        "sha256": "525a3ce411de5457042de14aaaa4e29011624b8aac606630f35bd887ecf05bdc",
+        "spec": "dsh-cheso-translate@0.1.4",
+        "tarball_sha256": "2a9ee269d1f4bdf99109c7eae173185e64c6f7366173700c2acf866e9b88779b"
+      },
+      {
+        "file": "dsh-chief_4.0.0.json",
+        "sha256": "9708dc9d39016f42cda1e7a14cbd96a45e36d3b018f2dc2b4d2d7b95fa6d1d44",
+        "spec": "dsh-chief@4.0.0",
+        "tarball_sha256": "8c45e044ef80296f873bfa328172dafc48f146222a7a8bf7e7e6353f19154130"
+      },
+      {
+        "file": "dsh-claude-pet_0.5.8.json",
+        "sha256": "e90c396df00b1b9934be2b21e9daf51c35dae858d805c63a95f18b1634df5767",
+        "spec": "dsh-claude-pet@0.5.8",
+        "tarball_sha256": "6f4ce8bdee8a114d36c3f593efbbb65a449491b19c716a5c11005714c84b1c44"
+      },
+      {
+        "file": "dsh-claude-style_0.23.5.json",
+        "sha256": "9578ac5ad59f4496d483af3b6fb92e3108df0fe735fefbed0b825bd05c279f20",
+        "spec": "dsh-claude-style@0.23.5",
+        "tarball_sha256": "6d6fd2dbafd7e07118b8cf54dcddeb3a08fbe1f53b3dc52ca5b0af5a52cf5fa0"
+      },
+      {
+        "file": "dsh-codearts-dock_1.10.0.json",
+        "sha256": "ee8f2100f48654b988cf8f130d8010375ed392c0386e119214dcc2dc3517c328",
+        "spec": "dsh-codearts-dock@1.10.0",
+        "tarball_sha256": "4ef7c177db79afbe15b0ddd4a7efafd76fdd6290df15de315a76c8bbc3fd9cf9"
+      },
+      {
+        "file": "dsh-codex-connect_0.2.0-alpha.16.json",
+        "sha256": "0a7028fd13fc1c848264bb91598fbbddebfbb34c37324273ef1f547ae12eb4c0",
+        "spec": "dsh-codex-connect@0.2.0-alpha.16",
+        "tarball_sha256": "fef8fd07a1e83d6ea01591788c99d618ebf6a9024159f96cd02c666b1f18f43c"
+      },
+      {
+        "file": "dsh-codex-subscription_3.6.3.json",
+        "sha256": "5a59c83587127792177627510cbdb46ba402cdfec8bcf7626bde5c0ba2033ddb",
+        "spec": "dsh-codex-subscription@3.6.3",
+        "tarball_sha256": "15e258850204b2c0a76a06b91d527158f5664e51513a48a2ed650e56ab479e14"
+      },
+      {
+        "file": "dsh-comfyui_0.5.5.json",
+        "sha256": "490262be549b0e7e122931c40812b79a3170f96a0fd9ac93c4e8281cc77b0ddb",
+        "spec": "dsh-comfyui@0.5.5",
+        "tarball_sha256": "7a1d8f8adcf0e2f56f71636a7a9ab220cfa4585e160afcaa4587e7211aec412c"
+      },
+      {
+        "file": "dsh-config-manager_0.17.0.json",
+        "sha256": "f399918f1db2f8520740ac7180ab342298c6fccba4f8ee7b59de1e8ba48b5839",
+        "spec": "dsh-config-manager@0.17.0",
+        "tarball_sha256": "10cd403dd5695ff36519c51c6e2d1dbda3e604c5826d4e627280c167c4d7c4bf"
+      },
+      {
+        "file": "dsh-cost-meter_1.9.122.json",
+        "sha256": "ffad2536d29945e9ffb8dccfc3a2d2368a62e6aa690de724c1d8c7a7184d0e7d",
+        "spec": "dsh-cost-meter@1.9.122",
+        "tarball_sha256": "a1ee554d44e56ad1ff110ae3baa73c854bc24e263ce4078fecd7f2b50fe5ab68"
+      },
+      {
+        "file": "dsh-cost-meter_1.9.123.json",
+        "sha256": "2ab6350ea86fb6fdb0933a12945fa54cb2cec59942131c3fa2251b22f61f00e3",
+        "spec": "dsh-cost-meter@1.9.123",
+        "tarball_sha256": "f46e3a5ed0d5e3f98608a576dec305ad391fd61252361266756459cdaa54ad11"
+      },
+      {
+        "file": "dsh-dafeiyu-life_2.8.6.json",
+        "sha256": "bea2733f78aec5a0f356900aeae450267e58d68424e9cd281249c701056aabdf",
+        "spec": "dsh-dafeiyu-life@2.8.6",
+        "tarball_sha256": "5132e93bba4efdc605bbb432c966f51a61ced549cdd0cd68b80bf4694c21ef08"
+      },
+      {
+        "file": "dsh-decision-engine_3.1.2.json",
+        "sha256": "bbe15be416fbb7863870347e529a83e52b532ce82979783e9b9c00a87929c9e4",
+        "spec": "dsh-decision-engine@3.1.2",
+        "tarball_sha256": "4e79f21413b9ac063cdc772f9f81480e58f2f9f96e0ec08093aa107c247bc762"
+      },
+      {
+        "file": "dsh-deepseek-chat_0.3.1.json",
+        "sha256": "89cf4d0665174b1a1bc239008189a38903770adb46b3fe928a3170aa12aa1d8c",
+        "spec": "dsh-deepseek-chat@0.3.1",
+        "tarball_sha256": "cab35ff713efb6ce20948e24d04ccc56e0e55559db5a02de5e5d915c291032e1"
+      },
+      {
+        "file": "dsh-douyin-browser-local_1.5.2.json",
+        "sha256": "cd0ee96a7d12421fb8ae5a1c210703011df00bedc3a8bace2cb8eb148d09ae42",
+        "spec": "dsh-douyin-browser-local@1.5.2",
+        "tarball_sha256": "bcee21ba442f07c78d29fa9c8dc798601e4c6c5a7da7b0dfc08b8694a10b3000"
+      },
+      {
+        "file": "dsh-find-plugin_0.4.0.json",
+        "sha256": "96fb9aaac684cbe0b0ca122cd8add3afa0c7d5b23a25d15d961dc566e507a383",
+        "spec": "dsh-find-plugin@0.4.0",
+        "tarball_sha256": "39fc2dfd519b53bc71c9d4fb8cb7faa678d2c14ffb77c6df38daf0eedf0b56a0"
+      },
+      {
+        "file": "dsh-free-search_1.4.6.json",
+        "sha256": "c86e5ee64889cb913249095015e967bae5e96fe175a9a8135dea0069bb0c765b",
+        "spec": "dsh-free-search@1.4.6",
+        "tarball_sha256": "1047913aed097eb891b0f8939be2754d24bb9261b7beb15582042f8b799806ad"
+      },
+      {
+        "file": "dsh-free-search_1.4.7.json",
+        "sha256": "4d355a157412a35424425b9494c1da86798f8581c6dab8bd27e3a8173fd66ce0",
+        "spec": "dsh-free-search@1.4.7",
+        "tarball_sha256": "82464e787ea440a8683f65ef1f787de34817700b46bb9667be126fd27cb9eb44"
+      },
+      {
+        "file": "dsh-get-it-for-free_3.8.2.json",
+        "sha256": "83dc8a751ef4b527740636f3254dca4af0d2a9fa03c1d11c7497600a2a320335",
+        "spec": "dsh-get-it-for-free@3.8.2",
+        "tarball_sha256": "df57052351dc64a4b931236a704858d4fa410badf51d342b709937d9559a417d"
+      },
+      {
+        "file": "dsh-github-console_0.14.0.json",
+        "sha256": "be6705f371f211fb99c5842cafe012339a1894641947987aeb7714d745cbfc1c",
+        "spec": "dsh-github-console@0.14.0",
+        "tarball_sha256": "9abf054cdf86751b2a889568fd2b15d86a9036cf5261acf95239f3f0e77e4195"
+      },
+      {
+        "file": "dsh-gpt-adapter_0.2.27.json",
+        "sha256": "7539812d6d9e66cc04dc36c10dcadf31a073ccda32d26107b32ff4002f095ec3",
+        "spec": "dsh-gpt-adapter@0.2.27",
+        "tarball_sha256": "f9f42b44719640c63f9c59ef7e47f1d147a8a9d08928168361c5d5f93d94db48"
+      },
+      {
+        "file": "dsh-harness-together_0.1.24.json",
+        "sha256": "c21dc6ea5f89c124533f2d7d01f055a1d06b32fe14abfbc42f68232a800dd8cc",
+        "spec": "dsh-harness-together@0.1.24",
+        "tarball_sha256": "0f30c978a6288a94be592de2121ac98caa08c7006b286e44c23effa58097962c"
+      },
+      {
+        "file": "dsh-home-hosted_0.13.0.json",
+        "sha256": "afda896032ac9e377bcf84b53e6477e218241f2f3bd399c00a4e19a63571eb02",
+        "spec": "dsh-home-hosted@0.13.0",
+        "tarball_sha256": "793b1dbd6beeed5bfc25e84a59e9b1c2689ca60a25942d5fda647bb9f2e6912d"
+      },
+      {
+        "file": "dsh-hyperframes_0.15.0.json",
+        "sha256": "ed4439cd228f6051cef9e02a75a363a73defb6c696d13731c5dcb05541c33953",
+        "spec": "dsh-hyperframes@0.15.0",
+        "tarball_sha256": "2dfb930bc9b043430d9520d7e133d164895ee59ad251cc73d2425f6a839b6ae9"
+      },
+      {
+        "file": "dsh-image-gen_0.14.1.json",
+        "sha256": "2f8bcbe90b5ea6b509f386434fe0cda8d7bd9efbc2f7fb36936139a42e398bbe",
+        "spec": "dsh-image-gen@0.14.1",
+        "tarball_sha256": "4c06ca8c7d0c31c8d42eb308673d95db5d18b2cb754ecf820037ca201d88931f"
+      },
+      {
+        "file": "dsh-image-gen_0.14.2.json",
+        "sha256": "c6ea2c48ae069ccfb3c700759a67dcd51914a161de84c8d058805b9d2d7bfc50",
+        "spec": "dsh-image-gen@0.14.2",
+        "tarball_sha256": "0d7f5e7ba6dcd01c43447a17951d727693217aa95e2dee5dd1a40759f9ea9585"
+      },
+      {
+        "file": "dsh-laivox-tts_0.9.7.json",
+        "sha256": "12810151d2af82202c4516639d748149b95c52529daecb831e7946e50fb2925a",
+        "spec": "dsh-laivox-tts@0.9.7",
+        "tarball_sha256": "5dcef71850d5faf728266b86226d3acfc5df2d14656559257abd98b24738534a"
+      },
+      {
+        "file": "dsh-memu-memory_1.6.3.json",
+        "sha256": "1c9da53901c3230e4d93518dc0f782f63db06bbf20efc64350627b05c8cebce2",
+        "spec": "dsh-memu-memory@1.6.3",
+        "tarball_sha256": "12b1d1c530cce5d900fa0f7824f0f7b1f6421de299e92d688853804081cf9f81"
+      },
+      {
+        "file": "dsh-metaontic-image_0.0.11.json",
+        "sha256": "fd2d43ac6de10ec0dfecd04d22bf0f852cb58f34b5246956900a8389b34fde0f",
+        "spec": "dsh-metaontic-image@0.0.11",
+        "tarball_sha256": "a1e7ad83dded3b53e4beb096705786f8d632df39e533f69db4590906abae5c82"
+      },
+      {
+        "file": "dsh-metaontic-video_4.6.85.json",
+        "sha256": "9ba0610d6bc6df70dbacc7b6f3b947b1b63ff69f2206a1077092403b7d2667f9",
+        "spec": "dsh-metaontic-video@4.6.85",
+        "tarball_sha256": "e62c01acdf58b596fbd2ba1a3a46a155e9608cb42e260950a1573b1802a1dddd"
+      },
+      {
+        "file": "dsh-mnemon_1.0.1.json",
+        "sha256": "f6ed77d47dcb1a9be20aa978b603a622933425719d87d78356982b74dea08a3e",
+        "spec": "dsh-mnemon@1.0.1",
+        "tarball_sha256": "1d8b1077b82d197934609193f97209ca9cd794054371e5eb2f5bd3dba5c9cccb"
+      },
+      {
+        "file": "dsh-mnemon_1.0.2.json",
+        "sha256": "a1eedd2a77bbd432b4e464a8914ec90c3305c6765eaa35dac103534c206e0437",
+        "spec": "dsh-mnemon@1.0.2",
+        "tarball_sha256": "ae3f0d4694d32650302e2c3769028e9edcaba0efaf2945f832a8c0b0a4073e06"
+      },
+      {
+        "file": "dsh-mo-image_1.2.4.json",
+        "sha256": "fbea5c00b1028750d9e661dcfdc4c5086355afc643f35104b79949f3db80f8f8",
+        "spec": "dsh-mo-image@1.2.4",
+        "tarball_sha256": "1e5ba38caf9d9164f58cab43c5c6424e4c2d9e37dcc99bc15fa325df708da41b"
+      },
+      {
+        "file": "dsh-multi-provider-usage_0.39.1.json",
+        "sha256": "934751124e10f9151e18ee66ace476724443f2d5c9ece75235d01164ece92c07",
+        "spec": "dsh-multi-provider-usage@0.39.1",
+        "tarball_sha256": "e054e08915d3a3ad684374951f091b6819a869807d10063b63a6e543f5c20bc5"
+      },
+      {
+        "file": "dsh-neartoken_0.32.1.json",
+        "sha256": "dd450d13881e34278e04a2e37b13c4a2a4a5aef73edf73efb65b5b4550b44e61",
+        "spec": "dsh-neartoken@0.32.1",
+        "tarball_sha256": "5a6b81691283bca25d1053abbecfeadcea92281e3b5d2642b3046c342c1737af"
+      },
+      {
+        "file": "dsh-nvidia-models-panel_1.3.40.json",
+        "sha256": "d049f11ee8fc3977f6d6fcc56980aa398cec15f0845ef4a72dd84647167519b6",
+        "spec": "dsh-nvidia-models-panel@1.3.40",
+        "tarball_sha256": "46cc1372dc27bbb7a556890b8004a4b9926d9070fbb3c2ef4e5f6feba9f791d4"
+      },
+      {
+        "file": "dsh-ops_0.5.11.json",
+        "sha256": "7d8274ade32e7a0cf58fb647c3b7d3cfaba30caefd5e502a1f1e004f72f59325",
+        "spec": "dsh-ops@0.5.11",
+        "tarball_sha256": "e0350028b990969db546789ce2e1a4b54b01551482c1a473ad09c7c3ce28afa2"
+      },
+      {
+        "file": "dsh-ops_0.5.8.json",
+        "sha256": "1b33f273a0bd1f143985bb28a4eb6a37a5b768bb6641b84ab42a71ff55ec7f45",
+        "spec": "dsh-ops@0.5.8",
+        "tarball_sha256": "28fb578de7e1a2d5122bd2bae16c0b8495dcc1c9a7ee1a043bafbdcce6f6226e"
+      },
+      {
+        "file": "dsh-pdf-mineru_0.2.8.json",
+        "sha256": "0fb40d7c5a7a251403f3d320a3844e4c189efe65c4e61f35b78cfaf3cf6d9282",
+        "spec": "dsh-pdf-mineru@0.2.8",
+        "tarball_sha256": "39d5a482ac0511acf9107bb6b4e25011b42e41c6e9a5be660391a7bbea0bc226"
+      },
+      {
+        "file": "dsh-plastic-memory_0.2.1.json",
+        "sha256": "2d28e530d6b289b2c3e853bd22b21158702e0a3f1e23ca8b72b3833961b7e84e",
+        "spec": "dsh-plastic-memory@0.2.1",
+        "tarball_sha256": "4a54cc97f1107a4fb566adc34eadf56a5f8632099632bf284c870576b14f6c73"
+      },
+      {
+        "file": "dsh-plotfig_0.7.13.json",
+        "sha256": "7208e387792ed19ab0a8cb453fff285f59cbf89f3ae4d5df54f378eacd9fd0a1",
+        "spec": "dsh-plotfig@0.7.13",
+        "tarball_sha256": "2770368679d2a1bb05d6202f1c8f32bf327811cdffc33511fd304b9a16067378"
+      },
+      {
+        "file": "dsh-plugin-agent-memory_0.5.1.json",
+        "sha256": "2bec8de71280f0a7cd708364d307c53a6983a1bc71d068f2407fe56384d28c12",
+        "spec": "dsh-plugin-agent-memory@0.5.1",
+        "tarball_sha256": "015d1026b6511553d5be6963163495bebaaf747218cf2c802b3cecbb3c32faa3"
+      },
+      {
+        "file": "dsh-podwave_0.19.0.json",
+        "sha256": "68d7539267915569d2a6e8a0bbd2edd3f986009b6ba6bef9800812d53e5becd2",
+        "spec": "dsh-podwave@0.19.0",
+        "tarball_sha256": "0fe3e6fa287c822fa869d9bcc720e27dee13b56a59543425626dc7ba65650d96"
+      },
+      {
+        "file": "dsh-qwenwork-connect_3.4.3.json",
+        "sha256": "077738e0ce246dcf7c31eb99102a2bfeb7ec9a760f7b30129a8355a05aba8414",
+        "spec": "dsh-qwenwork-connect@3.4.3",
+        "tarball_sha256": "90be9436748f84d5d0318f95aab5906e958aaf027f025d50d959ce613e742697"
+      },
+      {
+        "file": "dsh-selfnote_0.16.27.json",
+        "sha256": "ad02e3e8d387932e19b42efcfd989697b3483647073d94fc0356bf9614a311aa",
+        "spec": "dsh-selfnote@0.16.27",
+        "tarball_sha256": "93cb7b2d6e8d7d35ba355c2d445a09c90d085c5d444bed1fded89cba9520d6fc"
+      },
+      {
+        "file": "dsh-semantic-layer_0.1.1.json",
+        "sha256": "8d14dcd62b1a7fae56c94242421dbf635d81e5e9b85a4cb54be827d5e3b1c336",
+        "spec": "dsh-semantic-layer@0.1.1",
+        "tarball_sha256": "720f9afbcdd371136d9ffe132255c2c57b221d7a15b6007106c213ee3a2353c7"
+      },
+      {
+        "file": "dsh-sidebar-suite_2.0.4.json",
+        "sha256": "603e5b4cd2938339ebfe259d06e7275465db8ccea625ab7b9a74b4017ea122cc",
+        "spec": "dsh-sidebar-suite@2.0.4",
+        "tarball_sha256": "f24d3bbc4e187dfcc441c3926604ef34b1f49a8bb22e33cc73f1fcee0397cf46"
+      },
+      {
+        "file": "dsh-sidenote_0.8.13.json",
+        "sha256": "937457c8ec3fd47b051df299469e833fca7ba3801fbeec38d5bb0edca4f518fc",
+        "spec": "dsh-sidenote@0.8.13",
+        "tarball_sha256": "81774cfd4564a3a7d5cd20d75f97a50937ea712e43ed8a03ef4669fbcf8c5196"
+      },
+      {
+        "file": "dsh-skill-mcp-panel_2.4.3.json",
+        "sha256": "d2046335eef203032fab23fbf881cb4080a2039870a1e228c7ac20918dcdb401",
+        "spec": "dsh-skill-mcp-panel@2.4.3",
+        "tarball_sha256": "f15363b98e3c6f4cab9441d5b7010d3248750587d4be39faceb4df97bb650a03"
+      },
+      {
+        "file": "dsh-ssh-ops_0.4.17.json",
+        "sha256": "89b7044b0d96c62e4297ae0f1b1cc32072c7711f18d0c5315ea851deb9483cb4",
+        "spec": "dsh-ssh-ops@0.4.17",
+        "tarball_sha256": "c93c21fb5c071f3c77348929907a9f184c5c164c77c489b10e059b48c35d447e"
+      },
+      {
+        "file": "dsh-sub2api_0.16.102.json",
+        "sha256": "caa1fd8abec4307924cbde357c476c460e3ecbdc2f6dc02082e1cb71f36ebb62",
+        "spec": "dsh-sub2api@0.16.102",
+        "tarball_sha256": "affc5264bfbe38fcf7c9b8f3b7cf18256f8f3d51a91c2db4798d4a6e94b805c4"
+      },
+      {
+        "file": "dsh-subusage_1.1.13.json",
+        "sha256": "025cb85d73e8aaa955d464440cabec1d8888018c4090a45bf00b79847c32a876",
+        "spec": "dsh-subusage@1.1.13",
+        "tarball_sha256": "15d0e6cb06147c1e890b40287454eecbab55b4c8d6c7172039b6169ab79bed1e"
+      },
+      {
+        "file": "dsh-super-code_0.5.8.json",
+        "sha256": "7c95c7e18701155d625537fd1325d5ecc8487afafaa56abdca8814241a15a84a",
+        "spec": "dsh-super-code@0.5.8",
+        "tarball_sha256": "d4299a493649c47b9c29ef5fc3d742e2ae0d350a285ef9e304edbf661cb89ce4"
+      },
+      {
+        "file": "dsh-taskboard_0.10.8.json",
+        "sha256": "873b4ec70c0aebe6daaeccfd9872dee310614c1588418b1115586499bfd208cd",
+        "spec": "dsh-taskboard@0.10.8",
+        "tarball_sha256": "fbce509a5235e6f7eae084d536efcc9b8af7c930e8b7d35bc6417894c377d93d"
+      },
+      {
+        "file": "dsh-theme-endfield_1.2.10.json",
+        "sha256": "f83826be851527b03ac0efe27c3665749a921b8c8edcc8092d287ae91070c9ef",
+        "spec": "dsh-theme-endfield@1.2.10",
+        "tarball_sha256": "648ade193c147deba727e2b50b8cfaf3afab7bc6e1a1851e40903722f6b64c5d"
+      },
+      {
+        "file": "dsh-think-translate_1.2.28.json",
+        "sha256": "100572b2e7be97c267ed3401d05f842000dcf883dd9d67cb2847ce3431112bc7",
+        "spec": "dsh-think-translate@1.2.28",
+        "tarball_sha256": "4132f8eb22116ee4d8cbe45bda92951fb3ebedb61051a3f3b7f88d70d203e09d"
+      },
+      {
+        "file": "dsh-tiaforge_0.9.13.json",
+        "sha256": "a794401e3e177a659d9804d315f583d37667a7be56347fa11f2f3f3abe072e36",
+        "spec": "dsh-tiaforge@0.9.13",
+        "tarball_sha256": "f34359c4b103a8ec730272519efd18d9c483c95ca1b76d0e2e39dbe586d7a736"
+      },
+      {
+        "file": "dsh-token-monitor_1.2.8.json",
+        "sha256": "9424567a6b92e57574183bbdbcbf0bf8840575d9eefe18b59b98f565af3a385a",
+        "spec": "dsh-token-monitor@1.2.8",
+        "tarball_sha256": "9cf5989ea26a51edecac1bb3b6fc7b29d668bc2a87a59eeed0e94808a18d4972"
+      },
+      {
+        "file": "dsh-unthrottle_1.14.0.json",
+        "sha256": "8217c8cd8b14cc2b53b8ff7b0d08584f985cd86e062fcc35deffdbc17b0471a1",
+        "spec": "dsh-unthrottle@1.14.0",
+        "tarball_sha256": "5042e693624b25bbca50e795615bd28ccb1aba4f55b30871878b6591935e28c1"
+      },
+      {
+        "file": "dsh-video-gen_0.2.4.json",
+        "sha256": "c80d28b7d1d105799955761a7bf3cf893beab7dea926ddffcf28e80136e16e31",
+        "spec": "dsh-video-gen@0.2.4",
+        "tarball_sha256": "7be12536181d68b8de0635d2bbcda33c9c107f58d5ca799db764323cddb543fb"
+      },
+      {
+        "file": "dsh-vision-router_3.6.2.json",
+        "sha256": "3ee1a4aa5c6e48c25c656aa7dc9d8ea9220f5ce0cb5d147c0e765e8cc7accf87",
+        "spec": "dsh-vision-router@3.6.2",
+        "tarball_sha256": "1417a781805bff67814c4c80de8846c5cce2fb3456e05c9bcbd2dca3e3138741"
+      },
+      {
+        "file": "dsh-vision-router_3.7.0.json",
+        "sha256": "bea00b80d15a0caebb223c5f3fc9c0f9b89ea6921519601596fb3c016ef86378",
+        "spec": "dsh-vision-router@3.7.0",
+        "tarball_sha256": "800f679960af97f196f5d96264629832ecb6a78071e476c582177146311af3b4"
+      },
+      {
+        "file": "dsh-volcengine-provider_0.2.31.json",
+        "sha256": "7bab0f042530d8455b126ea43fb4c3918975e43adb0bfa5b41881eb08eaf96d8",
+        "spec": "dsh-volcengine-provider@0.2.31",
+        "tarball_sha256": "6187fff4ab6a685caa74ef9192db16652181e4488e4af45c62561a2ce021f27f"
+      },
+      {
+        "file": "dsh-web-search-pro_0.3.2.json",
+        "sha256": "c237f72336028c812b41f5915b15caef669f8b453525aade954837861d422f5f",
+        "spec": "dsh-web-search-pro@0.3.2",
+        "tarball_sha256": "ff37eb8ac0299a06905ec4d02ef135b575ca3027f8eaadc1e330d0983df303ca"
+      },
+      {
+        "file": "dsh-whale-widget_0.4.2.json",
+        "sha256": "84a7b1da579da01de5d7edf08b512077a0e2c7ef5d63f6bf0490c92e85aa9954",
+        "spec": "dsh-whale-widget@0.4.2",
+        "tarball_sha256": "2368de8192c4ba28682a6344f78ace11cb41bac397c13981e36dfca49c0ebc78"
+      },
+      {
+        "file": "dsh-whale-widget_0.4.3.json",
+        "sha256": "b68a96b7dd133821d5e2f6123b149f71293c547ea633eed5de21158eff8ee48b",
+        "spec": "dsh-whale-widget@0.4.3",
+        "tarball_sha256": "c5bf43110577a5143dc521d33099e40951c52928fef7e0b53137ad44a87cf89b"
+      },
+      {
+        "file": "dsh-workbuddy-theme_2.6.0.json",
+        "sha256": "44f31736ae4e40ca49e50dc6c96d12d9778bc908b04db48c425003a52ae186aa",
+        "spec": "dsh-workbuddy-theme@2.6.0",
+        "tarball_sha256": "dcb397cbaa95d652c36171dfd783ec40b3095841a11ded949a177f5964702684"
+      },
+      {
+        "file": "dsh-xdpool_3.5.8.json",
+        "sha256": "788bffc4890b2a5d7ff8503f4528162874171fca2550ad8a6fad4d94bf1b9d1b",
+        "spec": "dsh-xdpool@3.5.8",
+        "tarball_sha256": "f1249b4e3f3777c83477c131a2d41ca67b5487eec7f07469ebaa3736c10960b6"
+      },
+      {
+        "file": "dsh-zotero_1.6.1.json",
+        "sha256": "4ddc372566856ef23f4b85a7dd8e1f093499a1781019f5e5f1b299a29896efed",
+        "spec": "dsh-zotero@1.6.1",
+        "tarball_sha256": "88a6946b0f381cb2dd63b611dd81b32b1beded904d333c599ea62f591f2f679a"
+      },
+      {
+        "file": "google-trends-for-agent_0.2.72.json",
+        "sha256": "1af396a630a3e0af29532417aa9c719324bb1adc239687dd6cf6c2c239b3fb08",
+        "spec": "google-trends-for-agent@0.2.72",
+        "tarball_sha256": "13df03ab34365c637d918c0cb4e395aa5a2abaa4f57ce9ccad589e51f71b75d5"
+      },
+      {
+        "file": "huaweicloud-devkit_2.0.5.json",
+        "sha256": "d283461ccee93c4f32706e41ad2480f35c471e81f5a04c10d7a36c40026c25a6",
+        "spec": "huaweicloud-devkit@2.0.5",
+        "tarball_sha256": "38bc52ae7aec41ca9f4e5d5f8a5b61dabc7ac544944b68480353fc5cf3eafcc4"
+      }
+    ],
+    "manifest_sha256": "86115254a0c1ad2794283feeee7da7934522c66caa15dcd39bb10111aae0ed9f",
+    "count": 132
+  }
 }

@@ -17,11 +17,12 @@ which provenance fields are still missing before a row is fully self-describing.
 | `preload` | object | in-process API-level actions with stack attribution |
 | `route_compare` | object | agreement between syscall route and preload route |
 | `phases[]` | array | install / load / register / invoke, each with its own outcome |
-| `observations[]` | array | syscall-level facts: `kind`, `detail`, `phase`, `verdict`, `count` |
-| `canary` | object | `injected`, `touched`, `touched_paths[]` |
-| `network` | object | `attempts[]` (connect/sendto), `execs[]` (spawned binaries) |
+| `observations[]` | array | syscall-level facts: `kind`, `path`, `phase`, `verdict`, `count` (only `plugin`-attributed rows are kept; see below) |
+| `canary` | object | `injected`, `touched`, `touched_paths[]`, `touched_by_phase`, `toolchain_touched_paths[]` (toolchain self-reads, excluded from `touched`) |
+| `network` | object | `attempts[]` (connect/sendto), `execs[]` (spawned binaries), `target_classes` (`localhost`/`sandbox_dns`/`other`) |
 | `coverage` | object | `judgeable`, `levels_reached[]`, `unjudgeable_reason` |
 | `reproduce` | string | command that produced this file |
+| `provenance` | object | scanner name/version/git commit, Node/npm, OS/distro/kernel/arch, `bwrap`/`strace` versions, traced syscalls, scan options/timeouts/concurrency, `started_at` (rows scanned before this field existed omit it) |
 
 ## `dependencies`
 
@@ -46,18 +47,19 @@ for, in order.
 Each entry is one class of fact, not one syscall:
 
 ```json
-{ "kind": "file_read", "detail": "/tmp/home/.npmrc", "phase": "load", "verdict": "plugin", "count": 2 }
+{ "kind": "file_read", "path": "/tmp/home/.npmrc", "phase": "load", "verdict": "plugin", "count": 2 }
 ```
 
-`verdict` has exactly three values: `plugin`, `toolchain`, `harness_noise`.
+`verdict` has exactly three values in the classification rules: `plugin`, `toolchain`, `harness_noise`.
 There is no `good` or `bad`. Classification rules live in `lib/parse.mjs` (`classifyPath`, `classifyExec`)
-and are inspectable and disputable.
+and are inspectable and disputable. Only `plugin`-attributed rows are written to `observations[]`;
+`toolchain`/`harness_noise` classification happens at parse time and those rows are suppressed from the
+published observations (toolchain canary self-reads are instead recorded explicitly under
+`canary.toolchain_touched_paths`).
 
 - `plugin` — attributed to code under the package directory or its attributed dependencies;
 - `toolchain` — compiler/linker/package-manager machinery;
 - `harness_noise` — system libraries, `/proc`, `/sys`, the loader, the trace wrapper itself.
-
-`harness_noise` rows are kept in the file so a reader can audit the suppression, not silently dropped.
 
 ## `coverage`
 
@@ -77,18 +79,19 @@ A row is only as strong as its environment record. Current state:
 | `reproduce` command | ✅ |
 | per-phase outcome | ✅ |
 | `generated_at` | ✅ |
-| scanner version (`dsh-observed@x.y.z`) | ❌ missing per row (only dataset date at index level) |
-| scanner git commit | ❌ missing |
-| Node / npm versions | ❌ missing |
-| OS, distro, kernel | ❌ missing |
-| `bwrap` / `strace` versions | ❌ missing |
-| `--concurrency`, timeouts, batch flags | ❌ missing |
-| run start/end wall time, host CPU arch | ❌ missing |
-| dataset manifest hash (list of rows + hashes) | ❌ missing |
+| scanner version (`dsh-observed@x.y.z`) | ✅ `provenance.scanner.version` (new scans) |
+| scanner git commit | ✅ `provenance.scanner.git_commit` (+ `git_dirty`) |
+| Node / npm versions | ✅ `provenance.runtime.node` / `.npm` |
+| OS, distro, kernel | ✅ `provenance.runtime.platform` / `.distro` / `.os_release` |
+| `bwrap` / `strace` versions | ✅ `provenance.tools` |
+| `--concurrency`, timeouts, batch flags | ✅ `provenance.options` (concurrency via `DSH_OBSERVED_CONCURRENCY` from `scripts/batch.mjs`) |
+| run start time, host CPU arch | ✅ `provenance.started_at` / `runtime.arch` (end time is `generated_at`) |
+| dataset manifest hash (list of rows + hashes) | ✅ `index.json evidence_manifest` + `evidence-manifest.txt` (per-file `evidence_sha256`) |
 
-The ❌ rows are the current credibility ceiling: a reader can reproduce "on the documented stack",
-not "on any stack, byte-identically". Adding them is additive and does not change any existing
-observation semantics; see `docs/PUBLISHING.md` for the release gate that depends on it.
+Rows in `data/2026-12-25/` predate per-row provenance: they honestly omit `provenance`, and the board
+header says so instead of inventing a commit. The next full re-scan is the first dataset that is fully
+Stage-2 (`docs/PUBLISHING.md`). Adding provenance is additive and changes no existing observation
+semantics.
 
 ## How to read a row in 30 seconds
 
