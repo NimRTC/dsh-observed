@@ -1,0 +1,25 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install sandbox tools (bwrap + strace)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq bubblewrap strace
+      - name: Verify sandbox tools
+        run: bwrap --version && strace -V | head -1 && node --version
+      # The control fixtures are the quality red line (DESIGN §4.3):
+      # ctl-evil must be caught, ctl-clean must be zero, ctl-invoke-evil
+      # must be caught only in the invoke phase. If this fails, no dataset
+      # may be published from this commit.
+      - name: Test (controls + parse + dataset/diff/site/allowlist)
+        run: npm test

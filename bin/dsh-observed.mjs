@@ -4,6 +4,7 @@ import { scanTarget } from '../lib/scan.mjs';
 import { buildDataset } from '../lib/dataset.mjs';
 import { loadEvidence, diffEvidence, formatDiff } from '../lib/diff.mjs';
 import { buildSite } from '../lib/site.mjs';
+import { buildAllowlist, writeAllowlist } from '../lib/allowlist.mjs';
 
 function usage() {
   console.log(`dsh-observed — declaration vs behavior evidence for dsh plugins
@@ -13,6 +14,7 @@ Usage:
   dsh-observed dataset build --batch <batch-out-dir> --out <data-dir> [--date YYYY-MM-DD] [--subset name] [--json]
   dsh-observed diff <evidenceA.json> <evidenceB.json> [--json] [--out <file>]
   dsh-observed site build --data <data-dir> --out <site-dir> [--date YYYY-MM-DD] [--json]
+  dsh-observed export allowlist --data <data-dir> [--date YYYY-MM-DD] [--min-level L0|L1|L2] [--max-canary N] [--max-network N] [--max-observations N] [--allow-unjudgeable] [--out <file>] [--json]
 
 Exit codes: 0 completed+judgeable | 1 completed with observations | 2 not executed | 3 internal error
 Sandbox requires Linux (bwrap + strace). On Windows: run inside WSL.
@@ -81,6 +83,38 @@ if (args[0] === 'site') {
     const r = buildSite(opt);
     if (opt.json) console.log(JSON.stringify(r, null, 2));
     else console.log(`site ${r.date}: ${r.total} entries, ${r.pages} evidence pages, ${r.diffs} diff pages -> ${r.outDir}`);
+    process.exit(0);
+  } catch (e) { console.error(`error: ${e.message}`); process.exit(3); }
+}
+
+if (args[0] === 'export') {
+  try {
+    if (args[1] !== 'allowlist') { console.error('usage: dsh-observed export allowlist --data <data-dir> [--date YYYY-MM-DD] [--min-level L0|L1|L2] [--max-canary N] [--max-network N] [--max-observations N] [--allow-unjudgeable] [--out <file>] [--json]'); process.exit(3); }
+    const opt = { minLevel: 'L1', requireJudgeable: true, maxCanary: 0, maxNetwork: 0, maxObservations: null };
+    for (let i = 2; i < args.length; i++) {
+      const a = args[i];
+      if (a === '--data') opt.dataDir = args[++i];
+      else if (a === '--date') opt.date = args[++i];
+      else if (a === '--min-level') opt.minLevel = args[++i];
+      else if (a === '--max-canary') opt.maxCanary = Number(args[++i]);
+      else if (a === '--max-network') opt.maxNetwork = Number(args[++i]);
+      else if (a === '--max-observations') opt.maxObservations = Number(args[++i]);
+      else if (a === '--allow-unjudgeable') opt.requireJudgeable = false;
+      else if (a === '--out') opt.out = args[++i];
+      else if (a === '--json') opt.json = true;
+      else { console.error(`unknown option: ${a}`); process.exit(3); }
+    }
+    if (!opt.dataDir) { console.error('missing --data'); process.exit(3); }
+    const out = opt.out || null;
+    const allowlist = out ? writeAllowlist(opt, out) : buildAllowlist(opt);
+    if (opt.json || out) console.log(JSON.stringify({ schema: allowlist.schema, generated_at: allowlist.generated_at, source: allowlist.source, criteria: allowlist.criteria, total: allowlist.total, included_count: allowlist.included_count, excluded_count: allowlist.excluded_count, included_specs: allowlist.included.map((r) => r.spec) }, null, 2));
+    else {
+      console.log(`allowlist (${allowlist.source.date}, subset=${allowlist.source.subset ?? '-'}): included ${allowlist.included_count}/${allowlist.total} (min ${allowlist.criteria.min_level}+, judgeable=${allowlist.criteria.require_judgeable}, max_canary=${allowlist.criteria.max_canary_touched}, max_network=${allowlist.criteria.max_network_attempts})`);
+      for (const r of allowlist.included) console.log(`  + ${r.spec}`);
+      const byReason = new Map();
+      for (const r of allowlist.excluded) for (const reason of r.exclusion_reasons) { const k = reason.split(':')[0].split(' ')[0]; byReason.set(k, (byReason.get(k) || 0) + 1); }
+      if (byReason.size) console.log(`  excluded by: ${[...byReason.entries()].map(([k, v]) => `${k}=${v}`).join(', ')} (see --json/--out for per-package reasons)`);
+    }
     process.exit(0);
   } catch (e) { console.error(`error: ${e.message}`); process.exit(3); }
 }

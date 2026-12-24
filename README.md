@@ -35,7 +35,8 @@ That gap is the project. It is a data product, not a scanner.
 | Version diff (`lib/diff.mjs`, `diff`) | ✅ `diff@1`: added/removed/count-changed observations (npm timestamp-log paths normalized), canary/network, tool/event surface, phase changes. Real checks: `dsh-plugin-guard` 0.1.0→0.1.1 = no behavior change; `dsh-plugin-health` 2.2.1→3.4.1 = no change (2 common obs, 1 network attempt both) |
 | Redline head (60 pkgs) | ✅ 2026-12-25: catalog `reads credentials/secrets AND has network access` (1,297 hits, 776 with npm) sorted by downloads, top 60 scanned full-phase (`scripts/select-redline.mjs`, `scripts/specs-redline-head.txt`): judgeable 53/60 (88.3%, Wilson95 80.2–97.2%), reached L1/L2 35/60 (58.3%). Canary touched (7): `dsh-image-gen`, `dsh-vision-router`, `dsh-config-manager`, `@lemoncat7/dsh-partner`, `dsh-ai4scholar`, `dsh-skill-mcp-panel`, `@lemoncat7/dsh-ssh`; network attempts (4): `dsh-free-search`, `@kenz1117/dsh-ui-usage-billing`, `dsh-blender-plugin`, `@goodandready/dsh-subscriptions`. First dataset: `data/2026-12-25/` (60 evidence files + index, CC0) |
 | Static site (`lib/site.mjs`, `site build`) | ✅ dataset → `site/` index (three-axis coverage, no ranking) + `/p/<pkg>@<ver>/` three-section evidence pages (Observed / Not observed / Not covered + reproduce + raw JSON) + `/diff/` pages for multi-version pairs. Real check: first dataset → 60 evidence pages, 0 diffs yet (single-version subset) |
-| CI / allowlist export | not started — M3 |
+| Allowlist export (`lib/allowlist.mjs`, `export allowlist`) | ✅ mechanical filter over observed facts only (default: judgeable + ≥L1 + canary=0 + network=0), excluded packages listed with per-criterion reasons — not a safety verdict. Real check on first dataset (60): included 29, excluded 31 (below L1: 25 refs, unjudgeable: 7, canary>0: 7, network>0: 4) |
+| CI (`.github/workflows/ci.yml`) | ✅ ubuntu-22.04 + bwrap/strace + `npm test` (20/20 incl. ctl-evil/ctl-clean/ctl-invoke-evil quality red line) on push/PR |
 
 The `0.0.1` npm release is a placeholder reserving the package name.
 
@@ -68,6 +69,9 @@ node bin/dsh-observed.mjs site build --data data --out site
 node scripts/select-redline.mjs /tmp/catalog/package/plugins.json 60 scripts/specs-redline-head.txt
 node scripts/batch.mjs --list scripts/specs-redline-head.txt --out /tmp/batch-redline60 --concurrency 3
 node bin/dsh-observed.mjs dataset build --batch /tmp/batch-redline60 --out data --date 2026-12-25 --subset redline-head-60
+
+# allowlist export (mechanical filter over observed facts; not a verdict)
+node bin/dsh-observed.mjs export allowlist --data data --date 2026-12-25 --min-level L1 --out allowlist.json
 ```
 
 Output is a single `dsh-observed/evidence@1` object: declarations from the catalog, per-phase
