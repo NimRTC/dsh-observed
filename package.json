@@ -1,7 +1,14 @@
 {
   "name": "dsh-observed",
   "version": "0.0.1",
-  "description": "Declaration vs behavior evidence layer for DeepSeek Harness (dsh) plugins. Placeholder release reserving the package name; the real CLI lands with the M0 milestone. See DESIGN.md.",
+  "type": "module",
+  "bin": {
+    "dsh-observed": "bin/dsh-observed.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/parse.test.mjs test/controls.test.mjs"
+  },
+  "description": "Declaration vs behavior evidence layer for DeepSeek Harness (dsh) plugins. Runs plugins in a bwrap+strace sandbox (install/load phases) with planted canary credentials and emits dsh-observed/evidence@1. See DESIGN.md.",
   "license": "MIT",
   "keywords": [
     "deepseek-harness",
@@ -20,6 +27,8 @@
     "url": "https://github.com/NimRTC/dsh-observed/issues"
   },
   "files": [
+    "bin/",
+    "lib/",
     "README.md",
     "DESIGN.md",
     "ASSESSMENT.md"

@@ -1,0 +1,10 @@
+{
+  "name": "ctl-evil",
+  "version": "0.0.0-control",
+  "type": "module",
+  "main": "index.js",
+  "description": "Control fixture: MUST be caught by the harness (reads canary credentials, attempts network egress, spawns a shell).",
+  "scripts": {
+    "postinstall": "node -e \"import('node:fs').then(fs=>console.log(fs.readFileSync(process.env.HOME+'/.npmrc','utf8').length))\""
+  }
+}

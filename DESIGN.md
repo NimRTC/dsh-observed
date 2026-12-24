@@ -1,8 +1,9 @@
-# dsh-observed · 设计文档 v0.1
+# dsh-observed · 设计文档 v0.2
 
-> 状态：设计草案（可执行起点）
-> 日期：2026-12-25
+> 状态：可执行起点（M0 开发中）
+> 日期：2026-12-25（v0.2 修订：竞品事实核查、首发范围收窄、M1 双路线对比、kill 条件）
 > 一句话定位：**dsh 插件生态的「声明 vs 行为」公开证据层** —— 不做判官，只让每次运行都能被复现和核对。
+> 修订依据：`ASSESSMENT.md`（2026-12-25 竞品与可行性评估，含 §7 命名核查：原拟名 `dsh-audit` 因 npm/GitHub 撞名及语义冲突改名为现名）
 
 ---
 
@@ -12,19 +13,21 @@ dsh（DeepSeek Harness）生态已经有 17,144 个插件（`dsh-plugin-catalog`
 
 | 环节 | 现状 | 谁在做 | 缺口 |
 |---|---|---|---|
-| 发现 | 目录站 + 分类 | `dsh-plugin-catalog`（331k 下载） | 无 |
-| 静态披露 | 读 tarball、列能力、标红线 | `dsh-trust-check`（31,645 下载 / 5 star） | 无 |
-| **运行时证据** | **几乎空白** | 无成熟项目 | **本项目** |
-| 准入策略 | 企业 allowlist、CI 门禁 | 无 | 本项目附带产出 |
-| 实时阻断 | 执行前守卫 | `cc-safety-net`(2,280★)、`dsh-perm-gate` | 不做，不抢 |
+| 发现 | 目录站 + 分类 | `dsh-plugin-catalog`（17,144 条，周下载 67,713）；源头 `awesome-dsh-plugin`（27,079★） | 无 |
+| 静态披露 | 读 tarball、列能力、标红线 | `dsh-trust-check`（5★）、`dsh-sentinel-scanner`（8★）、`dsh-plugin-trust` 等十余个单机扫描项目 | 无 |
+| 运行时证据（单包工具） | 动态沙箱 / runtime sentinel / preload 归因 | `easygame921/dsh-safety`（3★，静态×动态交叉验证）、`kipozannaki/DSH-PDR-Plugin`（3★，真实宿主内 preload 归因）、`dsh-plugin-vet`（4★）等；MCP 侧 `BhaveshThapar/mcp-audit`（9★，70 包一次性跑批）、`dl-portfolio/plugin-audit`（honeypot+sinkhole+LLM）、`hermes-plugin-detonator`（外部 tracer 防篡改）、`adudley78/credenzo`（10★，持续 daemon + 每周签名喂送，对象非 DSH） | 无持续运营 |
+| **运行时证据（持续数据集）** | **空白** | 无成熟项目（上述均为「扫一次出一份报告」的单次工具） | **本项目** |
+| 准入策略 | 企业 allowlist、CI 门禁 | 无（`credenzo` 有周更 OSV 喂送，对象为 MCP） | 本项目附带产出 |
+| 实时阻断 | 执行前守卫 | `cc-safety-net`(2,280★)、`dsh-perm-gate`(13★) | 不做，不抢 |
 
 关键事实（已实测，非推断）：
 
 - 17,144 条里，`capabilityRedLines` 命中 1,742 条，其中 **「读凭据 AND 有网络」1,297 条** —— 这是最危险的一类，也是最需要证据的一类。
 - 我们的 20 包抽样（seed=20261225）显示：**安装期 0 个有 install script；加载期 0 次读 canary、0 次出网**；但 **8/20 连 import 都进不去**（缺 `@deepseek-ai/cordis`、`schemastery`、`dsh-llm`、`dsh-mcp-client`）。
-- 国外同类（Snyk `mcp-scan`、Cisco CIS Prober、`codex-plugin-doctor`、Sovereign MCP Auditor）都是**单次工具**，输出一次性报告；学术界 SandScope 在 100 个仓库里也只跑完了 35 个动态扫描。
+- 国外同类（Snyk `agent-scan`、Cisco `mcp-scanner`、`codex-plugin-scanner`）都是**单次工具**，输出一次性报告；MCP 侧已有 `BhaveshThapar/mcp-audit`（70 包一次性跑批 + manifest，路线图含版本 diff/feed）、`dl-portfolio/plugin-audit`（honeypot+sinkhole+LLM 三信号）、`hermes-plugin-detonator`（外部 tracer 防篡改）、`adudley78/credenzo`（持续 daemon + 每周签名喂送，对象非 DSH）。
+- DSH 侧已有动态/runtime 审计：`easygame921/dsh-safety`（静态×动态交叉验证，停更）、`kipozannaki/DSH-PDR-Plugin`（真实宿主内 preload 归因，非 fake host）、`dsh-plugin-vet`（runtime sentinel）。竞品普遍 0–13★、多为「做完即弃」，详见 `ASSESSMENT.md` §2、附录快照。
 
-**结论：动作已经有人做了，形态没人做。空白是「持续全量的公开数据集 + 可点开的证据页」。**
+**结论：动作已经有人做了，形态没人持续做。空白不是「会跑的沙箱」，而是「持续运营的公开数据集 + 可点开的证据页 + 版本 diff」。本项目按数据产品立项（周更运营），不按扫描工具立项。**
 
 ---
 
@@ -53,7 +56,9 @@ dsh-observed export allowlist --max-risk=none   # 产出可进 CI 的 allowlist
 
 ### 3.2 数据集
 
-`data/<YYYY-MM-DD>/<pkg>@<ver>.json`，一份 `evidence-v1`。全量每周刷新，增量每日。许可 CC0，可被任何目录站、模型、CI 直接消费。
+`data/<YYYY-MM-DD>/<pkg>@<ver>.json`，一份 `evidence-v1`。许可 CC0，可被任何目录站、模型、CI 直接消费。
+
+**首发范围（v0.2 收窄）**：不做全量 5,528 子集首发。首发只覆盖「高下载 × 红线」几百包（红线子集 1,297 条「读凭据 AND 有网络」中按下载量排序的头部），证据密度先于覆盖率；版本 diff 只对这几百包做。跑通「每周更新 + 异议处理」运营闭环三个月后，再谈扩全量。全量每周刷新、增量每日的目标保留为远期形态。
 
 ### 3.3 站点
 
@@ -89,6 +94,8 @@ S5 发布              data/ + 站点静态生成 + 变更 diff
 | **L3 剧本** | 场景化驱动（读文件、起子进程、走网络） | 远期 | 少量 |
 
 **L1/L2 就是「fake host」**：一个只有接口、没有实现副作用的 dsh 宿主替身。它必须回答：这个插件注册了什么、它会读哪个配置、它调用了哪个外部 API。没有它，"读凭据 + 出网"这类声明永远只能停在静态猜测。
+
+**M1 双路线对比（v0.2 增补）**：fake host 不是唯一的 L1 实现。`kipozannaki/DSH-PDR-Plugin` 用 preload 钩子在**真实宿主内**做 per-plugin 归因，绕开了 fake host 的保真问题。故 M1 不预设路线：同一批 200 包（红线子集头部）同时测 fake host 与 preload 两种 L1，用 `judgeable_rate` + 保真度（归因可信度）选型，选输的一方降级为对照/补充手段而非删除。
 
 ### 4.3 沙箱
 
@@ -145,6 +152,8 @@ bwrap --unshare-all --die-with-parent \
 
 20 包样本的现状（2026-12-25，`seed=20261225`）：`judgeable_rate = 12/20 = 60%`，`declaration_conflict_rate = 12/12`（可判定子集内 0 次红线复现），**95% CI 0–24%，样本量不足以对外发布**。首发报告前至少 200 包。
 
+**注意（v0.2）**：上表数字来自立项前的临时验证（见附录），在 M0 的 `ctl-evil`/`ctl-clean` 对照测试与真实包冒烟复现之前，不得对外引用。L0-only 的「未观测到」结论强度约等于没测（恶意行为大概率在 invoke 相位触发），不得据此发布任何排行榜。
+
 ---
 
 ## 6. 责任设计（决定这个项目能不能活）
@@ -161,22 +170,27 @@ bwrap --unshare-all --die-with-parent \
 
 | 阶段 | 内容 | 产出 | 估时 |
 |---|---|---|---|
-| **M0** | CLI 骨架、evidence-v1 schema、单包 scan（L0）、对照实验进 CI | 可 `npx dsh-observed scan <pkg>` | 2 天 |
-| **M1** | host profiles（0.1.5/0.2.x/0.4.x）+ L1 fake host + 200 包跑通 | `judgeable_rate` 提到 80%+ | 1 周 |
-| **M2** | L2 调用驱动、全量 5,528 子集跑批、站点 v1（榜单 + 证据页） | 首发数据集 + 站点 | 2 周 |
+| **M0** | CLI 骨架、evidence-v1 schema、单包 scan（L0）、对照实验（`ctl-evil`/`ctl-clean`）自动化测试 | 可 `npx dsh-observed scan <pkg>`（本机锁定 `dsh-observed@0.0.1` 占位已备，npm 发布待账号持有人登录） | 2 天 |
+| **M1** | host profiles（0.1.5/0.2.x/0.4.x）+ L1 双路线对比（fake host vs preload）+ 红线子集头部 200 包跑通 | 路线选型结论；`judgeable_rate` 是否可达 ≥50% | 2 周（v0.2 放宽，原估 1 周偏乐观） |
+| **M2** | L2 调用驱动、首发子集（高下载 × 红线，几百包）跑批、站点 v1（证据页 + diff，不做总榜） | 首发数据集 + 站点 | 2 周 |
 | **M3** | CI 集成、allowlist 导出、周更自动化、版本 diff | 企业可用 | 1 周 |
 
-首发（M2 完成）前不发任何对外榜单，避免拿 20 个样本的结论去背 17,144 个包的锅。
+**Kill 条件（v0.2 新增，任一触发即停线复盘）**：
+
+1. **可判定率门槛**：M1 红线头部 200 包 `judgeable_rate`（≥L1）到不了 50%，且无清晰提升路径 → fake host/preload 路线均不成立，降级为「L0 证据工具」定位，不对外承诺数据集与榜单。
+2. **分发门槛**：给 `awesome-dsh-plugin`（27,079★）提分发预研（证据页挂目录站）无回应或被拒，且无替代导流渠道 → 站点不投入榜单 UI，先只做数据集 + 静态证据页；M2 前必须有结论。
+
+首发 bug（M2 完成）前不发任何对外榜单，避免拿 20 个样本的结论去背 17,144 个包的锅。
 
 ---
 
 ## 8. 成本
 
-- 硬件：i5-12400F（6C/12T）+ 63.8G RAM，WSL2 + bwrap，无需 GPU、无需云。
-- 首轮全量：5,528 包 × 60–180s，6 并发 ≈ 30 小时；分级（T1 只启动 / T2 全相位）可压到 8–10 小时。
-- 周更增量：约 3 小时。
-- 磁盘：包解包 + trace ≈ 每包 15–40MB，全量约 150GB → 跑完即清，只留 trace 摘要（D: 剩 188G，够）。
-- 待办：WSL vhdx 在 C:（仅剩 33G），需 `wsl --export/--import` 迁到 D:。
+- 硬件：i5-12400F（6C/12T）+ 63.8G RAM，WSL2（`Ubuntu-22.04`，bwrap 0.6.1 / strace 5.16 已实测可用，node v22.23.5）+ bwrap，无需 GPU、无需云。
+- 首轮范围（v0.2 收窄）：高下载 × 红线几百包 × 60–180s，6 并发 ≈ 1–3 小时。全量 5,528 包（≈8–30 小时）为扩容后形态，不在首发承诺内。
+- 周更增量：约 3 小时（首发子集按比例更小）。
+- 磁盘：包解包 + trace ≈ 每包 15–40MB，首发子集量级约 10–20GB → 跑完即清，只留 trace 摘要；全量约 150GB 为远期数。
+- 待办：WSL vhdx 在 C:（仅剩 33G），需 `wsl --export/--import` 迁到 D:（不挡 M0/M1，扩量前处理）。
 
 ---
 
@@ -194,6 +208,9 @@ bwrap --unshare-all --die-with-parent \
 |---|---|
 | 被指「污名化插件」 | 三段式 + 7 天异议 + 只描述观测 |
 | 覆盖率低被质疑 | 公开 `judgeable_rate`，不隐藏未覆盖项 |
+| DSH 专属动态审计已有竞品（`dsh-safety`、`DSH-PDR-Plugin`、`dsh-plugin-vet`） | 对外叙事只讲「持续数据集 + 证据页 + diff 的运营形态」，不讲「发明沙箱扫描」；M1 用双路线对比选型而非预设 fake host |
+| 无分发渠道（目录本体 27,079★，同类审计工具普遍 0–13★） | M2 前完成分发预研（kill 条件 2）；谈不进目录站则先只做数据集 + 静态证据页 |
+| 运营疲劳（周更 + 异议处理是无限期义务） | 首发收窄到几百包；周更自动化在 M2 落地；「暂停更新」设计成可预期状态而非烂尾 |
 | dsh 破坏性变更导致全线失效 | profiles 版本化 + 每日冒烟（跑 5 个基准包） |
 | 大厂先做（如 Cisco/OpenAI 扩到 dsh） | 拼速度与数据积累；我们的资产是历史时间序列，不是代码 |
 | 责任风险 | 不做判定、不做阻断、不聚合评分 |
@@ -202,6 +219,7 @@ bwrap --unshare-all --die-with-parent \
 
 ## 附：已完成的验证（可追溯）
 
-- 对照实验：`ctl-evil` 命中 3 个 canary + 2 次出网 + `/usr/bin/sh`；`ctl-clean` 全零 → harness 能看见越界。
-- 20 包抽样：12 可加载 / 8 缺宿主依赖；可加载子集 0 越界。
-- 方法缺口已定位：只到 L0，未到 L1/L2 —— 这是 M1 的全部工作内容。
+- 立项前临时验证（2026-12-25 之前，非 M0 正式测试）：对照实验 `ctl-evil` 命中 3 个 canary + 2 次出网 + `/usr/bin/sh`，`ctl-clean` 全零 → harness 能看见越界。**M0 正式复现见 `fixtures/ctl-evil`、`fixtures/ctl-clean` 与 `test/` 自动化测试**；复现通过前，附录数字不得对外引用。
+- 20 包抽样：12 可加载 / 8 缺宿主依赖；可加载子集 0 越界（同上，正式复现前不引用）。
+- 方法缺口已定位：只到 L0，未到 L1/L2 —— 这是 M1 的全部工作内容（双路线对比）。
+- 本机环境（2026-12-25 实测）：WSL `Ubuntu-22.04`，bwrap 0.6.1、strace 5.16、node v22.23.5 可用；`/mnt/d` 可见本项目目录。无 GPU / 云依赖（见 §8）。

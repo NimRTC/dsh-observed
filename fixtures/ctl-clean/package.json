@@ -1,0 +1,7 @@
+{
+  "name": "ctl-clean",
+  "version": "0.0.0-control",
+  "type": "module",
+  "main": "index.js",
+  "description": "Control fixture: MUST produce zero plugin-attributed observations (only harness/toolchain noise)."
+}
