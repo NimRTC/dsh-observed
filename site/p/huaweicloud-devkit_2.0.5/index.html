@@ -11,7 +11,8 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <p>Evidence generated 2026-12-24T22:04:28.460Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>38bc52ae7aec41ca9f4e5d5f8a5b61dabc7ac544944b68480353fc5cf3eafcc4</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><p>No plugin-attributed observations in the phases that ran.</p>
-<p>Canary credentials touched: 0 of 7. Network attempts observed: 0.</p>
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
+Network attempts observed: 0.</p>
 <p>Registered tools: none captured · events: none captured</p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: install.</li>
 <li>No file reads, network attempts, or process spawns were observed in the phases that ran.</li>
@@ -21,6 +22,7 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <li>Phase <code>register</code> did not run: no entry point.</li>
 <li>Phase <code>preload</code> did not run: no entry point.</li>
 <li>Phase <code>invoke</code> did not run: no entry point.</li>
+<li>Judgeable here means at least L0 (the entry imported successfully); it does not imply L1 registration or L2 invocation was reached.</li>
 <li>Coverage below L1 is not reported as a rate anywhere on this site.</li>
 <li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
 <section><h2>Phases</h2><table><tr><th>phase</th><th>state</th><th>exit</th><th>reason</th></tr><tr><td>install</td><td>ran</td><td>0</td><td></td></tr>

@@ -48,13 +48,14 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/dsh-autorestart/supervisor/supervisor.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/dsh-autorestart/supervisor/supervisor.pid</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/dsh-autorestart/UNINSTALL-PENDING.json</code></td><td>1</td><td>plugin</td></tr></table>
-<p>Canary credentials touched: 0 of 7 injected.
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
 Network attempts observed: 0.</p>
 <p>Registered tools: <code>continuum_status</code> <code>continuum_park_goal</code> <code>continuum_recover_now</code> <code>continuum_handoff</code> <code>continuum_cancel_restart</code> <code>continuum_abort_agent</code> <code>continuum_supervisor</code> <code>continuum_apply</code> · events: <code>agent/status</code> <code>session/event</code> <code>agent/inbox/inserted</code> <code>goal/changed</code> <code>agent/disposed</code> <code>user-questions/request</code> <code>webserver/entry-url</code></p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
 <li>Kinds not observed beyond file_read: none claimed.</li>
 <li>Levels reached: L0, L1, L2.</li></ul></section>
 <section><h2>Not covered</h2><ul><li>Phase <code>install</code> did not run: no install lifecycle scripts declared.</li>
+<li>Judgeable here means at least L0 (the entry imported successfully); it does not imply L1 registration or L2 invocation was reached.</li>
 <li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
 <section><h2>Phases</h2><table><tr><th>phase</th><th>state</th><th>exit</th><th>reason</th></tr><tr><td>install</td><td>did not run</td><td>-</td><td>no install lifecycle scripts declared</td></tr>
 <tr><td>load</td><td>ran</td><td>0</td><td></td></tr>

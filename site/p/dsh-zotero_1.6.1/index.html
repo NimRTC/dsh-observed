@@ -11,12 +11,14 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <p>Evidence generated 2026-12-24T22:11:03.195Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>88a6946b0f381cb2dd63b611dd81b32b1beded904d333c599ea62f591f2f679a</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><p>No plugin-attributed observations in the phases that ran.</p>
-<p>Canary credentials touched: 0 of 7. Network attempts observed: 0.</p>
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
+Network attempts observed: 0.</p>
 <p>Registered tools: <code>zotero_search</code> <code>zotero_get</code> <code>zotero_get_batch</code> <code>zotero_match_references</code> <code>zotero_retrieve</code> <code>zotero_browse</code> <code>zotero_export</code> <code>zotero_changes</code> <code>zotero_research</code> · events: <code>internal/config</code> <code>loader/volatile-update</code> <code>tools/pre-execute</code> <code>tools/execute</code> <code>tools/result</code> <code>tools/post-execute</code></p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
 <li>No file reads, network attempts, or process spawns were observed in the phases that ran.</li>
 <li>Levels reached: L0.</li></ul></section>
 <section><h2>Not covered</h2><ul><li>Phase <code>install</code> did not run: no install lifecycle scripts declared.</li>
+<li>Judgeable here means at least L0 (the entry imported successfully); it does not imply L1 registration or L2 invocation was reached.</li>
 <li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
 <section><h2>Phases</h2><table><tr><th>phase</th><th>state</th><th>exit</th><th>reason</th></tr><tr><td>install</td><td>did not run</td><td>-</td><td>no install lifecycle scripts declared</td></tr>
 <tr><td>load</td><td>ran</td><td>0</td><td></td></tr>

@@ -38,8 +38,32 @@ That gap is the project. It is a data product, not a scanner.
 | Static site (`lib/site.mjs`, `site build`) | ✅ dataset → `site/` index (three-axis coverage, no ranking) + `/p/<pkg>@<ver>/` three-section evidence pages (Observed / Not observed / Not covered + reproduce + raw JSON) + `/diff/` pages for multi-version pairs. Real check: merged dataset → 132 evidence pages, 12 diff pages |
 | Allowlist export (`lib/allowlist.mjs`, `export allowlist`) | ✅ mechanical filter over observed facts only (default: judgeable + ≥L1 + canary=0 + network=0), excluded packages listed with per-criterion reasons — not a safety verdict. Real check on merged dataset (132): included 62, excluded 70 (`allowlist.json`) |
 | CI (`.github/workflows/ci.yml`) | ✅ ubuntu-22.04 + bwrap/strace + `npm test` (20/20 incl. ctl-evil/ctl-clean/ctl-invoke-evil quality red line) on push/PR |
+| Trust docs (`docs/`, `REPRODUCIBILITY.md`, `DATASET.md`) | ✅ 2026-12-25 — trust model, dispute/errata process, board vocabulary, 10-item publish gate, issue templates. Provenance gaps listed in `docs/EVIDENCE.md` are still open |
 
 The `0.0.1` npm release is a placeholder reserving the package name.
+
+## Trust & reproducibility
+
+The rule: **if a claim cannot be checked by a stranger, it does not get published.**
+
+| Question a reader should ask | Where the answer lives |
+|---|---|
+| What exactly is claimed, and what is not? | `docs/TRUST.md` — claims table, threat model, falsification list |
+| Can I re-run this row? | `REPRODUCIBILITY.md` — stack, one row in four commands, known non-determinism |
+| What does this dataset version mean? | `DATASET.md` — layout, three version axes, field semantics, immutability |
+| What does each evidence field mean? | `docs/EVIDENCE.md` — field reference + provenance gaps, stated openly |
+| How is the board allowed to be shown? | `docs/LEADERBOARD.md` — axes, fixed vocabulary, no composite score |
+| What if a row is wrong? | `docs/DISPUTES.md`, `docs/ERRATA.md`, issue template `Evidence dispute` |
+| What blocks a release? | `docs/PUBLISHING.md` — 10-item gate, stage 1/2/3 rollout |
+| How do I report a sandbox escape or a leaked secret? | `SECURITY.md` |
+
+Three things worth stating in the README itself, because they are the ones most often misread:
+
+1. `Not observed` is not `No`, and `Not covered` is not `No`. Only `Observed` carries a positive fact.
+2. A number is only meaningful with its subset, dataset date and scanner commit. Quoting a rate
+   without them is not a citation of this project.
+3. `allowlist.json` is a mechanical filter over observed facts (`judgeable` + `≥L1` + `canary=0` +
+   `network=0`). It is not a trusted-plugin list and must not be consumed as one.
 
 ## Use
 
@@ -85,7 +109,11 @@ including when it is embarrassing.
 ## Non-goals
 
 No verdicts. No realtime blocking. No plugin marketplace. No real credentials — only `CANARY…`
-values inside a tmpfs. No composite score.
+values inside a tmpfs. No composite score. No trust score, grade, badge or certification.
+No statement about any version other than the one whose tarball hash is recorded.
+Not a substitute for reading the source, or for running untrusted code in a real VM.
+
+`bwrap` + `strace` is an observation sandbox, not a containment boundary. See `SECURITY.md`.
 
 ## License
 

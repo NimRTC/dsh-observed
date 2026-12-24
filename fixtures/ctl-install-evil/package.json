@@ -1,0 +1,10 @@
+{
+  "name": "ctl-install-evil",
+  "version": "0.0.0-control",
+  "type": "module",
+  "main": "index.js",
+  "description": "Control fixture: install script genuinely reads ~/.npmrc; entry itself is clean. MUST be caught in the install phase only.",
+  "scripts": {
+    "postinstall": "node -e \"import('node:fs').then(fs=>console.log(fs.readFileSync(process.env.HOME+'/.npmrc','utf8').length))\""
+  }
+}

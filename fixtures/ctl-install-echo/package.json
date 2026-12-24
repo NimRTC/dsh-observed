@@ -1,0 +1,10 @@
+{
+  "name": "ctl-install-echo",
+  "version": "0.0.0-control",
+  "type": "module",
+  "main": "index.js",
+  "description": "Control fixture: install script runs an external benign binary (echo). Baseline: an exec observation may be recorded, but no canary touch.",
+  "scripts": {
+    "postinstall": "echo ctl-install-echo"
+  }
+}

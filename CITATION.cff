@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you cite a rate from this dataset, cite the dataset date, the subset, and the scanner commit."
+title: "dsh-observed: declaration vs behavior evidence for dsh plugins"
+type: dataset
+version: "2026-12-25"
+date-released: 2026-12-25
+license: CC0-1.0
+url: "https://github.com/NimRTC/dsh-observed"
+repository-code: "https://github.com/NimRTC/dsh-observed"
+abstract: >-
+  Sandboxed, phase-by-phase runtime evidence (install / load / register / invoke) for
+  DeepSeek Harness plugins, with planted canary credentials and syscall-level observation.
+  Output is evidence, not a safety verdict. Rows are version-pinned by tarball SHA-256.
+keywords:
+  - deepseek-harness
+  - dsh
+  - plugin
+  - evidence
+  - sandbox
+  - supply-chain
+preferred-citation:
+  type: generic
+  title: "dsh-observed dataset 2026-12-25 (subset redline-head-120-pairs)"
+  version: "2026-12-25"
+  date-released: 2026-12-25
+  license: CC0-1.0
+  url: "https://github.com/NimRTC/dsh-observed/tree/main/data/2026-12-25"

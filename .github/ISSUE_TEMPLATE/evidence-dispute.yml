@@ -1,0 +1,88 @@
+name: Evidence dispute
+description: A published row (or its wording) does not match the underlying evidence.
+title: "[dispute] <package>@<version> — <short reason>"
+labels: ["dispute"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form when a **published fact is wrong**, not when you disagree with the method.
+        Method gaps belong in the "Scanner limitation" template.
+
+        Valid grounds: wrong version scanned, tarball hash mismatch, misattribution
+        (`plugin` vs `harness_noise`), phase mislabel, broken `reproduce` command, wording error,
+        numbers that do not reconcile with the evidence files. See `docs/DISPUTES.md`.
+
+  - type: input
+    id: row
+    attributes:
+      label: Row
+      description: package@version, exactly as published
+      placeholder: "dsh-image-gen@0.14.2"
+    validations:
+      required: true
+
+  - type: input
+    id: dataset
+    attributes:
+      label: Dataset date and subset
+      placeholder: "2026-12-25 / redline-head-120-pairs"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: ground
+    attributes:
+      label: Ground
+      options:
+        - Wrong version scanned
+        - Tarball hash mismatch
+        - Misattribution (plugin vs harness_noise vs dependency)
+        - Phase mislabel
+        - Broken reproduce command
+        - Wording / page does not match evidence
+        - Counts or intervals do not reconcile
+    validations:
+      required: true
+
+  - type: textarea
+    id: claim
+    attributes:
+      label: What the published row says
+      description: Field and value, quoted from the JSON or page
+      placeholder: "canary.touched = 1, touched_paths = ['/tmp/home/.npmrc'], phase = load"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you believe is correct, and why
+      description: Point at the evidence, not at intent
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Your reproduction
+      description: Command, stack (distro / kernel / bwrap / strace / Node), and output or diff
+      render: shell
+    validations:
+      required: true
+
+  - type: input
+    id: evidence_link
+    attributes:
+      label: Link to the raw evidence file you are disputing
+      placeholder: "https://github.com/NimRTC/dsh-observed/blob/main/data/2026-12-25/dsh-image-gen_0.14.2.json"
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I am disputing a fact, not asking for the row to be removed because it is unflattering.
+          required: true
+        - label: I understand outcomes are published in docs/ERRATA.md, including "no change" decisions.
+          required: true

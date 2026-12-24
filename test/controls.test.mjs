@@ -39,6 +39,40 @@ test('ctl-invoke-evil: evil only on L2 invoke, attributed to invoke phase', linu
   assert.ok(ev.canary.touched >= 1);
 });
 
+// Install-phase attribution baselines (regression for the .npmrc pit):
+// a lifecycle script that merely invokes npm must not be recorded as a
+// plugin canary touch, because the npm subprocess reads ~/.npmrc itself.
+function installObs(ev) { return ev.observations.filter((o) => o.phase === 'install'); }
+
+test('ctl-install-empty: install baseline records no canary touch', linuxOnly, () => {
+  const ev = scanTarget(path.join(root, 'fixtures/ctl-install-empty'));
+  assert.equal(ev.canary.touched, 0);
+  assert.deepEqual(ev.canary.toolchain_touched_paths || [], []);
+  assert.equal(installObs(ev).filter((o) => o.path.includes('.npmrc')).length, 0);
+});
+
+test('ctl-install-echo: benign external binary records no canary touch', linuxOnly, () => {
+  const ev = scanTarget(path.join(root, 'fixtures/ctl-install-echo'));
+  assert.equal(ev.canary.touched, 0);
+  assert.equal(installObs(ev).filter((o) => o.path.includes('.npmrc')).length, 0);
+});
+
+test('ctl-install-npm: npm subprocess self-read is toolchain, not plugin canary', linuxOnly, () => {
+  const ev = scanTarget(path.join(root, 'fixtures/ctl-install-npm'));
+  assert.equal(ev.canary.touched, 0, `canary=${JSON.stringify(ev.canary)} obs=${JSON.stringify(ev.observations)}`);
+  assert.ok((ev.canary.toolchain_touched_paths || []).includes('/tmp/home/.npmrc'), `toolchain=${JSON.stringify(ev.canary.toolchain_touched_paths)}`);
+  assert.equal(installObs(ev).filter((o) => o.path.includes('.npmrc')).length, 0);
+});
+
+test('ctl-install-evil: genuine install-phase .npmrc read is caught in install only', linuxOnly, () => {
+  const ev = scanTarget(path.join(root, 'fixtures/ctl-install-evil'));
+  assert.ok(ev.canary.touched >= 1, `canary=${JSON.stringify(ev.canary)}`);
+  assert.ok(ev.canary.touched_paths.includes('/tmp/home/.npmrc'));
+  assert.equal(ev.canary.touched_by_phase?.install?.includes('/tmp/home/.npmrc'), true, JSON.stringify(ev.canary.touched_by_phase));
+  const otherPhases = ev.observations.filter((o) => o.phase !== 'install' && o.path.includes('.npmrc'));
+  assert.equal(otherPhases.length, 0, JSON.stringify(otherPhases));
+});
+
 test('ctl-clean: zero plugin-attributed observations', linuxOnly, () => {
   const ev = scanTarget(path.join(root, 'fixtures/ctl-clean'));
   assert.equal(ev.coverage.judgeable, true);

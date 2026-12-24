@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to read a row
+    url: https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md
+    about: Observed / Not observed / Not covered — read this before filing about a row.
+  - name: Dispute and correction process
+    url: https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md
+    about: Valid grounds, timelines, and how outcomes are recorded.
+  - name: Security issue (sandbox escape, leaked credential, personal data)
+    url: https://github.com/NimRTC/dsh-observed/security/advisories/new
+    about: Report privately. Do not post a working escape or a leaked secret in a public issue.

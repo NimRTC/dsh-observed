@@ -9,13 +9,14 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">leaderboard</a> · <a href="/diff/">version diffs</a></nav>
 <h1>dsh-observed — evidence dataset</h1>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> Coverage is published, including when it is embarrassing. No verdicts, no composite scores.</div>
-<section><h2>Dataset 2026-12-25 · subset <code>redline-head-120-pairs</code></h2>
+<section><h2>Dataset 2026-12-25</h2>
 <ul>
-<li>Total: 132 · judgeable: 117 (88.6%, Wilson95 83.3%–94.3%)</li>
-<li>Reached L1: 78 (59.1%) · reached L2: 77 (58.3%)</li>
-<li>Packages touching canary credentials: @copylee/dsh-academic@0.5.4, @lemoncat7/dsh-partner@2.29.3, @lemoncat7/dsh-ssh@1.25.0, @xiaoso/dsh-workflow-lite@0.16.0, dsh-ai4scholar@0.8.10, dsh-comfyui@0.5.5, dsh-config-manager@0.17.0, dsh-harness-together@0.1.24, dsh-image-gen@0.14.1, dsh-image-gen@0.14.2, dsh-metaontic-image@0.0.11, dsh-plotfig@0.7.13, dsh-skill-mcp-panel@2.4.3, dsh-ssh-ops@0.4.17, dsh-super-code@0.5.8, dsh-vision-router@3.6.2, dsh-vision-router@3.7.0, google-trends-for-agent@0.2.72</li>
-<li>Packages with network attempts: @goodandready/dsh-key-limits@0.2.40, @goodandready/dsh-subscriptions@0.9.26, @kenz1117/dsh-ui-usage-billing@1.8.17, dsh-blender-plugin@3.0.6, dsh-comfyui@0.5.5, dsh-free-search@1.4.6, dsh-free-search@1.4.7, dsh-github-console@0.14.0, dsh-nvidia-models-panel@1.3.40, dsh-unthrottle@1.14.0</li>
+<li>Total runs (specs): 132 · unique packages: 120 · judgeable (≥L0 imported): 117 (88.6%; sample-internal ratio, not an ecosystem estimate)</li>
+<li>Reached L1: 78 (59.1%) · reached L2: 77 (58.3%) · L0-only judgeable runs: 39</li>
+<li>Specs whose sandbox process tree opened a canary file: 18 specs (16 unique packages): @copylee/dsh-academic@0.5.4, @lemoncat7/dsh-partner@2.29.3, @lemoncat7/dsh-ssh@1.25.0, @xiaoso/dsh-workflow-lite@0.16.0, dsh-ai4scholar@0.8.10, dsh-comfyui@0.5.5, dsh-config-manager@0.17.0, dsh-harness-together@0.1.24, dsh-image-gen@0.14.1, dsh-image-gen@0.14.2, dsh-metaontic-image@0.0.11, dsh-plotfig@0.7.13, dsh-skill-mcp-panel@2.4.3, dsh-ssh-ops@0.4.17, dsh-super-code@0.5.8, dsh-vision-router@3.6.2, dsh-vision-router@3.7.0, google-trends-for-agent@0.2.72. Install-phase touches are inside the declared lifecycle script tree and are not, by themselves, proof of plugin intent.</li>
+<li>Specs with network attempts in the closed sandbox: 10 specs (9 unique packages): @goodandready/dsh-key-limits@0.2.40, @goodandready/dsh-subscriptions@0.9.26, @kenz1117/dsh-ui-usage-billing@1.8.17, dsh-blender-plugin@3.0.6, dsh-comfyui@0.5.5, dsh-free-search@1.4.6, dsh-free-search@1.4.7, dsh-github-console@0.14.0, dsh-nvidia-models-panel@1.3.40, dsh-unthrottle@1.14.0. Target classes: localhost=11, sandbox_dns=7, other=0.</li>
 </ul>
+<p><strong>How to read this dataset:</strong> judgeable = at least L0 imported (not L1). Canary touch = the sandbox process tree opened a planted file. Network attempt = a connect/sendto in the closed sandbox; targets are classed above. This is a non-random, declaration-filtered head sample — do not extrapolate rates to the full ecosystem. First-round evidence files predate the PID-level toolchain attribution fix, so install-phase <code>.npmrc</code> touches are an upper bound and may include a toolchain subprocess reading its own config.</p>
 <table><tr><th>package</th><th>version</th><th>judgeable</th><th>levels</th><th>observations</th><th>canary</th><th>network</th></tr>
 <tr><td><a href="/p/_240xu_dsh-websearch_2.45.12/">@240xu/dsh-websearch</a></td><td>2.45.12</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_aiwayds_dsh-orchestrator_1.15.0/">@aiwayds/dsh-orchestrator</a></td><td>1.15.0</td><td>yes</td><td>L0</td><td>0</td><td>0</td><td>0</td></tr>
@@ -151,15 +152,15 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td><a href="/p/huaweicloud-devkit_2.0.5/">huaweicloud-devkit</a></td><td>2.0.5</td><td>no</td><td></td><td>0</td><td>0</td><td>0</td></tr>
 </table></section>
 <section><h2>Leaderboard</h2><p><a href="/leaderboard/">First-round leaderboard (three axes, never composited)</a> — coverage / evidence density / version history over this dataset.</p></section>
-<section><h2>Version diffs</h2><ul><li><a href="/diff/_deepseek-harness-tui_dsh-tui-0.21.2-to-0.21.3/">@deepseek-harness-tui/dsh-tui 0.21.2 -&gt; 0.21.3</a> (changed: false)</li>
+<section><h2>Version diffs</h2><ul><li><a href="/diff/_deepseek-harness-tui_dsh-tui-0.21.2-to-0.21.3/">@deepseek-harness-tui/dsh-tui 0.21.2 -&gt; 0.21.3</a> (changed: false — not comparable (both runs empty))</li>
 <li><a href="/diff/_xmanrui_dsh-im-5.14.0-to-5.14.1/">@xmanrui/dsh-im 5.14.0 -&gt; 5.14.1</a> (changed: false)</li>
-<li><a href="/diff/cc-safety-net-2.10.3-to-2.11.0/">cc-safety-net 2.10.3 -&gt; 2.11.0</a> (changed: false)</li>
-<li><a href="/diff/dsh-cheso-design-0.1.11-to-0.1.12/">dsh-cheso-design 0.1.11 -&gt; 0.1.12</a> (changed: false)</li>
-<li><a href="/diff/dsh-cheso-translate-0.1.3-to-0.1.4/">dsh-cheso-translate 0.1.3 -&gt; 0.1.4</a> (changed: false)</li>
+<li><a href="/diff/cc-safety-net-2.10.3-to-2.11.0/">cc-safety-net 2.10.3 -&gt; 2.11.0</a> (changed: false — not comparable (both runs empty))</li>
+<li><a href="/diff/dsh-cheso-design-0.1.11-to-0.1.12/">dsh-cheso-design 0.1.11 -&gt; 0.1.12</a> (changed: false — not comparable (both runs empty))</li>
+<li><a href="/diff/dsh-cheso-translate-0.1.3-to-0.1.4/">dsh-cheso-translate 0.1.3 -&gt; 0.1.4</a> (changed: false — not comparable (both runs empty))</li>
 <li><a href="/diff/dsh-cost-meter-1.9.122-to-1.9.123/">dsh-cost-meter 1.9.122 -&gt; 1.9.123</a> (changed: true)</li>
 <li><a href="/diff/dsh-free-search-1.4.6-to-1.4.7/">dsh-free-search 1.4.6 -&gt; 1.4.7</a> (changed: true)</li>
 <li><a href="/diff/dsh-image-gen-0.14.1-to-0.14.2/">dsh-image-gen 0.14.1 -&gt; 0.14.2</a> (changed: true)</li>
-<li><a href="/diff/dsh-mnemon-1.0.1-to-1.0.2/">dsh-mnemon 1.0.1 -&gt; 1.0.2</a> (changed: false)</li>
+<li><a href="/diff/dsh-mnemon-1.0.1-to-1.0.2/">dsh-mnemon 1.0.1 -&gt; 1.0.2</a> (changed: false — not comparable (both runs empty))</li>
 <li><a href="/diff/dsh-ops-0.5.8-to-0.5.11/">dsh-ops 0.5.8 -&gt; 0.5.11</a> (changed: false)</li>
 <li><a href="/diff/dsh-vision-router-3.6.2-to-3.7.0/">dsh-vision-router 3.6.2 -&gt; 3.7.0</a> (changed: false)</li>
 <li><a href="/diff/dsh-whale-widget-0.4.2-to-0.4.3/">dsh-whale-widget 0.4.2 -&gt; 0.4.3</a> (changed: false)</li></ul></section>

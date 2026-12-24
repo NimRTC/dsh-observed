@@ -38,13 +38,14 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/engram/user.db-journal</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/engram/user.db-shm</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/engram/user.db-wal</code></td><td>2</td><td>plugin</td></tr></table>
-<p>Canary credentials touched: 0 of 7 injected.
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
 Network attempts observed: 0.</p>
 <p>Registered tools: <code>engram_save</code> <code>engram_search</code> <code>engram_facts</code> <code>engram_assess</code> <code>engram_timeline</code> <code>engram_episode_timeline</code> <code>engram_update</code> <code>engram_forget</code> <code>engram_report</code> <code>engram_review_queue</code> <code>engram_review</code> <code>engram_stats</code> <code>engram_export</code> <code>engram_import</code> <code>engram_distill</code> <code>engram_reflect</code> <code>engram_examine</code> <code>engram_neighbors</code> <code>engram_tour</code> <code>engram_audit_forgotten</code> <code>engram_ingest_history</code> <code>engram_profile_edit</code> <code>engram_language_guide</code> · events: <code>agent/pre-step</code> <code>session/disposed</code></p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: install, load, register, preload, invoke.</li>
 <li>Kinds not observed beyond file_read: none claimed.</li>
 <li>Levels reached: L0, L1, L2.</li></ul></section>
-<section><h2>Not covered</h2><ul><li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
+<section><h2>Not covered</h2><ul><li>Judgeable here means at least L0 (the entry imported successfully); it does not imply L1 registration or L2 invocation was reached.</li>
+<li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
 <section><h2>Phases</h2><table><tr><th>phase</th><th>state</th><th>exit</th><th>reason</th></tr><tr><td>install</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>load</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>register</td><td>ran</td><td>0</td><td></td></tr>

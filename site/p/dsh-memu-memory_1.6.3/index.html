@@ -60,13 +60,14 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-memu-memory/state.json.lock</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-memu-memory/state.json.tmp-5-e36442c1-173a-46e5-9aa9-d5da340fbc25</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-memu-memory/state.json.tmp-5-ea8dbff6-3daa-44d0-aefb-d53793e51e8a</code></td><td>2</td><td>plugin</td></tr></table>
-<p>Canary credentials touched: 0 of 7 injected.
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
 Network attempts observed: 0.</p>
 <p>Registered tools: <code>memu_private_link</code> <code>memu_private_link_suggest</code> <code>memu_private_entity_merge_suggest</code> <code>memu_private_entity_merge_decide</code> <code>memu_private_remember</code> <code>memu_private_recall</code> <code>memu_private_update</code> <code>memu_lexicon_search</code> <code>memu_lexicon_propose</code> <code>memu_global_recall</code> <code>memu_status</code> · events: <code>tools/pre-execute</code> <code>agent/pre-step</code> <code>session/event</code> <code>session/disposed</code> <code>agent/status</code></p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
 <li>Kinds not observed beyond file_read: none claimed.</li>
 <li>Levels reached: L0, L1, L2.</li></ul></section>
 <section><h2>Not covered</h2><ul><li>Phase <code>install</code> did not run: no install lifecycle scripts declared.</li>
+<li>Judgeable here means at least L0 (the entry imported successfully); it does not imply L1 registration or L2 invocation was reached.</li>
 <li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
 <section><h2>Phases</h2><table><tr><th>phase</th><th>state</th><th>exit</th><th>reason</th></tr><tr><td>install</td><td>did not run</td><td>-</td><td>no install lifecycle scripts declared</td></tr>
 <tr><td>load</td><td>ran</td><td>0</td><td></td></tr>

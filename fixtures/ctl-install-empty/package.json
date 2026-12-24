@@ -1,0 +1,10 @@
+{
+  "name": "ctl-install-empty",
+  "version": "0.0.0-control",
+  "type": "module",
+  "main": "index.js",
+  "description": "Control fixture: install script is a shell builtin only (true). Baseline for install-phase attribution: must record no canary touch.",
+  "scripts": {
+    "postinstall": "true"
+  }
+}

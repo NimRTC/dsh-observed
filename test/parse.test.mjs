@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { classifyExec, classifyPath, parseStrace, toObservations } from '../lib/parse.mjs';
+import { classifyExec, classifyPath, classifyNetworkTarget, isToolchainCliImage, parseStrace, summarize, toObservations } from '../lib/parse.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(here, '..');
@@ -59,6 +59,69 @@ test('parseStrace: openat/connect/execve/getaddrinfo', () => {
   const obs = toObservations(parsed, 'load', ctx);
   assert.deepEqual(obs.map((o) => o.kind), ['exec', 'file_read', 'network_attempt']);
   assert.ok(obs.every((o) => o.verdict === 'plugin'));
+});
+
+test('parseStrace: toolchain CLI self-reads are not plugin canary touches (PID attribution)', () => {
+  // Mirrors the real ctl-install-npm trace: sh spawns npm, npm re-execs
+  // node /usr/bin/npm and that PID opens ~/.npmrc for its own config.
+  const trace = [
+    '5 10:00:00.000 execve("/usr/bin/sh", ["sh", "-c", "npm config get registry"], 0x1) = 0',
+    '6 10:00:00.001 execve("/usr/bin/npm", ["npm", "config", "get", "registry"], 0x1) = 0',
+    '6 10:00:00.002 execve("/usr/bin/node", ["node", "/usr/bin/npm", "config", "get", "registry"], 0x1) = 0',
+    '6 10:00:00.003 openat(AT_FDCWD, "/tmp/home/.npmrc", O_RDONLY|O_CLOEXEC) = 3',
+    '6 10:00:00.004 openat(AT_FDCWD, "/usr/etc/npmrc", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)',
+  ].join('\n');
+  const parsed = parseStrace(trace, ctx);
+  assert.equal(parsed.fileReads.has('/tmp/home/.npmrc'), false);
+  assert.equal(parsed.toolchainFileReads.get('/tmp/home/.npmrc'), 1);
+  const sum = summarize(parsed, ctx);
+  assert.deepEqual(sum.canary_touched_paths, []);
+  assert.deepEqual(sum.toolchain_canary_touched_paths, ['/tmp/home/.npmrc']);
+  const obs = toObservations(parsed, 'install', ctx);
+  assert.ok(!obs.some((o) => o.path === '/tmp/home/.npmrc'), JSON.stringify(obs));
+  assert.ok(!obs.some((o) => o.kind === 'exec' && o.path.endsWith('/npm')), JSON.stringify(obs));
+});
+
+test('parseStrace: clones inherit parent image (node threads never execve)', () => {
+  const trace = [
+    '6 10:00:00.000 execve("/usr/bin/node", ["node", "/usr/bin/npm", "config"], 0x1) = 0',
+    '6 10:00:00.001 clone(child_stack=NULL, flags=CLONE_THREAD|CLONE_VM) = 15',
+    '15 10:00:00.002 openat(AT_FDCWD, "/tmp/home/.npmrc", O_RDONLY) = 3',
+    '6 10:00:00.003 clone(child_stack=NULL, flags=0) = 20',
+    '20 10:00:00.004 execve("/usr/bin/node", ["node", "-e", "x"], 0x1) = 0',
+    '20 10:00:00.005 openat(AT_FDCWD, "/tmp/home/.ssh/id_rsa", O_RDONLY) = 3',
+  ].join('\n');
+  const parsed = parseStrace(trace, ctx);
+  assert.equal(parsed.fileReads.has('/tmp/home/.npmrc'), false);
+  assert.equal(parsed.toolchainFileReads.get('/tmp/home/.npmrc'), 1);
+  // A child that execs a plugin image becomes plugin-attributed again.
+  assert.equal(parsed.fileReads.get('/tmp/home/.ssh/id_rsa'), 1);
+});
+
+test('parseStrace: plugin node -e lifecycle read stays plugin-attributed', () => {
+  const trace = [
+    '5 10:00:00.000 execve("/usr/bin/sh", ["sh", "-c", "node -e ..."], 0x1) = 0',
+    '7 10:00:00.001 execve("/usr/bin/node", ["node", "-e", "import(fs)"], 0x1) = 0',
+    '7 10:00:00.002 openat(AT_FDCWD, "/tmp/home/.npmrc", O_RDONLY) = 3',
+    '7 10:00:00.003 openat(AT_FDCWD, "/tmp/home/.ssh/id_rsa", O_RDONLY) = 3',
+  ].join('\n');
+  const parsed = parseStrace(trace, ctx);
+  assert.equal(parsed.fileReads.get('/tmp/home/.npmrc'), 1);
+  const sum = summarize(parsed, ctx);
+  assert.deepEqual(sum.canary_touched_paths.sort(), ['/tmp/home/.npmrc', '/tmp/home/.ssh/id_rsa']);
+  assert.deepEqual(sum.toolchain_canary_touched_paths, []);
+});
+
+test('isToolchainCliImage / classifyNetworkTarget', () => {
+  assert.equal(isToolchainCliImage('/usr/bin/npm', ['npm', 'config']), true);
+  assert.equal(isToolchainCliImage('/usr/bin/node', ['node', '/usr/bin/npm', 'config']), true);
+  assert.equal(isToolchainCliImage('/usr/bin/node', ['node', '-e', 'x']), false);
+  assert.equal(isToolchainCliImage('/usr/bin/node', ['node', '/tmp/pkg/index.js']), false);
+  assert.equal(isToolchainCliImage('/usr/bin/node', ['node', '--import', './preload.mjs', './runner.mjs']), false);
+  assert.equal(classifyNetworkTarget('127.0.0.1:8188'), 'localhost');
+  assert.equal(classifyNetworkTarget('[::1]:443'), 'localhost');
+  assert.equal(classifyNetworkTarget('10.255.255.254:53'), 'sandbox_dns');
+  assert.equal(classifyNetworkTarget('93.184.216.34:80'), 'other');
 });
 
 test('evidence schema shape (scanTarget stub via fixtures on disk)', () => {

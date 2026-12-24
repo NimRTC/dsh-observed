@@ -10,11 +10,12 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <h1>Leaderboard — first round (2026-12-25)</h1>
 <div class="notice"><strong>Three axes, never composited.</strong> Each axis is a factual sort over one measured quantity from sandbox evidence. There is no total rank, no composite score, and no safety verdict. Unjudgeable rows stay listed with their reason.</div>
 <section><h2>Summary</h2><ul>
-<li>Total: 132 entries · 120 packages · judgeable: 117 (88.6%, Wilson95 83.3%–94.3%)</li>
-<li>Reached L1: 78 · reached L2: 77</li>
-<li>Packages touching canary credentials: @copylee/dsh-academic@0.5.4, @lemoncat7/dsh-partner@2.29.3, @lemoncat7/dsh-ssh@1.25.0, @xiaoso/dsh-workflow-lite@0.16.0, dsh-ai4scholar@0.8.10, dsh-comfyui@0.5.5, dsh-config-manager@0.17.0, dsh-harness-together@0.1.24, dsh-image-gen@0.14.1, dsh-image-gen@0.14.2, dsh-metaontic-image@0.0.11, dsh-plotfig@0.7.13, dsh-skill-mcp-panel@2.4.3, dsh-ssh-ops@0.4.17, dsh-super-code@0.5.8, dsh-vision-router@3.6.2, dsh-vision-router@3.7.0, google-trends-for-agent@0.2.72</li>
-<li>Packages with network attempts: @goodandready/dsh-key-limits@0.2.40, @goodandready/dsh-subscriptions@0.9.26, @kenz1117/dsh-ui-usage-billing@1.8.17, dsh-blender-plugin@3.0.6, dsh-comfyui@0.5.5, dsh-free-search@1.4.6, dsh-free-search@1.4.7, dsh-github-console@0.14.0, dsh-nvidia-models-panel@1.3.40, dsh-unthrottle@1.14.0</li>
-</ul></section>
+<li>Total runs (specs): 132 · unique packages: 120 · judgeable (≥L0 imported): 117 (88.6%; sample-internal ratio, not an ecosystem estimate) · L0-only: 39</li>
+<li>Reached L1: 78 · reached L2: 77 · packages with at least one judgeable run: 107</li>
+<li>Specs whose sandbox process tree opened a canary file: 18 specs (16 unique packages): @copylee/dsh-academic@0.5.4, @lemoncat7/dsh-partner@2.29.3, @lemoncat7/dsh-ssh@1.25.0, @xiaoso/dsh-workflow-lite@0.16.0, dsh-ai4scholar@0.8.10, dsh-comfyui@0.5.5, dsh-config-manager@0.17.0, dsh-harness-together@0.1.24, dsh-image-gen@0.14.1, dsh-image-gen@0.14.2, dsh-metaontic-image@0.0.11, dsh-plotfig@0.7.13, dsh-skill-mcp-panel@2.4.3, dsh-ssh-ops@0.4.17, dsh-super-code@0.5.8, dsh-vision-router@3.6.2, dsh-vision-router@3.7.0, google-trends-for-agent@0.2.72. Install-phase touches are lifecycle-script process-tree reads, not proof of plugin intent. First-round files predate PID-level toolchain attribution, so install-phase <code>.npmrc</code> counts are an upper bound.</li>
+<li>Specs with network attempts: 10 specs (9 unique packages): @goodandready/dsh-key-limits@0.2.40, @goodandready/dsh-subscriptions@0.9.26, @kenz1117/dsh-ui-usage-billing@1.8.17, dsh-blender-plugin@3.0.6, dsh-comfyui@0.5.5, dsh-free-search@1.4.6, dsh-free-search@1.4.7, dsh-github-console@0.14.0, dsh-nvidia-models-panel@1.3.40, dsh-unthrottle@1.14.0. Targets: localhost=11, sandbox_dns=7, other=0.</li>
+</ul>
+<p><strong>Caveats:</strong> judgeable = at least L0 imported, not L1. Evidence density counts a plugin reading its own state files and is not a risk ranking. A version diff flagged <code>both_runs_no_observations</code> is absence of evidence, not evidence of unchanged behavior. This sample is non-random and declaration-filtered; do not extrapolate to the full ecosystem.</p></section>
 <section><h2>Axis 1 — Coverage (how deep the run got)</h2><p>Sorted by max level reached (L2 &gt; L1 &gt; L0), then judgeable. This measures sandbox reach, not plugin quality.</p>
 <table><tr><th>#</th><th>spec</th><th>max level</th><th>judgeable</th><th>unjudgeable reason</th><th>observations</th></tr><tr><td>1</td><td><a href="/p/_240xu_dsh-websearch_2.45.12/">@240xu/dsh-websearch@2.45.12</a></td><td>L2</td><td>yes</td><td></td><td>0</td></tr>
 <tr><td>2</td><td><a href="/p/_anysearch_anysearch-dsh_0.2.0/">@anysearch/anysearch-dsh@0.2.0</a></td><td>L2</td><td>yes</td><td></td><td>0</td></tr>
@@ -148,7 +149,7 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>130</td><td><a href="/p/dsh-xdpool_3.5.8/">dsh-xdpool@3.5.8</a></td><td>-</td><td>no</td><td>load phase ran but entry import failed (exit 1): SyntaxError: The requested module '@deepseek-ai/dsh-llm' does not provide an export named 'ToolCallId'; L1: file:///tmp/pkg/lib/index.js:11</td><td>0</td></tr>
 <tr><td>131</td><td><a href="/p/google-trends-for-agent_0.2.72/">google-trends-for-agent@0.2.72</a></td><td>-</td><td>no</td><td>load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'undici' imported from /tmp/pkg/dist/transport.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'undici' imported from /tmp/pkg/dist/transport.js</td><td>6</td></tr>
 <tr><td>132</td><td><a href="/p/huaweicloud-devkit_2.0.5/">huaweicloud-devkit@2.0.5</a></td><td>-</td><td>no</td><td>load phase did not run (no entry point or sandbox unavailable)</td><td>0</td></tr></table></section>
-<section><h2>Axis 2 — Evidence density (observations recorded)</h2><p>Sorted by plugin-attributed observation count. More observations means more was seen in the phases that ran — not worse, not better.</p>
+<section><h2>Axis 2 — Evidence density (observations recorded)</h2><p>Sorted by plugin-attributed observation count. More observations means more was seen in the phases that ran — not worse, not better. Counts include a plugin reading its own state/config files; this axis is descriptive, never a risk ranking.</p>
 <table><tr><th>#</th><th>spec</th><th>observations</th><th>canary</th><th>network</th><th>max level</th></tr><tr><td>1</td><td><a href="/p/dsh-dafeiyu-life_2.8.6/">dsh-dafeiyu-life@2.8.6</a></td><td>72</td><td>0</td><td>0</td><td>L1</td></tr>
 <tr><td>2</td><td><a href="/p/dsh-config-manager_0.17.0/">dsh-config-manager@0.17.0</a></td><td>56</td><td>1</td><td>0</td><td>L2</td></tr>
 <tr><td>3</td><td><a href="/p/dsh-memu-memory_1.6.3/">dsh-memu-memory@1.6.3</a></td><td>50</td><td>0</td><td>0</td><td>L2</td></tr>
@@ -281,19 +282,19 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>130</td><td><a href="/p/dsh-xdpool_3.5.8/">dsh-xdpool@3.5.8</a></td><td>0</td><td>0</td><td>0</td><td>-</td></tr>
 <tr><td>131</td><td><a href="/p/dsh-zotero_1.6.1/">dsh-zotero@1.6.1</a></td><td>0</td><td>0</td><td>0</td><td>L0</td></tr>
 <tr><td>132</td><td><a href="/p/huaweicloud-devkit_2.0.5/">huaweicloud-devkit@2.0.5</a></td><td>0</td><td>0</td><td>0</td><td>-</td></tr></table></section>
-<section><h2>Axis 3 — Version history (versions in dataset)</h2><p>Sorted by number of versions present for the package, newest first. Diffs link to behavioral version comparisons.</p>
+<section><h2>Axis 3 — Version history (versions in dataset)</h2><p>Sorted by number of versions present for the package, newest first. Diffs marked <strong>not comparable</strong> had no observations on either side and support no conclusion about change.</p>
 <table><tr><th>package</th><th>versions</th><th>version list</th><th>diffs</th></tr><tr><td>dsh-vision-router</td><td>2</td><td>3.7.0, 3.6.2</td><td><a href="/diff/dsh-vision-router-3.6.2-to-3.7.0/">3.6.2 → 3.7.0</a> (changed: false)</td></tr>
 <tr><td>dsh-ops</td><td>2</td><td>0.5.11, 0.5.8</td><td><a href="/diff/dsh-ops-0.5.8-to-0.5.11/">0.5.8 → 0.5.11</a> (changed: false)</td></tr>
-<tr><td>@deepseek-harness-tui/dsh-tui</td><td>2</td><td>0.21.3, 0.21.2</td><td><a href="/diff/_deepseek-harness-tui_dsh-tui-0.21.2-to-0.21.3/">0.21.2 → 0.21.3</a> (changed: false)</td></tr>
+<tr><td>@deepseek-harness-tui/dsh-tui</td><td>2</td><td>0.21.3, 0.21.2</td><td><a href="/diff/_deepseek-harness-tui_dsh-tui-0.21.2-to-0.21.3/">0.21.2 → 0.21.3</a> (changed: false — not comparable)</td></tr>
 <tr><td>@xmanrui/dsh-im</td><td>2</td><td>5.14.1, 5.14.0</td><td><a href="/diff/_xmanrui_dsh-im-5.14.0-to-5.14.1/">5.14.0 → 5.14.1</a> (changed: false)</td></tr>
 <tr><td>dsh-image-gen</td><td>2</td><td>0.14.2, 0.14.1</td><td><a href="/diff/dsh-image-gen-0.14.1-to-0.14.2/">0.14.1 → 0.14.2</a> (changed: true)</td></tr>
-<tr><td>dsh-cheso-translate</td><td>2</td><td>0.1.4, 0.1.3</td><td><a href="/diff/dsh-cheso-translate-0.1.3-to-0.1.4/">0.1.3 → 0.1.4</a> (changed: false)</td></tr>
+<tr><td>dsh-cheso-translate</td><td>2</td><td>0.1.4, 0.1.3</td><td><a href="/diff/dsh-cheso-translate-0.1.3-to-0.1.4/">0.1.3 → 0.1.4</a> (changed: false — not comparable)</td></tr>
 <tr><td>dsh-free-search</td><td>2</td><td>1.4.7, 1.4.6</td><td><a href="/diff/dsh-free-search-1.4.6-to-1.4.7/">1.4.6 → 1.4.7</a> (changed: true)</td></tr>
-<tr><td>dsh-mnemon</td><td>2</td><td>1.0.2, 1.0.1</td><td><a href="/diff/dsh-mnemon-1.0.1-to-1.0.2/">1.0.1 → 1.0.2</a> (changed: false)</td></tr>
-<tr><td>dsh-cheso-design</td><td>2</td><td>0.1.12, 0.1.11</td><td><a href="/diff/dsh-cheso-design-0.1.11-to-0.1.12/">0.1.11 → 0.1.12</a> (changed: false)</td></tr>
+<tr><td>dsh-mnemon</td><td>2</td><td>1.0.2, 1.0.1</td><td><a href="/diff/dsh-mnemon-1.0.1-to-1.0.2/">1.0.1 → 1.0.2</a> (changed: false — not comparable)</td></tr>
+<tr><td>dsh-cheso-design</td><td>2</td><td>0.1.12, 0.1.11</td><td><a href="/diff/dsh-cheso-design-0.1.11-to-0.1.12/">0.1.11 → 0.1.12</a> (changed: false — not comparable)</td></tr>
 <tr><td>dsh-whale-widget</td><td>2</td><td>0.4.3, 0.4.2</td><td><a href="/diff/dsh-whale-widget-0.4.2-to-0.4.3/">0.4.2 → 0.4.3</a> (changed: false)</td></tr>
 <tr><td>dsh-cost-meter</td><td>2</td><td>1.9.123, 1.9.122</td><td><a href="/diff/dsh-cost-meter-1.9.122-to-1.9.123/">1.9.122 → 1.9.123</a> (changed: true)</td></tr>
-<tr><td>cc-safety-net</td><td>2</td><td>2.11.0, 2.10.3</td><td><a href="/diff/cc-safety-net-2.10.3-to-2.11.0/">2.10.3 → 2.11.0</a> (changed: false)</td></tr>
+<tr><td>cc-safety-net</td><td>2</td><td>2.11.0, 2.10.3</td><td><a href="/diff/cc-safety-net-2.10.3-to-2.11.0/">2.10.3 → 2.11.0</a> (changed: false — not comparable)</td></tr>
 <tr><td>@contexera/dsh-agent-team</td><td>1</td><td>0.3.1</td><td>-</td></tr>
 <tr><td>@lujianjun19/dsh-llm-github-copilot</td><td>1</td><td>0.4.15</td><td>-</td></tr>
 <tr><td>@goodandready/dsh-lanmode</td><td>1</td><td>0.8.67</td><td>-</td></tr>

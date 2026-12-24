@@ -1,0 +1,61 @@
+name: Scanner limitation
+description: The method itself misses, over-reports, or cannot see something.
+title: "[scanner] <short gap>"
+labels: ["scanner", "limitation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For gaps in the method: a syscall that is not traced, an API patch that can be bypassed,
+        a plugin shape the fake host cannot run, a classification rule that is too coarse.
+
+        This is **not** a bug report about your plugin's behaviour — that is an evidence dispute.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Sandbox (bwrap flags, mounts, namespaces)
+        - Tracing (syscalls, strace parsing)
+        - Preload / API patching
+        - Fake host (L1 registration surface)
+        - Invoke phase (L2 handler driving)
+        - Classification (plugin / toolchain / harness_noise)
+        - Dataset / index / allowlist derivation
+        - Site rendering
+        - Documentation
+    validations:
+      required: true
+
+  - type: textarea
+    id: gap
+    attributes:
+      label: What is not covered or is covered wrongly
+      description: Be concrete — "openat2 is not traced", not "coverage is weak"
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Concrete example
+      description: Package@version, code pattern, or a minimal fixture that demonstrates it
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact on published numbers
+      description: Does this change any existing row, rate, or allowlist entry? Which?
+    validations:
+      required: true
+
+  - type: textarea
+    id: fix
+    attributes:
+      label: Proposed fixture or fix (optional)
+      description: A fixture with a stated expected result is the fastest path to a merge
+    validations:
+      required: false

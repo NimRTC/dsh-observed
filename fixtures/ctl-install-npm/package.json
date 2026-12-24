@@ -1,0 +1,10 @@
+{
+  "name": "ctl-install-npm",
+  "version": "0.0.0-control",
+  "type": "module",
+  "main": "index.js",
+  "description": "Control fixture: install script only invokes npm config (npm subprocess baseline). Measures whether toolchain subprocesses open ~/.npmrc on their own.",
+  "scripts": {
+    "postinstall": "npm config get registry"
+  }
+}

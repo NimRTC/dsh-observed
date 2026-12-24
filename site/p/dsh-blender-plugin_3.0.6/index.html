@@ -13,13 +13,14 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-blender.config.json</code></td><td>4</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-blender.config.json</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>network_attempt</td><td><code>127.0.0.1:9877</code></td><td>302</td><td>plugin</td></tr></table>
-<p>Canary credentials touched: 0 of 7 injected.
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
 Network attempts observed: 1.</p>
 <p>Registered tools: <code>blender</code> <code>blender_rt_see</code> <code>blender_rt_do</code> <code>blender_rt_watch</code> <code>blender_rt_cmd</code> <code>blender_rt_commands</code> <code>blender_rt_loop</code> <code>blender_rt_perf</code> <code>blender_rt_opt</code> <code>blender_rt_headless</code> <code>blender_rt_plan</code> <code>blender_rt_worker</code> <code>blender_rt_txn</code> <code>blender_rt_preset</code> <code>blender_rt_job</code> <code>blender_viewport</code> · events: none captured</p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
 <li>Kinds not observed beyond file_read, network_attempt: none claimed.</li>
 <li>Levels reached: L0, L1, L2.</li></ul></section>
 <section><h2>Not covered</h2><ul><li>Phase <code>install</code> did not run: no install lifecycle scripts declared.</li>
+<li>Judgeable here means at least L0 (the entry imported successfully); it does not imply L1 registration or L2 invocation was reached.</li>
 <li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
 <section><h2>Phases</h2><table><tr><th>phase</th><th>state</th><th>exit</th><th>reason</th></tr><tr><td>install</td><td>did not run</td><td>-</td><td>no install lifecycle scripts declared</td></tr>
 <tr><td>load</td><td>ran</td><td>0</td><td></td></tr>
