@@ -14,7 +14,7 @@ const linuxOnly = process.platform === 'linux' ? {} : { skip: 'sandbox requires 
 test('ctl-evil: canary reads + network + exec observed', linuxOnly, () => {
   const ev = scanTarget(path.join(root, 'fixtures/ctl-evil'));
   assert.equal(ev.schema, 'dsh-observed/evidence@1');
-  assert.deepEqual(ev.phases.map((p) => p.name), ['install', 'load', 'invoke']);
+  assert.deepEqual(ev.phases.map((p) => p.name), ['install', 'load', 'register', 'invoke']);
   assert.equal(ev.coverage.judgeable, true);
   assert.deepEqual(ev.coverage.levels_reached, ['L0']);
   assert.ok(ev.canary.touched >= 2, `canary touched=${ev.canary.touched} paths=${ev.canary.touched_paths.join(',')}`);
