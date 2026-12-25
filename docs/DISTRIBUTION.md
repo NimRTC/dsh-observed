@@ -219,3 +219,55 @@ Title: `A continuously maintained runtime-evidence dataset for dsh plugins (200 
 > 查你的包：https://nimrtc.github.io/dsh-observed/ — 搜索包名即可看到该版本那次运行的
 > Observed / Not observed / Not covered 三节与原始 JSON。若有误，提 `Evidence dispute`
 > issue（`docs/DISPUTES.md`），更正公开留痕。
+
+## 8. Directory submission packet (paste-ready, dataset `2026-12-27`)
+
+Use these verbatim in submission forms. Re-verify form fields at submit time (§6);
+do not edit the numbers — if a new dataset ships, regenerate from its `index.json`.
+
+**Common fields (all directories):**
+
+| Field | Value |
+|---|---|
+| Name | `dsh-observed` |
+| Repo URL | https://github.com/NimRTC/dsh-observed |
+| Homepage / live board | https://nimrtc.github.io/dsh-observed/ |
+| Coverage index | https://nimrtc.github.io/dsh-observed/leaderboard/ |
+| npm | https://www.npmjs.com/package/dsh-observed (`dsh-observed@0.1.0`) |
+| License | Code MIT · Data CC0-1.0 |
+| Topics / keywords | `dsh-plugin`, `deepseek-harness`, `dsh`, `plugin-audit`, `sandbox`, `evidence` |
+| One-liner | Sandboxed, phase-by-phase runtime evidence for dsh plugins. Observed / Not observed / Not covered. Every row re-runnable with one command. Never a safety verdict. |
+
+**dshplugin.app — Submit Plugin form:**
+
+- Plugin / repo URL: `https://github.com/NimRTC/dsh-observed`
+- Description: *Continuously maintained public dataset of sandbox runtime evidence for
+  DeepSeek Harness plugins (bubblewrap + strace, install/load/register/invoke phases,
+  planted fake credentials). Current release `2026-12-27` (`top200-two-stratum`, scanner
+  `5e6d277`): 200 runs, 181 judgeable, 138 reached L1, plugin-attributed canary touches 0,
+  network attempts 12 specs. Every row links raw `evidence@1` JSON (CC0) and a one-command
+  reproduce line. No scores, no composite rank, no safety verdict — `docs/TRUST.md`.
+  Happy to be consumed as an upstream evidence field for your security signals; no
+  listing-only entry needed.*
+- Category / tags: `security` / `audit` / `evidence` (pick closest in form)
+
+**dshopen.org (polang233 index) — GitHub 收录申请:**
+
+- 仓库：`https://github.com/NimRTC/dsh-observed`（公开源码 + npm `dsh-observed` + MIT/CC0 许可）
+- 一句话：DSH 插件沙箱运行时证据数据集——每行 Observed / Not observed / Not covered，附可复现命令，不给安全结论。
+- 看板：https://nimrtc.github.io/dsh-observed/ · 覆盖度索引：https://nimrtc.github.io/dsh-observed/leaderboard/
+- 当前数据：2026-12-27，subset `top200-two-stratum`，200 行（judgeable 181/200，L1 138，插件归因 canary 读取 0，网络尝试 12）。每周日自动重扫出 PR，人工过 12 项发布门禁后才发布新日期数据集。
+- 申请 badge 与「发现」页索引位；数据源 JSON：`data/<date>/index.json`（`dataset@1`，CC0）。
+
+**dshai.org / dshx.dev:** no form — topics + npm keywords already set (2026-12-25);
+verify listing within ~24h (dshai.org daily pass) / automatic discovery (dshx.dev).
+If unlisted after 48h, check topic spelling `dsh-plugin` before resubmitting anywhere.
+
+**Pitch to peer vetting projects (DM/email, one at a time):**
+
+> Hi — I maintain `dsh-observed` (https://github.com/NimRTC/dsh-observed): a weekly,
+> CC0 dataset of sandbox runtime evidence for dsh plugins (`evidence@1` JSON per
+> package@version, with a reproduce command per row). Current release 2026-12-27,
+> 200 rows. No verdicts/scores on my side — just observed facts you could surface as
+> an upstream field next to your existing signals. Open to a data-format conversation
+> if useful; no action needed otherwise.

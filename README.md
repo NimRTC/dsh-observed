@@ -1,6 +1,19 @@
 # dsh-observed
 
+[![CI](https://github.com/NimRTC/dsh-observed/actions/workflows/ci.yml/badge.svg)](https://github.com/NimRTC/dsh-observed/actions/workflows/ci.yml)
+[![Dataset 2026-12-27](https://img.shields.io/badge/dataset-2026--12--27%20top200--two--stratum-blue)](https://nimrtc.github.io/dsh-observed/)
+[![Live board](https://img.shields.io/badge/live%20board-nimrtc.github.io-green)](https://nimrtc.github.io/dsh-observed/)
+[![License MIT / CC0](https://img.shields.io/badge/license-MIT%20%2F%20CC0--1.0-lightgrey)](LICENSE)
+[![npm dsh-observed](https://img.shields.io/npm/v/dsh-observed)](https://www.npmjs.com/package/dsh-observed)
+
 **Declaration vs behavior evidence layer for DeepSeek Harness (dsh) plugins.**
+
+> **Live:** [Board](https://nimrtc.github.io/dsh-observed/) ·
+> [Coverage index](https://nimrtc.github.io/dsh-observed/leaderboard/) ·
+> [Trust model](docs/TRUST.md) ·
+> [Reproduce a row](REPRODUCIBILITY.md) ·
+> [Dispute a row](docs/DISPUTES.md) ·
+> [Launch copy](docs/DISTRIBUTION.md#7-ready-to-post-launch-copy-dataset-2026-12-27-verified-numbers-only)
 
 `dsh-observed` runs a dsh plugin in a sandbox across three phases (install → load → invoke),
 with planted canary credentials, and records what was **observed** — never a safety verdict.
