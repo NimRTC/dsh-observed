@@ -1,5 +1,7 @@
 # dsh-observed
 
+<img src="assets/icon.png" width="96" alt="dsh-observed icon" align="right">
+
 [![CI](https://github.com/NimRTC/dsh-observed/actions/workflows/ci.yml/badge.svg)](https://github.com/NimRTC/dsh-observed/actions/workflows/ci.yml)
 [![Dataset 2026-12-27](https://img.shields.io/badge/dataset-2026--12--27%20top200--two--stratum-blue)](https://nimrtc.github.io/dsh-observed/)
 [![Live board](https://img.shields.io/badge/live%20board-nimrtc.github.io-green)](https://nimrtc.github.io/dsh-observed/)

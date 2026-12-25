@@ -1,6 +1,6 @@
 {
   "name": "dsh-observed",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "type": "module",
   "bin": {
     "dsh-observed": "bin/dsh-observed.mjs"
@@ -33,6 +33,7 @@
   },
   "description": "dsh plugin + public runtime-evidence dataset for DeepSeek Harness plugins: ask any package for Observed / Not observed / Not covered (never a safety verdict). Repo also ships the bwrap+strace scanner, the CC0 dataset and the coverage index.",
   "license": "MIT",
+  "icon": "https://raw.githubusercontent.com/NimRTC/dsh-observed/main/assets/icon.png",
   "keywords": [
     "deepseek-harness",
     "dsh",
@@ -52,6 +53,7 @@
     "url": "https://github.com/NimRTC/dsh-observed/issues"
   },
   "files": [
+    "assets/",
     "bin/",
     "lib/",
     "cordis.patch.yml",
