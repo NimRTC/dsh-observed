@@ -112,6 +112,27 @@ test('parseStrace: plugin node -e lifecycle read stays plugin-attributed', () =>
   assert.deepEqual(sum.toolchain_canary_touched_paths, []);
 });
 
+test('parseStrace: truncated long hostedtoolcache argv keeps toolchain attribution (CI regression)', () => {
+  // GitHub Actions node lives under /opt/hostedtoolcache/...; with strace's
+  // default 32-char limit argv[1] renders as a truncated prefix + ..., so
+  // isToolchainCliImage can no longer see /npm. A re-exec of an already-
+  // toolchain PID must stay toolchain-attributed.
+  const longNpm = '/opt/hostedtoolcache/node/22.24.0/x64/bin/npm';
+  const longNode = '/opt/hostedtoolcache/node/22.24.0/x64/bin/node';
+  const trace = [
+    `5 10:00:00.000 execve("/usr/bin/sh", ["sh", "-c", "npm config get registry"], 0x1) = 0`,
+    `6 10:00:00.001 execve("${longNpm}", ["npm", "config", "get", "registry"], 0x1) = 0`,
+    `6 10:00:00.002 execve("${longNode}", ["node", "/opt/hostedtoolcache/node/22.24."..., "config", "get", "registry"], 0x1) = 0`,
+    '6 10:00:00.003 openat(AT_FDCWD, "/tmp/home/.npmrc", O_RDONLY|O_CLOEXEC) = 3',
+  ].join('\n');
+  const parsed = parseStrace(trace, ctx);
+  assert.equal(parsed.fileReads.has('/tmp/home/.npmrc'), false, JSON.stringify([...parsed.fileReads.keys()]));
+  assert.equal(parsed.toolchainFileReads.get('/tmp/home/.npmrc'), 1);
+  const sum = summarize(parsed, ctx);
+  assert.deepEqual(sum.canary_touched_paths, []);
+  assert.deepEqual(sum.toolchain_canary_touched_paths, ['/tmp/home/.npmrc']);
+});
+
 test('isToolchainCliImage / classifyNetworkTarget', () => {
   assert.equal(isToolchainCliImage('/usr/bin/npm', ['npm', 'config']), true);
   assert.equal(isToolchainCliImage('/usr/bin/node', ['node', '/usr/bin/npm', 'config']), true);
