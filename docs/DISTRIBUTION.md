@@ -278,7 +278,39 @@ No submission is blocked on us. The two gaps we controlled are both closed: `ass
 | dsh.pub | PR [#263](https://github.com/dsh-pub/dsh-pub/pull/263) still open, 0 reviews, preview deploy succeeded | none |
 | dshplugin.app | queued for review since T0 | none |
 | Blue-Whale-Harness | Issue [#351](https://github.com/leenkcool/Blue-Whale-Harness/issues/351) open, status *Backlog*, 0 comments | none |
-| dshai.org / dshx.dev | still unlisted | re-check at 72 h from T0 |
+| dshai.org / dshx.dev | both still unlisted, but neither has a form to submit | see below — no action available beyond keeping the signals they crawl |
+
+**dshai.org** crawls the GitHub `dsh-plugin` topic plus the matching npm keyword, daily, and its
+search returns nothing for `dsh-observed` or `NimRTC` as of 2026-12-26 (the repo has had
+`dsh-plugin` in `topics` and in npm `keywords` since 2026-12-25). No submission form, so the only
+lever is the crawl itself; re-check at 72 h and treat a second miss as a crawler gap worth
+reporting.
+
+**plugin.dshx.dev** (the dshx.dev plugin directory) lists a repo when **any** of these holds:
+`package.json` declares `dsh.bundle` / `dsh.plugin` / `dsh.profile`, the README carries a runnable
+`dsh plugin` install line, or it is a monorepo sub-package. We satisfy the first two. Its own page
+states the data was last synced **2026-11-18**, so a repo published in December cannot be in that
+snapshot yet; the only human channel they offer is `ai@dshx.dev`. Paste-ready note:
+
+```text
+主题：收录请求：NimRTC/dsh-observed（DSH 插件导航）
+
+你们好，
+
+想请站点在下一轮同步时收录 NimRTC/dsh-observed（也请确认它是否已进入采集队列）：
+https://github.com/NimRTC/dsh-observed
+
+它是 DSH 插件沙箱运行时证据数据集：在 bubblewrap + strace 里按 install/load/invoke 分阶段跑
+插件、埋假凭据，逐包输出 Observed / Not observed / Not covered，每行附一条可复现命令，不给安全
+结论。npm 包 dsh-observed@0.2.2 含可安装 bundle（package.json 声明 dsh.bundle.patch、根目录
+cordis.patch.yml），README 给出 `dsh plugin --profile web add dsh-observed`；站点
+https://nimrtc.github.io/dsh-observed/ ，分类建议 security / 开发运维。
+
+按你们「收录标准」的三条，前两条（dsh.* 清单字段、可执行安装命令）都满足；如果采集脚本只认
+`dsh.bundle` 这种标量写法，而我们用的是 `dsh.bundle.patch`，麻烦告知字段形态，我们改。
+
+谢谢。
+```
 
 ### How a release is cut
 
