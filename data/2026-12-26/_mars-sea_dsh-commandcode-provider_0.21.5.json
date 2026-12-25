@@ -1,0 +1,351 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-24T23:47:27.660Z",
+  "package": "@mars-sea/dsh-commandcode-provider",
+  "version": "0.21.5",
+  "spec": "@mars-sea/dsh-commandcode-provider@0.21.5",
+  "tarball_sha256": "5058faa181925c777bacbedd4d1103b62a88b9b28bd19f5d9eeae668a1bf78ee",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-api-remotes",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-renderer",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-launch-environment",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-web",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "react",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-launch-environment",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-web",
+      "the proxy is\n* not running",
+      "the API is down"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-api-remotes",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-renderer",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-launch-environment",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-web",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "the proxy is\n* not running": false,
+      "the API is down": false
+    },
+    "extra_specs": [
+      "react",
+      "the proxy is\n* not running",
+      "the API is down"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "sessionProjections",
+      "commands",
+      "sessionQuery",
+      "typert",
+      "web",
+      "tuiSettingsSections",
+      "settings"
+    ],
+    "events": [
+      "agent/request-error",
+      "session/event",
+      "agent/status",
+      "loader/volatile-update"
+    ],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [
+      "sessionProjections.register",
+      "sessionProjections.register",
+      "ctx.llm()",
+      "ctx.llm()",
+      "commands.register",
+      "ctx.reflect()",
+      "web.registerSearchProvider",
+      "settings.describe",
+      "tuiSettingsSections.register",
+      "settings.configure",
+      "settings.describe"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "inject: Cannot convert undefined or null to object"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "commandcode"
+    ],
+    "events_registered": [
+      "agent/request-error",
+      "session/event",
+      "agent/status",
+      "loader/volatile-update"
+    ],
+    "invoke": {
+      "attempted_tools": 1,
+      "succeeded_tools": 1,
+      "attempted_events": 4,
+      "succeeded_events": 3,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "commandcode",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/request-error",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'aborted')"
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/status",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "inject: Cannot convert undefined or null to object"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 7,
+      "events": 4,
+      "tools": 0,
+      "errors": 1
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 127,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 143
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true,
+      "reason": "inject: Cannot convert undefined or null to object"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 1,
+      "tools_succeeded": 1,
+      "events_attempted": 4,
+      "events_succeeded": 3,
+      "reason": "inject: Cannot convert undefined or null to object"
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan @mars-sea/dsh-commandcode-provider@0.21.5 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.1.0",
+      "git_commit": "16a8fe2",
+      "git_dirty": true
+    },
+    "runtime": {
+      "node": "v22.23.5",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.6.87.2-microsoft-standard-WSL2",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 3
+    },
+    "started_at": "2026-12-24T23:46:56.236Z"
+  }
+}

@@ -6,18 +6,13 @@ table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid 
 code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
 .notice{border:2px solid #900;padding:.6rem 1rem;background:#fff5f5}section{margin-top:1.5rem}h1{font-size:1.5rem}</style>
 </head><body>
-<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">behavior evidence</a> · <a href="/diff/">version diffs</a></nav>
+<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">coverage index</a> · <a href="/diff/">version diffs</a></nav>
 <h1>dsh-image-gen@0.14.1</h1>
-<p>Evidence generated 2026-12-24T22:28:47.314Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>4c06ca8c7d0c31c8d42eb308673d95db5d18b2cb754ecf820037ca201d88931f</code></p>
-<p>Provenance: scanner provenance not recorded for this row (predates the Stage-2 provenance fields in docs/EVIDENCE.md)</p>
+<p>Evidence generated 2026-12-25T00:04:23.990Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>4c06ca8c7d0c31c8d42eb308673d95db5d18b2cb754ecf820037ca201d88931f</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.1.0</code> commit <code>16a8fe2</code> · node <code>v22.23.5</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-25T00:04:15.625Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
-<section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>install</td><td>exec</td><td><code>/usr/bin/pnpm</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>install</td><td>exec</td><td><code>/usr/bin/ps</code></td><td>1</td><td>plugin</td></tr>
+<section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>install</td><td>exec</td><td><code>/usr/bin/ps</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>install</td><td>file_read</td><td><code>/proc</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>install</td><td>file_read</td><td><code>/tmp/home/.config/pnpm/rc</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>install</td><td>file_read</td><td><code>/tmp/home/.npmrc</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>install</td><td>file_read</td><td><code>/usr/bin/ldd</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>install</td><td>file_read</td><td><code>/usr/etc/npmrc</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>install</td><td>file_read</td><td><code>/usr/share/locale-langpack/C.UTF-8/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>install</td><td>file_read</td><td><code>/usr/share/locale-langpack/C.utf8/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>install</td><td>file_read</td><td><code>/usr/share/locale-langpack/C/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
@@ -25,7 +20,7 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>install</td><td>file_read</td><td><code>/usr/share/locale/C.utf8/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>install</td><td>file_read</td><td><code>/usr/share/locale/C/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>install</td><td>file_read</td><td><code>/usr/share/locale/locale.alias</code></td><td>2</td><td>plugin</td></tr></table>
-<p>Canary files opened by the sandbox process tree: 1 of 7 injected (<code>/tmp/home/.npmrc</code>).
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected<br>Toolchain self-reads (recorded separately, not counted above): <code>/tmp/home/.npmrc</code> — e.g. npm opening <code>~/.npmrc</code> for its own config..
 Network attempts observed: 0.</p>
 <p>Registered tools: <code>plan_video</code> <code>generate_video</code> <code>video_result</code> <code>merge_videos</code> <code>canvas_state</code> <code>view_canvas</code> <code>generate_image</code> <code>generate_images</code> <code>edit_image</code> <code>decompose_image_layers</code> <code>find_inspiration</code> · events: <code>tools/result</code> <code>credentials/reference-updated</code> <code>credentials/record-updated</code></p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: install, load, register, preload, invoke.</li>
@@ -39,6 +34,6 @@ Network attempts observed: 0.</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-image-gen@0.14.1 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/data/2026-12-25/dsh-image-gen_0.14.1.json"><code>dsh-image-gen_0.14.1.json</code></a></p></section>
+<p>Raw evidence: <a href="/data/2026-12-26/dsh-image-gen_0.14.1.json"><code>dsh-image-gen_0.14.1.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT.</p></footer>
 </body></html>

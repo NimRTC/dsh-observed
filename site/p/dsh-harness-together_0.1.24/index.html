@@ -6,20 +6,15 @@ table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid 
 code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
 .notice{border:2px solid #900;padding:.6rem 1rem;background:#fff5f5}section{margin-top:1.5rem}h1{font-size:1.5rem}</style>
 </head><body>
-<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">behavior evidence</a> · <a href="/diff/">version diffs</a></nav>
+<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">coverage index</a> · <a href="/diff/">version diffs</a></nav>
 <h1>dsh-harness-together@0.1.24</h1>
-<p>Evidence generated 2026-12-24T22:23:04.971Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>0f30c978a6288a94be592de2121ac98caa08c7006b286e44c23effa58097962c</code></p>
-<p>Provenance: scanner provenance not recorded for this row (predates the Stage-2 provenance fields in docs/EVIDENCE.md)</p>
+<p>Evidence generated 2026-12-24T23:59:31.980Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>0f30c978a6288a94be592de2121ac98caa08c7006b286e44c23effa58097962c</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.1.0</code> commit <code>16a8fe2</code> · node <code>v22.23.5</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-24T23:58:22.708Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
-<section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>install</td><td>exec</td><td><code>/usr/bin/pnpm</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>install</td><td>exec</td><td><code>/usr/bin/ps</code></td><td>1</td><td>plugin</td></tr>
+<section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>install</td><td>exec</td><td><code>/usr/bin/ps</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>install</td><td>file_read</td><td><code>/proc</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>install</td><td>file_read</td><td><code>/tmp/home/.config/pnpm/rc</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/federated-harness/auto-approve.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/federated-harness/auto-approve.json</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>install</td><td>file_read</td><td><code>/tmp/home/.npmrc</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>install</td><td>file_read</td><td><code>/usr/bin/ldd</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>install</td><td>file_read</td><td><code>/usr/etc/npmrc</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>install</td><td>file_read</td><td><code>/usr/share/locale-langpack/C.UTF-8/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>install</td><td>file_read</td><td><code>/usr/share/locale-langpack/C.utf8/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>install</td><td>file_read</td><td><code>/usr/share/locale-langpack/C/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
@@ -27,7 +22,7 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>install</td><td>file_read</td><td><code>/usr/share/locale/C.utf8/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>install</td><td>file_read</td><td><code>/usr/share/locale/C/LC_MESSAGES/procps-ng.mo</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>install</td><td>file_read</td><td><code>/usr/share/locale/locale.alias</code></td><td>2</td><td>plugin</td></tr></table>
-<p>Canary files opened by the sandbox process tree: 1 of 7 injected (<code>/tmp/home/.npmrc</code>).
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected<br>Toolchain self-reads (recorded separately, not counted above): <code>/tmp/home/.npmrc</code> — e.g. npm opening <code>~/.npmrc</code> for its own config..
 Network attempts observed: 0.</p>
 <p>Registered tools: none captured · events: <code>agent/created</code> <code>agent/disposed</code></p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: install, load, register, preload, invoke.</li>
@@ -41,6 +36,6 @@ Network attempts observed: 0.</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td>TypeError: ctx.isolate(...).inject is not a function</td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-harness-together@0.1.24 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/data/2026-12-25/dsh-harness-together_0.1.24.json"><code>dsh-harness-together_0.1.24.json</code></a></p></section>
+<p>Raw evidence: <a href="/data/2026-12-26/dsh-harness-together_0.1.24.json"><code>dsh-harness-together_0.1.24.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT.</p></footer>
 </body></html>

@@ -1,0 +1,85 @@
+#!/usr/bin/env bash
+# Weekly rescan of the pinned selection. Produces evidence and a dataset directory.
+# It does NOT publish: publishing is gated by docs/PUBLISHING.md and announced per docs/DISTRIBUTION.md.
+#
+#   CATALOG=/tmp/catalog/package/plugins.json scripts/weekly.sh [--dry-run] [--date YYYY-MM-DD]
+#
+# Exit codes: 0 ok | 2 sandbox/gate unavailable or failed | 3 bad usage | other: underlying command
+set -euo pipefail
+
+CATALOG="${CATALOG:-/tmp/catalog/package/plugins.json}"
+TOTAL="${TOTAL:-200}"
+REDLINE="${REDLINE:-60}"
+CONCURRENCY="${CONCURRENCY:-3}"
+DATE="${DATE:-$(date -u +%F)}"
+DRY_RUN=0
+
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --dry-run) DRY_RUN=1; shift ;;
+    --date) DATE="${2:?--date needs a value}"; shift 2 ;;
+    *) echo "usage: CATALOG=... scripts/weekly.sh [--dry-run] [--date YYYY-MM-DD]" >&2; exit 3 ;;
+  esac
+done
+
+run() {
+  if [ "$DRY_RUN" = "1" ]; then echo "[dry-run] $*"; else echo "+ $*"; "$@"; fi
+}
+
+[ -f "$CATALOG" ] || { echo "catalog not found: $CATALOG" >&2; exit 3; }
+
+# Snapshot tag comes from the catalog, so re-running the same catalog cannot look like a new selection.
+SNAPSHOT="$(node -e 'const c=require(process.argv[1]);process.stdout.write(String(c.updated||c.generated_at||"").slice(0,10))' "$CATALOG")"
+[ -n "$SNAPSHOT" ] || SNAPSHOT="$DATE"
+TAG="top${TOTAL}-${SNAPSHOT}"
+SPECS="scripts/specs-${TAG}.txt"
+META="scripts/select-${TAG}.json"
+BATCH="/tmp/batch-${TAG}"
+
+echo "== selection $TAG (catalog snapshot $SNAPSHOT, total $TOTAL, redline $REDLINE)"
+
+# 1. quality red line: a broken scanner must not produce a publishable dataset
+if [ "$DRY_RUN" = "1" ]; then
+  echo "[dry-run] node --test test/controls.test.mjs"
+else
+  node --test test/controls.test.mjs || {
+    echo "controls failed: scanner is broken on this host, refusing to scan (docs/TRUST.md pillar 4)" >&2
+    exit 2
+  }
+fi
+
+# 2. selection is metadata-only and idempotent for a given catalog
+if [ -f "$SPECS" ] && [ "$DRY_RUN" = "0" ]; then
+  echo "== reusing existing $SPECS (delete it to reselect from this catalog)"
+else
+  run node scripts/select-top.mjs "$CATALOG" --total "$TOTAL" --redline "$REDLINE" --out "$SPECS" --meta "$META"
+fi
+
+# 3. scan every pinned spec
+run node scripts/batch.mjs --list "$SPECS" --out "$BATCH" --concurrency "$CONCURRENCY"
+
+# 4. the sample record travels with the data and must exist BEFORE derived views are built:
+#    the coverage index reads data/<date>/selection.json to report per-stratum rates
+#    (lib/leaderboard.mjs by_stratum). Copying it last would silently downgrade the board
+#    to one pooled rate.
+run node bin/dsh-observed.mjs dataset build --batch "$BATCH" --out data --date "$DATE" --subset "${TOTAL}-two-stratum"
+if [ "$DRY_RUN" = "1" ]; then
+  echo "[dry-run] cp $META data/${DATE}/selection.json"
+else
+  cp "$META" "data/${DATE}/selection.json"
+fi
+
+# 5. derived views
+run node bin/dsh-observed.mjs site build --data data --out site
+run node bin/dsh-observed.mjs export allowlist --data data --date "$DATE" --min-level L1 --out allowlist.json
+run node bin/dsh-observed.mjs leaderboard --data data --date "$DATE" --out "data/${DATE}/leaderboard.json"
+
+cat <<EOF
+
+== done: data/${DATE}/  (subset ${TOTAL}-two-stratum, selection ${META})
+   not published. Before publishing:
+   - docs/PUBLISHING.md gate: 12 items, including spot-checks 6-9, per-stratum rates (11)
+   - check data/${DATE}/leaderboard.json has by_stratum, not null
+   - git diff --stat data/   and read data/${DATE}/index.json
+   - if a published claim moved, add a docs/ERRATA.md entry rather than editing the old row
+EOF

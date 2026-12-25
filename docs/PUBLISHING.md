@@ -16,9 +16,14 @@ The gate. Nothing goes public until every line below is true. These are checkabl
 | 8 | Disclaimer present | `docs/LEADERBOARD.md` box, verbatim, on every board page |
 | 9 | Paths reproducible from the row | `reproduce` runs on the documented stack |
 | 10 | No verdict language | grep the site for `safe|unsafe|trusted|malicious|recommend` before deploy |
+| 11 | Stratified sample reported per stratum | `leaderboard.json` has `by_stratum` when `data/<date>/selection.json` exists; if it is `null` while a stratified `specs-*.txt` produced the batch, stop the release |
+| 12 | No rank column, no composite | header page has no `#`/position column and no `score`/`rank`/`composite` field (`test/publishing-gate.test.mjs`, `test/leaderboard.test.mjs`) |
 
 Items 1–5 are mechanical and belong in CI. Items 6–9 are human and belong in the release checklist.
-Item 10 is mechanical: treat a hit as a build failure, not a style nit.
+Item 10 is mechanical: treat a hit as a build failure, not a style nit. Item 11 exists because a
+stratified batch summarized with one pooled rate silently changes meaning whenever the mix changes.
+Item 12 is already enforced by the two named tests; it is listed here so a manual reviewer does not
+have to re-derive it.
 
 ## Release naming
 
@@ -33,15 +38,23 @@ Tag releases with dataset date and scanner commit. A tag that does not name the 
 
 ## Rollout stages
 
-**Stage 1 — preview dataset (current)**
+**Stage 1 — preview dataset (superseded by Stage 2 dataset)**
 Dataset + per-package evidence pages + raw JSON + reproduce commands + this gate.
 Label: `preview`, `n=132`, subset named, known gaps in `docs/EVIDENCE.md` stated.
-Announce as *early evidence*, never as a result.
+Announce as *early evidence*, never as a result. Dataset `2026-12-25` remains published
+as the Stage-1 preview; its rows predate per-row provenance.
 
-**Stage 2 — reproducible release**
-Requires the missing provenance fields (scanner commit, Node/npm, OS/kernel, `bwrap`/`strace`,
-concurrency, timeouts) embedded per row, plus a manifest with per-file hashes.
+Announcement is a separate, gated step: nothing is posted until every item above is true, and the
+sequence, channels and copy are fixed in `docs/DISTRIBUTION.md`. Distribution before the gate is
+how a dataset loses credibility on day one.
+
+**Stage 2 — reproducible release (current, dataset `2026-12-26`)**
+Per-row provenance (scanner commit, Node/npm, OS/kernel, `bwrap`/`strace`,
+concurrency, timeouts) embedded in every row, plus a manifest with per-file hashes
+(`evidence-manifest.txt`, `manifest_sha256` in `index.json`).
 Then a stranger can re-run and compare hashes instead of trusting prose.
+Dataset `2026-12-26` (132 rows, subset `redline-head-120-pairs`, scanner `16a8fe2`)
+meets this bar; see `docs/ERRATA.md` 2026-12-26 entry for the canary restatement.
 
 **Stage 3 — continuously maintained**
 Scheduled re-scans, version diffs per package, errata review cadence, dispute SLA met,
@@ -52,6 +65,7 @@ single easiest way to lose credibility.
 
 ## Announcement rules
 
+- Announcement only after this gate passes; channels, order and copy live in `docs/DISTRIBUTION.md`.
 - Quote the subset and the date every time a rate appears.
 - Quote Wilson intervals, or say "interval omitted" — never a bare percentage.
 - Never write "X plugins are safe" or "X plugins have no issues".

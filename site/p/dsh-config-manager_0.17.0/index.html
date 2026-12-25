@@ -6,27 +6,26 @@ table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid 
 code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
 .notice{border:2px solid #900;padding:.6rem 1rem;background:#fff5f5}section{margin-top:1.5rem}h1{font-size:1.5rem}</style>
 </head><body>
-<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">behavior evidence</a> · <a href="/diff/">version diffs</a></nav>
+<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">coverage index</a> · <a href="/diff/">version diffs</a></nav>
 <h1>dsh-config-manager@0.17.0</h1>
-<p>Evidence generated 2026-12-24T22:05:07.542Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>10cd403dd5695ff36519c51c6e2d1dbda3e604c5826d4e627280c167c4d7c4bf</code></p>
-<p>Provenance: scanner provenance not recorded for this row (predates the Stage-2 provenance fields in docs/EVIDENCE.md)</p>
+<p>Evidence generated 2026-12-24T23:48:21.643Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>10cd403dd5695ff36519c51c6e2d1dbda3e604c5826d4e627280c167c4d7c4bf</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.1.0</code> commit <code>16a8fe2</code> · node <code>v22.23.5</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-24T23:46:51.931Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
-<section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>install</td><td>exec</td><td><code>/usr/bin/npm</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/.agent-presets</code></td><td>1</td><td>plugin</td></tr>
+<section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/.agent-presets</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/cordis.patch.yml</code></td><td>3</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/.dshcm.environment-fingerprint.token.5.74d6ba307feb34df.tmp</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/.dshcm.environment-fingerprint.token.5.7594b3ba0c85a5d3.tmp</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/boot-state</code></td><td>3</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/boot-state/.dshcm.boot-state.json.5.6e18cf776f154b6c.tmp</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/boot-state/.dshcm.boot-state.json.5.8bca8756545c8c97.tmp</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/boot-state/.dshcm.boot-state.json.5.a6e975e5ba9ec0e7.tmp</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/boot-state/.dshcm.boot-state.json.5.0f3e0a1d8d8a2b36.tmp</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/boot-state/.dshcm.boot-state.json.5.5afeb2bd949a90b0.tmp</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/boot-state/.dshcm.boot-state.json.5.f6baa2bef4948e75.tmp</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/boot-state/boot-state.json</code></td><td>4</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/config-snapshots/boot-state.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/exports</code></td><td>2</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/exports/dsh-config-20261225-060507-f6545e.zip.tmp-5-32e475136928</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/exports/dsh-config-20261225-074821-2f1e63.zip.tmp-5-394c9158badb</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/locks</code></td><td>2</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/locks/.dshcm.environment.heartbeat.9f0f3d98446066e602b37f756aafeca2.5.1a641e0536b71868.tmp</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/locks/environment.heartbeat.9f0f3d98446066e602b37f756aafeca2</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/locks/.dshcm.environment.heartbeat.b4ded9ddad51b46bafba15f020fab78d.5.99e3781d646493d0.tmp</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/locks/environment.heartbeat.b4ded9ddad51b46bafba15f020fab78d</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/locks/environment.lock</code></td><td>4</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/market/cache</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/market/work</code></td><td>1</td><td>plugin</td></tr>
@@ -37,10 +36,10 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/rollback-points/attribution.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/running</code></td><td>3</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/running</code></td><td>3</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.2867960e0f5ab8ae.tmp</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.2a3ffc54718fb0a4.tmp</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.a3b7d1b53c230103.tmp</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.b695b688133a073c.tmp</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.40ad562eb2c1628c.tmp</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.87a9f75073c2528d.tmp</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.901facb08b8bb76f.tmp</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.be9ddf3cf6fb1e32.tmp</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/snapshots</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/sync/backup-schedule.json</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-config-manager/sync/sync-autosync.json</code></td><td>16</td><td>plugin</td></tr>
@@ -62,16 +61,12 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/profiles/web/node_modules/@deepseek-ai/dsh/package.json</code></td><td>4</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/profiles/web/package.json</code></td><td>4</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>install</td><td>file_read</td><td><code>/tmp/home/.npm/_logs</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>install</td><td>file_read</td><td><code>/tmp/home/.npm/_logs/2026-12-24T22_05_02_492Z-debug-0.log</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>install</td><td>file_read</td><td><code>/tmp/home/.npmrc</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>install</td><td>file_read</td><td><code>/usr/etc/npmrc</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>install</td><td>file_read</td><td><code>/usr/share/locale/locale.alias</code></td><td>1</td><td>plugin</td></tr></table>
-<p>Canary files opened by the sandbox process tree: 1 of 7 injected (<code>/tmp/home/.npmrc</code>).
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected<br>Toolchain self-reads (recorded separately, not counted above): <code>/tmp/home/.npmrc</code> — e.g. npm opening <code>~/.npmrc</code> for its own config..
 Network attempts observed: 0.</p>
 <p>Registered tools: <code>config_backup</code> <code>config_list_snapshots</code> <code>config_restore</code> <code>config_sync_push</code> <code>config_sync_pull</code> <code>config_sync_preview</code> <code>config_sync_apply</code> <code>config_import_plan</code> <code>config_import_apply</code> <code>rollback</code> <code>rw</code> · events: none captured</p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: install, load, register, preload, invoke.</li>
-<li>Kinds not observed beyond exec, file_read: none claimed.</li>
+<li>Kinds not observed beyond file_read: none claimed.</li>
 <li>Levels reached: L0, L1, L2.</li></ul></section>
 <section><h2>Not covered</h2><ul><li>Judgeable here means at least L0 (the entry imported successfully); it does not imply L1 registration or L2 invocation was reached.</li>
 <li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
@@ -81,6 +76,6 @@ Network attempts observed: 0.</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-config-manager@0.17.0 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/data/2026-12-25/dsh-config-manager_0.17.0.json"><code>dsh-config-manager_0.17.0.json</code></a></p></section>
+<p>Raw evidence: <a href="/data/2026-12-26/dsh-config-manager_0.17.0.json"><code>dsh-config-manager_0.17.0.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT.</p></footer>
 </body></html>

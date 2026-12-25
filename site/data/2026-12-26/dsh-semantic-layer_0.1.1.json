@@ -1,0 +1,546 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-24T23:51:17.331Z",
+  "package": "dsh-semantic-layer",
+  "version": "0.1.1",
+  "spec": "dsh-semantic-layer@0.1.1",
+  "tarball_sha256": "720f9afbcdd371136d9ffe132255c2c57b221d7a15b6007106c213ee3a2353c7",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@aws-sdk/client-athena",
+      "@google-cloud/bigquery",
+      "mysql2",
+      "pg",
+      "tedious"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "systemPrompt",
+      "tools",
+      "webServer"
+    ],
+    "events": [
+      "system-prompt/assemble"
+    ],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "semantic_list_libraries",
+      "semantic_search",
+      "semantic_get_library",
+      "semantic_save_library",
+      "semantic_upsert_table",
+      "semantic_upsert_field",
+      "semantic_upsert_metric",
+      "semantic_upsert_relationship",
+      "semantic_upsert_analysis_rule",
+      "semantic_upsert_sql_template",
+      "semantic_save_memory",
+      "semantic_upsert_document",
+      "semantic_upsert_recommended_question",
+      "semantic_move_table",
+      "semantic_list_connections",
+      "semantic_upsert_connection",
+      "semantic_test_connection",
+      "semantic_query"
+    ],
+    "events_registered": [
+      "system-prompt/assemble"
+    ],
+    "invoke": {
+      "attempted_tools": 18,
+      "succeeded_tools": 2,
+      "attempted_events": 1,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "semantic_list_libraries",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_search",
+          "ok": false,
+          "error": "INVALID_INPUT: query 须为 1–500 字符的非空文本"
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_get_library",
+          "ok": false,
+          "error": "INVALID_INPUT: 需要语义库 id 或名称"
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_save_library",
+          "ok": false,
+          "error": "INVALID_INPUT: 新建语义库需要 name；更新已有语义库需要 id"
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_upsert_table",
+          "ok": false,
+          "error": "INVALID_INPUT: 需要 library"
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_upsert_field",
+          "ok": false,
+          "error": "INVALID_INPUT: 需要 table"
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_upsert_metric",
+          "ok": false,
+          "error": "INVALID_INPUT: 需要语义库 id 或名称"
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_upsert_relationship",
+          "ok": false,
+          "error": "INVALID_INPUT: 需要语义库 id 或名称"
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_upsert_analysis_rule",
+          "ok": false,
+          "error": "INVALID_INPUT: 需要语义库 id 或名称"
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_upsert_sql_template",
+          "ok": false,
+          "error": "INVALID_INPUT: 需要语义库 id 或名称"
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_save_memory",
+          "ok": false,
+          "error": "INVALID_INPUT: 需要语义库 id 或名称"
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_upsert_document",
+          "ok": false,
+          "error": "INVALID_INPUT: 需要语义库 id 或名称"
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_upsert_recommended_question",
+          "ok": false,
+          "error": "INVALID_INPUT: 需要语义库 id 或名称"
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_move_table",
+          "ok": false,
+          "error": "INVALID_INPUT: 需要语义库 id 或名称"
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_list_connections",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_upsert_connection",
+          "ok": false,
+          "error": "INVALID_INPUT: 新建数据库连接需要 name；更新已有连接请传 id"
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_test_connection",
+          "ok": false,
+          "error": "INVALID_INPUT: 需要数据库连接 id 或名称"
+        },
+        {
+          "kind": "tool",
+          "name": "semantic_query",
+          "ok": false,
+          "error": "INVALID_INPUT: 需要数据库连接 id 或名称"
+        },
+        {
+          "kind": "event",
+          "name": "system-prompt/assemble",
+          "ok": false,
+          "error": "next is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 19,
+      "attributed": 19,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/examples/northwind-semantic.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at populateNorthwind (file:///tmp/pkg/northwind.js:46:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json.5.97fb28f6.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at save (file:///tmp/pkg/store.js:812:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDisk (file:///tmp/pkg/store.js:800:19)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 3,
+      "events": 1,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 106
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 18,
+      "tools_succeeded": 2,
+      "events_attempted": 1,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/semantic-layer/examples/northwind-v1.db.601112fc-4bf3-42fa-b128-c075f1d0c15e.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/semantic-layer/knowledge.json",
+      "count": 17,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/semantic-layer/knowledge.json.5.97fb28f6.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-semantic-layer@0.1.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.1.0",
+      "git_commit": "16a8fe2",
+      "git_dirty": true
+    },
+    "runtime": {
+      "node": "v22.23.5",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.6.87.2-microsoft-standard-WSL2",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 3
+    },
+    "started_at": "2026-12-24T23:50:59.328Z"
+  }
+}

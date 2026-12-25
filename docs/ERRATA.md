@@ -17,6 +17,14 @@ Newest first. Every dataset-affecting correction gets an entry, including "no ch
 
 ## Entries
 
+### 2026-12-26 — Dataset 2026-12-26 Stage-2 re-scan supersedes 2026-12-25 rows; canary counts restated under PID toolchain attribution
+- Artifact: `data/2026-12-26/` (132 rows, subset `redline-head-120-pairs`), `data/2026-12-26/evidence-manifest.txt`, `data/2026-12-26/leaderboard.json`, `allowlist.json`, `site/`
+- Kind: superseded
+- Trigger: self-review (Stage-2 gate, `docs/PUBLISHING.md`)
+- Before → After: 2026-12-25 rows (no per-row provenance; 18 specs counted a canary touch, all install-phase `.npmrc` reads) → 2026-12-26 rows with per-row `provenance` (scanner `16a8fe2`, Node v22.23.5, npm 10.9.9, Ubuntu 22.04 / kernel 6.6.87.2-WSL2, bubblewrap 0.6.1, strace 5.16, concurrency 3). Counts: total 132, judgeable 117 (88.6%), L1 78, L2 77, failed/not-covered 15 — unchanged headline coverage. Canary: 18 specs → 0 specs plugin-attributed; 17 of those rows record the `.npmrc` read under `toolchain_canary_touched_paths` (npm self-read) and 1 (`dsh-skill-mcp-panel@2.4.3`) records no `.npmrc` open in either field on re-run. Network specs: 10 specs / 9 packages (localhost 11, sandbox_dns 7). Allowlist (L1, canary=0, network=0): 62 included → 68 included. `evidence_manifest.manifest_sha256` = `15027fbc82bb2994ca349514084271867b5c077697a8c45068983ebbe6dcc2bd` (132 files). Note: `provenance.scanner.git_dirty=true` is accurate — the working tree was dirty at scan time due to concurrent documentation edits and CRLF churn in the spec list, while the scanner code itself was at `16a8fe2` (pinned via `DSH_OBSERVED_SCANNER_COMMIT`); `lib/`/`bin/` were unmodified.
+- Reason: full re-scan with PID-level toolchain attribution and Stage-2 provenance; 2026-12-25 install-phase `.npmrc` touches were an upper bound that included toolchain self-reads.
+- Follow-up: none for these rows; weekly re-scan cadence per `docs/PUBLISHING.md` Stage 3 remains future work.
+
 ### 2026-12-25 — Dataset 2026-12-25 index recomputed with evidence manifest; subset restored
 - Artifact: `data/2026-12-25/index.json`, `data/2026-12-25/evidence-manifest.txt`, `data/2026-12-25/leaderboard.json`, `site/`
 - Kind: recomputed

@@ -1,0 +1,700 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-24T23:52:43.017Z",
+  "package": "@v587d/capital-generation",
+  "version": "2.42.2",
+  "spec": "@v587d/capital-generation@2.42.2",
+  "tarball_sha256": "f432e55e0c9fc4299ea3fe2786910157e484aec7bc924abf6904ad2ff7bff584",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery",
+      "@joplin/turndown-plugin-gfm",
+      "turndown",
+      "zod"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-skill-filesystem"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "never got a deadline-grade answer",
+      "lightweight-charts",
+      "react-dom",
+      "@deepseek-ai/dsh-client-store",
+      "@deepseek-ai/dsh-skill-filesystem",
+      "user has no watchlist",
+      "this stock has no reports",
+      "not in the top-10 holders"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-skill-filesystem",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-session"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "never got a deadline-grade answer": false,
+      "lightweight-charts": true,
+      "react-dom": true,
+      "user has no watchlist": false,
+      "this stock has no reports": false,
+      "not in the top-10 holders": false
+    },
+    "extra_specs": [
+      "react",
+      "never got a deadline-grade answer",
+      "lightweight-charts",
+      "react-dom",
+      "user has no watchlist",
+      "this stock has no reports",
+      "not in the top-10 holders"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [],
+    "tools": [],
+    "registrations": [
+      "ctx.provide:datasetStore",
+      "ctx.provide:dataCollectorHub"
+    ],
+    "service_calls": [
+      "settings.describe",
+      "settings.describe()",
+      "configEditor.entries",
+      "configEditor.entries()",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "request_data",
+      "list_capabilities",
+      "describe_capability",
+      "dc_status",
+      "get_local_datetime",
+      "resolve_data_time_range",
+      "inspect_dataset",
+      "profile_dataset",
+      "query_dataset",
+      "describe_dataset",
+      "write_profile",
+      "get_watchlist",
+      "get_investment_policy",
+      "draft_investment_thesis",
+      "record_investment_observation",
+      "propose_policy_change",
+      "prepare_chart_source",
+      "render_chart",
+      "anysearch_search",
+      "web_retriever_fetch",
+      "wind_docs_announcements",
+      "wind_docs_news",
+      "ocr",
+      "cls_telegraph",
+      "wscn_lives",
+      "cninfo_irm",
+      "sseinfo_qa",
+      "eastmoney_724",
+      "eastmoney_stock_news",
+      "eastmoney_reports",
+      "cninfo_announcements",
+      "eastmoney_announcements",
+      "eastmoney_announcement_body",
+      "sina_reports",
+      "ths_eps_forecast"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 35,
+      "succeeded_tools": 4,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "request_data",
+          "ok": false,
+          "error": "capability is required"
+        },
+        {
+          "kind": "tool",
+          "name": "list_capabilities",
+          "ok": false,
+          "error": "session_unavailable: the calling agent session was not provided"
+        },
+        {
+          "kind": "tool",
+          "name": "describe_capability",
+          "ok": false,
+          "error": "session_unavailable: the calling agent session was not provided"
+        },
+        {
+          "kind": "tool",
+          "name": "dc_status",
+          "ok": false,
+          "error": "session_unavailable: the calling agent session was not provided"
+        },
+        {
+          "kind": "tool",
+          "name": "get_local_datetime",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "resolve_data_time_range",
+          "ok": false,
+          "error": "capability is required"
+        },
+        {
+          "kind": "tool",
+          "name": "inspect_dataset",
+          "ok": false,
+          "error": "dataset_id_invalid: dataset_id is invalid"
+        },
+        {
+          "kind": "tool",
+          "name": "profile_dataset",
+          "ok": false,
+          "error": "session_unavailable: the calling agent session was not provided"
+        },
+        {
+          "kind": "tool",
+          "name": "query_dataset",
+          "ok": false,
+          "error": "dataset_id_invalid: dataset_id is invalid"
+        },
+        {
+          "kind": "tool",
+          "name": "describe_dataset",
+          "ok": false,
+          "error": "session_unavailable: the calling agent session was not provided"
+        },
+        {
+          "kind": "tool",
+          "name": "write_profile",
+          "ok": false,
+          "error": "session_unavailable: the calling agent session was not provided"
+        },
+        {
+          "kind": "tool",
+          "name": "get_watchlist",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "get_investment_policy",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "draft_investment_thesis",
+          "ok": false,
+          "error": "session_unavailable: the calling agent session was not provided"
+        },
+        {
+          "kind": "tool",
+          "name": "record_investment_observation",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "propose_policy_change",
+          "ok": false,
+          "error": "session_unavailable: the calling agent session was not provided"
+        },
+        {
+          "kind": "tool",
+          "name": "prepare_chart_source",
+          "ok": false,
+          "error": "{\"error\":\"chart_source_invalid\",\"detail\":\"the calling agent session was not provided\"}"
+        },
+        {
+          "kind": "tool",
+          "name": "render_chart",
+          "ok": false,
+          "error": "{\"error\":\"chart_source_invalid\",\"detail\":\"the calling agent session was not provided\"}"
+        },
+        {
+          "kind": "tool",
+          "name": "anysearch_search",
+          "ok": false,
+          "error": "query is required"
+        },
+        {
+          "kind": "tool",
+          "name": "web_retriever_fetch",
+          "ok": false,
+          "error": "url is required"
+        },
+        {
+          "kind": "tool",
+          "name": "wind_docs_announcements",
+          "ok": false,
+          "error": "query is required"
+        },
+        {
+          "kind": "tool",
+          "name": "wind_docs_news",
+          "ok": false,
+          "error": "query is required"
+        },
+        {
+          "kind": "tool",
+          "name": "ocr",
+          "ok": false,
+          "error": "{\"provider\":\"paddleocr\",\"status\":\"error\",\"ok\":false,\"code\":\"INVALID_INPUT\",\"error\":\"必须给出 url / file / job_id(+doc_id) / doc_id 之一\",\"hint\":\"解析新文档传 url 或 file；读已解析的文档传 doc_id\"}"
+        },
+        {
+          "kind": "tool",
+          "name": "cls_telegraph",
+          "ok": false,
+          "error": "request aborted"
+        },
+        {
+          "kind": "tool",
+          "name": "wscn_lives",
+          "ok": false,
+          "error": "channel is required"
+        },
+        {
+          "kind": "tool",
+          "name": "cninfo_irm",
+          "ok": false,
+          "error": "parameter code must be a six-digit A-share code (600519 / SH600519 / 600519.SH)"
+        },
+        {
+          "kind": "tool",
+          "name": "sseinfo_qa",
+          "ok": false,
+          "error": "request aborted"
+        },
+        {
+          "kind": "tool",
+          "name": "eastmoney_724",
+          "ok": false,
+          "error": "eastmoney request aborted"
+        },
+        {
+          "kind": "tool",
+          "name": "eastmoney_stock_news",
+          "ok": false,
+          "error": "parameter code must be a six-digit A-share code (600519 / SH600519 / 600519.SH)"
+        },
+        {
+          "kind": "tool",
+          "name": "eastmoney_reports",
+          "ok": false,
+          "error": "parameter code must be a six-digit A-share code (600519 / SH600519 / 600519.SH)"
+        },
+        {
+          "kind": "tool",
+          "name": "cninfo_announcements",
+          "ok": false,
+          "error": "date must be YYYY-MM-DD"
+        },
+        {
+          "kind": "tool",
+          "name": "eastmoney_announcements",
+          "ok": false,
+          "error": "codes must be a non-empty array"
+        },
+        {
+          "kind": "tool",
+          "name": "eastmoney_announcement_body",
+          "ok": false,
+          "error": "art_code is required"
+        },
+        {
+          "kind": "tool",
+          "name": "sina_reports",
+          "ok": false,
+          "error": "request aborted"
+        },
+        {
+          "kind": "tool",
+          "name": "ths_eps_forecast",
+          "ok": false,
+          "error": "parameter code must be a six-digit A-share code (600519 / SH600519 / 600519.SH)"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 57,
+      "attributed": 57,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/DOMImplementation.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/Document.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/Node.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/NodeList.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/ContainerNode.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/Element.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/Text.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/Comment.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/DocumentFragment.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/ProcessingInstruction.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/TreeWalker.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/NodeIterator.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/URL.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/htmlelts.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/svg.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/MutationConstants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/DocumentType.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/HTMLParser.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@mixmark-io/domino/lib/Window.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 702
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 35,
+      "tools_succeeded": 4,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan @v587d/capital-generation@2.42.2 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.1.0",
+      "git_commit": "16a8fe2",
+      "git_dirty": true
+    },
+    "runtime": {
+      "node": "v22.23.5",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.6.87.2-microsoft-standard-WSL2",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 3
+    },
+    "started_at": "2026-12-24T23:52:24.744Z"
+  }
+}

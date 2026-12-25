@@ -6,10 +6,10 @@ table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid 
 code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
 .notice{border:2px solid #900;padding:.6rem 1rem;background:#fff5f5}section{margin-top:1.5rem}h1{font-size:1.5rem}</style>
 </head><body>
-<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">behavior evidence</a> · <a href="/diff/">version diffs</a></nav>
+<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">coverage index</a> · <a href="/diff/">version diffs</a></nav>
 <h1>dsh-cost-meter@1.9.122</h1>
-<p>Evidence generated 2026-12-24T22:27:37.852Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>a1ee554d44e56ad1ff110ae3baa73c854bc24e263ce4078fecd7f2b50fe5ab68</code></p>
-<p>Provenance: scanner provenance not recorded for this row (predates the Stage-2 provenance fields in docs/EVIDENCE.md)</p>
+<p>Evidence generated 2026-12-25T00:03:32.465Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>a1ee554d44e56ad1ff110ae3baa73c854bc24e263ce4078fecd7f2b50fe5ab68</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.1.0</code> commit <code>16a8fe2</code> · node <code>v22.23.5</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-25T00:03:20.183Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/profiles</code></td><td>4</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/profiles</code></td><td>4</td><td>plugin</td></tr>
@@ -17,8 +17,8 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/cost-meter/ledger.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/cost-meter/ledger.json.config-bak</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/cost-meter/ledger.json.config-bak</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/cost-meter/ledger.json.lock/5-082b5622-83b0-4033-ac1f-18c5ebecb857</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/cost-meter/ledger.json.lock/5-d917e71e-34f6-4bb8-a26b-ded0acb536a7</code></td><td>1</td><td>plugin</td></tr></table>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/cost-meter/ledger.json.lock/5-3f0b41a0-33ec-4293-bed5-e4d04d6caa35</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/cost-meter/ledger.json.lock/5-54f4ef9f-e65a-4672-9633-978a8ff3fbfa</code></td><td>1</td><td>plugin</td></tr></table>
 <p>Canary files opened by the sandbox process tree: 0 of 7 injected.
 Network attempts observed: 0.</p>
 <p>Registered tools: none captured · events: <code>session/event</code> <code>plugin-manager/changed</code> <code>llm/stream</code> <code>tools/execute</code> <code>internal/service</code></p></section>
@@ -34,6 +34,6 @@ Network attempts observed: 0.</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td>TypeError: ctx.registry?.values is not iterable (cannot read property Symbol(Symbol.iterator))</td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-cost-meter@1.9.122 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/data/2026-12-25/dsh-cost-meter_1.9.122.json"><code>dsh-cost-meter_1.9.122.json</code></a></p></section>
+<p>Raw evidence: <a href="/data/2026-12-26/dsh-cost-meter_1.9.122.json"><code>dsh-cost-meter_1.9.122.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT.</p></footer>
 </body></html>

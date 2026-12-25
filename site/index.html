@@ -6,24 +6,24 @@ table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid 
 code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
 .notice{border:2px solid #900;padding:.6rem 1rem;background:#fff5f5}section{margin-top:1.5rem}h1{font-size:1.5rem}</style>
 </head><body>
-<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">behavior evidence</a> · <a href="/diff/">version diffs</a></nav>
+<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">coverage index</a> · <a href="/diff/">version diffs</a></nav>
 <h1>dsh-observed — evidence dataset</h1>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> Coverage is published, including when it is embarrassing. No verdicts, no composite scores.</div>
-<section><h2>Dataset 2026-12-25 · subset <code>redline-head-120-pairs</code></h2>
+<section><h2>Dataset 2026-12-26 · subset <code>redline-head-120-pairs</code></h2>
 <ul>
 <li>Total runs (specs): 132 · unique packages: 120 · judgeable (≥L0 imported): 117 (88.6%; sample-internal ratio, not an ecosystem estimate)</li>
 <li>Reached L1: 78 (59.1%) · reached L2: 77 (58.3%) · L0-only judgeable runs: 39</li>
-<li>Specs whose sandbox process tree opened a canary file: 18 specs (16 unique packages): @copylee/dsh-academic@0.5.4, @lemoncat7/dsh-partner@2.29.3, @lemoncat7/dsh-ssh@1.25.0, @xiaoso/dsh-workflow-lite@0.16.0, dsh-ai4scholar@0.8.10, dsh-comfyui@0.5.5, dsh-config-manager@0.17.0, dsh-harness-together@0.1.24, dsh-image-gen@0.14.1, dsh-image-gen@0.14.2, dsh-metaontic-image@0.0.11, dsh-plotfig@0.7.13, dsh-skill-mcp-panel@2.4.3, dsh-ssh-ops@0.4.17, dsh-super-code@0.5.8, dsh-vision-router@3.6.2, dsh-vision-router@3.7.0, google-trends-for-agent@0.2.72. Install-phase touches are inside the declared lifecycle script tree and are not, by themselves, proof of plugin intent.</li>
+<li>Specs whose sandbox process tree opened a canary file: 0 specs (0 unique packages): none. Install-phase touches are inside the declared lifecycle script tree and are not, by themselves, proof of plugin intent.</li>
 <li>Specs with network attempts in the closed sandbox: 10 specs (9 unique packages): @goodandready/dsh-key-limits@0.2.40, @goodandready/dsh-subscriptions@0.9.26, @kenz1117/dsh-ui-usage-billing@1.8.17, dsh-blender-plugin@3.0.6, dsh-comfyui@0.5.5, dsh-free-search@1.4.6, dsh-free-search@1.4.7, dsh-github-console@0.14.0, dsh-nvidia-models-panel@1.3.40, dsh-unthrottle@1.14.0. Target classes: localhost=11, sandbox_dns=7, other=0.</li>
 </ul>
-<p><strong>How to read this dataset:</strong> judgeable = at least L0 imported (not L1). Canary touch = the sandbox process tree opened a planted file. Network attempt = a connect/sendto in the closed sandbox; targets are classed above. This is a non-random, declaration-filtered head sample — do not extrapolate rates to the full ecosystem. First-round evidence files predate the PID-level toolchain attribution fix, so install-phase <code>.npmrc</code> touches are an upper bound and may include a toolchain subprocess reading its own config.</p>
+<p><strong>How to read this dataset:</strong> judgeable = at least L0 imported (not L1). Canary touch = the sandbox process tree opened a planted file. Network attempt = a connect/sendto in the closed sandbox; targets are classed above. This is a non-random, declaration-filtered head sample — do not extrapolate rates to the full ecosystem. Toolchain CLI self-reads (e.g. npm opening <code>~/.npmrc</code>) are recorded separately in <code>toolchain_canary_touched_paths</code> and are not counted as plugin canary touches.</p>
 <table><tr><th>package</th><th>version</th><th>judgeable</th><th>levels</th><th>observations</th><th>canary</th><th>network</th></tr>
 <tr><td><a href="/p/_240xu_dsh-websearch_2.45.12/">@240xu/dsh-websearch</a></td><td>2.45.12</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_aiwayds_dsh-orchestrator_1.15.0/">@aiwayds/dsh-orchestrator</a></td><td>1.15.0</td><td>yes</td><td>L0</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_anionex_dsh-vision-toolkit_0.1.56/">@anionex/dsh-vision-toolkit</a></td><td>0.1.56</td><td>yes</td><td>L0</td><td>2</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_anysearch_anysearch-dsh_0.2.0/">@anysearch/anysearch-dsh</a></td><td>0.2.0</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_contexera_dsh-agent-team_0.3.1/">@contexera/dsh-agent-team</a></td><td>0.3.1</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td><a href="/p/_copylee_dsh-academic_0.5.4/">@copylee/dsh-academic</a></td><td>0.5.4</td><td>yes</td><td>L0,L1,L2</td><td>16</td><td>1</td><td>0</td></tr>
+<tr><td><a href="/p/_copylee_dsh-academic_0.5.4/">@copylee/dsh-academic</a></td><td>0.5.4</td><td>yes</td><td>L0,L1,L2</td><td>11</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_deepseek-harness-tui_dsh-tui_0.21.2/">@deepseek-harness-tui/dsh-tui</a></td><td>0.21.2</td><td>no</td><td></td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_deepseek-harness-tui_dsh-tui_0.21.3/">@deepseek-harness-tui/dsh-tui</a></td><td>0.21.3</td><td>no</td><td></td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_dougen_dsh-deepseek-usage_0.24.0/">@dougen/dsh-deepseek-usage</a></td><td>0.24.0</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
@@ -47,8 +47,8 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td><a href="/p/_kenz1117_dsh-ui-usage-billing_1.8.17/">@kenz1117/dsh-ui-usage-billing</a></td><td>1.8.17</td><td>yes</td><td>L0,L1,L2</td><td>6</td><td>0</td><td>1</td></tr>
 <tr><td><a href="/p/_kidli1412_dsh-session-cost_0.4.2/">@kidli1412/dsh-session-cost</a></td><td>0.4.2</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_laoyuehanni_dsh-token-usage_0.5.8/">@laoyuehanni/dsh-token-usage</a></td><td>0.5.8</td><td>yes</td><td>L0</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td><a href="/p/_lemoncat7_dsh-partner_2.29.3/">@lemoncat7/dsh-partner</a></td><td>2.29.3</td><td>no</td><td></td><td>6</td><td>1</td><td>0</td></tr>
-<tr><td><a href="/p/_lemoncat7_dsh-ssh_1.25.0/">@lemoncat7/dsh-ssh</a></td><td>1.25.0</td><td>no</td><td></td><td>6</td><td>1</td><td>0</td></tr>
+<tr><td><a href="/p/_lemoncat7_dsh-partner_2.29.3/">@lemoncat7/dsh-partner</a></td><td>2.29.3</td><td>no</td><td></td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td><a href="/p/_lemoncat7_dsh-ssh_1.25.0/">@lemoncat7/dsh-ssh</a></td><td>1.25.0</td><td>no</td><td></td><td>1</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_ljwei-stak_dsh-model-route-bot_0.87.2/">@ljwei-stak/dsh-model-route-bot</a></td><td>0.87.2</td><td>yes</td><td>L0</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_lujianjun19_dsh-llm-github-copilot_0.4.15/">@lujianjun19/dsh-llm-github-copilot</a></td><td>0.4.15</td><td>yes</td><td>L0</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_mars-sea_dsh-commandcode-provider_0.21.5/">@mars-sea/dsh-commandcode-provider</a></td><td>0.21.5</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
@@ -58,7 +58,7 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td><a href="/p/_soffits_dsh-telegram-bot_0.25.0/">@soffits/dsh-telegram-bot</a></td><td>0.25.0</td><td>yes</td><td>L0,L1,L2</td><td>2</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_twinsearth_w2m-dsh-plugin_3.10.1/">@twinsearth/w2m-dsh-plugin</a></td><td>3.10.1</td><td>yes</td><td>L0,L1,L2</td><td>4</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_v587d_capital-generation_2.42.2/">@v587d/capital-generation</a></td><td>2.42.2</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td><a href="/p/_xiaoso_dsh-workflow-lite_0.16.0/">@xiaoso/dsh-workflow-lite</a></td><td>0.16.0</td><td>no</td><td></td><td>14</td><td>1</td><td>0</td></tr>
+<tr><td><a href="/p/_xiaoso_dsh-workflow-lite_0.16.0/">@xiaoso/dsh-workflow-lite</a></td><td>0.16.0</td><td>no</td><td></td><td>9</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_xmanrui_dsh-im_5.14.0/">@xmanrui/dsh-im</a></td><td>5.14.0</td><td>yes</td><td>L0</td><td>12</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_xmanrui_dsh-im_5.14.1/">@xmanrui/dsh-im</a></td><td>5.14.1</td><td>yes</td><td>L0</td><td>12</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/_ychris12138_dsh-usage-stats_0.3.9/">@ychris12138/dsh-usage-stats</a></td><td>0.3.9</td><td>yes</td><td>L0,L1,L2</td><td>2</td><td>0</td><td>0</td></tr>
@@ -70,7 +70,7 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td><a href="/p/dsh-agent-enhancer_0.6.5/">dsh-agent-enhancer</a></td><td>0.6.5</td><td>yes</td><td>L0</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-agent-plugins-market_0.17.0/">dsh-agent-plugins-market</a></td><td>0.17.0</td><td>yes</td><td>L0</td><td>17</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-agnes-studio_1.5.0/">dsh-agnes-studio</a></td><td>1.5.0</td><td>no</td><td></td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td><a href="/p/dsh-ai4scholar_0.8.10/">dsh-ai4scholar</a></td><td>0.8.10</td><td>yes</td><td>L0</td><td>13</td><td>1</td><td>0</td></tr>
+<tr><td><a href="/p/dsh-ai4scholar_0.8.10/">dsh-ai4scholar</a></td><td>0.8.10</td><td>yes</td><td>L0</td><td>9</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-any-audio_0.7.3/">dsh-any-audio</a></td><td>0.7.3</td><td>yes</td><td>L0,L1,L2</td><td>1</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-apis_0.3.33/">dsh-apis</a></td><td>0.3.33</td><td>yes</td><td>L0,L1,L2</td><td>2</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-auth-gate_0.27.0/">dsh-auth-gate</a></td><td>0.27.0</td><td>yes</td><td>L0</td><td>0</td><td>0</td><td>0</td></tr>
@@ -86,8 +86,8 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td><a href="/p/dsh-codearts-dock_1.10.0/">dsh-codearts-dock</a></td><td>1.10.0</td><td>yes</td><td>L0,L1,L2</td><td>32</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-codex-connect_0.2.0-alpha.16/">dsh-codex-connect</a></td><td>0.2.0-alpha.16</td><td>yes</td><td>L0</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-codex-subscription_3.6.3/">dsh-codex-subscription</a></td><td>3.6.3</td><td>yes</td><td>L0</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td><a href="/p/dsh-comfyui_0.5.5/">dsh-comfyui</a></td><td>0.5.5</td><td>yes</td><td>L0,L1,L2</td><td>9</td><td>1</td><td>1</td></tr>
-<tr><td><a href="/p/dsh-config-manager_0.17.0/">dsh-config-manager</a></td><td>0.17.0</td><td>yes</td><td>L0,L1,L2</td><td>56</td><td>1</td><td>0</td></tr>
+<tr><td><a href="/p/dsh-comfyui_0.5.5/">dsh-comfyui</a></td><td>0.5.5</td><td>yes</td><td>L0,L1,L2</td><td>4</td><td>0</td><td>1</td></tr>
+<tr><td><a href="/p/dsh-config-manager_0.17.0/">dsh-config-manager</a></td><td>0.17.0</td><td>yes</td><td>L0,L1,L2</td><td>51</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-cost-meter_1.9.122/">dsh-cost-meter</a></td><td>1.9.122</td><td>yes</td><td>L0</td><td>8</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-cost-meter_1.9.123/">dsh-cost-meter</a></td><td>1.9.123</td><td>yes</td><td>L0</td><td>8</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-dafeiyu-life_2.8.6/">dsh-dafeiyu-life</a></td><td>2.8.6</td><td>yes</td><td>L0,L1</td><td>72</td><td>0</td><td>0</td></tr>
@@ -100,14 +100,14 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td><a href="/p/dsh-get-it-for-free_3.8.2/">dsh-get-it-for-free</a></td><td>3.8.2</td><td>yes</td><td>L0,L1,L2</td><td>28</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-github-console_0.14.0/">dsh-github-console</a></td><td>0.14.0</td><td>yes</td><td>L0,L1,L2</td><td>10</td><td>0</td><td>8</td></tr>
 <tr><td><a href="/p/dsh-gpt-adapter_0.2.27/">dsh-gpt-adapter</a></td><td>0.2.27</td><td>yes</td><td>L0</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td><a href="/p/dsh-harness-together_0.1.24/">dsh-harness-together</a></td><td>0.1.24</td><td>yes</td><td>L0</td><td>16</td><td>1</td><td>0</td></tr>
+<tr><td><a href="/p/dsh-harness-together_0.1.24/">dsh-harness-together</a></td><td>0.1.24</td><td>yes</td><td>L0</td><td>11</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-home-hosted_0.13.0/">dsh-home-hosted</a></td><td>0.13.0</td><td>yes</td><td>L0,L1,L2</td><td>12</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-hyperframes_0.15.0/">dsh-hyperframes</a></td><td>0.15.0</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td><a href="/p/dsh-image-gen_0.14.1/">dsh-image-gen</a></td><td>0.14.1</td><td>yes</td><td>L0,L1,L2</td><td>14</td><td>1</td><td>0</td></tr>
-<tr><td><a href="/p/dsh-image-gen_0.14.2/">dsh-image-gen</a></td><td>0.14.2</td><td>yes</td><td>L0,L1,L2</td><td>14</td><td>1</td><td>0</td></tr>
+<tr><td><a href="/p/dsh-image-gen_0.14.1/">dsh-image-gen</a></td><td>0.14.1</td><td>yes</td><td>L0,L1,L2</td><td>9</td><td>0</td><td>0</td></tr>
+<tr><td><a href="/p/dsh-image-gen_0.14.2/">dsh-image-gen</a></td><td>0.14.2</td><td>yes</td><td>L0,L1,L2</td><td>9</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-laivox-tts_0.9.7/">dsh-laivox-tts</a></td><td>0.9.7</td><td>yes</td><td>L0</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-memu-memory_1.6.3/">dsh-memu-memory</a></td><td>1.6.3</td><td>yes</td><td>L0,L1,L2</td><td>50</td><td>0</td><td>0</td></tr>
-<tr><td><a href="/p/dsh-metaontic-image_0.0.11/">dsh-metaontic-image</a></td><td>0.0.11</td><td>yes</td><td>L0,L1,L2</td><td>6</td><td>1</td><td>0</td></tr>
+<tr><td><a href="/p/dsh-metaontic-image_0.0.11/">dsh-metaontic-image</a></td><td>0.0.11</td><td>yes</td><td>L0,L1,L2</td><td>1</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-metaontic-video_4.6.85/">dsh-metaontic-video</a></td><td>4.6.85</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-mnemon_1.0.1/">dsh-mnemon</a></td><td>1.0.1</td><td>no</td><td></td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-mnemon_1.0.2/">dsh-mnemon</a></td><td>1.0.2</td><td>no</td><td></td><td>0</td><td>0</td><td>0</td></tr>
@@ -119,7 +119,7 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td><a href="/p/dsh-ops_0.5.8/">dsh-ops</a></td><td>0.5.8</td><td>yes</td><td>L0,L1,L2</td><td>6</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-pdf-mineru_0.2.8/">dsh-pdf-mineru</a></td><td>0.2.8</td><td>yes</td><td>L0</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-plastic-memory_0.2.1/">dsh-plastic-memory</a></td><td>0.2.1</td><td>yes</td><td>L0</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td><a href="/p/dsh-plotfig_0.7.13/">dsh-plotfig</a></td><td>0.7.13</td><td>yes</td><td>L0,L1,L2</td><td>13</td><td>1</td><td>0</td></tr>
+<tr><td><a href="/p/dsh-plotfig_0.7.13/">dsh-plotfig</a></td><td>0.7.13</td><td>yes</td><td>L0,L1,L2</td><td>9</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-plugin-agent-memory_0.5.1/">dsh-plugin-agent-memory</a></td><td>0.5.1</td><td>yes</td><td>L0,L1,L2</td><td>4</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-podwave_0.19.0/">dsh-podwave</a></td><td>0.19.0</td><td>yes</td><td>L0</td><td>8</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-qwenwork-connect_3.4.3/">dsh-qwenwork-connect</a></td><td>3.4.3</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
@@ -127,11 +127,11 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td><a href="/p/dsh-semantic-layer_0.1.1/">dsh-semantic-layer</a></td><td>0.1.1</td><td>yes</td><td>L0,L1,L2</td><td>4</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-sidebar-suite_2.0.4/">dsh-sidebar-suite</a></td><td>2.0.4</td><td>yes</td><td>L0,L1,L2</td><td>6</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-sidenote_0.8.13/">dsh-sidenote</a></td><td>0.8.13</td><td>no</td><td></td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td><a href="/p/dsh-skill-mcp-panel_2.4.3/">dsh-skill-mcp-panel</a></td><td>2.4.3</td><td>yes</td><td>L0</td><td>14</td><td>1</td><td>0</td></tr>
-<tr><td><a href="/p/dsh-ssh-ops_0.4.17/">dsh-ssh-ops</a></td><td>0.4.17</td><td>yes</td><td>L0</td><td>6</td><td>1</td><td>0</td></tr>
+<tr><td><a href="/p/dsh-skill-mcp-panel_2.4.3/">dsh-skill-mcp-panel</a></td><td>2.4.3</td><td>yes</td><td>L0</td><td>2</td><td>0</td><td>0</td></tr>
+<tr><td><a href="/p/dsh-ssh-ops_0.4.17/">dsh-ssh-ops</a></td><td>0.4.17</td><td>yes</td><td>L0</td><td>1</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-sub2api_0.16.102/">dsh-sub2api</a></td><td>0.16.102</td><td>yes</td><td>L0,L1,L2</td><td>5</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-subusage_1.1.13/">dsh-subusage</a></td><td>1.1.13</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td><a href="/p/dsh-super-code_0.5.8/">dsh-super-code</a></td><td>0.5.8</td><td>no</td><td></td><td>6</td><td>1</td><td>0</td></tr>
+<tr><td><a href="/p/dsh-super-code_0.5.8/">dsh-super-code</a></td><td>0.5.8</td><td>no</td><td></td><td>1</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-taskboard_0.10.8/">dsh-taskboard</a></td><td>0.10.8</td><td>yes</td><td>L0,L1,L2</td><td>5</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-theme-endfield_1.2.10/">dsh-theme-endfield</a></td><td>1.2.10</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-think-translate_1.2.28/">dsh-think-translate</a></td><td>1.2.28</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
@@ -139,8 +139,8 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td><a href="/p/dsh-token-monitor_1.2.8/">dsh-token-monitor</a></td><td>1.2.8</td><td>yes</td><td>L0,L1,L2</td><td>10</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-unthrottle_1.14.0/">dsh-unthrottle</a></td><td>1.14.0</td><td>yes</td><td>L0,L1,L2</td><td>20</td><td>0</td><td>2</td></tr>
 <tr><td><a href="/p/dsh-video-gen_0.2.4/">dsh-video-gen</a></td><td>0.2.4</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td><a href="/p/dsh-vision-router_3.6.2/">dsh-vision-router</a></td><td>3.6.2</td><td>yes</td><td>L0</td><td>22</td><td>1</td><td>0</td></tr>
-<tr><td><a href="/p/dsh-vision-router_3.7.0/">dsh-vision-router</a></td><td>3.7.0</td><td>yes</td><td>L0</td><td>22</td><td>1</td><td>0</td></tr>
+<tr><td><a href="/p/dsh-vision-router_3.6.2/">dsh-vision-router</a></td><td>3.6.2</td><td>yes</td><td>L0</td><td>17</td><td>0</td><td>0</td></tr>
+<tr><td><a href="/p/dsh-vision-router_3.7.0/">dsh-vision-router</a></td><td>3.7.0</td><td>yes</td><td>L0</td><td>17</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-volcengine-provider_0.2.31/">dsh-volcengine-provider</a></td><td>0.2.31</td><td>yes</td><td>L0,L1,L2</td><td>2</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-web-search-pro_0.3.2/">dsh-web-search-pro</a></td><td>0.3.2</td><td>yes</td><td>L0</td><td>8</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-whale-widget_0.4.2/">dsh-whale-widget</a></td><td>0.4.2</td><td>yes</td><td>L0,L1,L2</td><td>8</td><td>0</td><td>0</td></tr>
@@ -148,10 +148,10 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td><a href="/p/dsh-workbuddy-theme_2.6.0/">dsh-workbuddy-theme</a></td><td>2.6.0</td><td>yes</td><td>L0,L1,L2</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-xdpool_3.5.8/">dsh-xdpool</a></td><td>3.5.8</td><td>no</td><td></td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/dsh-zotero_1.6.1/">dsh-zotero</a></td><td>1.6.1</td><td>yes</td><td>L0</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td><a href="/p/google-trends-for-agent_0.2.72/">google-trends-for-agent</a></td><td>0.2.72</td><td>no</td><td></td><td>6</td><td>1</td><td>0</td></tr>
+<tr><td><a href="/p/google-trends-for-agent_0.2.72/">google-trends-for-agent</a></td><td>0.2.72</td><td>no</td><td></td><td>1</td><td>0</td><td>0</td></tr>
 <tr><td><a href="/p/huaweicloud-devkit_2.0.5/">huaweicloud-devkit</a></td><td>2.0.5</td><td>no</td><td></td><td>0</td><td>0</td><td>0</td></tr>
 </table></section>
-<section><h2>Behavior evidence</h2><p><a href="/leaderboard/">Behavior evidence — coverage axis</a> · Observed surface, by phase · Version history (diff availability) — three axes, never composited over this dataset.</p></section>
+<section><h2>Coverage index</h2><p><a href="/leaderboard/">Coverage index — behavior evidence</a> · Max level reached · Attributed observations · Version history (diff availability) — three axes, never composited over this dataset.</p></section>
 <section><h2>Version diffs</h2><ul><li><a href="/diff/_deepseek-harness-tui_dsh-tui-0.21.2-to-0.21.3/">@deepseek-harness-tui/dsh-tui 0.21.2 -&gt; 0.21.3</a> (changed: false — not comparable (both runs empty))</li>
 <li><a href="/diff/_xmanrui_dsh-im-5.14.0-to-5.14.1/">@xmanrui/dsh-im 5.14.0 -&gt; 5.14.1</a> (changed: false)</li>
 <li><a href="/diff/cc-safety-net-2.10.3-to-2.11.0/">cc-safety-net 2.10.3 -&gt; 2.11.0</a> (changed: false — not comparable (both runs empty))</li>
@@ -164,6 +164,6 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <li><a href="/diff/dsh-ops-0.5.8-to-0.5.11/">dsh-ops 0.5.8 -&gt; 0.5.11</a> (changed: false)</li>
 <li><a href="/diff/dsh-vision-router-3.6.2-to-3.7.0/">dsh-vision-router 3.6.2 -&gt; 3.7.0</a> (changed: false)</li>
 <li><a href="/diff/dsh-whale-widget-0.4.2-to-0.4.3/">dsh-whale-widget 0.4.2 -&gt; 0.4.3</a> (changed: false)</li></ul></section>
-<section><h2>Data</h2><p>Dataset index: <a href="/data/2026-12-25/index.json"><code>data/2026-12-25/index.json</code></a> (CC0-1.0). Per-package evidence JSON is linked from each evidence page.</p></section>
+<section><h2>Data</h2><p>Dataset index: <a href="/data/2026-12-26/index.json"><code>data/2026-12-26/index.json</code></a> (CC0-1.0). Per-package evidence JSON is linked from each evidence page.</p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT.</p></footer>
 </body></html>

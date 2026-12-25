@@ -1,0 +1,885 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-24T23:45:22.450Z",
+  "package": "@xmanrui/dsh-im",
+  "version": "5.14.1",
+  "spec": "@xmanrui/dsh-im@5.14.1",
+  "tarball_sha256": "4c0fe0ce857a0d70f6a51f18fbda91cb41c667f71df682bf9cf4c7715751f1e1",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@matrix-org/olm",
+      "@tencent-connect/qqbot-connector",
+      "@tencent-connect/qqbot-nodejs",
+      "@wecom/aibot-node-sdk",
+      "dingtalk-stream",
+      "imapflow",
+      "mailparser",
+      "nodemailer",
+      "qrcode",
+      "undici"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "react-dom",
+      "esbuild",
+      "semver",
+      "@larksuiteoapi/node-sdk",
+      "https-proxy-agent",
+      "mpg123-decoder",
+      "still submitting",
+      "sharp",
+      "@whiskeysockets/baileys"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true,
+      "react-dom": true,
+      "esbuild": true,
+      "semver": true,
+      "@larksuiteoapi/node-sdk": true,
+      "https-proxy-agent": true,
+      "mpg123-decoder": true,
+      "still submitting": false,
+      "sharp": true,
+      "@whiskeysockets/baileys": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom",
+      "esbuild",
+      "semver",
+      "@larksuiteoapi/node-sdk",
+      "https-proxy-agent",
+      "mpg123-decoder",
+      "still submitting",
+      "sharp",
+      "@whiskeysockets/baileys"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": false,
+    "injects": [
+      "sessionController",
+      "workspaceController",
+      "settings",
+      "sessionProjections",
+      "tools",
+      "systemPrompt",
+      "systemPrompt"
+    ],
+    "events": [
+      "dsh-im/session-unbind",
+      "settings/updated",
+      "settings/document-updated",
+      "tools/result",
+      "agent/inbox/claimed",
+      "session/event",
+      "session/disposed",
+      "agent/inbox/claimed",
+      "session/event",
+      "session/disposed",
+      "agent/disposed",
+      "agent/pre-step",
+      "session/event",
+      "agent/assistant-stream",
+      "agent/disposed",
+      "approval/request",
+      "user-questions/request"
+    ],
+    "tools": [],
+    "registrations": [
+      "ctx.provide:dshIm"
+    ],
+    "service_calls": [
+      "settings.describe",
+      "settings.describe()",
+      "settings.describe",
+      "settings.describe()",
+      "sessionProjections.register",
+      "tools.register",
+      "systemPrompt.context",
+      "tools.register",
+      "tools.register",
+      "systemPrompt.context",
+      "systemPrompt.context",
+      "ctx.connection()",
+      "ctx.connection()"
+    ],
+    "preload_attribution": {
+      "actions": 47,
+      "attributed": 47,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/server.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/can-promise.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/qrcode.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/utils.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/error-correction-level.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/bit-buffer.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/bit-matrix.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/alignment-pattern.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/finder-pattern.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/mask-pattern.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/error-correction-code.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/reed-solomon-encoder.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/polynomial.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/version.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/mode.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/format-info.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/segments.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/numeric-data.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode/lib/core/alphanumeric-data.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "AggregateError: dsh-im failed to activate every channel"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": false,
+    "tools_registered": [
+      "dsh_im_return_file",
+      "dsh_im_group_history",
+      "dsh_im_group_file"
+    ],
+    "events_registered": [
+      "dsh-im/session-unbind",
+      "settings/updated",
+      "settings/document-updated",
+      "tools/result",
+      "agent/inbox/claimed",
+      "session/event",
+      "session/disposed",
+      "agent/inbox/claimed",
+      "session/event",
+      "session/disposed",
+      "agent/disposed",
+      "agent/pre-step",
+      "session/event",
+      "agent/assistant-stream",
+      "agent/disposed",
+      "approval/request",
+      "user-questions/request"
+    ],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 255,
+      "attributed": 255,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/buffer-util.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/limiter.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/validation.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/event-target.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode-terminal/vendor/QRCode/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode-terminal/vendor/QRCode/QR8bitByte.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode-terminal/vendor/QRCode/QRMode.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode-terminal/vendor/QRCode/QRUtil.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode-terminal/vendor/QRCode/QRPolynomial.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode-terminal/vendor/QRCode/QRMath.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode-terminal/vendor/QRCode/QRMaskPattern.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode-terminal/vendor/QRCode/QRRSBlock.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode-terminal/vendor/QRCode/QRErrorCorrectLevel.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/qrcode-terminal/vendor/QRCode/QRBitBuffer.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/client.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/util.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/symbols.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/util/timers.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/errors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "AggregateError: dsh-im failed to activate every channel"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 39,
+    "attributed": 39,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/server.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/can-promise.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/qrcode.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/utils.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/error-correction-level.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/bit-buffer.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/bit-matrix.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/alignment-pattern.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/finder-pattern.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/mask-pattern.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/error-correction-code.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/reed-solomon-encoder.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/polynomial.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/version.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/mode.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/format-info.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/segments.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/numeric-data.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/qrcode/lib/core/alphanumeric-data.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:362:13317",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": false,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 7,
+      "events": 17,
+      "tools": 0,
+      "errors": 1
+    },
+    "preload": {
+      "completed": true,
+      "actions": 39,
+      "attributed": 39,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 47,
+      "attributed": 47
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 3940
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": false,
+      "reason": "AggregateError: dsh-im failed to activate every channel"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 39,
+      "attributed": 39
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "AggregateError: dsh-im failed to activate every channel"
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/integrations/dsh-im",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/integrations/dsh-im",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/integrations/dsh-im/interface-language.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/integrations/dsh-im/interface-language.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/integrations/dsh-im/settings.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/integrations/dsh-im/settings.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/integrations/dsh-imessage/config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/integrations/dsh-imessage/config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/integrations/dsh-imessage/workspaces.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/integrations/dsh-imessage/workspaces.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/package.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/package.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan @xmanrui/dsh-im@5.14.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.1.0",
+      "git_commit": "16a8fe2",
+      "git_dirty": true
+    },
+    "runtime": {
+      "node": "v22.23.5",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.6.87.2-microsoft-standard-WSL2",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 3
+    },
+    "started_at": "2026-12-24T23:44:27.121Z"
+  }
+}

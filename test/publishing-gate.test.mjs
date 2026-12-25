@@ -81,7 +81,8 @@ test('leaderboard + site: header names commit, disclaimer verbatim, no verdict l
   buildSite({ dataDir: data, outDir: site });
   const board = fs.readFileSync(path.join(site, 'leaderboard', 'index.html'), 'utf8');
   assert.ok(board.includes(BOARD_DISCLAIMER), 'disclaimer must appear verbatim');
-  assert.match(board, /Behavior evidence — coverage axis/);
+  assert.match(board, /Coverage index/);
+  assert.ok(!/<th>#<\/th>/.test(board), 'no ordinal rank column');
   assert.match(board, /deadbeefcafe/);
   assert.match(board, /Failed to scan/);
   assert.match(board, /ERR_MODULE_NOT_FOUND/);

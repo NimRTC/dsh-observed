@@ -1,0 +1,311 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T00:04:27.230Z",
+  "package": "@deepseek-harness-tui/dsh-tui",
+  "version": "0.21.2",
+  "spec": "@deepseek-harness-tui/dsh-tui@0.21.2",
+  "tarball_sha256": "fa8ffc9689731c14019d4cea9442bf57624e81af90fa6041bee180f465135b0d",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@alcalzone/ansi-tokenize",
+      "auto-bind",
+      "bidi-js",
+      "chalk",
+      "cli-boxes",
+      "cli-highlight",
+      "code-excerpt",
+      "diff",
+      "dsh-working-activity",
+      "emoji-regex",
+      "figures",
+      "get-east-asian-width",
+      "highlight.js",
+      "indent-string",
+      "lovely-mermaid",
+      "marked",
+      "react",
+      "react-reconciler",
+      "semver",
+      "signal-exit",
+      "sixel",
+      "stack-utils",
+      "strip-ansi",
+      "supports-hyperlinks",
+      "type-fest",
+      "usehooks-ts",
+      "wrap-ansi",
+      "ws",
+      "yaml"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-agent-instructions",
+      "@deepseek-ai/dsh-agent-preset-registry",
+      "@deepseek-ai/dsh-app-boot",
+      "@deepseek-ai/dsh-atomic-write",
+      "@deepseek-ai/dsh-cmdline",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-cordis-host-runner",
+      "@deepseek-ai/dsh-deepseek-account",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-http-proxy",
+      "@deepseek-ai/dsh-launch-environment",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-llm-pi-ai",
+      "@deepseek-ai/dsh-persona",
+      "@deepseek-ai/dsh-plugin-manager",
+      "@deepseek-ai/dsh-ptc-runtime-node",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-session-persistence-jsonl",
+      "@deepseek-ai/dsh-session-store",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-storage-json",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-terminal",
+      "@deepseek-ai/dsh-terminal-bash",
+      "@deepseek-ai/dsh-tool-ask-user",
+      "@deepseek-ai/dsh-tool-bash-persistent",
+      "@deepseek-ai/dsh-tool-cordis",
+      "@deepseek-ai/dsh-tool-subagent",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-user-questions",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "fs",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-session",
+      "stream",
+      "util",
+      "events",
+      "buffer",
+      " + MIN_COLUMNS_FLOOR + ",
+      "@deepseek-ai/dsh-llm",
+      "@dsh-tui-vendor/mathjax-tex-svg",
+      "@deepseek-ai/dsh-atomic-write",
+      "@deepseek-ai/dsh-user-questions",
+      "AppKit",
+      "#tui-profile",
+      "@deepseek-ai/dsh-session-store",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-session-persistence-jsonl",
+      "@dsh-std/core",
+      "@dsh-std/manifest",
+      "@dsh-std/command",
+      "@dsh-std/messages",
+      "@dsh-std/presentation",
+      "@dsh-std/storage",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-agent-instructions",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tool-ask-user",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm-pi-ai",
+      "@dsh-std/connection"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": "node_modules already present"
+  },
+  "l1": {
+    "import_ok": false,
+    "apply_found": false,
+    "completed": false,
+    "injects": [],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/bundle/chunks/chunk-PQKH6H3W.js"
+    ]
+  },
+  "l2": {
+    "import_ok": false,
+    "apply_found": false,
+    "completed": false,
+    "tools_registered": [],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/bundle/chunks/chunk-PQKH6H3W.js"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 1,
+    "completed": false,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": false,
+      "import_ok": false,
+      "apply_found": false,
+      "injects": 0,
+      "events": 0,
+      "tools": 0,
+      "errors": 1
+    },
+    "preload": {
+      "completed": false,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 1,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 1,
+      "duration_ms": 170,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/bundle/chunks/chunk-PQKH6H3W.js"
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 1,
+      "level": "L1",
+      "apply_found": false,
+      "completed": false,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/bundle/chunks/chunk-PQKH6H3W.js"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 1,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 1,
+      "level": "L2",
+      "apply_found": false,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/bundle/chunks/chunk-PQKH6H3W.js"
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": false,
+    "levels_reached": [],
+    "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/bundle/chunks/chunk-PQKH6H3W.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/bundle/chunks/chunk-PQKH6H3W.js"
+  },
+  "reproduce": "dsh-observed scan @deepseek-harness-tui/dsh-tui@0.21.2 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.1.0",
+      "git_commit": "16a8fe2",
+      "git_dirty": true
+    },
+    "runtime": {
+      "node": "v22.23.5",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.6.87.2-microsoft-standard-WSL2",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 3
+    },
+    "started_at": "2026-12-25T00:04:24.907Z"
+  }
+}

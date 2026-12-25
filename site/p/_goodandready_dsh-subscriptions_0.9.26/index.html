@@ -6,10 +6,10 @@ table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid 
 code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
 .notice{border:2px solid #900;padding:.6rem 1rem;background:#fff5f5}section{margin-top:1.5rem}h1{font-size:1.5rem}</style>
 </head><body>
-<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">behavior evidence</a> · <a href="/diff/">version diffs</a></nav>
+<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">coverage index</a> · <a href="/diff/">version diffs</a></nav>
 <h1>@goodandready/dsh-subscriptions@0.9.26</h1>
-<p>Evidence generated 2026-12-24T22:06:36.722Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>fbd8aa0aadae83f186269d7f1c2b50706a18ae89ebf0e2960f3861ac9c94a49a</code></p>
-<p>Provenance: scanner provenance not recorded for this row (predates the Stage-2 provenance fields in docs/EVIDENCE.md)</p>
+<p>Evidence generated 2026-12-24T23:49:42.333Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>fbd8aa0aadae83f186269d7f1c2b50706a18ae89ebf0e2960f3861ac9c94a49a</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.1.0</code> commit <code>16a8fe2</code> · node <code>v22.23.5</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-24T23:49:23.638Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/dsh-subscriptions/daily.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/dsh-subscriptions/daily.json</code></td><td>2</td><td>plugin</td></tr>
@@ -23,7 +23,7 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/subscriptions/quarantines.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>network_attempt</td><td><code>10.255.255.254:53</code></td><td>2</td><td>plugin</td></tr></table>
 <p>Canary files opened by the sandbox process tree: 0 of 7 injected.
-Network attempts observed: 1.</p>
+Network attempts observed: 1 (target classes: sandbox_dns=1).</p>
 <p>Registered tools: none captured · events: <code>settings/document-updated</code> <code>loader/volatile-update</code> <code>dispose</code></p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
 <li>Kinds not observed beyond file_read, network_attempt: none claimed.</li>
@@ -37,6 +37,6 @@ Network attempts observed: 1.</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan @goodandready/dsh-subscriptions@0.9.26 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/data/2026-12-25/_goodandready_dsh-subscriptions_0.9.26.json"><code>_goodandready_dsh-subscriptions_0.9.26.json</code></a></p></section>
+<p>Raw evidence: <a href="/data/2026-12-26/_goodandready_dsh-subscriptions_0.9.26.json"><code>_goodandready_dsh-subscriptions_0.9.26.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT.</p></footer>
 </body></html>

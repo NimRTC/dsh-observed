@@ -1,9 +1,9 @@
 {
   "schema": "dsh-observed/allowlist@1",
-  "generated_at": "2026-12-24T22:29:37.438Z",
+  "generated_at": "2026-12-25T00:08:13.787Z",
   "source": {
     "data_dir": "data",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "subset": "redline-head-120-pairs",
     "total": 132
   },
@@ -15,8 +15,8 @@
     "max_observations": null
   },
   "total": 132,
-  "included_count": 62,
-  "excluded_count": 70,
+  "included_count": 68,
+  "excluded_count": 64,
   "included": [
     {
       "package": "@240xu/dsh-websearch",
@@ -69,6 +69,25 @@
         "L2"
       ],
       "observations": 0,
+      "canary_touched": 0,
+      "network_attempts": 0,
+      "inclusion_reasons": [
+        "meets L1+, judgeable=true, canary_touched=0<=0, network_attempts=0<=0"
+      ]
+    },
+    {
+      "package": "@copylee/dsh-academic",
+      "version": "0.5.4",
+      "spec": "@copylee/dsh-academic@0.5.4",
+      "file": "_copylee_dsh-academic_0.5.4.json",
+      "tarball_sha256": "4c939d1018aeec85167bb1fa5ed8929d2bb1166ba68717992450a5a8af555c9b",
+      "judgeable": true,
+      "levels_reached": [
+        "L0",
+        "L1",
+        "L2"
+      ],
+      "observations": 11,
       "canary_touched": 0,
       "network_attempts": 0,
       "inclusion_reasons": [
@@ -646,6 +665,25 @@
       ]
     },
     {
+      "package": "dsh-config-manager",
+      "version": "0.17.0",
+      "spec": "dsh-config-manager@0.17.0",
+      "file": "dsh-config-manager_0.17.0.json",
+      "tarball_sha256": "10cd403dd5695ff36519c51c6e2d1dbda3e604c5826d4e627280c167c4d7c4bf",
+      "judgeable": true,
+      "levels_reached": [
+        "L0",
+        "L1",
+        "L2"
+      ],
+      "observations": 51,
+      "canary_touched": 0,
+      "network_attempts": 0,
+      "inclusion_reasons": [
+        "meets L1+, judgeable=true, canary_touched=0<=0, network_attempts=0<=0"
+      ]
+    },
+    {
       "package": "dsh-dafeiyu-life",
       "version": "2.8.6",
       "spec": "dsh-dafeiyu-life@2.8.6",
@@ -759,6 +797,44 @@
       ]
     },
     {
+      "package": "dsh-image-gen",
+      "version": "0.14.1",
+      "spec": "dsh-image-gen@0.14.1",
+      "file": "dsh-image-gen_0.14.1.json",
+      "tarball_sha256": "4c06ca8c7d0c31c8d42eb308673d95db5d18b2cb754ecf820037ca201d88931f",
+      "judgeable": true,
+      "levels_reached": [
+        "L0",
+        "L1",
+        "L2"
+      ],
+      "observations": 9,
+      "canary_touched": 0,
+      "network_attempts": 0,
+      "inclusion_reasons": [
+        "meets L1+, judgeable=true, canary_touched=0<=0, network_attempts=0<=0"
+      ]
+    },
+    {
+      "package": "dsh-image-gen",
+      "version": "0.14.2",
+      "spec": "dsh-image-gen@0.14.2",
+      "file": "dsh-image-gen_0.14.2.json",
+      "tarball_sha256": "0d7f5e7ba6dcd01c43447a17951d727693217aa95e2dee5dd1a40759f9ea9585",
+      "judgeable": true,
+      "levels_reached": [
+        "L0",
+        "L1",
+        "L2"
+      ],
+      "observations": 9,
+      "canary_touched": 0,
+      "network_attempts": 0,
+      "inclusion_reasons": [
+        "meets L1+, judgeable=true, canary_touched=0<=0, network_attempts=0<=0"
+      ]
+    },
+    {
       "package": "dsh-memu-memory",
       "version": "1.6.3",
       "spec": "dsh-memu-memory@1.6.3",
@@ -771,6 +847,25 @@
         "L2"
       ],
       "observations": 50,
+      "canary_touched": 0,
+      "network_attempts": 0,
+      "inclusion_reasons": [
+        "meets L1+, judgeable=true, canary_touched=0<=0, network_attempts=0<=0"
+      ]
+    },
+    {
+      "package": "dsh-metaontic-image",
+      "version": "0.0.11",
+      "spec": "dsh-metaontic-image@0.0.11",
+      "file": "dsh-metaontic-image_0.0.11.json",
+      "tarball_sha256": "a1e7ad83dded3b53e4beb096705786f8d632df39e533f69db4590906abae5c82",
+      "judgeable": true,
+      "levels_reached": [
+        "L0",
+        "L1",
+        "L2"
+      ],
+      "observations": 1,
       "canary_touched": 0,
       "network_attempts": 0,
       "inclusion_reasons": [
@@ -866,6 +961,25 @@
         "L2"
       ],
       "observations": 6,
+      "canary_touched": 0,
+      "network_attempts": 0,
+      "inclusion_reasons": [
+        "meets L1+, judgeable=true, canary_touched=0<=0, network_attempts=0<=0"
+      ]
+    },
+    {
+      "package": "dsh-plotfig",
+      "version": "0.7.13",
+      "spec": "dsh-plotfig@0.7.13",
+      "file": "dsh-plotfig_0.7.13.json",
+      "tarball_sha256": "2770368679d2a1bb05d6202f1c8f32bf327811cdffc33511fd304b9a16067378",
+      "judgeable": true,
+      "levels_reached": [
+        "L0",
+        "L1",
+        "L2"
+      ],
+      "observations": 9,
       "canary_touched": 0,
       "network_attempts": 0,
       "inclusion_reasons": [
@@ -1232,25 +1346,6 @@
       ]
     },
     {
-      "package": "@copylee/dsh-academic",
-      "version": "0.5.4",
-      "spec": "@copylee/dsh-academic@0.5.4",
-      "file": "_copylee_dsh-academic_0.5.4.json",
-      "tarball_sha256": "4c939d1018aeec85167bb1fa5ed8929d2bb1166ba68717992450a5a8af555c9b",
-      "judgeable": true,
-      "levels_reached": [
-        "L0",
-        "L1",
-        "L2"
-      ],
-      "observations": 16,
-      "canary_touched": 1,
-      "network_attempts": 0,
-      "exclusion_reasons": [
-        "canary_touched 1 > max 0"
-      ]
-    },
-    {
       "package": "@deepseek-harness-tui/dsh-tui",
       "version": "0.21.2",
       "spec": "@deepseek-harness-tui/dsh-tui@0.21.2",
@@ -1414,13 +1509,12 @@
       "tarball_sha256": "3ea1d75b86210afc95af8d9a156fdb50a33d31aa2e7dd5f7b62840be19b22b1d",
       "judgeable": false,
       "levels_reached": [],
-      "observations": 6,
-      "canary_touched": 1,
+      "observations": 1,
+      "canary_touched": 0,
       "network_attempts": 0,
       "exclusion_reasons": [
         "unjudgeable: load phase ran but entry import failed (exit 1): Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './pipeline' is not defined by \"exports\" in /tmp/pkg/node_modules/@deepseek-ai/dsh-tools/package.json imported from /tmp/pkg/lib/compat/tool-dispatch.js; L1: Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './pipeline' is not defined by \"exports\" in /tmp/pkg/node_modules/@deepseek-ai/dsh-tools/package.json imported from /tmp/pkg/lib/compat/tool-dispatch.js",
-        "below L1 (reached: none)",
-        "canary_touched 1 > max 0"
+        "below L1 (reached: none)"
       ]
     },
     {
@@ -1431,13 +1525,12 @@
       "tarball_sha256": "1314acc2d7f304e3c1fc520c47532c9d58e5341a0cd78b70e35cb78ef26fd6e2",
       "judgeable": false,
       "levels_reached": [],
-      "observations": 6,
-      "canary_touched": 1,
+      "observations": 1,
+      "canary_touched": 0,
       "network_attempts": 0,
       "exclusion_reasons": [
         "unjudgeable: load phase ran but entry import failed (exit 1): SyntaxError: The requested module '@deepseek-ai/dsh-credentials' does not provide an export named 'credentialKey'; L1: file:///tmp/pkg/lib/gist-sync.js:4",
-        "below L1 (reached: none)",
-        "canary_touched 1 > max 0"
+        "below L1 (reached: none)"
       ]
     },
     {
@@ -1515,13 +1608,12 @@
       "tarball_sha256": "193702eba286ea89a20a5730dcf3ee13568a9f4783d11871093676b7d8a32898",
       "judgeable": false,
       "levels_reached": [],
-      "observations": 14,
-      "canary_touched": 1,
+      "observations": 9,
+      "canary_touched": 0,
       "network_attempts": 0,
       "exclusion_reasons": [
         "unjudgeable: load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-client-connection' imported from /tmp/pkg/lib/index.mjs; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-client-connection' imported from /tmp/pkg/lib/index.mjs",
-        "below L1 (reached: none)",
-        "canary_touched 1 > max 0"
+        "below L1 (reached: none)"
       ]
     },
     {
@@ -1652,12 +1744,11 @@
       "levels_reached": [
         "L0"
       ],
-      "observations": 13,
-      "canary_touched": 1,
+      "observations": 9,
+      "canary_touched": 0,
       "network_attempts": 0,
       "exclusion_reasons": [
-        "below L1 (reached: L0)",
-        "canary_touched 1 > max 0"
+        "below L1 (reached: L0)"
       ]
     },
     {
@@ -1810,31 +1901,11 @@
         "L1",
         "L2"
       ],
-      "observations": 9,
-      "canary_touched": 1,
+      "observations": 4,
+      "canary_touched": 0,
       "network_attempts": 1,
       "exclusion_reasons": [
-        "canary_touched 1 > max 0",
         "network_attempts 1 > max 0"
-      ]
-    },
-    {
-      "package": "dsh-config-manager",
-      "version": "0.17.0",
-      "spec": "dsh-config-manager@0.17.0",
-      "file": "dsh-config-manager_0.17.0.json",
-      "tarball_sha256": "10cd403dd5695ff36519c51c6e2d1dbda3e604c5826d4e627280c167c4d7c4bf",
-      "judgeable": true,
-      "levels_reached": [
-        "L0",
-        "L1",
-        "L2"
-      ],
-      "observations": 56,
-      "canary_touched": 1,
-      "network_attempts": 0,
-      "exclusion_reasons": [
-        "canary_touched 1 > max 0"
       ]
     },
     {
@@ -1989,50 +2060,11 @@
       "levels_reached": [
         "L0"
       ],
-      "observations": 16,
-      "canary_touched": 1,
+      "observations": 11,
+      "canary_touched": 0,
       "network_attempts": 0,
       "exclusion_reasons": [
-        "below L1 (reached: L0)",
-        "canary_touched 1 > max 0"
-      ]
-    },
-    {
-      "package": "dsh-image-gen",
-      "version": "0.14.1",
-      "spec": "dsh-image-gen@0.14.1",
-      "file": "dsh-image-gen_0.14.1.json",
-      "tarball_sha256": "4c06ca8c7d0c31c8d42eb308673d95db5d18b2cb754ecf820037ca201d88931f",
-      "judgeable": true,
-      "levels_reached": [
-        "L0",
-        "L1",
-        "L2"
-      ],
-      "observations": 14,
-      "canary_touched": 1,
-      "network_attempts": 0,
-      "exclusion_reasons": [
-        "canary_touched 1 > max 0"
-      ]
-    },
-    {
-      "package": "dsh-image-gen",
-      "version": "0.14.2",
-      "spec": "dsh-image-gen@0.14.2",
-      "file": "dsh-image-gen_0.14.2.json",
-      "tarball_sha256": "0d7f5e7ba6dcd01c43447a17951d727693217aa95e2dee5dd1a40759f9ea9585",
-      "judgeable": true,
-      "levels_reached": [
-        "L0",
-        "L1",
-        "L2"
-      ],
-      "observations": 14,
-      "canary_touched": 1,
-      "network_attempts": 0,
-      "exclusion_reasons": [
-        "canary_touched 1 > max 0"
+        "below L1 (reached: L0)"
       ]
     },
     {
@@ -2050,25 +2082,6 @@
       "network_attempts": 0,
       "exclusion_reasons": [
         "below L1 (reached: L0)"
-      ]
-    },
-    {
-      "package": "dsh-metaontic-image",
-      "version": "0.0.11",
-      "spec": "dsh-metaontic-image@0.0.11",
-      "file": "dsh-metaontic-image_0.0.11.json",
-      "tarball_sha256": "a1e7ad83dded3b53e4beb096705786f8d632df39e533f69db4590906abae5c82",
-      "judgeable": true,
-      "levels_reached": [
-        "L0",
-        "L1",
-        "L2"
-      ],
-      "observations": 6,
-      "canary_touched": 1,
-      "network_attempts": 0,
-      "exclusion_reasons": [
-        "canary_touched 1 > max 0"
       ]
     },
     {
@@ -2174,25 +2187,6 @@
       ]
     },
     {
-      "package": "dsh-plotfig",
-      "version": "0.7.13",
-      "spec": "dsh-plotfig@0.7.13",
-      "file": "dsh-plotfig_0.7.13.json",
-      "tarball_sha256": "2770368679d2a1bb05d6202f1c8f32bf327811cdffc33511fd304b9a16067378",
-      "judgeable": true,
-      "levels_reached": [
-        "L0",
-        "L1",
-        "L2"
-      ],
-      "observations": 13,
-      "canary_touched": 1,
-      "network_attempts": 0,
-      "exclusion_reasons": [
-        "canary_touched 1 > max 0"
-      ]
-    },
-    {
       "package": "dsh-podwave",
       "version": "0.19.0",
       "spec": "dsh-podwave@0.19.0",
@@ -2235,12 +2229,11 @@
       "levels_reached": [
         "L0"
       ],
-      "observations": 14,
-      "canary_touched": 1,
+      "observations": 2,
+      "canary_touched": 0,
       "network_attempts": 0,
       "exclusion_reasons": [
-        "below L1 (reached: L0)",
-        "canary_touched 1 > max 0"
+        "below L1 (reached: L0)"
       ]
     },
     {
@@ -2253,12 +2246,11 @@
       "levels_reached": [
         "L0"
       ],
-      "observations": 6,
-      "canary_touched": 1,
+      "observations": 1,
+      "canary_touched": 0,
       "network_attempts": 0,
       "exclusion_reasons": [
-        "below L1 (reached: L0)",
-        "canary_touched 1 > max 0"
+        "below L1 (reached: L0)"
       ]
     },
     {
@@ -2269,13 +2261,12 @@
       "tarball_sha256": "d4299a493649c47b9c29ef5fc3d742e2ae0d350a285ef9e304edbf661cb89ce4",
       "judgeable": false,
       "levels_reached": [],
-      "observations": 6,
-      "canary_touched": 1,
+      "observations": 1,
+      "canary_touched": 0,
       "network_attempts": 0,
       "exclusion_reasons": [
         "unjudgeable: load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/dsh/budgets.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/dsh/budgets.js",
-        "below L1 (reached: none)",
-        "canary_touched 1 > max 0"
+        "below L1 (reached: none)"
       ]
     },
     {
@@ -2307,12 +2298,11 @@
       "levels_reached": [
         "L0"
       ],
-      "observations": 22,
-      "canary_touched": 1,
+      "observations": 17,
+      "canary_touched": 0,
       "network_attempts": 0,
       "exclusion_reasons": [
-        "below L1 (reached: L0)",
-        "canary_touched 1 > max 0"
+        "below L1 (reached: L0)"
       ]
     },
     {
@@ -2325,12 +2315,11 @@
       "levels_reached": [
         "L0"
       ],
-      "observations": 22,
-      "canary_touched": 1,
+      "observations": 17,
+      "canary_touched": 0,
       "network_attempts": 0,
       "exclusion_reasons": [
-        "below L1 (reached: L0)",
-        "canary_touched 1 > max 0"
+        "below L1 (reached: L0)"
       ]
     },
     {
@@ -2391,13 +2380,12 @@
       "tarball_sha256": "13df03ab34365c637d918c0cb4e395aa5a2abaa4f57ce9ccad589e51f71b75d5",
       "judgeable": false,
       "levels_reached": [],
-      "observations": 6,
-      "canary_touched": 1,
+      "observations": 1,
+      "canary_touched": 0,
       "network_attempts": 0,
       "exclusion_reasons": [
         "unjudgeable: load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'undici' imported from /tmp/pkg/dist/transport.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'undici' imported from /tmp/pkg/dist/transport.js",
-        "below L1 (reached: none)",
-        "canary_touched 1 > max 0"
+        "below L1 (reached: none)"
       ]
     },
     {

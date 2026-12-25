@@ -35,10 +35,10 @@ That gap is the project. It is a data product, not a scanner.
 | Version diff (`lib/diff.mjs`, `diff`) | ✅ `diff@1`: added/removed/count-changed observations (npm timestamp-log paths normalized), canary/network, tool/event surface, phase changes. Real checks: `dsh-plugin-guard` 0.1.0→0.1.1 = no behavior change; `dsh-plugin-health` 2.2.1→3.4.1 = no change (2 common obs, 1 network attempt both) |
 | Redline head (60 pkgs) | ✅ 2026-12-25: catalog `reads credentials/secrets AND has network access` (1,297 hits, 776 with npm) sorted by downloads, top 60 scanned full-phase (`scripts/select-redline.mjs`, `scripts/specs-redline-head.txt`): judgeable 53/60 (88.3%, Wilson95 80.2–97.2%), reached L1/L2 35/60 (58.3%). Canary touched (7): `dsh-image-gen`, `dsh-vision-router`, `dsh-config-manager`, `@lemoncat7/dsh-partner`, `dsh-ai4scholar`, `dsh-skill-mcp-panel`, `@lemoncat7/dsh-ssh`; network attempts (4): `dsh-free-search`, `@kenz1117/dsh-ui-usage-billing`, `dsh-blender-plugin`, `@goodandready/dsh-subscriptions`. First dataset: `data/2026-12-25/` (60 evidence files + index, CC0) |
 | Redline head expanded (120 pkgs + 12 prev-version pairs) | ✅ 2026-12-25: top-120 by downloads (`scripts/specs-redline-120.txt`); ranks 61–120 scanned full-phase (judgeable 54/60, L1 39/60, L2 38/60; canary 9, network 5) plus previous versions of top-12 head packages (`scripts/select-pairs.mjs` → `scripts/specs-redline-pairs.txt`, judgeable 10/12). Merged dataset `data/2026-12-25/` now 132 entries (judgeable 117/132=88.6%, L1 78, L2 77) |
-| Static site (`lib/site.mjs`, `site build`) | ✅ dataset → `site/` index (three-axis coverage, no ranking) + `/p/<pkg>@<ver>/` three-section evidence pages (Observed / Not observed / Not covered + reproduce + raw JSON) + `/diff/` pages for multi-version pairs. Real check: merged dataset → 132 evidence pages, 12 diff pages |
+| Static site (`lib/site.mjs`, `site build`) | ✅ dataset → `/leaderboard/` **coverage index** (three axes, sorted by a named quantity, no rank column, no composite score) + `/p/<pkg>@<ver>/` three-section evidence pages (Observed / Not observed / Not covered + reproduce + raw JSON) + `/diff/` pages for multi-version pairs. Real check: merged dataset → 132 evidence pages, 12 diff pages |
 | Allowlist export (`lib/allowlist.mjs`, `export allowlist`) | ✅ mechanical filter over observed facts only (default: judgeable + ≥L1 + canary=0 + network=0), excluded packages listed with per-criterion reasons — not a safety verdict. Real check on merged dataset (132): included 62, excluded 70 (`allowlist.json`) |
 | CI (`.github/workflows/ci.yml`) | ✅ ubuntu-22.04 + bwrap/strace + `npm test` (20/20 incl. ctl-evil/ctl-clean/ctl-invoke-evil quality red line) on push/PR |
-| Trust docs (`docs/`, `REPRODUCIBILITY.md`, `DATASET.md`) | ✅ 2026-12-25 — trust model, dispute/errata process, board vocabulary, 10-item publish gate, issue templates. Per-row provenance (scanner commit/version, Node/npm, OS/kernel, bwrap/strace, timeouts/concurrency) + per-file evidence manifest now generated for new scans; `data/2026-12-25/` rows predate it and say so (see `docs/EVIDENCE.md`, `docs/ERRATA.md`) |
+| Trust docs (`docs/`, `REPRODUCIBILITY.md`, `DATASET.md`) | ✅ 2026-12-25 — trust model, dispute/errata process, board vocabulary, 12-item publish gate, issue templates. Per-row provenance (scanner commit/version, Node/npm, OS/kernel, bwrap/strace, timeouts/concurrency) + per-file evidence manifest now generated for new scans; `data/2026-12-25/` rows predate it and say so (see `docs/EVIDENCE.md`, `docs/ERRATA.md`) |
 
 The `0.0.1` npm release is a placeholder reserving the package name.
 
@@ -52,9 +52,11 @@ The rule: **if a claim cannot be checked by a stranger, it does not get publishe
 | Can I re-run this row? | `REPRODUCIBILITY.md` — stack, one row in four commands, known non-determinism |
 | What does this dataset version mean? | `DATASET.md` — layout, three version axes, field semantics, immutability |
 | What does each evidence field mean? | `docs/EVIDENCE.md` — field reference + provenance gaps, stated openly |
-| How is the board allowed to be shown? | `docs/LEADERBOARD.md` — axes, fixed vocabulary, no composite score |
+| How is the coverage index allowed to be shown? | `docs/LEADERBOARD.md` — naming, axes, fixed vocabulary, no rank column, no composite score |
 | What if a row is wrong? | `docs/DISPUTES.md`, `docs/ERRATA.md`, issue template `Evidence dispute` |
-| What blocks a release? | `docs/PUBLISHING.md` — 10-item gate, stage 1/2/3 rollout |
+| What blocks a release? | `docs/PUBLISHING.md` — 12-item gate (incl. per-stratum rates, no rank column), stage 1/2/3 rollout |
+| Which packages are in the 200, and why? | `docs/SELECTION.md` — two disjoint strata, pinned versions, exclusion counts |
+| Where does it get published so people see it? | `docs/DISTRIBUTION.md` — channels, sequence, copy blocks, what not to do |
 | How do I report a sandbox escape or a leaked secret? | `SECURITY.md` |
 
 Three things worth stating in the README itself, because they are the ones most often misread:

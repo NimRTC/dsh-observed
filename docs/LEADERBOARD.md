@@ -1,15 +1,20 @@
-# Leaderboard / board spec
+# Coverage index (board) spec
 
 The board is the most misreadable artifact we publish, so it has the strictest rules.
-Read this before adding, renaming, or sorting anything on it.
+Read this before adding, renaming, or re-sorting anything on it.
 
 ## Naming
 
-Use:
+Public name: **Coverage index**. `leaderboard` survives only as the JSON schema name
+(`dsh-observed/leaderboard@1`) and the `/leaderboard/` path, because links and consumers
+already point at them; it is never the visible label.
 
-- `Behavior evidence — coverage axis`
-- `Observed surface, by phase`
-- `Version history (diff availability)`
+Use, as the page prints them:
+
+- `Coverage index — behavior evidence`
+- `Axis 1 — Max level reached (how deep the run got)`
+- `Axis 2 — Attributed observations`
+- `Axis 3 — Version history (diff availability)`
 
 Do not use: 安全榜, 安全排名, 可信插件榜, top safe plugins, recommended, certified,
 whitelist, "risk score", "trust score", A/B/C grading.
@@ -29,6 +34,11 @@ must not look like a ranking of quality.
 | `version_history` | number of versions scanned / diff pages available | more version deltas exist to compare |
 
 **Do not sum these.** There is no total column, no weighted score, and no ordinal rank across axes.
+
+**No ordinal column either.** The renderer must not print `#`, `1..n`, or any position counter in
+front of rows: a numbered list reads as a placement even under a caption that denies ranking. Each
+table prints the quantity it is sorted by as a normal column, and nothing else. Tie-breaks stay
+factual (package name). Enforced by `test/publishing-gate.test.mjs` (`no ordinal rank column`).
 `evidence_density` in particular is *not* "worse": a plugin that registers 40 web routes legitimately
 produces more observations than a theme.
 
@@ -83,6 +93,19 @@ Before any row, the page must show:
 - dataset date, subset name, scanner commit, schema version.
 
 Publishing only the successful rows is a survivorship bias bug, not an editorial choice.
+
+**Rate per stratum.** When the dataset is built from a stratified selection (see
+`docs/SELECTION.md` and `data/<date>/selection.json`), the header must not print one pooled
+`judgeable` rate as though the sample were simple-random. Report the `redline` and `popular`
+strata separately, each with its own denominator and Wilson interval, and label the pooled number
+as a weighted artifact of the mix. A pooled rate moves whenever the mix changes, so on its own it
+cannot support a year-over-year comparison.
+
+Implemented as `leaderboard@1 → by_stratum` (`lib/leaderboard.mjs`): rows inherit the stratum of
+their package, previous-version rows of a selected package stay in that package's stratum,
+packages outside the selection fall into `outside_selection`, and the whole object is `null`
+when the date directory has no `selection.json` — absence is stated, never guessed. The page
+renders it as a `Rate per stratum` table and marks the pooled figure "pooled across strata".
 
 ## Disclaimer box (copy verbatim on every board page)
 

@@ -89,9 +89,11 @@ A row is only as strong as its environment record. Current state:
 | dataset manifest hash (list of rows + hashes) | ✅ `index.json evidence_manifest` + `evidence-manifest.txt` (per-file `evidence_sha256`) |
 
 Rows in `data/2026-12-25/` predate per-row provenance: they honestly omit `provenance`, and the board
-header says so instead of inventing a commit. The next full re-scan is the first dataset that is fully
-Stage-2 (`docs/PUBLISHING.md`). Adding provenance is additive and changes no existing observation
-semantics.
+header says so instead of inventing a commit. Dataset `data/2026-12-26/` is the first fully
+Stage-2 dataset (`docs/PUBLISHING.md`): every row carries `provenance` and the manifest hash
+`15027fbc82bb2994ca349514084271867b5c077697a8c45068983ebbe6dcc2bd`. Adding provenance is additive
+and changes no existing observation semantics; the canary restatement between the two datasets
+is recorded in `docs/ERRATA.md`.
 
 ## How to read a row in 30 seconds
 

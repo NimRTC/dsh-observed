@@ -66,6 +66,40 @@ test('buildLeaderboard: three axes separate, no composite score/rank field',()=>
   assert.match(lb.note,/never combined/);
 });
 
+test('by_stratum: absent without selection.json, per-stratum denominators when present',()=>{
+  const batch=tmpdir(), data=tmpdir();
+  const files=[
+    ev('dsh-a','1.0.0'),
+    ev('dsh-b','1.0.0'),
+    ev('dsh-b','1.0.1',{coverage:{judgeable:false,levels_reached:[],unjudgeable_reason:'ERR_MODULE_NOT_FOUND'}}),
+    ev('@scope/dsh-c','2.0.0'),
+  ];
+  files.forEach((e,i)=>fs.writeFileSync(path.join(batch,`f${i}.json`),JSON.stringify(e)));
+  buildDataset({batchDir:batch,outDir:data,date:'2026-12-25',subset:'test'});
+
+  // no selection.json -> nothing claimed
+  assert.equal(buildLeaderboard({dataDir:data}).by_stratum,null);
+
+  // selection.json present -> rows inherit their package's stratum; scoped names stay intact
+  fs.writeFileSync(path.join(data,'2026-12-25','selection.json'),JSON.stringify({
+    schema:'dsh-observed/selection@1',
+    strata:{ popular:[{spec:'dsh-a@1.0.0'},{spec:'@scope/dsh-c@2.0.0'}], redline:[{spec:'dsh-b@1.0.0'}] },
+  }));
+  const lb=buildLeaderboard({dataDir:data});
+  const s=lb.by_stratum.by_stratum;
+  assert.equal(s.popular.rows,2,'both versions of a selected package stay in its stratum');
+  assert.equal(s.popular.packages,2);
+  assert.equal(s.popular.judgeable,2);
+  assert.equal(s.popular.reached_L2,2);
+  assert.equal(s.redline.rows,2);
+  assert.equal(s.redline.judgeable,1);
+  assert.equal(s.redline.judgeable_rate,0.5);
+  assert.ok(s.redline.judgeable_wilson95[0] < 0.5 && s.redline.judgeable_wilson95[1] > 0.5);
+  assert.equal(s.outside_selection,undefined,'every package in this dataset was selected');
+  assert.match(lb.by_stratum.note,/not risk levels/);
+  assert.match(lb.by_stratum.note,/pooled/i);
+});
+
 test('writeLeaderboard writes parseable file',()=>{
   const batch=tmpdir(), data=tmpdir();
   fs.writeFileSync(path.join(batch,'a.json'),JSON.stringify(ev('dsh-x','1.0.0')));
