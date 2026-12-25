@@ -7,6 +7,8 @@ import { buildSite } from '../lib/site.mjs';
 import { buildAllowlist, writeAllowlist } from '../lib/allowlist.mjs';
 import { buildLeaderboard, writeLeaderboard } from '../lib/leaderboard.mjs';
 import { supersedeRow, retractRow, restoreRow, autoSupersede, listLifecycle } from '../lib/lifecycle.mjs';
+import { compareEvidenceDirs, pickReproSample } from '../lib/repro.mjs';
+import { readDatasetIndex } from '../lib/dataset.mjs';
 
 function usage() {
   console.log(`dsh-observed — declaration vs behavior evidence for dsh plugins
@@ -23,6 +25,8 @@ Usage:
   dsh-observed lifecycle restore --data <data-dir> --date <d> --spec <pkg@ver> [--json]
   dsh-observed lifecycle auto-supersede --data <data-dir> --date <old> --by-date <newer> [--json]
   dsh-observed lifecycle list --data <data-dir> [--date <d>] [--json]
+  dsh-observed repro sample --data <data-dir> [--date <d>] [--n 36] [--out <specs.txt>] [--json]
+  dsh-observed repro compare <dirA> <dirB> [--subset] [--out <file>] [--json]
 
 Exit codes: 0 completed+judgeable | 1 completed with observations | 2 not executed | 3 internal error
 Sandbox requires Linux (bwrap + strace). On Windows: run inside WSL.
@@ -180,6 +184,53 @@ if (args[0] === 'lifecycle') {
     else if (sub === 'auto-supersede') console.log(`auto-supersede ${result.date} -> ${result.by_date}: ${result.superseded} rows superseded, ${result.skipped_retracted.length} retracted skipped, ${result.unmatched_count} unmatched`);
     else console.log(`${result.spec}: ${result.lifecycle.status}${result.lifecycle.reason ? ` — ${result.lifecycle.reason}` : ''}`);
     process.exit(0);
+  } catch (e) { console.error(`error: ${e.message}`); process.exit(3); }
+}
+
+if (args[0] === 'repro') {
+  try {
+    const sub = args[1];
+    if (sub === 'sample') {
+      const opt = { n: 36 };
+      for (let i = 2; i < args.length; i++) {
+        const a = args[i];
+        if (a === '--data') opt.dataDir = args[++i];
+        else if (a === '--date') opt.date = args[++i];
+        else if (a === '--n') opt.n = Number(args[++i]);
+        else if (a === '--out') opt.out = args[++i];
+        else if (a === '--json') opt.json = true;
+        else { console.error(`unknown option: ${a}`); process.exit(3); }
+      }
+      if (!opt.dataDir) { console.error('missing --data'); process.exit(3); }
+      const index = readDatasetIndex(opt.dataDir, opt.date ?? null);
+      let selection = null;
+      try { selection = JSON.parse(fs.readFileSync(`${opt.dataDir}/${index.date}/selection.json`, 'utf8')); } catch {}
+      const sample = pickReproSample({ index, selection, targetTotal: opt.n });
+      if (opt.out) fs.writeFileSync(opt.out, sample.map((s) => s.spec).join('\n') + '\n');
+      if (opt.json || opt.out) console.log(JSON.stringify({ date: index.date, n: sample.length, sample }, null, 2));
+      else { console.log(`repro sample (${index.date}): ${sample.length} specs`); for (const s of sample) console.log(`  ${s.stratum} ${s.reason} ${s.spec}`); }
+      process.exit(0);
+    } else if (sub === 'compare') {
+      const dirA = args[2], dirB = args[3];
+      if (!dirA || !dirB || dirA.startsWith('--') || dirB.startsWith('--')) { console.error('usage: dsh-observed repro compare <dirA> <dirB> [--subset] [--out <file>] [--json]'); process.exit(3); }
+      const opt = {};
+      for (let i = 4; i < args.length; i++) {
+        const a = args[i];
+        if (a === '--subset') opt.subset = true;
+        else if (a === '--out') opt.out = args[++i];
+        else if (a === '--json') opt.json = true;
+        else { console.error(`unknown option: ${a}`); process.exit(3); }
+      }
+      const report = compareEvidenceDirs(dirA, dirB, opt);
+      if (opt.out) fs.writeFileSync(opt.out, JSON.stringify(report, null, 2) + '\n');
+      if (opt.json || opt.out) console.log(JSON.stringify(report, null, 2));
+      else {
+        console.log(`repro compare: common=${report.common} only_a=${report.only_a.length} only_b=${report.only_b.length} hard_mismatches=${report.hard_mismatches.length} soft_diffs=${report.soft_diffs.length} ok=${report.ok}`);
+        for (const m of report.hard_mismatches.slice(0, 20)) console.log(`  HARD ${m.spec} ${m.field}: ${JSON.stringify(m.a)} -> ${JSON.stringify(m.b)}`);
+        for (const s of report.soft_diffs.slice(0, 20)) console.log(`  soft ${s.spec} ${s.field}: ${s.a} -> ${s.b}`);
+      }
+      process.exit(report.ok ? 0 : 1);
+    } else { console.error('usage: dsh-observed repro <sample|compare> ...'); process.exit(3); }
   } catch (e) { console.error(`error: ${e.message}`); process.exit(3); }
 }
 

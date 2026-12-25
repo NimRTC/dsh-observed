@@ -11,6 +11,7 @@ CATALOG="${CATALOG:-/tmp/catalog/package/plugins.json}"
 TOTAL="${TOTAL:-200}"
 REDLINE="${REDLINE:-60}"
 CONCURRENCY="${CONCURRENCY:-3}"
+REPRO_N="${REPRO_N:-36}"
 DATE="${DATE:-$(date -u +%F)}"
 DRY_RUN=0
 
@@ -79,6 +80,24 @@ else
   echo "== no previous dated dataset; nothing to supersede"
 fi
 
+# 4c. double-run reproducibility sample (lib/repro.mjs): re-scan a stratified
+#     sample (forced canary/network rows + unjudgeable slice + proportional
+#     fill) and require every hard field to match. A hard mismatch is NOT a
+#     publishable dataset: exit 2 so no PR-ready output is produced.
+REPRO_DIR="/tmp/repro-${TAG}"
+if [ "$DRY_RUN" = "1" ]; then
+  echo "[dry-run] node bin/dsh-observed.mjs repro sample --data data --date $DATE --n $REPRO_N --out /tmp/repro-specs-${TAG}.txt"
+  echo "[dry-run] node scripts/batch.mjs --list /tmp/repro-specs-${TAG}.txt --out $REPRO_DIR --concurrency $CONCURRENCY"
+  echo "[dry-run] node bin/dsh-observed.mjs repro compare $BATCH $REPRO_DIR --subset --out data/${DATE}/repro-report.json"
+else
+  node bin/dsh-observed.mjs repro sample --data data --date "$DATE" --n "$REPRO_N" --out "/tmp/repro-specs-${TAG}.txt"
+  node scripts/batch.mjs --list "/tmp/repro-specs-${TAG}.txt" --out "$REPRO_DIR" --concurrency "$CONCURRENCY"
+  if ! node bin/dsh-observed.mjs repro compare "$BATCH" "$REPRO_DIR" --subset --out "data/${DATE}/repro-report.json"; then
+    echo "repro hard mismatch: dataset ${DATE} is not publishable (docs/PUBLISHING.md gate item 9)" >&2
+    exit 2
+  fi
+fi
+
 # 5. derived views
 run node bin/dsh-observed.mjs site build --data data --out site
 run node bin/dsh-observed.mjs export allowlist --data data --date "$DATE" --min-level L1 --out allowlist.json
@@ -92,4 +111,5 @@ cat <<EOF
    - check data/${DATE}/leaderboard.json has by_stratum, not null
    - git diff --stat data/   and read data/${DATE}/index.json
    - if a published claim moved, add a docs/ERRATA.md entry rather than editing the old row
+   - repro double-run: data/${DATE}/repro-report.json must have ok=true (hard fields); soft observation-count diffs are reported, not hidden
 EOF

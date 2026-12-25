@@ -70,6 +70,7 @@ jobs:
             for every rate; keep the stage label honest).
 
             - Controls passed (scripts/weekly.sh refuses to scan otherwise)
+            - Double-run repro sample passed (data/${{ env.DATE }}/repro-report.json, ok=true on hard fields)
             - Previous date auto-superseded at the index level (lib/lifecycle.mjs)
             - Announce per docs/DISTRIBUTION.md only after merge
           commit-message: 'Weekly rescan ${{ env.DATE }}: top1000 two-stratum dataset'

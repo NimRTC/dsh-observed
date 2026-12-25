@@ -14,7 +14,7 @@ The gate. Nothing goes public until every line below is true. These are checkabl
 | 6 | Spot-check 3–5 rows by hand | open the JSON, confirm the claim on the page matches `observations[]` |
 | 7 | Scanner commit recorded | dataset/board header names the commit |
 | 8 | Disclaimer present | `docs/LEADERBOARD.md` box, verbatim, on every board page |
-| 9 | Paths reproducible from the row | `reproduce` runs on the documented stack |
+| 9 | Paths reproducible from the row | `reproduce` runs on the documented stack; first run of a new selection/scale, and every weekly run, is double-run: `repro sample` picks forced canary/network rows + an unjudgeable slice + a per-stratum proportional slice, the sample is re-scanned, and `repro compare` must show `ok=true` on hard fields (`tarball_sha256`, `judgeable`, `levels_reached`, canary, network classes). Byte-identical JSON is not required (`generated_at` moves); observations-count diffs are soft and reported in `data/<date>/repro-report.json`, never hidden |
 | 10 | No verdict language | grep the site for `safe|unsafe|trusted|malicious|recommend` before deploy |
 | 11 | Stratified sample reported per stratum | `leaderboard.json` has `by_stratum` when `data/<date>/selection.json` exists; if it is `null` while a stratified `specs-*.txt` produced the batch, stop the release |
 | 12 | No rank column, no composite | header page has no `#`/position column and no `score`/`rank`/`composite` field (`test/publishing-gate.test.mjs`, `test/leaderboard.test.mjs`) |
