@@ -100,6 +100,7 @@ The rule: **if a claim cannot be checked by a stranger, it does not get publishe
 | What blocks a release? | `docs/PUBLISHING.md` — 12-item gate (incl. per-stratum rates, no rank column), stage 1/2/3 rollout |
 | Which packages are in the 200, and why? | `docs/SELECTION.md` — two disjoint strata, pinned versions, exclusion counts |
 | Where does it get published so people see it? | `docs/DISTRIBUTION.md` — channels, sequence, copy blocks, what not to do |
+| Was the tarball on npm built from this commit? | `.github/workflows/release.yml` — a `v*` tag publishes from CI with npm provenance (Trusted Publishing over OIDC, no long-lived token), so the tarball carries a signed attestation naming the commit and the workflow |
 | How do I report a sandbox escape or a leaked secret? | `SECURITY.md` |
 
 Three things worth stating in the README itself, because they are the ones most often misread:

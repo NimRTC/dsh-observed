@@ -266,12 +266,27 @@ do not edit the numbers — if a new dataset ships, regenerate from its `index.j
 | Blue-Whale-Harness | Issue [leenkcool/Blue-Whale-Harness#351](https://github.com/leenkcool/Blue-Whale-Harness/issues/351) open | none |
 | dshai.org / dshx.dev | still unlisted | re-check at 48 h, then verify topic spelling `dsh-plugin` before any resubmit |
 
-No submission is blocked on us. The two things we still control: an `icon` (dshopen prioritizes
-logos, 1257/1802 entries have one) and republishing npm so the registry metadata matches the repo
-(npm publish needs 2FA: the account is `auth-and-writes`, so publishing used a granular token that
-allows bypassing 2FA for `dsh-observed` only, then the token was dropped. `0.2.2` carries the fixed
-description/keywords and `engines.node`. Note npm starts restricting bypass-2FA tokens for direct
-publishing in January 2027 — move to Trusted Publishing before then).
+No submission is blocked on us. The two gaps we controlled are both closed: `assets/icon.png`
+(512×512, declared as `package.json` `icon`, present inside the installed tarball) shipped with
+`0.2.2`, and the npm metadata now matches the repo (`description`, `keywords`, `engines.node`).
+
+### How a release is cut
+
+Publishing does not depend on a person with a 2FA token any more:
+
+1. bump `package.json` `version` and update the docs that name a version;
+2. `git tag v<version> && git push origin v<version>`;
+3. `.github/workflows/release.yml` runs the control tests, refuses to continue if the tag does not
+   equal the package version, and publishes with `--provenance` through npm **Trusted Publishing**
+   (the job's OIDC token is exchanged for a short-lived credential — no long-lived secret in the
+   repo, in Actions, or on a laptop).
+
+Trusted Publishing is the successor to the bypass-2FA token that published `0.2.2`, because npm
+restricts those tokens for direct publishing from January 2027. It requires the npm package settings
+to name this repository and this workflow file (`release.yml`) once; after that any `v*` tag
+publishes. Until that setting exists, a tag push fails at the publish step and nothing is shipped —
+so the workflow is safe to have in place before the setting is flipped.
+
 **Common fields (all directories):**
 
 | Field | Value |
