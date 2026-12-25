@@ -9,9 +9,16 @@ data/<YYYY-MM-DD>/
   index.json                 # dataset@1 — counts, rates, Wilson intervals, entries[]
   <pkg>@<ver>.json           # evidence@1 — one raw run per package version
   leaderboard.json           # leaderboard@1 — same rows, grouped by axis (no composite)
+  selection.json             # selection@1 — optional: which rule picked these packages
 allowlist.json               # allowlist@1 — mechanical filter over observed facts
 site/                        # generated from data/ — /p/<pkg>@<ver>/ and /diff/
 ```
+
+`selection.json` is optional but load-bearing: when present, `leaderboard.json` carries
+`by_stratum` (one `judgeable` rate + Wilson interval per stratum) and the coverage index prints a
+`Rate per stratum` table. When absent, `by_stratum` is `null` and the page says the pooled rate is
+a single-sample number — it never guesses a stratum. `secondary.previous_versions` lists
+extra scanned versions of already-selected packages; those rows inherit the package's stratum.
 
 Scoped packages are flattened in filenames: `@lemoncat7/dsh-ssh@1.25.0`
 → `_lemoncat7_dsh-ssh_1.25.0.json`. The JSON keeps the real name in `package`.
