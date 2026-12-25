@@ -134,3 +134,25 @@ test('exclusion by spec list is honoured and counted', () => {
   assert.equal(sel.counts.excluded.excluded_by_list, 1);
   assert.deepEqual(sel.rule.exclude_list, ['drop']);
 });
+
+// Retrofitting an already-scanned selection must not invent a second stratum: previous-version
+// rows belong to packages that are already selected, and a stratum is a package-level rule.
+test('selection-record retrofit keeps one stratum and files pairs under secondary', async () => {
+  const { buildSelectionRecord, SELECTION_SCHEMA: REC_SCHEMA } = await import('../scripts/selection-record.mjs');
+  const rec = buildSelectionRecord({
+    meta: { catalog_name: 'cat', catalog_updated: '2026-12-23', total_candidates: 10, npm_candidates: 8, specs: [{ spec: 'a@1.0.0' }, { spec: '@s/b@2.0.0' }] },
+    stratum: 'redline',
+    rule: 'top 2 by downloads among packages declaring credentials AND network',
+    previousVersions: ['a@0.9.0'],
+    generatedAt: '2026-12-26T00:00:00.000Z',
+  });
+  assert.equal(rec.schema, REC_SCHEMA);
+  assert.deepEqual(Object.keys(rec.strata), ['redline']);
+  assert.deepEqual(rec.strata.redline.map((c) => c.spec), ['a@1.0.0', '@s/b@2.0.0']);
+  assert.deepEqual(rec.secondary.previous_versions, ['a@0.9.0']);
+  assert.equal(rec.counts.selected, 3);
+  assert.equal(rec.counts.redline, 2);
+  assert.equal(rec.counts.previous_versions, 1);
+  assert.match(rec.rule.strata.redline, /declaring credentials AND network/);
+  assert.throws(() => buildSelectionRecord({ meta: { specs: ['a@1'] }, stratum: 'x' }), /rule text required/);
+});

@@ -17,6 +17,14 @@ Newest first. Every dataset-affecting correction gets an entry, including "no ch
 
 ## Entries
 
+### 2026-12-26 — Board renamed and de-ranked: `/leaderboard/` is a coverage index; per-stratum rates added
+- Artifact: `site/leaderboard/index.html`, `data/2026-12-26/leaderboard.json`, `data/2026-12-26/selection.json` (new), `lib/site.mjs`, `lib/leaderboard.mjs`
+- Kind: clarification
+- Trigger: self-review (`docs/LEADERBOARD.md`, `docs/PUBLISHING.md` gate 11–12)
+- Before → After: page headed "Behavior evidence — coverage axis" with a `#` position column on two tables → headed "Coverage index — behavior evidence", no `#`/position column, each table sorted by one named quantity and saying so; no composite score existed before or after. New `by_stratum` block: for `data/2026-12-26/` the dataset carries a retrofitted `selection.json` (`scripts/selection-record.mjs`, one stratum `redline`, 120 selected specs + 12 previous-version rows in `secondary.previous_versions`), so the page prints `redline: 132 rows / 120 packages / 117 judgeable (88.6%, Wilson 83.3–94.3%)` and labels the pooled figure "pooled across strata". No row, count, or hash changed; `/leaderboard/` URL kept so existing links do not break.
+- Reason: a numbered list reads as a ranking even under a caption that denies ranking, and a single pooled rate on a stratified sample changes meaning whenever the mix changes.
+- Follow-up: `docs/LEADERBOARD.md` naming section; 2026-12-25 datasets stay without `selection.json` and are marked superseded by the 2026-12-26 re-scan.
+
 ### 2026-12-26 — Dataset 2026-12-26 Stage-2 re-scan supersedes 2026-12-25 rows; canary counts restated under PID toolchain attribution
 - Artifact: `data/2026-12-26/` (132 rows, subset `redline-head-120-pairs`), `data/2026-12-26/evidence-manifest.txt`, `data/2026-12-26/leaderboard.json`, `allowlist.json`, `site/`
 - Kind: superseded

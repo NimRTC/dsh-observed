@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/leaderboard@1",
-  "generated_at": "2026-12-25T00:08:13.718Z",
+  "generated_at": "2026-12-25T00:10:26.313Z",
   "title": "Behavior evidence — coverage axis",
   "subtitle_axes": [
     "Observed surface, by phase",
@@ -8624,6 +8624,23 @@
       }
     ]
   },
-  "by_stratum": null,
+  "by_stratum": {
+    "schema": "dsh-observed/selection@1",
+    "by_stratum": {
+      "redline": {
+        "rows": 132,
+        "packages": 120,
+        "judgeable": 117,
+        "judgeable_rate": 0.8863636363636364,
+        "judgeable_wilson95": [
+          0.8327342916161931,
+          0.9432527096562007
+        ],
+        "reached_L1": 78,
+        "reached_L2": 77
+      }
+    },
+    "note": "Strata are selection rules, not risk levels. Each stratum is reported with its own denominator and Wilson interval; the pooled judgeable rate is a weighted artifact of the mix and is not comparable across releases. Rows inherit the stratum of their package, so a previous-version row of a selected package counts in the same stratum."
+  },
   "note": "Three axes are shown separately and are never combined into a total rank or score (DESIGN §2.5). Ordering within an axis is a factual sort over one measured quantity; it is not a safety verdict. Not covered / unjudgeable rows stay listed with their reason. Judgeable means at least L0 (entry imported), not L1. Evidence-density counts include a plugin reading its own state files and are not a risk ranking. A diff with comparability=both_runs_no_observations is not evidence of unchanged behavior. This sample is a non-random, declaration-filtered head sample; do not extrapolate rates to the full ecosystem."
 }

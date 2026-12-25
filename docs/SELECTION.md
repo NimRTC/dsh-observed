@@ -96,6 +96,19 @@ It is also what makes per-stratum reporting possible: `leaderboard@1 → by_stra
 stratum, marking the pooled number as a weighted artifact of the mix. Copy it **before** running
 `leaderboard`, otherwise the board has no choice but to publish one pooled rate and say so.
 
+For a dataset scanned before this file existed, `scripts/selection-record.mjs` re-states the rule
+from the `specs-*.json` that produced the batch into `selection@1` — it does not re-select
+anything. Previous-version rows go to `secondary.previous_versions`, never to a second stratum:
+they belong to packages that are already selected, and a stratum is a package-level rule, so
+splitting them would double-count the same package.
+
+```bash
+node scripts/selection-record.mjs scripts/specs-redline-120.json --stratum redline \
+  --rule "top 120 by npm weekly downloads among catalog packages declaring reads credentials/secrets AND has network access" \
+  --pairs scripts/specs-redline-pairs.txt \
+  --out data/<YYYY-MM-DD>/selection.json
+```
+
 Filenames carry the **catalog snapshot date**, not the wall-clock date: the same catalog must
 produce the same filenames, otherwise a re-run silently looks like a new selection.
 
