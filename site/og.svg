@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#fff5f5"/><rect x="30" y="30" width="1140" height="570" fill="#ffffff" stroke="#900" stroke-width="4"/>
+<text x="60" y="150" font-family="sans-serif" font-size="64" font-weight="700" fill="#111">dsh-observed</text>
+<text x="60" y="220" font-family="sans-serif" font-size="34" font-weight="400" fill="#333">Declaration vs behavior evidence for dsh plugins</text>
+<text x="60" y="290" font-family="sans-serif" font-size="28" font-weight="400" fill="#555">Dataset 2026-12-27 · 200 runs · judgeable 181 · reached L1 138</text>
+<text x="60" y="360" font-family="sans-serif" font-size="28" font-weight="400" fill="#900">Observed / Not observed / Not covered — never a safety verdict</text>
+</svg>

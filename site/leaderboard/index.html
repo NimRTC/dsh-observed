@@ -1,6 +1,18 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>coverage index · dsh-observed</title>
+<meta name="description" content="Sandbox runtime evidence for DeepSeek Harness (dsh) plugins: Observed / Not observed / Not covered, every row reproducible with one command. Never a safety verdict.">
+<link rel="canonical" href="https://nimrtc.github.io/dsh-observed/leaderboard/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="dsh-observed">
+<meta property="og:title" content="coverage index · dsh-observed">
+<meta property="og:description" content="Sandbox runtime evidence for DeepSeek Harness (dsh) plugins: Observed / Not observed / Not covered, every row reproducible with one command. Never a safety verdict.">
+<meta property="og:url" content="https://nimrtc.github.io/dsh-observed/leaderboard/">
+<meta property="og:image" content="https://nimrtc.github.io/dsh-observed/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="coverage index · dsh-observed">
+<meta name="twitter:description" content="Sandbox runtime evidence for DeepSeek Harness (dsh) plugins: Observed / Not observed / Not covered, every row reproducible with one command. Never a safety verdict.">
+<meta name="twitter:image" content="https://nimrtc.github.io/dsh-observed/og.svg">
 <style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#111}
 table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:left;vertical-align:top}
 code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
@@ -16,6 +28,7 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <li>Judgeable: 181 (90.5%; Wilson 95% 86.5%–94.7%; sample-internal ratio, not an ecosystem estimate) · <strong>pooled across strata</strong>: read the per-stratum table below, not this number alone · judgeable means at least L0 imported, not L1</li>
 <li>Reached L1: 138 · reached L2: 136 · L0-only: 43</li>
 <li>Failed to scan / Not covered: 19 · top reasons: load phase did not run (no entry point or sandbox unavailable) ×7; load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-scope' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-tools/lib/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-scope' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-tools/lib/index.js ×2; load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-credentials' imported from /tmp/pkg/dist/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-credentials' imported from /tmp/pkg/dist/index.js ×1; load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-credentials' imported from /tmp/pkg/lib/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-credentials' imported from /tmp/pkg/lib/index.js ×1; load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-tools' imported from /tmp/pkg/src/index.mjs; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-tools' imported from /tmp/pkg/src/index.mjs ×1</li>
+
 <li>Scanner commit: <code>5e6d277</code> · scanner version: <code>0.1.0</code> · evidence manifest sha256 <code>4bee749312a299d26c5c9741552cddc3520fa749acd52c227c670ccb1375b9b5</code></li>
 </ul></section>
 <section><h2>Summary</h2><ul>
