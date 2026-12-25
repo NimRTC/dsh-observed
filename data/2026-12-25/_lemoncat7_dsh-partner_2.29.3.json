@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:06:28.904Z",
+  "generated_at": "2026-12-25T19:40:39.674Z",
   "package": "@lemoncat7/dsh-partner",
   "version": "2.29.3",
   "spec": "@lemoncat7/dsh-partner@2.29.3",
@@ -57,7 +57,7 @@
     ],
     "installed": true,
     "exit": 1,
-    "reason": "npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-24T22_05_21_888Z-debug-0.log | recovered via per-spec fallback",
+    "reason": "npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-25T19_39_33_594Z-debug-0.log | recovered via per-spec fallback",
     "host_packages_expanded": [
       "@deepseek-ai/cordis",
       "@deepseek-ai/dsh-agent",
@@ -251,7 +251,7 @@
     {
       "name": "install",
       "ran": true,
-      "exit": 127,
+      "exit": 1,
       "scripts": [
         "prepare"
       ]
@@ -260,7 +260,7 @@
       "name": "load",
       "ran": true,
       "exit": 1,
-      "duration_ms": 789,
+      "duration_ms": 598,
       "reason": "Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './pipeline' is not defined by \"exports\" in /tmp/pkg/node_modules/@deepseek-ai/dsh-tools/package.json imported from /tmp/pkg/lib/compat/tool-dispatch.js"
     },
     {
@@ -296,63 +296,98 @@
   ],
   "observations": [
     {
-      "kind": "file_read",
+      "kind": "exec",
       "phase": "install",
-      "path": "/tmp/home/.npm/_logs",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/tmp/home/.npm/_logs/2026-12-24T22_06_24_721Z-debug-0.log",
+      "path": "/usr/local/bin/tsc",
       "count": 1,
       "verdict": "plugin"
     },
     {
-      "kind": "file_read",
+      "kind": "exec",
       "phase": "install",
-      "path": "/tmp/home/.npm/_logs/2026-12-24T22_06_25_371Z-debug-0.log",
+      "path": "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc",
       "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/tmp/home/.npmrc",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/etc/npmrc",
-      "count": 2,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "install",
       "path": "/usr/share/locale/locale.alias",
-      "count": 2,
+      "count": 3,
       "verdict": "plugin"
     }
   ],
   "canary": {
     "injected": 7,
-    "touched": 1,
-    "touched_paths": [
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [
       "/tmp/home/.npmrc"
-    ]
+    ],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
-    "execs": []
+    "execs": [
+      "/usr/local/bin/tsc",
+      "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc"
+    ],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": false,
     "levels_reached": [],
     "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './pipeline' is not defined by \"exports\" in /tmp/pkg/node_modules/@deepseek-ai/dsh-tools/package.json imported from /tmp/pkg/lib/compat/tool-dispatch.js; L1: Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './pipeline' is not defined by \"exports\" in /tmp/pkg/node_modules/@deepseek-ai/dsh-tools/package.json imported from /tmp/pkg/lib/compat/tool-dispatch.js"
   },
-  "reproduce": "dsh-observed scan @lemoncat7/dsh-partner@2.29.3 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan @lemoncat7/dsh-partner@2.29.3 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:39:18.925Z"
+  }
 }

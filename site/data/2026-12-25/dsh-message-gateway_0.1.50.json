@@ -1,0 +1,542 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:28:56.993Z",
+  "package": "dsh-message-gateway",
+  "version": "0.1.50",
+  "spec": "dsh-message-gateway@0.1.50",
+  "tarball_sha256": "ecd084f5b393449f6ffdcce33274d72c0cad28af23880df3ed89bcdb719cbd29",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@larksuiteoapi/node-sdk",
+      "@wecom/aibot-node-sdk",
+      "@wecom/cli",
+      "dingtalk-stream",
+      "qrcode",
+      "undici"
+    ],
+    "host_packages": [
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "react-dom",
+      "Credentials & Basic Info",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-llm"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-api-remotes",
+      "@deepseek-ai/dsh-client-runtime",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-goal",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-api-gateway",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-agent-presets",
+      "@deepseek-ai/dsh-file-reference",
+      "@deepseek-ai/dsh-typert-registry",
+      "@deepseek-ai/dsh-message-feedback",
+      "@deepseek-ai/dsh-session-reference",
+      "@deepseek-ai/dsh-cordis-host-runner",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-host-plugin-inventory",
+      "@deepseek-ai/dsh-llm-retry",
+      "@deepseek-ai/dsh-host-apiproxy",
+      "@deepseek-ai/dsh-session-title",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/dsh-atomic-write",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-compaction",
+      "@deepseek-ai/dsh-session-query",
+      "@deepseek-ai/dsh-output-retention",
+      "@deepseek-ai/dsh-storage"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true,
+      "Credentials & Basic Info": false
+    },
+    "extra_specs": [
+      "react",
+      "react-dom",
+      "Credentials & Basic Info"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "agent/assistant-stream"
+    ],
+    "tools": [
+      "send_chat_message",
+      "wecom_create_smartsheet",
+      "message_gateway_list_platforms",
+      "message_gateway_configure",
+      "message_gateway_test",
+      "message_gateway_remove"
+    ],
+    "registrations": [
+      "tools.register:send_chat_message",
+      "tools.register:wecom_create_smartsheet",
+      "tools.register:message_gateway_list_platforms",
+      "tools.register:message_gateway_configure",
+      "tools.register:message_gateway_test",
+      "tools.register:message_gateway_remove"
+    ],
+    "service_calls": [
+      "ctx.reflect()",
+      "ctx.webServer()",
+      "systemPrompt.getSectionOrder",
+      "systemPrompt.section"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/gateway.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadStore (file:///tmp/pkg/lib/index.js:451:24)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "send_chat_message",
+      "wecom_create_smartsheet",
+      "message_gateway_list_platforms",
+      "message_gateway_configure",
+      "message_gateway_test",
+      "message_gateway_remove"
+    ],
+    "events_registered": [
+      "agent/assistant-stream"
+    ],
+    "invoke": {
+      "attempted_tools": 6,
+      "succeeded_tools": 1,
+      "attempted_events": 1,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "send_chat_message",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"platform\"; missing required property \"target\"; missing required property \"message\""
+        },
+        {
+          "kind": "tool",
+          "name": "wecom_create_smartsheet",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"title\""
+        },
+        {
+          "kind": "tool",
+          "name": "message_gateway_list_platforms",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "message_gateway_configure",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"platform\"; missing required property \"credentials\""
+        },
+        {
+          "kind": "tool",
+          "name": "message_gateway_test",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"platform\""
+        },
+        {
+          "kind": "tool",
+          "name": "message_gateway_remove",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"platform\""
+        },
+        {
+          "kind": "event",
+          "name": "agent/assistant-stream",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 149,
+      "attributed": 149,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/eventemitter3/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/axios/dist/node/axios.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/combined-stream/lib/combined_stream.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/delayed-stream/lib/delayed_stream.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/mime-types/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/mime-db/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/asynckit/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/asynckit/parallel.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/asynckit/serial.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/es-set-tostringtag/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/get-intrinsic/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/has-tostringtag/shams.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/form-data/lib/populate.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/https-proxy-agent/dist/agent.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/debug/src/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/agent-base/dist/src/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/https-proxy-agent/dist/parse-proxy-response.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/follow-redirects/debug.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 1,
+      "tools": 6,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 608
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 6,
+      "tools_succeeded": 1,
+      "events_attempted": 1,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/gateway.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/gateway.json",
+      "count": 2,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-message-gateway@0.1.50 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:28:22.223Z"
+  }
+}

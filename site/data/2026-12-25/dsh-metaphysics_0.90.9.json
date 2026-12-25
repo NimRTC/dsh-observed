@@ -1,0 +1,261 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:14:19.230Z",
+  "package": "dsh-metaphysics",
+  "version": "0.90.9",
+  "spec": "dsh-metaphysics@0.90.9",
+  "tarball_sha256": "509885836be1a6a2260681eee9647b36d63748dc9be61378e17610f5335874a6",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [],
+    "installed": true,
+    "exit": null,
+    "reason": "nothing to install",
+    "host_packages_expanded": [],
+    "extra_specs": []
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "skills"
+    ],
+    "events": [],
+    "tools": [
+      "metaphysics_help",
+      "metaphysics_quote",
+      "metaphysics_chart"
+    ],
+    "registrations": [
+      "tools.register:metaphysics_help",
+      "tools.register:metaphysics_quote",
+      "tools.register:metaphysics_chart"
+    ],
+    "service_calls": [
+      "skills.register"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/index.js:20:26"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "metaphysics_help",
+      "metaphysics_quote",
+      "metaphysics_chart"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 3,
+      "succeeded_tools": 2,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "metaphysics_help",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "metaphysics_quote",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "metaphysics_chart",
+          "ok": false,
+          "error": "[E_INPUT] 需要 system（或带 system 的 handle）：例如 { system: \"bazi\", datetime: \"1990-05-12T14:30\", gender: \"male\" }"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/index.js:20:26"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 1,
+    "attributed": 1,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/index.js:20:26"
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 0,
+      "tools": 3,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 1,
+      "attributed": 1,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 245
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 1,
+      "attributed": 1
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 3,
+      "tools_succeeded": 2,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-metaphysics@0.90.9 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:14:17.511Z"
+  }
+}

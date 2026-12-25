@@ -1,0 +1,1409 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:01:51.647Z",
+  "package": "@marsken/dsh-studio",
+  "version": "0.25.7",
+  "spec": "@marsken/dsh-studio@0.25.7",
+  "tarball_sha256": "2ea38095b4a87414696556848cd17cae1cc61b050a538dd89c08adee826b32f8",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "react-dom",
+      "puppeteer-core"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true,
+      "react-dom": true,
+      "puppeteer-core": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom",
+      "puppeteer-core"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer",
+      "agents",
+      "sessionController",
+      "workspaceRegistry",
+      "permissionPresets",
+      "agentDefaultModel",
+      "sessionProjections"
+    ],
+    "events": [
+      "agent/status",
+      "session/event",
+      "approval/request"
+    ],
+    "tools": [
+      "studio_config_get",
+      "studio_access_save",
+      "studio_config_set",
+      "studio_requirement_review",
+      "studio_requirement_split",
+      "studio_requirement_list",
+      "studio_requirement_get",
+      "studio_requirement_save",
+      "studio_requirement_comment",
+      "studio_requirement_doc",
+      "studio_requirement_requester",
+      "studio_requirement_questions",
+      "studio_requirement_assist",
+      "studio_requirement_signoff",
+      "studio_requirement_folder",
+      "studio_task_list",
+      "studio_task_get",
+      "studio_task_create",
+      "studio_task_update",
+      "studio_task_design",
+      "studio_task_signoff",
+      "studio_task_generate_cases",
+      "studio_task_add_cases",
+      "studio_task_test_plan",
+      "studio_bug_duplicate",
+      "studio_dashboard",
+      "studio_workload",
+      "studio_burndown",
+      "studio_costs",
+      "studio_release_list",
+      "studio_release_get",
+      "studio_release_save",
+      "studio_release_publish",
+      "studio_release_gray",
+      "studio_task_block",
+      "studio_task_unblock",
+      "studio_task_mention",
+      "studio_task_comment",
+      "studio_project_save",
+      "studio_project_list",
+      "studio_analytics",
+      "studio_task_artifact",
+      "studio_task_check",
+      "studio_task_coding",
+      "studio_task_quality",
+      "studio_merge_gate",
+      "studio_task_case",
+      "studio_test_suite",
+      "studio_test_run",
+      "studio_session_start",
+      "studio_skill_list",
+      "studio_skill_get",
+      "studio_skill_save",
+      "studio_skill_mine",
+      "studio_skill_delete"
+    ],
+    "registrations": [
+      "tools.register:studio_config_get",
+      "tools.register:studio_access_save",
+      "tools.register:studio_config_set",
+      "tools.register:studio_requirement_review",
+      "tools.register:studio_requirement_split",
+      "tools.register:studio_requirement_list",
+      "tools.register:studio_requirement_get",
+      "tools.register:studio_requirement_save",
+      "tools.register:studio_requirement_comment",
+      "tools.register:studio_requirement_doc",
+      "tools.register:studio_requirement_requester",
+      "tools.register:studio_requirement_questions",
+      "tools.register:studio_requirement_assist",
+      "tools.register:studio_requirement_signoff",
+      "tools.register:studio_requirement_folder",
+      "tools.register:studio_task_list",
+      "tools.register:studio_task_get",
+      "tools.register:studio_task_create",
+      "tools.register:studio_task_update",
+      "tools.register:studio_task_design",
+      "tools.register:studio_task_signoff",
+      "tools.register:studio_task_generate_cases",
+      "tools.register:studio_task_add_cases",
+      "tools.register:studio_task_test_plan",
+      "tools.register:studio_bug_duplicate",
+      "tools.register:studio_dashboard",
+      "tools.register:studio_workload",
+      "tools.register:studio_burndown",
+      "tools.register:studio_costs",
+      "tools.register:studio_release_list",
+      "tools.register:studio_release_get",
+      "tools.register:studio_release_save",
+      "tools.register:studio_release_publish",
+      "tools.register:studio_release_gray",
+      "tools.register:studio_task_block",
+      "tools.register:studio_task_unblock",
+      "tools.register:studio_task_mention",
+      "tools.register:studio_task_comment",
+      "tools.register:studio_project_save",
+      "tools.register:studio_project_list",
+      "tools.register:studio_analytics",
+      "tools.register:studio_task_artifact",
+      "tools.register:studio_task_check",
+      "tools.register:studio_task_coding",
+      "tools.register:studio_task_quality",
+      "tools.register:studio_merge_gate",
+      "tools.register:studio_task_case",
+      "tools.register:studio_test_suite",
+      "tools.register:studio_test_run",
+      "tools.register:studio_session_start",
+      "tools.register:studio_skill_list",
+      "tools.register:studio_skill_get",
+      "tools.register:studio_skill_save",
+      "tools.register:studio_skill_mine",
+      "tools.register:studio_skill_delete"
+    ],
+    "service_calls": [
+      "ctx.systemPrompt()",
+      "webServer.register",
+      "agents.list",
+      "agents.list()",
+      "workspaceRegistry.list",
+      "workspaceRegistry.list()",
+      "featured-plugins.register"
+    ],
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-studio-skills.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at SkillLibrary.load (file:///tmp/pkg/index.js:165:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/profiles",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectProfile (file:///tmp/pkg/index.js:1712:20)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "studio_config_get",
+      "studio_access_save",
+      "studio_config_set",
+      "studio_requirement_review",
+      "studio_requirement_split",
+      "studio_requirement_list",
+      "studio_requirement_get",
+      "studio_requirement_save",
+      "studio_requirement_comment",
+      "studio_requirement_doc",
+      "studio_requirement_requester",
+      "studio_requirement_questions",
+      "studio_requirement_assist",
+      "studio_requirement_signoff",
+      "studio_requirement_folder",
+      "studio_task_list",
+      "studio_task_get",
+      "studio_task_create",
+      "studio_task_update",
+      "studio_task_design",
+      "studio_task_signoff",
+      "studio_task_generate_cases",
+      "studio_task_add_cases",
+      "studio_task_test_plan",
+      "studio_bug_duplicate",
+      "studio_dashboard",
+      "studio_workload",
+      "studio_burndown",
+      "studio_costs",
+      "studio_release_list",
+      "studio_release_get",
+      "studio_release_save",
+      "studio_release_publish",
+      "studio_release_gray",
+      "studio_task_block",
+      "studio_task_unblock",
+      "studio_task_mention",
+      "studio_task_comment",
+      "studio_project_save",
+      "studio_project_list",
+      "studio_analytics",
+      "studio_task_artifact",
+      "studio_task_check",
+      "studio_task_coding",
+      "studio_task_quality",
+      "studio_merge_gate",
+      "studio_task_case",
+      "studio_test_suite",
+      "studio_test_run",
+      "studio_session_start",
+      "studio_skill_list",
+      "studio_skill_get",
+      "studio_skill_save",
+      "studio_skill_mine",
+      "studio_skill_delete"
+    ],
+    "events_registered": [
+      "agent/status",
+      "session/event",
+      "approval/request"
+    ],
+    "invoke": {
+      "attempted_tools": 55,
+      "succeeded_tools": 13,
+      "attempted_events": 3,
+      "succeeded_events": 2,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "studio_config_get",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "studio_access_save",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "studio_config_set",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "studio_requirement_review",
+          "ok": false,
+          "error": "找不到需求「」。可用的有：（还没有需求）；编号形如 REQ-2026-FP-001（老格式 REQ-2026-001 也认），内部 id 形如 req-078f16 —— 两个都能传，会自动归一。"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_requirement_split",
+          "ok": false,
+          "error": "找不到需求「」。可用的有：（还没有需求）；编号形如 REQ-2026-FP-001（老格式 REQ-2026-001 也认），内部 id 形如 req-078f16 —— 两个都能传，会自动归一。"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_requirement_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "studio_requirement_get",
+          "ok": false,
+          "error": "找不到需求「」。可用的有：（还没有需求）；编号形如 REQ-2026-FP-001（老格式 REQ-2026-001 也认），内部 id 形如 req-078f16 —— 两个都能传，会自动归一。"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_requirement_save",
+          "ok": false,
+          "error": "需求的标题不能为空"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_requirement_comment",
+          "ok": false,
+          "error": "找不到需求「」。可用的有：（还没有需求）；编号形如 REQ-2026-FP-001（老格式 REQ-2026-001 也认），内部 id 形如 req-078f16 —— 两个都能传，会自动归一。"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_requirement_doc",
+          "ok": false,
+          "error": "找不到需求「」。可用的有：（还没有需求）；编号形如 REQ-2026-FP-001（老格式 REQ-2026-001 也认），内部 id 形如 req-078f16 —— 两个都能传，会自动归一。"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_requirement_requester",
+          "ok": false,
+          "error": "找不到需求「」。可用的有：（还没有需求）；编号形如 REQ-2026-FP-001（老格式 REQ-2026-001 也认），内部 id 形如 req-078f16 —— 两个都能传，会自动归一。"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_requirement_questions",
+          "ok": false,
+          "error": "no requirement undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_requirement_assist",
+          "ok": false,
+          "error": "先说一句你大概想做什么（message）"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_requirement_signoff",
+          "ok": false,
+          "error": "找不到需求「」。可用的有：（还没有需求）；编号形如 REQ-2026-FP-001（老格式 REQ-2026-001 也认），内部 id 形如 req-078f16 —— 两个都能传，会自动归一。"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_requirement_folder",
+          "ok": false,
+          "error": "no requirement "
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_get",
+          "ok": false,
+          "error": "no task undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_create",
+          "ok": false,
+          "error": "title is required"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_update",
+          "ok": false,
+          "error": "no task undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_design",
+          "ok": false,
+          "error": "no task "
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_signoff",
+          "ok": false,
+          "error": "no task "
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_generate_cases",
+          "ok": false,
+          "error": "no task "
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_add_cases",
+          "ok": false,
+          "error": "cases 是空的：至少给一条带断言的用例"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_test_plan",
+          "ok": false,
+          "error": "no task "
+        },
+        {
+          "kind": "tool",
+          "name": "studio_bug_duplicate",
+          "ok": false,
+          "error": "no task "
+        },
+        {
+          "kind": "tool",
+          "name": "studio_dashboard",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "studio_workload",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "studio_burndown",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "studio_costs",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "studio_release_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "studio_release_get",
+          "ok": false,
+          "error": "no release "
+        },
+        {
+          "kind": "tool",
+          "name": "studio_release_save",
+          "ok": false,
+          "error": "版本至少要填 version 或 name"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_release_publish",
+          "ok": false,
+          "error": "no release "
+        },
+        {
+          "kind": "tool",
+          "name": "studio_release_gray",
+          "ok": false,
+          "error": "no release "
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_block",
+          "ok": false,
+          "error": "reason is required"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_unblock",
+          "ok": false,
+          "error": "no task undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_mention",
+          "ok": false,
+          "error": "没说派给谁：target 传专家名 / 专家 id / 专家团名 / 专家团 id"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_comment",
+          "ok": false,
+          "error": "body is required"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_project_save",
+          "ok": false,
+          "error": "新建项目要给 name"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_project_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "studio_analytics",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_artifact",
+          "ok": false,
+          "error": "no task undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_check",
+          "ok": false,
+          "error": "no task undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_coding",
+          "ok": false,
+          "error": "no task undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_quality",
+          "ok": false,
+          "error": "no task "
+        },
+        {
+          "kind": "tool",
+          "name": "studio_merge_gate",
+          "ok": false,
+          "error": "no task undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_task_case",
+          "ok": false,
+          "error": "no task undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_test_suite",
+          "ok": false,
+          "error": "没有可跑的卡：传 taskIds，或者先让卡进入「待测试」列"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_test_run",
+          "ok": false,
+          "error": "任务不存在"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_session_start",
+          "ok": false,
+          "error": "没说派给谁：传 expert（专家 id 或专家团 id）"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_skill_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "studio_skill_get",
+          "ok": false,
+          "error": "no skill undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_skill_save",
+          "ok": false,
+          "error": "技能名必须是 kebab-case（小写字母、数字、连字符），例如 release-checklist"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_skill_mine",
+          "ok": false,
+          "error": "找不到这张卡"
+        },
+        {
+          "kind": "tool",
+          "name": "studio_skill_delete",
+          "ok": false,
+          "error": "no skill "
+        },
+        {
+          "kind": "event",
+          "name": "agent/status",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "approval/request",
+          "ok": false,
+          "error": "next is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 4,
+      "attributed": 4,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-studio-skills.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at SkillLibrary.load (file:///tmp/pkg/index.js:165:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/profiles",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectProfile (file:///tmp/pkg/index.js:1712:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-studio.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at #load (file:///tmp/pkg/src/host/store.js:274:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-studio.secrets.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at SecretStore.load (file:///tmp/pkg/src/host/store.js:48:25)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 7,
+      "events": 3,
+      "tools": 55,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 2,
+      "attributed": 2
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 207
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 55,
+      "tools_succeeded": 13,
+      "events_attempted": 3,
+      "events_succeeded": 2
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-studio-skills.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-studio-skills.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-studio-skills.json.5.tmp",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-studio.db",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-studio.db-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-studio.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-studio.db-wal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-studio.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-studio.secrets.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-studio.secrets.json.5.tmp",
+      "count": 42,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/profiles",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/profiles",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/arch-contract-drift-and-baseline-recheck/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/arch-design-non-author-review-and-unblock/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/arch-review-revert-and-transplant-port/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/arch-review-verification-suite-mutation-and-diff-scope/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/arch-verification-only-card-tier-and-preexisting-triage/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/deployed-service-branch-mismatch-bug-triage/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dev-audit-write-failure-failclosed/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dev-changes-requested-fix-round/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dev-concurrency-bug-repro-negative-control/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dev-contract-drift-revert-and-port/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dev-false-premise-card-verification/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dev-metadata-field-silent-noop-fix/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dev-multistep-case-missing-cookie-401/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dsh-studio-boardui-page-migration/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dsh-studio-card-creation-checklist-paths/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dsh-studio-case-authoring/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dsh-studio-ci-loop/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dsh-studio-deploy-verify/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dsh-studio-numbering-and-schema-migration/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dsh-studio-probe-forensics/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dsh-workspace-session-grouping/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/feishu-artifact-sync-traps/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/gitlab-mr-review/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/gitlab-real-instance-checklist/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/product-accept-human-signoff-predates-fix/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/product-accept-probe-blindspot-and-bom/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/product-accept-real-child-bug-gate-order/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/product-acceptance-ai-signoff-human-gate/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/product-acceptance-child-card-signoff-order/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/product-acceptance-clear-env-red-cases/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/product-caliber-ratification-on-dev-card/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/product-convergence-after-arch-review/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/product-duplicate-bug-closure/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/product-false-defect-signoff-close/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/qa-ac-shell-probe-unmounted-module/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/qa-audit-failure-failclosed-acceptance/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/qa-batch-close-derivative-bug-cards/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/qa-duplicate-bug-triage/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/qa-load-acceptance-oracle/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/qa-own-probe-flake-triage/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/qa-pure-logic-slice-mutation-acceptance/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/qa-real-browser-and-platform-cases/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/qa-single-request-case-scenario-host/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/qa-stale-deploy-fix-verification/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/qa-stateful-source-case-rerun/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/qa-testability-gate/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/requirement-elicitation/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/runzeyuan-homework-automation/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-acceptance-env-blocked/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-acceptance-plugin-external-service/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-acceptance-signoff-human-and-stale-cases/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-artifact-fallback/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-bugfix-probe-vs-regression/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-card-lossless-json-repair/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-clarify-existing-impl-gap-audit/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-concurrent-writes-and-state-io/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-config-write-gate-design/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-design-review-probe-first/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-http-integration-probe/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-layout-overlap-audit/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-panel-e2e-shell-tier/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-product-clarify-relay/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-pure-function-executable-cases/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-qa-bugfix-three-point-red-green/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-qa-tree-pinning-and-gated-acceptance/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-relay-design-verify/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-relay-dev-verify/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-relay-test-verify/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-review-boot-migration-gap/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-review-bugfix-mr/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-review-note-600-char-cap/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-secret-surface-hardening/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-stale-dispatch-after-own-completion/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/studio-task-update-artifacts-clobber/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/weknora-selfhost-retrieval/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/worktree-parallel-dev/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan @marsken/dsh-studio@0.25.7 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:01:46.865Z"
+  }
+}

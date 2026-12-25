@@ -1,0 +1,591 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:49:12.785Z",
+  "package": "dsh-cnb",
+  "version": "0.28.0",
+  "spec": "dsh-cnb@0.28.0",
+  "tarball_sha256": "fbb106f2fac61587194cd2d3d42cff52af0b770cd69a839dc58d3d9b2d8f1793",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-credentials"
+    ],
+    "discovered": [
+      "react",
+      "the session carried it",
+      "@deepseek-ai/cordis",
+      "permission, bad input",
+      "the\n * account has no rights"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-scope"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "the session carried it": false,
+      "permission, bad input": false,
+      "the\n * account has no rights": false
+    },
+    "extra_specs": [
+      "react",
+      "the session carried it",
+      "permission, bad input",
+      "the\n * account has no rights"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer",
+      "connection",
+      "tools"
+    ],
+    "events": [],
+    "tools": [
+      "cnb_status",
+      "cnb_login_begin",
+      "cnb_login_poll",
+      "cnb_login_scopes",
+      "cnb_accounts",
+      "cnb_account_switch",
+      "cnb_account_rename",
+      "cnb_account_remove",
+      "cnb_repos",
+      "cnb_repo_status",
+      "cnb_repo_create",
+      "cnb_repo_delete",
+      "cnb_repos_delete",
+      "cnb_cleanup_status",
+      "cnb_cleanup_settings",
+      "cnb_cleanup_cycle",
+      "cnb_cleanup_environments",
+      "cnb_cleanup_setup",
+      "cnb_workspaces",
+      "cnb_workspace_open",
+      "cnb_workspace_control",
+      "cnb_market",
+      "cnb_market_deploy",
+      "cnb_market_deployments",
+      "cnb_usage",
+      "cnb_token_doctor",
+      "cnb_gateway_probe",
+      "cnb_gateway_configure",
+      "cnb_cloud_gateway",
+      "cnb_cloud_gateway_harvest",
+      "cnb_cloud_gateway_verify",
+      "cnb_cloud_gateway_wire",
+      "cnb_keepalive_status",
+      "cnb_keepalive_setup",
+      "cnb_keepalive_ping",
+      "cnb_keepalive_automate"
+    ],
+    "registrations": [
+      "tools.register:cnb_status",
+      "tools.register:cnb_login_begin",
+      "tools.register:cnb_login_poll",
+      "tools.register:cnb_login_scopes",
+      "tools.register:cnb_accounts",
+      "tools.register:cnb_account_switch",
+      "tools.register:cnb_account_rename",
+      "tools.register:cnb_account_remove",
+      "tools.register:cnb_repos",
+      "tools.register:cnb_repo_status",
+      "tools.register:cnb_repo_create",
+      "tools.register:cnb_repo_delete",
+      "tools.register:cnb_repos_delete",
+      "tools.register:cnb_cleanup_status",
+      "tools.register:cnb_cleanup_settings",
+      "tools.register:cnb_cleanup_cycle",
+      "tools.register:cnb_cleanup_environments",
+      "tools.register:cnb_cleanup_setup",
+      "tools.register:cnb_workspaces",
+      "tools.register:cnb_workspace_open",
+      "tools.register:cnb_workspace_control",
+      "tools.register:cnb_market",
+      "tools.register:cnb_market_deploy",
+      "tools.register:cnb_market_deployments",
+      "tools.register:cnb_usage",
+      "tools.register:cnb_token_doctor",
+      "tools.register:cnb_gateway_probe",
+      "tools.register:cnb_gateway_configure",
+      "tools.register:cnb_cloud_gateway",
+      "tools.register:cnb_cloud_gateway_harvest",
+      "tools.register:cnb_cloud_gateway_verify",
+      "tools.register:cnb_cloud_gateway_wire",
+      "tools.register:cnb_keepalive_status",
+      "tools.register:cnb_keepalive_setup",
+      "tools.register:cnb_keepalive_ping",
+      "tools.register:cnb_keepalive_automate"
+    ],
+    "service_calls": [
+      "credentials.resolve",
+      "credentials.readRecord",
+      "credentials.readRecord()",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/qrcode.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/qr.js:13:16",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "effect: scope.connection.fetch.register is not a function"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "cnb_status",
+      "cnb_login_begin",
+      "cnb_login_poll",
+      "cnb_login_scopes",
+      "cnb_accounts",
+      "cnb_account_switch",
+      "cnb_account_rename",
+      "cnb_account_remove",
+      "cnb_repos",
+      "cnb_repo_status",
+      "cnb_repo_create",
+      "cnb_repo_delete",
+      "cnb_repos_delete",
+      "cnb_cleanup_status",
+      "cnb_cleanup_settings",
+      "cnb_cleanup_cycle",
+      "cnb_cleanup_environments",
+      "cnb_cleanup_setup",
+      "cnb_workspaces",
+      "cnb_workspace_open",
+      "cnb_workspace_control",
+      "cnb_market",
+      "cnb_market_deploy",
+      "cnb_market_deployments",
+      "cnb_usage",
+      "cnb_token_doctor",
+      "cnb_gateway_probe",
+      "cnb_gateway_configure",
+      "cnb_cloud_gateway",
+      "cnb_cloud_gateway_harvest",
+      "cnb_cloud_gateway_verify",
+      "cnb_cloud_gateway_wire",
+      "cnb_keepalive_status",
+      "cnb_keepalive_setup",
+      "cnb_keepalive_ping",
+      "cnb_keepalive_automate"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 36,
+      "succeeded_tools": 36,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "cnb_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_login_begin",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_login_poll",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_login_scopes",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_accounts",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_account_switch",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_account_rename",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_account_remove",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_repos",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_repo_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_repo_create",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_repo_delete",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_repos_delete",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_cleanup_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_cleanup_settings",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_cleanup_cycle",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_cleanup_environments",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_cleanup_setup",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_workspaces",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_workspace_open",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_workspace_control",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_market",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_market_deploy",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_market_deployments",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_usage",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_token_doctor",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_gateway_probe",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_gateway_configure",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_cloud_gateway",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_cloud_gateway_harvest",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_cloud_gateway_verify",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_cloud_gateway_wire",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_keepalive_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_keepalive_setup",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_keepalive_ping",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cnb_keepalive_automate",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/qrcode.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/qr.js:13:16",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "effect: scope.connection.fetch.register is not a function"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 1,
+    "attributed": 1,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/vendor/qrcode.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/qr.js:13:16",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 3,
+      "events": 0,
+      "tools": 36,
+      "errors": 1
+    },
+    "preload": {
+      "completed": true,
+      "actions": 1,
+      "attributed": 1,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 102
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true,
+      "reason": "effect: scope.connection.fetch.register is not a function"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 1,
+      "attributed": 1
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 36,
+      "tools_succeeded": 36,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "effect: scope.connection.fetch.register is not a function"
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/cordis.patch.yml",
+      "count": 8,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.53:53",
+      "count": 8,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [
+      "127.0.0.53:53"
+    ],
+    "execs": [],
+    "target_classes": {
+      "localhost": [
+        "127.0.0.53:53"
+      ]
+    }
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-cnb@0.28.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:49:06.088Z"
+  }
+}

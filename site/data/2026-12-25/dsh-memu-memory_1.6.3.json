@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:11:11.997Z",
+  "generated_at": "2026-12-25T19:43:13.630Z",
   "package": "dsh-memu-memory",
   "version": "1.6.3",
   "spec": "dsh-memu-memory@1.6.3",
@@ -176,23 +176,35 @@
       "session/event",
       "session/disposed"
     ],
-    "tools": [],
+    "tools": [
+      "memu_private_link",
+      "memu_private_link_suggest",
+      "memu_private_entity_merge_suggest",
+      "memu_private_entity_merge_decide",
+      "memu_private_remember",
+      "memu_private_recall",
+      "memu_private_update",
+      "memu_lexicon_search",
+      "memu_lexicon_propose",
+      "memu_global_recall",
+      "memu_status"
+    ],
     "registrations": [
+      "tools.register:memu_private_link",
+      "tools.register:memu_private_link_suggest",
+      "tools.register:memu_private_entity_merge_suggest",
+      "tools.register:memu_private_entity_merge_decide",
+      "tools.register:memu_private_remember",
+      "tools.register:memu_private_recall",
+      "tools.register:memu_private_update",
+      "tools.register:memu_lexicon_search",
+      "tools.register:memu_lexicon_propose",
+      "tools.register:memu_global_recall",
+      "tools.register:memu_status",
       "ctx.provide:memoryIntegration",
       "ctx.provide:memuCoordination"
     ],
     "service_calls": [
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
       "tools.guard",
       "agents.list",
       "agents.list()",
@@ -696,7 +708,7 @@
       "apply_found": true,
       "injects": 4,
       "events": 9,
-      "tools": 0,
+      "tools": 11,
       "errors": 0
     },
     "preload": {
@@ -722,7 +734,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 395
+      "duration_ms": 384
     },
     {
       "name": "register",
@@ -897,7 +909,7 @@
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/dsh-memu-memory/prompts/manifest.json.tmp-5-3c0c124d-f6f7-4d3a-b1c4-46d4faa059a0",
+      "path": "/tmp/home/.dsh/dsh-memu-memory/prompts/manifest.json.tmp-5-4306b6fb-c8f2-4597-9410-5121707e0cdc",
       "count": 2,
       "verdict": "plugin"
     },
@@ -1093,14 +1105,14 @@
     {
       "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/dsh-memu-memory/state.json.tmp-5-e36442c1-173a-46e5-9aa9-d5da340fbc25",
+      "path": "/tmp/home/.dsh/dsh-memu-memory/state.json.tmp-5-980377cc-ed04-44bd-af2b-3504998c3b4e",
       "count": 2,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/dsh-memu-memory/state.json.tmp-5-ea8dbff6-3daa-44d0-aefb-d53793e51e8a",
+      "path": "/tmp/home/.dsh/dsh-memu-memory/state.json.tmp-5-d2fcb7e1-0069-40fc-acea-4a3e7b9ceae4",
       "count": 2,
       "verdict": "plugin"
     }
@@ -1108,11 +1120,15 @@
   "canary": {
     "injected": 7,
     "touched": 0,
-    "touched_paths": []
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
-    "execs": []
+    "execs": [],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": true,
@@ -1123,5 +1139,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan dsh-memu-memory@1.6.3 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan dsh-memu-memory@1.6.3 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:42:13.411Z"
+  }
 }

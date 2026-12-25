@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:20:36.739Z",
+  "generated_at": "2026-12-25T19:44:53.422Z",
   "package": "@copylee/dsh-academic",
   "version": "0.5.4",
   "spec": "@copylee/dsh-academic@0.5.4",
@@ -58,22 +58,37 @@
       "loader/volatile-update",
       "tools/pre-execute"
     ],
-    "tools": [],
-    "registrations": [],
+    "tools": [
+      "zotero_search",
+      "zotero_browse",
+      "zotero_get",
+      "zotero_read",
+      "zotero_export",
+      "zotero_attachment",
+      "paper_search",
+      "paper_get",
+      "paper_citations",
+      "paper_read",
+      "paper_cite",
+      "reference_verify",
+      "paper_download"
+    ],
+    "registrations": [
+      "tools.register:zotero_search",
+      "tools.register:zotero_browse",
+      "tools.register:zotero_get",
+      "tools.register:zotero_read",
+      "tools.register:zotero_export",
+      "tools.register:zotero_attachment",
+      "tools.register:paper_search",
+      "tools.register:paper_get",
+      "tools.register:paper_citations",
+      "tools.register:paper_read",
+      "tools.register:paper_cite",
+      "tools.register:reference_verify",
+      "tools.register:paper_download"
+    ],
     "service_calls": [
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
       "webServer.register",
       "webServer.register",
       "skills.registerProvider",
@@ -273,7 +288,7 @@
       "apply_found": true,
       "injects": 5,
       "events": 2,
-      "tools": 0,
+      "tools": 13,
       "errors": 0
     },
     "preload": {
@@ -292,7 +307,7 @@
     {
       "name": "install",
       "ran": true,
-      "exit": 1,
+      "exit": 127,
       "scripts": [
         "prepare"
       ]
@@ -301,7 +316,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 129
+      "duration_ms": 107
     },
     {
       "name": "register",
@@ -334,34 +349,6 @@
   ],
   "observations": [
     {
-      "kind": "exec",
-      "phase": "install",
-      "path": "/usr/bin/pnpm",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "exec",
-      "phase": "install",
-      "path": "/usr/bin/ps",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/proc",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/tmp/home/.config/pnpm/rc",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
       "kind": "file_read",
       "phase": "load",
       "path": "/tmp/home/.dsh/storages/copylee-academic/keys.json",
@@ -374,91 +361,20 @@
       "path": "/tmp/home/.dsh/storages/copylee-academic/keys.json",
       "count": 1,
       "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/tmp/home/.npmrc",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/bin/ldd",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/etc/npmrc",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/share/locale-langpack/C.UTF-8/LC_MESSAGES/procps-ng.mo",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/share/locale-langpack/C.utf8/LC_MESSAGES/procps-ng.mo",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/share/locale-langpack/C/LC_MESSAGES/procps-ng.mo",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/share/locale/C.UTF-8/LC_MESSAGES/procps-ng.mo",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/share/locale/C.utf8/LC_MESSAGES/procps-ng.mo",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/share/locale/C/LC_MESSAGES/procps-ng.mo",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/share/locale/locale.alias",
-      "count": 2,
-      "verdict": "plugin"
     }
   ],
   "canary": {
     "injected": 7,
-    "touched": 1,
-    "touched_paths": [
-      "/tmp/home/.npmrc"
-    ]
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
-    "execs": [
-      "/usr/bin/pnpm",
-      "/usr/bin/ps"
-    ]
+    "execs": [],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": true,
@@ -469,5 +385,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan @copylee/dsh-academic@0.5.4 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan @copylee/dsh-academic@0.5.4 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:44:48.722Z"
+  }
 }

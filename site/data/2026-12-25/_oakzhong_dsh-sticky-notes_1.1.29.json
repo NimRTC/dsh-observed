@@ -1,0 +1,427 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:29:50.183Z",
+  "package": "@oakzhong/dsh-sticky-notes",
+  "version": "1.1.29",
+  "spec": "@oakzhong/dsh-sticky-notes@1.1.29",
+  "tarball_sha256": "9a627cea6f82266d203d1ad555c0a3f1d05043fb6a761b185126535f8672a22d",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "commands"
+    ],
+    "events": [],
+    "tools": [
+      "sticky_note_add",
+      "sticky_note_list",
+      "sticky_note_archive",
+      "sticky_note_unarchive",
+      "sticky_note_delete",
+      "sticky_note_restore",
+      "note"
+    ],
+    "registrations": [
+      "tools.register:sticky_note_add",
+      "tools.register:sticky_note_list",
+      "tools.register:sticky_note_archive",
+      "tools.register:sticky_note_unarchive",
+      "tools.register:sticky_note_delete",
+      "tools.register:sticky_note_restore",
+      "commands.register:note"
+    ],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "sticky_note_add",
+      "sticky_note_list",
+      "sticky_note_archive",
+      "sticky_note_unarchive",
+      "sticky_note_delete",
+      "sticky_note_restore",
+      "note"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 7,
+      "succeeded_tools": 7,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "sticky_note_add",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "sticky_note_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "sticky_note_archive",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "sticky_note_unarchive",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "sticky_note_delete",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "sticky_note_restore",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "note",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 6,
+      "attributed": 6,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-sticky-notes.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadNotes (file:///tmp/pkg/index.js:60:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-sticky-notes.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadNotes (file:///tmp/pkg/index.js:60:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-sticky-notes.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadNotes (file:///tmp/pkg/index.js:60:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-sticky-notes.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadNotes (file:///tmp/pkg/index.js:60:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-sticky-notes.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadNotes (file:///tmp/pkg/index.js:60:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-sticky-notes.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadNotes (file:///tmp/pkg/index.js:60:35)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 0,
+      "tools": 7,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 56
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 7,
+      "tools_succeeded": 7,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/sticky-tool-add-executed.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/sticky-tool-list-executed.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/sticky-tool-sticky_note_add.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/sticky-tool-sticky_note_add.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/sticky-tool-sticky_note_archive.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/sticky-tool-sticky_note_archive.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/sticky-tool-sticky_note_delete.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/sticky-tool-sticky_note_delete.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/sticky-tool-sticky_note_list.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/sticky-tool-sticky_note_list.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/sticky-tool-sticky_note_restore.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/sticky-tool-sticky_note_restore.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/sticky-tool-sticky_note_unarchive.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/sticky-tool-sticky_note_unarchive.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/dsh-sticky-notes.json",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/dsh-sticky-notes.json.tmp-5",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan @oakzhong/dsh-sticky-notes@1.1.29 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:29:48.655Z"
+  }
+}

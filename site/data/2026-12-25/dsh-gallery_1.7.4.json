@@ -1,0 +1,526 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:30:44.548Z",
+  "package": "dsh-gallery",
+  "version": "1.7.4",
+  "spec": "dsh-gallery@1.7.4",
+  "tarball_sha256": "597911a773664f1b5fb42c52c0ecc7309cba3d71172715d3f5adaf94677e4e57",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "${f.videoName}"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true,
+      "${f.videoName}": false
+    },
+    "extra_specs": [
+      "react",
+      "${f.videoName}"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [],
+    "tools": [
+      "gallery_find",
+      "gallery_context",
+      "gallery_regions",
+      "gallery_reply",
+      "gallery_manifest"
+    ],
+    "registrations": [
+      "tools.register:gallery_find",
+      "tools.register:gallery_context",
+      "tools.register:gallery_regions",
+      "tools.register:gallery_reply",
+      "tools.register:gallery_manifest"
+    ],
+    "service_calls": [
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 3,
+      "attributed": 3,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at sweepStaleTmp (file:///tmp/pkg/host/atomic.js:61:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/gallery-trash",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at sweepTrash (file:///tmp/pkg/host/trash.js:296:25)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/DSH产出",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.start (file:///tmp/pkg/host/changes.js:212:19)"
+        }
+      ]
+    },
+    "errors": [
+      "effect: ctx.connection.fetch.register is not a function"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "gallery_find",
+      "gallery_context",
+      "gallery_regions",
+      "gallery_reply",
+      "gallery_manifest"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 5,
+      "succeeded_tools": 5,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "gallery_find",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gallery_context",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gallery_regions",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gallery_reply",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gallery_manifest",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 26,
+      "attributed": 26,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at sweepStaleTmp (file:///tmp/pkg/host/atomic.js:61:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/gallery-trash",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at sweepTrash (file:///tmp/pkg/host/trash.js:296:25)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/DSH产出",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.start (file:///tmp/pkg/host/changes.js:212:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-gallery-frames.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readFrames (file:///tmp/pkg/host/frames.js:52:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-gallery-feedback.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readFeedbackRaw (file:///tmp/pkg/host/feedback.js:83:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/sessions",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at listSessionDirs (file:///tmp/pkg/host/session-index.js:185:24)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/gallery-session-index.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDiskCache (file:///tmp/pkg/host/session-index.js:144:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/DSH产出",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at scanGallery (file:///tmp/pkg/host/scan.js:2330:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-gallery-labels.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readLabels (file:///tmp/pkg/host/labels.js:46:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/gallery-size-cache.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/host/size-cache.js:99:29"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/workspace.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readSessionStates (file:///tmp/pkg/host/session-index.js:510:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-gallery-marks.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readMarks (file:///tmp/pkg/host/marks.js:70:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-gallery-frames.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readFrames (file:///tmp/pkg/host/frames.js:52:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-gallery-context.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readStateFile (file:///tmp/pkg/host/context.js:132:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-gallery-marks.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readMarks (file:///tmp/pkg/host/marks.js:70:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-gallery-feedback.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readFeedbackRaw (file:///tmp/pkg/host/feedback.js:83:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-gallery-context.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readStateFile (file:///tmp/pkg/host/context.js:132:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-gallery-frames.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readFrames (file:///tmp/pkg/host/frames.js:52:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/sessions",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at listSessionDirs (file:///tmp/pkg/host/session-index.js:185:24)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/DSH产出",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at scanGallery (file:///tmp/pkg/host/scan.js:2330:28)"
+        }
+      ]
+    },
+    "errors": [
+      "effect: ctx.connection.fetch.register is not a function"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 5,
+      "errors": 1
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 3,
+      "attributed": 3
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 102
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true,
+      "reason": "effect: ctx.connection.fetch.register is not a function"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 5,
+      "tools_succeeded": 5,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "effect: ctx.connection.fetch.register is not a function"
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-gallery-context.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-gallery-feedback.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-gallery-frames.json",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-gallery-labels.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-gallery-marks.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-gallery.json",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-gallery.json",
+      "count": 14,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/gallery-session-index.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/gallery-size-cache.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/gallery-trash",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/gallery-trash",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/sessions",
+      "count": 2,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-gallery@1.7.4 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:30:43.029Z"
+  }
+}

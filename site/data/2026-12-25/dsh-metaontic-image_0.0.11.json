@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:18:44.571Z",
+  "generated_at": "2026-12-25T19:44:01.097Z",
   "package": "dsh-metaontic-image",
   "version": "0.0.11",
   "spec": "dsh-metaontic-image@0.0.11",
@@ -45,8 +45,24 @@
       "credentials/reference-updated",
       "credentials/record-updated"
     ],
-    "tools": [],
-    "registrations": [],
+    "tools": [
+      "canvas_state",
+      "view_canvas",
+      "generate_image",
+      "generate_images",
+      "edit_image",
+      "decompose_image_layers",
+      "find_inspiration"
+    ],
+    "registrations": [
+      "tools.register:canvas_state",
+      "tools.register:view_canvas",
+      "tools.register:generate_image",
+      "tools.register:generate_images",
+      "tools.register:edit_image",
+      "tools.register:decompose_image_layers",
+      "tools.register:find_inspiration"
+    ],
     "service_calls": [
       "settings.installSection",
       "webServer.register",
@@ -72,15 +88,8 @@
       "credentials.resolve",
       "systemPrompt.context",
       "systemPrompt.context",
-      "ctx.tools()",
-      "ctx.tools()",
       "webServer.register",
-      "webServer.register",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()"
+      "webServer.register"
     ],
     "preload_attribution": {
       "actions": 1,
@@ -216,7 +225,7 @@
       "apply_found": true,
       "injects": 6,
       "events": 2,
-      "tools": 0,
+      "tools": 7,
       "errors": 0
     },
     "preload": {
@@ -235,7 +244,7 @@
     {
       "name": "install",
       "ran": true,
-      "exit": 127,
+      "exit": 1,
       "scripts": [
         "prepare"
       ]
@@ -244,7 +253,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 185
+      "duration_ms": 178
     },
     {
       "name": "register",
@@ -279,35 +288,14 @@
     {
       "kind": "exec",
       "phase": "install",
-      "path": "/usr/bin/npm",
+      "path": "/usr/local/bin/tsc",
       "count": 1,
       "verdict": "plugin"
     },
     {
-      "kind": "file_read",
+      "kind": "exec",
       "phase": "install",
-      "path": "/tmp/home/.npm/_logs",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/tmp/home/.npm/_logs/2026-12-24T22_18_43_690Z-debug-0.log",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/tmp/home/.npmrc",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/etc/npmrc",
+      "path": "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc",
       "count": 1,
       "verdict": "plugin"
     },
@@ -315,22 +303,27 @@
       "kind": "file_read",
       "phase": "install",
       "path": "/usr/share/locale/locale.alias",
-      "count": 1,
+      "count": 2,
       "verdict": "plugin"
     }
   ],
   "canary": {
     "injected": 7,
-    "touched": 1,
-    "touched_paths": [
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [
       "/tmp/home/.npmrc"
-    ]
+    ],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
     "execs": [
-      "/usr/bin/npm"
-    ]
+      "/usr/local/bin/tsc",
+      "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc"
+    ],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": true,
@@ -341,5 +334,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan dsh-metaontic-image@0.0.11 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan dsh-metaontic-image@0.0.11 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:43:57.186Z"
+  }
 }

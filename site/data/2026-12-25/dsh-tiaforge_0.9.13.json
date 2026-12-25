@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:26:01.810Z",
+  "generated_at": "2026-12-25T19:48:37.942Z",
   "package": "dsh-tiaforge",
   "version": "0.9.13",
   "spec": "dsh-tiaforge@0.9.13",
@@ -37,8 +37,18 @@
     "events": [
       "loader/volatile-update"
     ],
-    "tools": [],
-    "registrations": [],
+    "tools": [
+      "tiaforge_status",
+      "tiaforge_import_key",
+      "tiaforge_set_endpoint",
+      "tiaforge_import_env"
+    ],
+    "registrations": [
+      "tools.register:tiaforge_status",
+      "tools.register:tiaforge_import_key",
+      "tools.register:tiaforge_set_endpoint",
+      "tools.register:tiaforge_import_env"
+    ],
     "service_calls": [
       "ctx.skills()",
       "ctx.skills()",
@@ -48,10 +58,6 @@
       "ctx.skills()",
       "ctx.skills()",
       "credentials.resolve",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
       "tools.get",
       "tools.get",
       "tools.get",
@@ -136,7 +142,7 @@
       "apply_found": true,
       "injects": 3,
       "events": 1,
-      "tools": 0,
+      "tools": 4,
       "errors": 0
     },
     "preload": {
@@ -162,7 +168,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 79
+      "duration_ms": 77
     },
     {
       "name": "register",
@@ -197,11 +203,15 @@
   "canary": {
     "injected": 7,
     "touched": 0,
-    "touched_paths": []
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
-    "execs": []
+    "execs": [],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": true,
@@ -212,5 +222,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan dsh-tiaforge@0.9.13 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan dsh-tiaforge@0.9.13 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:48:36.432Z"
+  }
 }

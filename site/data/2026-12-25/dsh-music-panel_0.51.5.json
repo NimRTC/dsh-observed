@@ -1,0 +1,755 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:06:01.991Z",
+  "package": "dsh-music-panel",
+  "version": "0.51.5",
+  "spec": "dsh-music-panel@0.51.5",
+  "tarball_sha256": "f441147b18bd283fa2e7aa64e1db0e34751c5b9455b37a81bfcdb35b9ee25300",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@neteasecloudmusicapienhanced/api",
+      "@yakult-green-tea/qq-music-api",
+      "axios",
+      "big-integer",
+      "bodian-music-api",
+      "crypto-js",
+      "dotenv",
+      "express",
+      "fflate",
+      "file-type",
+      "flac-tagger",
+      "framer-motion",
+      "music-metadata",
+      "node-forge",
+      "node-id3",
+      "opencc-js",
+      "pako",
+      "pinyin-pro",
+      "playwright-core",
+      "qishui-music-api",
+      "qrcode",
+      "safe-decode-uri-component",
+      "sharp",
+      "wanakana"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "${n}",
+      "@deepseek-ai/cordis",
+      "crypto",
+      "http",
+      "https",
+      "stream",
+      "fs",
+      "path",
+      "string_decoder",
+      "net",
+      "os",
+      "child_process",
+      "util",
+      "url",
+      "${directoryName}",
+      "{@link http:",
+      "module",
+      "worker_threads",
+      "diagnostics_channel",
+      "async_hooks",
+      "dns"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true,
+      "${n}": false,
+      "crypto": true,
+      "http": true,
+      "https": true,
+      "stream": true,
+      "fs": true,
+      "path": true,
+      "string_decoder": true,
+      "net": true,
+      "os": true,
+      "child_process": true,
+      "util": true,
+      "url": true,
+      "${directoryName}": false,
+      "{@link http:": false,
+      "module": true,
+      "worker_threads": false,
+      "diagnostics_channel": true,
+      "async_hooks": true,
+      "dns": true
+    },
+    "extra_specs": [
+      "react",
+      "${n}",
+      "crypto",
+      "http",
+      "https",
+      "stream",
+      "fs",
+      "path",
+      "string_decoder",
+      "net",
+      "os",
+      "child_process",
+      "util",
+      "url",
+      "${directoryName}",
+      "{@link http:",
+      "module",
+      "worker_threads",
+      "diagnostics_channel",
+      "async_hooks",
+      "dns"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [],
+    "tools": [
+      "music_control",
+      "music_diagnostics"
+    ],
+    "registrations": [
+      "tools.register:music_control",
+      "tools.register:music_diagnostics"
+    ],
+    "service_calls": [
+      "ctx.webServer()",
+      "systemPrompt.section"
+    ],
+    "preload_attribution": {
+      "actions": 31,
+      "attributed": 31,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvRuntime.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/host/services/hifi/install-help.js:21:5",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvRuntimeManifest.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/host/services/hifi/install-help.js:22:18",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvRuntimeInstaller.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/host/services/hifi/installer.js:22:39",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/hifiErrors.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/src/host/vendor/folia-hifi/mpvRuntimeInstaller.cjs:5:46)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvSession.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/host/services/hifi/session.js:13:30",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvArgs.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/src/host/vendor/folia-hifi/mpvSession.cjs:7:104)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvIpcClient.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/src/host/vendor/folia-hifi/mpvSession.cjs:8:50)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/sourceBridge.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/host/services/hifi/session.js:14:32",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/music/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJsonWithBackup (file:///tmp/pkg/src/host/stores/json-store.js:30:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/providers/sources/navidrome/module.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at navidrome (file:///tmp/pkg/src/host/providers/sources/index.js:13:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/host/providers/sources/navidrome/catalog.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at navidrome (file:///tmp/pkg/src/host/providers/sources/index.js:13:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/host/providers/sources/navidrome/catalog.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at navidrome (file:///tmp/pkg/src/host/providers/sources/index.js:13:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/host/providers/navidrome.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at navidrome (file:///tmp/pkg/src/host/providers/sources/index.js:13:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/host/providers/navidrome.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at navidrome (file:///tmp/pkg/src/host/providers/sources/index.js:13:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/host/providers/navidrome/auth.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at navidrome (file:///tmp/pkg/src/host/providers/sources/index.js:13:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/host/providers/navidrome/auth.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at navidrome (file:///tmp/pkg/src/host/providers/sources/index.js:13:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/host/providers/navidrome/shapes.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at navidrome (file:///tmp/pkg/src/host/providers/sources/index.js:13:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/host/providers/navidrome/shapes.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at navidrome (file:///tmp/pkg/src/host/providers/sources/index.js:13:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/host/providers/navidrome/native.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at navidrome (file:///tmp/pkg/src/host/providers/sources/index.js:13:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/host/providers/navidrome/native.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at navidrome (file:///tmp/pkg/src/host/providers/sources/index.js:13:20)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "music_control",
+      "music_diagnostics"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 2,
+      "succeeded_tools": 2,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "music_control",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "music_diagnostics",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 43,
+      "attributed": 43,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/node-id3/src/ID3Definitions.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/node-id3/src/ID3Util.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/node-id3/node_modules/iconv-lite/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/safer-buffer/safer.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/node-id3/node_modules/iconv-lite/lib/bom-handling.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/node-id3/node_modules/iconv-lite/lib/streams.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/node-id3/src/ID3Helpers.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/node-id3/src/ID3Frames.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/node-id3/src/ID3FrameBuilder.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/node-id3/src/ID3FrameReader.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/node-id3/src/util.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvRuntime.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/host/services/hifi/install-help.js:21:5",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvRuntimeManifest.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/host/services/hifi/install-help.js:22:18",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvRuntimeInstaller.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/host/services/hifi/installer.js:22:39",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/hifiErrors.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/src/host/vendor/folia-hifi/mpvRuntimeInstaller.cjs:5:46)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvSession.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/host/services/hifi/session.js:13:30",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvArgs.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/src/host/vendor/folia-hifi/mpvSession.cjs:7:104)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvIpcClient.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/src/host/vendor/folia-hifi/mpvSession.cjs:8:50)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/src/host/vendor/folia-hifi/sourceBridge.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/host/services/hifi/session.js:14:32",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/music/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJsonWithBackup (file:///tmp/pkg/src/host/stores/json-store.js:30:31)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 8,
+    "attributed": 8,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvRuntime.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/src/host/services/hifi/install-help.js:21:5",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvRuntimeManifest.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/src/host/services/hifi/install-help.js:22:18",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvRuntimeInstaller.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/src/host/services/hifi/installer.js:22:39",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/src/host/vendor/folia-hifi/hifiErrors.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/src/host/vendor/folia-hifi/mpvRuntimeInstaller.cjs:5:46)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvSession.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/src/host/services/hifi/session.js:13:30",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvArgs.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/src/host/vendor/folia-hifi/mpvSession.cjs:7:104)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/src/host/vendor/folia-hifi/mpvIpcClient.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/src/host/vendor/folia-hifi/mpvSession.cjs:8:50)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/src/host/vendor/folia-hifi/sourceBridge.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/src/host/services/hifi/session.js:14:32",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 2,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 8,
+      "attributed": 8,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 31,
+      "attributed": 31
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 479
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 8,
+      "attributed": 8
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 2,
+      "tools_succeeded": 2,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/music/logs/music",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/music/logs/music",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/music/logs/music/2026-12-25.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/music/logs/music/2026-12-25.jsonl",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/music/lxmusic/state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/music/settings.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/music/settings.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-music-panel@0.51.5 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:04:36.537Z"
+  }
+}

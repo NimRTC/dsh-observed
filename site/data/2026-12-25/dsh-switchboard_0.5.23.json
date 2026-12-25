@@ -1,0 +1,430 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:58:37.281Z",
+  "package": "dsh-switchboard",
+  "version": "0.5.23",
+  "spec": "dsh-switchboard@0.5.23",
+  "tarball_sha256": "e4fa7e1355963dd70a7a4e00d0d4490b0c048ace643f7abe0224fe7497989104",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-api-session-controller",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-file-upload",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-experimental-speech-to-text",
+      "@deepseek-ai/dsh-permission-presets",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-user-questions",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-token-meter",
+      "@deepseek-ai/dsh-workspace-changes",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "react",
+      "{line}",
+      "@deepseek-ai/schemastery"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-api-session-controller",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-file-upload",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-experimental-speech-to-text",
+      "@deepseek-ai/dsh-permission-presets",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-user-questions",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-token-meter",
+      "@deepseek-ai/dsh-workspace-changes",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-subagent",
+      "@deepseek-ai/dsh-util-time",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-api-gateway",
+      "@deepseek-ai/dsh-session-query",
+      "@deepseek-ai/dsh-session-title",
+      "@deepseek-ai/dsh-file-reference",
+      "@deepseek-ai/dsh-native-command",
+      "@deepseek-ai/dsh-typert-registry",
+      "@deepseek-ai/dsh-agent-default-model",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-util-workspace-path",
+      "@deepseek-ai/dsh-agent-preset-registry",
+      "@deepseek-ai/dsh-session-projection-cache",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-shell",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-llm-retry",
+      "@deepseek-ai/dsh-compaction",
+      "@deepseek-ai/dsh-compaction-image-offload",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-subprocess",
+      "@deepseek-ai/dsh-jobs",
+      "@deepseek-ai/dsh-tool-todo",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-http-proxy"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "{line}": false
+    },
+    "extra_specs": [
+      "react",
+      "{line}"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "schedule",
+      "workspaceRegistry",
+      "speechToText",
+      "tokenMeter",
+      "workspaceChanges",
+      "commands",
+      "credentials",
+      "connection",
+      "commands",
+      "tools",
+      "systemPrompt"
+    ],
+    "events": [
+      "credentials/reference-updated",
+      "session/event",
+      "agent/assistant-stream",
+      "agent/created",
+      "agent/status",
+      "approval/request",
+      "user-questions/request",
+      "loader/volatile-update"
+    ],
+    "tools": [
+      "notify_phone"
+    ],
+    "registrations": [
+      "ctx.provide:phonePush",
+      "tools.register:notify_phone"
+    ],
+    "service_calls": [
+      "systemPrompt.context"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/switchboard",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at exists (file:///tmp/pkg/lib/index.js:42:11)"
+        }
+      ]
+    },
+    "errors": [
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: Cannot read properties of undefined (reading 'get')"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "notify_phone"
+    ],
+    "events_registered": [
+      "credentials/reference-updated",
+      "session/event",
+      "agent/assistant-stream",
+      "agent/created",
+      "agent/status",
+      "approval/request",
+      "user-questions/request",
+      "loader/volatile-update"
+    ],
+    "invoke": {
+      "attempted_tools": 1,
+      "succeeded_tools": 0,
+      "attempted_events": 8,
+      "succeeded_events": 1,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "notify_phone",
+          "ok": false,
+          "error": "message must be non-empty text"
+        },
+        {
+          "kind": "event",
+          "name": "credentials/reference-updated",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'get')"
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'id')"
+        },
+        {
+          "kind": "event",
+          "name": "agent/assistant-stream",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "event",
+          "name": "agent/status",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "event",
+          "name": "approval/request",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "event",
+          "name": "user-questions/request",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/switchboard",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at exists (file:///tmp/pkg/lib/index.js:42:11)"
+        }
+      ]
+    },
+    "errors": [
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: fetchRoutes.register is not a function",
+      "effect: Cannot read properties of undefined (reading 'get')"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 11,
+      "events": 8,
+      "tools": 1,
+      "errors": 11
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 1,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 79
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true,
+      "reason": "effect: fetchRoutes.register is not a function"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 1,
+      "tools_succeeded": 0,
+      "events_attempted": 8,
+      "events_succeeded": 1,
+      "reason": "effect: fetchRoutes.register is not a function"
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-switchboard@0.5.23 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:58:13.366Z"
+  }
+}

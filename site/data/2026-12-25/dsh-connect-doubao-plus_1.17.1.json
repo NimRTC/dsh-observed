@@ -1,0 +1,386 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:13:16.156Z",
+  "package": "dsh-connect-doubao-plus",
+  "version": "1.17.1",
+  "spec": "dsh-connect-doubao-plus@1.17.1",
+  "tarball_sha256": "2f1a6ced9b987ca72d61b4f54d3a5e83317ca04c28a2cd81d1a90299ee6d7b31",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-llm-pi-ai",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "react-dom",
+      "@earendil-works/pi-ai",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-llm-pi-ai",
+      "this account has no such task",
+      "@deepseek-ai/schemastery"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-llm-pi-ai",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-authorization",
+      "@deepseek-ai/dsh-launch-environment",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-session"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true,
+      "@earendil-works/pi-ai": true,
+      "this account has no such task": false
+    },
+    "extra_specs": [
+      "react",
+      "react-dom",
+      "@earendil-works/pi-ai",
+      "this account has no such task"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "settings",
+      "configEditor",
+      "webServer"
+    ],
+    "events": [
+      "loader/volatile-update"
+    ],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [
+      "ctx.llm()",
+      "ctx.llm()",
+      "ctx.llm()",
+      "settings.configure",
+      "configEditor.entries",
+      "configEditor.entries()",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 3,
+      "attributed": 3,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/doubao-credentials-browser.dpapi",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBrowserCredentials (file:///tmp/pkg/lib/doubao-store-CP71Mg5u.js:538:12)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:18791",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requestQuota (file:///tmp/pkg/lib/doubao-store-CP71Mg5u.js:10226:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/doubao-images",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at pruneImageCache (file:///tmp/pkg/lib/doubao-status-m4k98lNm.js:1693:25)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [],
+    "events_registered": [
+      "loader/volatile-update"
+    ],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 1,
+      "succeeded_events": 1,
+      "details": [
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 4,
+      "attributed": 4,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/doubao-credentials-browser.dpapi",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBrowserCredentials (file:///tmp/pkg/lib/doubao-store-CP71Mg5u.js:538:12)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:18791",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requestQuota (file:///tmp/pkg/lib/doubao-store-CP71Mg5u.js:10226:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/doubao-images",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at pruneImageCache (file:///tmp/pkg/lib/doubao-status-m4k98lNm.js:1693:25)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 3,
+      "events": 1,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 3,
+      "attributed": 3
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 363
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 1,
+      "events_succeeded": 1
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/doubao-credentials-browser.dpapi",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/doubao-credentials-browser.dpapi",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/doubao-images",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/doubao-images",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/doubao-models-http.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/doubao-models-http.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-connect-doubao.settings.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-connect-doubao.settings.json",
+      "count": 3,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-connect-doubao-plus@1.17.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:12:50.985Z"
+  }
+}

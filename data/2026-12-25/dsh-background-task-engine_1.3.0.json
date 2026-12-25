@@ -1,0 +1,398 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:24:30.601Z",
+  "package": "dsh-background-task-engine",
+  "version": "1.3.0",
+  "spec": "dsh-background-task-engine@1.3.0",
+  "tarball_sha256": "958d8fc9bd94af30c7e458b70e30d791167fa27c5a1f4869a4d4a1e5db77e27e",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "cron-parser",
+      "zod"
+    ],
+    "host_packages": [
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      ") + step.carryOverFromRunId)\n                : null,\n            ),\n          ]\n          return h(",
+      "@deepseek-ai/schemastery"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/schemastery"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      ") + step.carryOverFromRunId)\n                : null,\n            ),\n          ]\n          return h(": false
+    },
+    "extra_specs": [
+      "react",
+      ") + step.carryOverFromRunId)\n                : null,\n            ),\n          ]\n          return h("
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer"
+    ],
+    "events": [],
+    "tools": [
+      "task_create",
+      "task_list",
+      "task_get",
+      "task_update",
+      "task_archive",
+      "task_run",
+      "task_run_begin",
+      "task_step_report",
+      "task_run_finish",
+      "task_run_history",
+      "task_resume",
+      "task_schedule",
+      "task_run_heartbeat",
+      "task_engine_status"
+    ],
+    "registrations": [
+      "tools.register:task_create",
+      "tools.register:task_list",
+      "tools.register:task_get",
+      "tools.register:task_update",
+      "tools.register:task_archive",
+      "tools.register:task_run",
+      "tools.register:task_run_begin",
+      "tools.register:task_step_report",
+      "tools.register:task_run_finish",
+      "tools.register:task_run_history",
+      "tools.register:task_resume",
+      "tools.register:task_schedule",
+      "tools.register:task_run_heartbeat",
+      "tools.register:task_engine_status"
+    ],
+    "service_calls": [
+      "ctx.storageDomain()",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "task_create",
+      "task_list",
+      "task_get",
+      "task_update",
+      "task_archive",
+      "task_run",
+      "task_run_begin",
+      "task_step_report",
+      "task_run_finish",
+      "task_run_history",
+      "task_resume",
+      "task_schedule",
+      "task_run_heartbeat",
+      "task_engine_status"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 14,
+      "succeeded_tools": 14,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "task_create",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "task_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "task_get",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "task_update",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "task_archive",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "task_run",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "task_run_begin",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "task_step_report",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "task_run_finish",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "task_run_history",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "task_resume",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "task_schedule",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "task_run_heartbeat",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "task_engine_status",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 5,
+      "attributed": 5,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/cron-parser/dist/CronExpressionParser.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/cron-parser/dist/CronFieldCollection.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/cron-parser/dist/CronExpression.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/cron-parser/dist/utils/random.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/cron-parser/dist/CronFileParser.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 0,
+      "tools": 14,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 233
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 14,
+      "tools_succeeded": 14,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-background-task-engine@1.3.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:24:26.882Z"
+  }
+}

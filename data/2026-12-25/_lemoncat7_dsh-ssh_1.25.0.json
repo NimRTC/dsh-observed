@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:12:46.148Z",
+  "generated_at": "2026-12-25T19:45:02.062Z",
   "package": "@lemoncat7/dsh-ssh",
   "version": "1.25.0",
   "spec": "@lemoncat7/dsh-ssh@1.25.0",
@@ -193,7 +193,7 @@
     {
       "name": "install",
       "ran": true,
-      "exit": 127,
+      "exit": 1,
       "scripts": [
         "prepare"
       ]
@@ -202,7 +202,7 @@
       "name": "load",
       "ran": true,
       "exit": 1,
-      "duration_ms": 240,
+      "duration_ms": 242,
       "reason": "SyntaxError: The requested module '@deepseek-ai/dsh-credentials' does not provide an export named 'credentialKey'"
     },
     {
@@ -238,63 +238,98 @@
   ],
   "observations": [
     {
-      "kind": "file_read",
+      "kind": "exec",
       "phase": "install",
-      "path": "/tmp/home/.npm/_logs",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/tmp/home/.npm/_logs/2026-12-24T22_12_44_631Z-debug-0.log",
+      "path": "/usr/local/bin/tsc",
       "count": 1,
       "verdict": "plugin"
     },
     {
-      "kind": "file_read",
+      "kind": "exec",
       "phase": "install",
-      "path": "/tmp/home/.npm/_logs/2026-12-24T22_12_45_031Z-debug-0.log",
+      "path": "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc",
       "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/tmp/home/.npmrc",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/etc/npmrc",
-      "count": 2,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "install",
       "path": "/usr/share/locale/locale.alias",
-      "count": 2,
+      "count": 3,
       "verdict": "plugin"
     }
   ],
   "canary": {
     "injected": 7,
-    "touched": 1,
-    "touched_paths": [
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [
       "/tmp/home/.npmrc"
-    ]
+    ],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
-    "execs": []
+    "execs": [
+      "/usr/local/bin/tsc",
+      "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc"
+    ],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": false,
     "levels_reached": [],
     "unjudgeable_reason": "load phase ran but entry import failed (exit 1): SyntaxError: The requested module '@deepseek-ai/dsh-credentials' does not provide an export named 'credentialKey'; L1: file:///tmp/pkg/lib/gist-sync.js:4"
   },
-  "reproduce": "dsh-observed scan @lemoncat7/dsh-ssh@1.25.0 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan @lemoncat7/dsh-ssh@1.25.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:43:11.258Z"
+  }
 }

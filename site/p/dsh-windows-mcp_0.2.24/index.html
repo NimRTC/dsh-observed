@@ -20,8 +20,8 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 </head><body>
 <nav><a href="/dsh-observed/">dsh-observed</a> · <a href="/dsh-observed/leaderboard/">coverage index</a> · <a href="/dsh-observed/diff/">version diffs</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">trust model</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">reproduce a row</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/issues/new?template=evidence-dispute.yml">dispute a row</a></nav>
 <h1>dsh-windows-mcp@0.2.24</h1>
-<p>Evidence generated 2026-12-25T00:43:57.206Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>f05c3b4679879382a67da07ffa3f7a2f5002453253e70bbb8c2aa0801d6cc522</code></p>
-<p>Provenance: scanner <code>dsh-observed@0.1.0</code> commit <code>5e6d277</code> · node <code>v22.23.5</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-25T00:43:49.487Z</code></p>
+<p>Evidence generated 2026-12-25T18:49:52.182Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>f05c3b4679879382a67da07ffa3f7a2f5002453253e70bbb8c2aa0801d6cc522</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>d7e24cab31ca11e715e37fbcbc73225f79ec7350</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-25T18:49:48.735Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-windows-mcp.settings.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-windows-mcp.settings.json</code></td><td>1</td><td>plugin</td></tr>
@@ -30,10 +30,10 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-windows-mcp/toolchain</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/profiles</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/profiles</code></td><td>5</td><td>plugin</td></tr>
-<tr><td>load</td><td>network_attempt</td><td><code>10.255.255.254:53</code></td><td>8</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>network_attempt</td><td><code>10.255.255.254:53</code></td><td>8</td><td>plugin</td></tr></table>
+<tr><td>load</td><td>network_attempt</td><td><code>127.0.0.53:53</code></td><td>16</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>network_attempt</td><td><code>127.0.0.53:53</code></td><td>16</td><td>plugin</td></tr></table>
 <p>Canary files opened by the sandbox process tree: 0 of 7 injected.
-Network attempts observed: 1 (target classes: sandbox_dns=1).</p>
+Network attempts observed: 1 (target classes: localhost=1).</p>
 <p>Registered tools: <code>windows_mcp_doctor</code> <code>windows_computer_use</code> <code>windows_desktop</code> · events: <code>dispose</code> <code>agent/created</code> <code>agent/disposed</code> <code>agent/pre-step</code> <code>tools/change</code></p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
 <li>Kinds not observed beyond file_read, network_attempt: none claimed.</li>
@@ -47,6 +47,6 @@ Network attempts observed: 1 (target classes: sandbox_dns=1).</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-windows-mcp@0.2.24 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/dsh-observed/data/2026-12-27/dsh-windows-mcp_0.2.24.json"><code>dsh-windows-mcp_0.2.24.json</code></a></p></section>
+<p>Raw evidence: <a href="/dsh-observed/data/2026-12-25/dsh-windows-mcp_0.2.24.json"><code>dsh-windows-mcp_0.2.24.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT. · <a href="https://github.com/NimRTC/dsh-observed">GitHub</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">Trust</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">Reproducibility</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">Disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/ERRATA.md">Errata</a></p></footer>
 </body></html>

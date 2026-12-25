@@ -1,0 +1,319 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:19:54.145Z",
+  "package": "@feng0531/dsh-code-review",
+  "version": "0.96.5",
+  "spec": "@feng0531/dsh-code-review@0.96.5",
+  "tarball_sha256": "5030db569f2a659ab5dd974770d00f73e317fe9807f9ccfb28f04ec28bb13cc1",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery",
+      "fast-xml-parser"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "llm/stream",
+      "dispose",
+      "dispose",
+      "dispose"
+    ],
+    "tools": [
+      "review_snapshot",
+      "code_review_preview",
+      "code_review_execute",
+      "code_review_start",
+      "code_review_status",
+      "code_review_cancel",
+      "code_review_wait",
+      "code_review_artifacts"
+    ],
+    "registrations": [
+      "tools.register:review_snapshot",
+      "tools.register:code_review_preview",
+      "tools.register:code_review_execute",
+      "tools.register:code_review_start",
+      "tools.register:code_review_status",
+      "tools.register:code_review_cancel",
+      "tools.register:code_review_wait",
+      "tools.register:code_review_artifacts"
+    ],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "review_snapshot",
+      "code_review_preview",
+      "code_review_execute",
+      "code_review_start",
+      "code_review_status",
+      "code_review_cancel",
+      "code_review_wait",
+      "code_review_artifacts"
+    ],
+    "events_registered": [
+      "llm/stream",
+      "dispose",
+      "dispose",
+      "dispose"
+    ],
+    "invoke": {
+      "attempted_tools": 8,
+      "succeeded_tools": 0,
+      "attempted_events": 4,
+      "succeeded_events": 3,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "review_snapshot",
+          "ok": false,
+          "error": "Review child session, parent, or preset does not match its reservation"
+        },
+        {
+          "kind": "tool",
+          "name": "code_review_preview",
+          "ok": false,
+          "error": "Active Agent required"
+        },
+        {
+          "kind": "tool",
+          "name": "code_review_execute",
+          "ok": false,
+          "error": "Active Agent required"
+        },
+        {
+          "kind": "tool",
+          "name": "code_review_start",
+          "ok": false,
+          "error": "Invalid background phase"
+        },
+        {
+          "kind": "tool",
+          "name": "code_review_status",
+          "ok": false,
+          "error": "Agent/session changed while resolving directory"
+        },
+        {
+          "kind": "tool",
+          "name": "code_review_cancel",
+          "ok": false,
+          "error": "Agent/session changed while resolving directory"
+        },
+        {
+          "kind": "tool",
+          "name": "code_review_wait",
+          "ok": false,
+          "error": "Agent/session changed while resolving directory"
+        },
+        {
+          "kind": "tool",
+          "name": "code_review_artifacts",
+          "ok": false,
+          "error": "Explicit consent required to expose source-bearing private model artifacts"
+        },
+        {
+          "kind": "event",
+          "name": "llm/stream",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 4,
+      "tools": 8,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 272
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 8,
+      "tools_succeeded": 0,
+      "events_attempted": 4,
+      "events_succeeded": 3
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan @feng0531/dsh-code-review@0.96.5 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:19:51.187Z"
+  }
+}

@@ -1,0 +1,763 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:40:17.254Z",
+  "package": "@goodandready/dsh-subscriptions",
+  "version": "0.9.27",
+  "spec": "@goodandready/dsh-subscriptions@0.9.27",
+  "tarball_sha256": "421f139374778ac5072d0b9e00d8d223812ed7b4fbf3e8b95f5be89f32492ac7",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "socks",
+      "undici"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      " + url)\n  }\n}\n\nasync function runLogin(options, env, fetchImpl, sleepImpl, io) {\n  const target = normalizeLoginTarget(options)\n  const timeoutSec = Number(options.timeoutSec)\n  if (!Number.isFinite(timeoutSec) || timeoutSec <= 0) throw new Error(",
+      "@deepseek-ai/dsh-credentials",
+      "nothing left to spend",
+      "@deepseek-ai/dsh-llm",
+      "react",
+      "react-dom",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/schemastery"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-launch-environment",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-session"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      " + url)\n  }\n}\n\nasync function runLogin(options, env, fetchImpl, sleepImpl, io) {\n  const target = normalizeLoginTarget(options)\n  const timeoutSec = Number(options.timeoutSec)\n  if (!Number.isFinite(timeoutSec) || timeoutSec <= 0) throw new Error(": false,
+      "nothing left to spend": false,
+      "react": true,
+      "react-dom": true
+    },
+    "extra_specs": [
+      " + url)\n  }\n}\n\nasync function runLogin(options, env, fetchImpl, sleepImpl, io) {\n  const target = normalizeLoginTarget(options)\n  const timeoutSec = Number(options.timeoutSec)\n  if (!Number.isFinite(timeoutSec) || timeoutSec <= 0) throw new Error(",
+      "nothing left to spend",
+      "react",
+      "react-dom"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "settings"
+    ],
+    "events": [
+      "settings/document-updated",
+      "loader/volatile-update",
+      "dispose"
+    ],
+    "tools": [],
+    "registrations": [
+      "ctx.provide:subscriptions",
+      "ctx.provide:subscriptionImages"
+    ],
+    "service_calls": [
+      "settings.describe",
+      "settings.describe()",
+      "ctx.web()",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.describe",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.describe",
+      "credentials.describe",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:11434",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ollamaAlive (file:///tmp/pkg/lib/ollama.js:15:23)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [],
+    "events_registered": [
+      "settings/document-updated",
+      "loader/volatile-update",
+      "dispose"
+    ],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 3,
+      "succeeded_events": 3,
+      "details": [
+        {
+          "kind": "event",
+          "name": "settings/document-updated",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 115,
+      "attributed": 115,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/client.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/util.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/symbols.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/util/timers.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/errors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/tree.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/util/stats.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/diagnostics.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/request.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/dispatcher-base.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/dispatcher.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/connect.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/client-h1.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/llhttp/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/llhttp/utils.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/parser-h1.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/client-h2.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/pool.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/pool-base.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 3,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 525
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 3,
+      "events_succeeded": 3
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/dsh-subscriptions/daily.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/dsh-subscriptions/daily.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/dsh-subscriptions/history.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/dsh-subscriptions/history.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/dsh-subscriptions/vault-snapshots.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/dsh-subscriptions/vault-snapshots.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/subscriptions/cleared-refs.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/subscriptions/cleared-refs.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/subscriptions/quarantines.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/subscriptions/quarantines.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.53:53",
+      "count": 4,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [
+      "127.0.0.53:53"
+    ],
+    "execs": [],
+    "target_classes": {
+      "localhost": [
+        "127.0.0.53:53"
+      ]
+    }
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan @goodandready/dsh-subscriptions@0.9.27 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:40:07.637Z"
+  }
+}

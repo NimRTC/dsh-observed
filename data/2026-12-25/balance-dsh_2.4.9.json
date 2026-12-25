@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:06:02.372Z",
+  "generated_at": "2026-12-25T19:39:44.750Z",
   "package": "balance-dsh",
   "version": "2.4.9",
   "spec": "balance-dsh@2.4.9",
@@ -38,11 +38,15 @@
     "events": [
       "dispose"
     ],
-    "tools": [],
-    "registrations": [],
+    "tools": [
+      "balance-dsh-diag",
+      "balance-dsh-rannist"
+    ],
+    "registrations": [
+      "commands.register:balance-dsh-diag",
+      "commands.register:balance-dsh-rannist"
+    ],
     "service_calls": [
-      "commands.register",
-      "commands.register",
       "webServer.register"
     ],
     "preload_attribution": {
@@ -154,7 +158,7 @@
       "apply_found": true,
       "injects": 2,
       "events": 1,
-      "tools": 0,
+      "tools": 2,
       "errors": 0
     },
     "preload": {
@@ -180,7 +184,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 111
+      "duration_ms": 69
     },
     {
       "name": "register",
@@ -258,11 +262,15 @@
   "canary": {
     "injected": 7,
     "touched": 0,
-    "touched_paths": []
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
-    "execs": []
+    "execs": [],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": true,
@@ -273,5 +281,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan balance-dsh@2.4.9 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan balance-dsh@2.4.9 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:39:42.735Z"
+  }
 }

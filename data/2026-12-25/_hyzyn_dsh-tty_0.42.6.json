@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:22:09.860Z",
+  "generated_at": "2026-12-25T19:46:33.824Z",
   "package": "@hyzyn/dsh-tty",
   "version": "0.42.6",
   "spec": "@hyzyn/dsh-tty@0.42.6",
@@ -91,8 +91,30 @@
       "tools/change",
       "session/event"
     ],
-    "tools": [],
-    "registrations": [],
+    "tools": [
+      "tty_list",
+      "tty_books",
+      "tty_open",
+      "tty_close",
+      "tty_run",
+      "tty_stats",
+      "tty_capture",
+      "tty_screen",
+      "tty_expect",
+      "tty_send"
+    ],
+    "registrations": [
+      "tools.register:tty_list",
+      "tools.register:tty_books",
+      "tools.register:tty_open",
+      "tools.register:tty_close",
+      "tools.register:tty_run",
+      "tools.register:tty_stats",
+      "tools.register:tty_capture",
+      "tools.register:tty_screen",
+      "tools.register:tty_expect",
+      "tools.register:tty_send"
+    ],
     "service_calls": [
       "launchEnvironment.getFrom",
       "webServer.registerUpgrade",
@@ -112,16 +134,6 @@
       "settings.configure",
       "settings.describe",
       "settings.describe()",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
       "agents.list",
       "systemPrompt.context",
       "systemPrompt.section"
@@ -456,7 +468,7 @@
       "apply_found": true,
       "injects": 11,
       "events": 6,
-      "tools": 0,
+      "tools": 10,
       "errors": 0
     },
     "preload": {
@@ -482,7 +494,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 301
+      "duration_ms": 240
     },
     {
       "name": "register",
@@ -546,11 +558,15 @@
   "canary": {
     "injected": 7,
     "touched": 0,
-    "touched_paths": []
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
-    "execs": []
+    "execs": [],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": true,
@@ -561,5 +577,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan @hyzyn/dsh-tty@0.42.6 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan @hyzyn/dsh-tty@0.42.6 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:45:45.072Z"
+  }
 }

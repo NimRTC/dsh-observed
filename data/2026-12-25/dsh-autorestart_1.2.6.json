@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:22:23.477Z",
+  "generated_at": "2026-12-25T19:46:37.963Z",
   "package": "dsh-autorestart",
   "version": "1.2.6",
   "spec": "dsh-autorestart@1.2.6",
@@ -96,9 +96,26 @@
       "user-questions/request",
       "webserver/entry-url"
     ],
-    "tools": [],
+    "tools": [
+      "continuum_status",
+      "continuum_park_goal",
+      "continuum_recover_now",
+      "continuum_handoff",
+      "continuum_cancel_restart",
+      "continuum_abort_agent",
+      "continuum_supervisor",
+      "continuum_apply"
+    ],
     "registrations": [
-      "ctx.provide:continuumRecovery"
+      "ctx.provide:continuumRecovery",
+      "tools.register:continuum_status",
+      "tools.register:continuum_park_goal",
+      "tools.register:continuum_recover_now",
+      "tools.register:continuum_handoff",
+      "tools.register:continuum_cancel_restart",
+      "tools.register:continuum_abort_agent",
+      "tools.register:continuum_supervisor",
+      "tools.register:continuum_apply"
     ],
     "service_calls": [
       "loader.entries",
@@ -107,16 +124,8 @@
       "ctx.timeout()",
       "loader.entries",
       "loader.entries()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
+      "tools.guard",
+      "tools.guard",
       "webServer.getOrigin",
       "webServer.register",
       "webServer.register",
@@ -137,8 +146,8 @@
       "webServer.tapIndex"
     ],
     "preload_attribution": {
-      "actions": 40,
-      "attributed": 40,
+      "actions": 44,
+      "attributed": 44,
       "sample": [
         {
           "kind": "file_read",
@@ -247,38 +256,38 @@
         },
         {
           "kind": "file_read",
+          "detail": "/proc/version",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readFileSafe (file:///tmp/pkg/lib/sleep.js:170:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/mnt/c/Windows/System32/shutdown.exe",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at existsSafe (file:///tmp/pkg/lib/sleep.js:173:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/.dockerenv",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at existsSafe (file:///tmp/pkg/lib/sleep.js:173:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/run/.containerenv",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at existsSafe (file:///tmp/pkg/lib/sleep.js:173:20)"
+        },
+        {
+          "kind": "file_read",
           "detail": "/tmp/home/.dsh/storages/dsh-autorestart/profile-dir.json",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at readProfileDirMemo (file:///tmp/pkg/index.js:2754:38)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/tmp/home/.dsh/profiles",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at scanProfilesForPlugin (file:///tmp/pkg/index.js:2800:22)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/tmp/home/.dsh/storages/dsh-autorestart/state.json.tmp-50a4427f4b4e",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at writeState (file:///tmp/pkg/lib/checkpoint.js:2007:19)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/tmp/home/.dsh/storages/dsh-autorestart/profile-dir.json",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at readProfileDirMemo (file:///tmp/pkg/index.js:2754:38)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/tmp/home/.dsh/profiles",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at scanProfilesForPlugin (file:///tmp/pkg/index.js:2800:22)"
         }
       ]
     },
@@ -399,8 +408,8 @@
       ]
     },
     "preload_attribution": {
-      "actions": 58,
-      "attributed": 58,
+      "actions": 55,
+      "attributed": 55,
       "sample": [
         {
           "kind": "file_read",
@@ -502,6 +511,34 @@
         },
         {
           "kind": "file_read",
+          "detail": "/proc/version",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readFileSafe (file:///tmp/pkg/lib/sleep.js:170:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/mnt/c/Windows/System32/shutdown.exe",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at existsSafe (file:///tmp/pkg/lib/sleep.js:173:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/.dockerenv",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at existsSafe (file:///tmp/pkg/lib/sleep.js:173:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/run/.containerenv",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at existsSafe (file:///tmp/pkg/lib/sleep.js:173:20)"
+        },
+        {
+          "kind": "file_read",
           "detail": "/tmp/home/.dsh/storages/dsh-autorestart/profile-dir.json",
           "attributed": true,
           "attributed_to": "plugin",
@@ -513,34 +550,6 @@
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at scanProfilesForPlugin (file:///tmp/pkg/index.js:2800:22)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/tmp/home/.dsh/storages/dsh-autorestart/state.json.tmp-5718e9637fc9",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at writeState (file:///tmp/pkg/lib/checkpoint.js:2007:19)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/tmp/home/.dsh/storages/dsh-autorestart/profile-dir.json",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at readProfileDirMemo (file:///tmp/pkg/index.js:2754:38)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/tmp/home/.dsh/profiles",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at scanProfilesForPlugin (file:///tmp/pkg/index.js:2800:22)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/tmp/home/.dsh/storages/dsh-autorestart/boot-state.json",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at Object.readBootState (file:///tmp/pkg/lib/boot-state.js:177:19)"
         }
       ]
     },
@@ -573,7 +582,7 @@
       "apply_found": true,
       "injects": 0,
       "events": 8,
-      "tools": 0,
+      "tools": 8,
       "errors": 0
     },
     "preload": {
@@ -583,8 +592,8 @@
       "attribution_rate": 1
     },
     "preload_during_apply": {
-      "actions": 40,
-      "attributed": 40
+      "actions": 44,
+      "attributed": 44
     },
     "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
   },
@@ -599,7 +608,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 200
+      "duration_ms": 146
     },
     {
       "name": "register",
@@ -717,15 +726,15 @@
     },
     {
       "kind": "file_read",
-      "phase": "load",
-      "path": "/tmp/home/.dsh/storages/dsh-autorestart/boot-state.json.tmp-1bbe5aa5905f",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/dsh-autorestart/boot-state.json.tmp-7d54a8fa5d04",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
-      "phase": "invoke",
-      "path": "/tmp/home/.dsh/storages/dsh-autorestart/boot-state.json.tmp-aef358997cab",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/dsh-autorestart/boot-state.json.tmp-a23f7ebdeb26",
       "count": 1,
       "verdict": "plugin"
     },
@@ -829,43 +838,43 @@
     },
     {
       "kind": "file_read",
-      "phase": "load",
-      "path": "/tmp/home/.dsh/storages/dsh-autorestart/state.json.tmp-50a4427f4b4e",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/storages/dsh-autorestart/state.json.tmp-5718e9637fc9",
+      "path": "/tmp/home/.dsh/storages/dsh-autorestart/state.json.tmp-07c1f4bc1cc8",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/storages/dsh-autorestart/state.json.tmp-88481fb32322",
+      "path": "/tmp/home/.dsh/storages/dsh-autorestart/state.json.tmp-1b6403fa06d3",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/storages/dsh-autorestart/state.json.tmp-ac57a34fead9",
+      "path": "/tmp/home/.dsh/storages/dsh-autorestart/state.json.tmp-77e375273600",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/storages/dsh-autorestart/state.json.tmp-b16d8c3ed303",
+      "path": "/tmp/home/.dsh/storages/dsh-autorestart/state.json.tmp-a57f08c3f791",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/storages/dsh-autorestart/state.json.tmp-e5cfce51ac73",
+      "path": "/tmp/home/.dsh/storages/dsh-autorestart/state.json.tmp-b027fbc1ac0b",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/dsh-autorestart/state.json.tmp-ed24b445a9cb",
       "count": 1,
       "verdict": "plugin"
     },
@@ -901,11 +910,15 @@
   "canary": {
     "injected": 7,
     "touched": 0,
-    "touched_paths": []
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
-    "execs": []
+    "execs": [],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": true,
@@ -916,5 +929,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan dsh-autorestart@1.2.6 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan dsh-autorestart@1.2.6 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:46:31.281Z"
+  }
 }

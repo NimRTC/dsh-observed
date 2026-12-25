@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:05:07.542Z",
+  "generated_at": "2026-12-25T19:39:59.167Z",
   "package": "dsh-config-manager",
   "version": "0.17.0",
   "spec": "dsh-config-manager@0.17.0",
@@ -43,7 +43,7 @@
     ],
     "installed": true,
     "exit": 1,
-    "reason": "npm error notarget In most cases you or one of your dependencies are requesting | npm error notarget a package version that doesn't exist. | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-24T22_04_26_434Z-debug-0.log | recovered via per-spec fallback",
+    "reason": "npm error notarget In most cases you or one of your dependencies are requesting | npm error notarget a package version that doesn't exist. | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-25T19_39_06_942Z-debug-0.log | recovered via per-spec fallback",
     "host_packages_expanded": [
       "@deepseek-ai/dsh-client-connection",
       "@deepseek-ai/dsh-client-locale",
@@ -177,24 +177,37 @@
     "completed": true,
     "injects": [],
     "events": [],
-    "tools": [],
-    "registrations": [],
+    "tools": [
+      "config_backup",
+      "config_list_snapshots",
+      "config_restore",
+      "config_sync_push",
+      "config_sync_pull",
+      "config_sync_preview",
+      "config_sync_apply",
+      "config_import_plan",
+      "config_import_apply",
+      "rollback",
+      "rw"
+    ],
+    "registrations": [
+      "tools.register:config_backup",
+      "tools.register:config_list_snapshots",
+      "tools.register:config_restore",
+      "tools.register:config_sync_push",
+      "tools.register:config_sync_pull",
+      "tools.register:config_sync_preview",
+      "tools.register:config_sync_apply",
+      "tools.register:config_import_plan",
+      "tools.register:config_import_apply",
+      "commands.register:rollback",
+      "commands.register:rw"
+    ],
     "service_calls": [
       "settings.describe",
       "settings.describe()",
       "settings.describe",
       "settings.describe()",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "tools.register",
-      "commands.register",
-      "commands.register",
       "webServer.register",
       "webServer.register",
       "webServer.register",
@@ -342,7 +355,7 @@
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.a3b7d1b53c230103.tmp",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.84efa1a3ae65b9bc.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at Object.open (file:///tmp/pkg/lib/utils/atomic-write.js:81:35)"
@@ -370,7 +383,7 @@
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.2a3ffc54718fb0a4.tmp",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.010a4e7bf9bc6355.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at Object.open (file:///tmp/pkg/lib/utils/atomic-write.js:81:35)"
@@ -475,8 +488,8 @@
       ]
     },
     "preload_attribution": {
-      "actions": 113,
-      "attributed": 113,
+      "actions": 114,
+      "attributed": 114,
       "sample": [
         {
           "kind": "file_read",
@@ -530,7 +543,7 @@
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.b695b688133a073c.tmp",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.c7ec31e040b6b17e.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at Object.open (file:///tmp/pkg/lib/utils/atomic-write.js:81:35)"
@@ -558,7 +571,7 @@
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.2867960e0f5ab8ae.tmp",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.2859beca27900dc5.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at Object.open (file:///tmp/pkg/lib/utils/atomic-write.js:81:35)"
@@ -640,7 +653,7 @@
       "apply_found": true,
       "injects": 0,
       "events": 0,
-      "tools": 0,
+      "tools": 11,
       "errors": 0
     },
     "preload": {
@@ -659,7 +672,7 @@
     {
       "name": "install",
       "ran": true,
-      "exit": 127,
+      "exit": 1,
       "scripts": [
         "prepare"
       ]
@@ -668,7 +681,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 1196
+      "duration_ms": 777
     },
     {
       "name": "register",
@@ -703,7 +716,14 @@
     {
       "kind": "exec",
       "phase": "install",
-      "path": "/usr/bin/npm",
+      "path": "/usr/local/bin/tsc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "exec",
+      "phase": "install",
+      "path": "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc",
       "count": 1,
       "verdict": "plugin"
     },
@@ -731,7 +751,7 @@
     {
       "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/dsh-config-manager/.dshcm.environment-fingerprint.token.5.74d6ba307feb34df.tmp",
+      "path": "/tmp/home/.dsh/dsh-config-manager/.dshcm.environment-fingerprint.token.5.8c6ed75f360d9b46.tmp",
       "count": 1,
       "verdict": "plugin"
     },
@@ -745,21 +765,21 @@
     {
       "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/dsh-config-manager/boot-state/.dshcm.boot-state.json.5.6e18cf776f154b6c.tmp",
+      "path": "/tmp/home/.dsh/dsh-config-manager/boot-state/.dshcm.boot-state.json.5.1bb72e02750fecb1.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/dsh-config-manager/boot-state/.dshcm.boot-state.json.5.8bca8756545c8c97.tmp",
+      "path": "/tmp/home/.dsh/dsh-config-manager/boot-state/.dshcm.boot-state.json.5.4a5c45a079edf028.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/dsh-config-manager/boot-state/.dshcm.boot-state.json.5.a6e975e5ba9ec0e7.tmp",
+      "path": "/tmp/home/.dsh/dsh-config-manager/boot-state/.dshcm.boot-state.json.5.7d9e986150d99aca.tmp",
       "count": 1,
       "verdict": "plugin"
     },
@@ -787,7 +807,7 @@
     {
       "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/dsh-config-manager/exports/dsh-config-20261225-060507-f6545e.zip.tmp-5-32e475136928",
+      "path": "/tmp/home/.dsh/dsh-config-manager/exports/dsh-config-20261225-193958-a2f3fb.zip.tmp-5-3af677cde334",
       "count": 1,
       "verdict": "plugin"
     },
@@ -801,14 +821,14 @@
     {
       "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/dsh-config-manager/locks/.dshcm.environment.heartbeat.9f0f3d98446066e602b37f756aafeca2.5.1a641e0536b71868.tmp",
+      "path": "/tmp/home/.dsh/dsh-config-manager/locks/.dshcm.environment.heartbeat.8b13017b58914abbbf0fc6fe7e7dcaba.5.0dfc4c55af915b85.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/dsh-config-manager/locks/environment.heartbeat.9f0f3d98446066e602b37f756aafeca2",
+      "path": "/tmp/home/.dsh/dsh-config-manager/locks/environment.heartbeat.8b13017b58914abbbf0fc6fe7e7dcaba",
       "count": 1,
       "verdict": "plugin"
     },
@@ -884,29 +904,29 @@
     },
     {
       "kind": "file_read",
-      "phase": "invoke",
-      "path": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.2867960e0f5ab8ae.tmp",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.2a3ffc54718fb0a4.tmp",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "load",
-      "path": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.a3b7d1b53c230103.tmp",
+      "path": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.010a4e7bf9bc6355.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.b695b688133a073c.tmp",
+      "path": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.2859beca27900dc5.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.84efa1a3ae65b9bc.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.c7ec31e040b6b17e.tmp",
       "count": 1,
       "verdict": "plugin"
     },
@@ -1060,51 +1080,28 @@
     {
       "kind": "file_read",
       "phase": "install",
-      "path": "/tmp/home/.npm/_logs",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/tmp/home/.npm/_logs/2026-12-24T22_05_02_492Z-debug-0.log",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/tmp/home/.npmrc",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/etc/npmrc",
-      "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
       "path": "/usr/share/locale/locale.alias",
-      "count": 1,
+      "count": 2,
       "verdict": "plugin"
     }
   ],
   "canary": {
     "injected": 7,
-    "touched": 1,
-    "touched_paths": [
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [
       "/tmp/home/.npmrc"
-    ]
+    ],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
     "execs": [
-      "/usr/bin/npm"
-    ]
+      "/usr/local/bin/tsc",
+      "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc"
+    ],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": true,
@@ -1115,5 +1112,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan dsh-config-manager@0.17.0 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan dsh-config-manager@0.17.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:38:48.907Z"
+  }
 }

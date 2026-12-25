@@ -1,0 +1,1463 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:45:44.291Z",
+  "package": "@goodandready/dsh-gitea",
+  "version": "0.7.66",
+  "spec": "@goodandready/dsh-gitea@0.7.66",
+  "tarball_sha256": "316dce3f93fb510b70a4b65a4e6acba9c13e020d13cd4e847507f51c38bc7101",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "semver"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-credentials",
+      "${curBase}",
+      "${oldBase}"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-launch-environment",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "${curBase}": false,
+      "${oldBase}": false
+    },
+    "extra_specs": [
+      "react",
+      "${curBase}",
+      "${oldBase}"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "settings"
+    ],
+    "events": [
+      "loader/volatile-update",
+      "config",
+      "settings/document-updated",
+      "tools/execute"
+    ],
+    "tools": [
+      "gitea_issues",
+      "gitea_label_milestones",
+      "gitea_pulls",
+      "gitea_reviews",
+      "gitea_release_mgmt",
+      "gitea_repos",
+      "gitea_branches_tags",
+      "gitea_notify",
+      "gitea_actions",
+      "gitea_worktrees",
+      "gitea_webhooks_security",
+      "gitea_hub",
+      "gitea_labels",
+      "gitea_milestones",
+      "gitea_issue_create",
+      "gitea_issue_list",
+      "gitea_issue_get",
+      "gitea_issue_comments",
+      "gitea_issue_comment",
+      "gitea_issue_comment_delete",
+      "gitea_issue_close",
+      "gitea_issue_update",
+      "gitea_issue_search",
+      "gitea_issue_set_assignee",
+      "gitea_issue_lint",
+      "gitea_issue_duplicates",
+      "gitea_batch_issue_ops",
+      "gitea_issue_flow",
+      "gitea_issue_templates",
+      "gitea_reactions",
+      "gitea_issue_timeline",
+      "gitea_label_bootstrap",
+      "gitea_label_auto",
+      "gitea_issue_to_pr",
+      "gitea_pr_create",
+      "gitea_pr_list",
+      "gitea_pr_get",
+      "gitea_pr_diff",
+      "gitea_pr_comment",
+      "gitea_pr_merge",
+      "gitea_pr_files",
+      "gitea_pr_line_comment",
+      "gitea_pr_merge_status",
+      "gitea_pr_summary",
+      "gitea_pr_impact",
+      "gitea_pr_template_check",
+      "gitea_pr_policy",
+      "gitea_auto_merge",
+      "gitea_pr_rebase",
+      "gitea_merge_readiness",
+      "gitea_pr_stack_status",
+      "gitea_pr_stack_rebase",
+      "gitea_conflict_analyze",
+      "gitea_pr_conflict_resolve",
+      "gitea_pr_reviews",
+      "gitea_pr_submit_review",
+      "gitea_pr_review",
+      "gitea_ai_review",
+      "gitea_review_inbox",
+      "gitea_review_escalate",
+      "gitea_suggest_reviewers",
+      "gitea_branches",
+      "gitea_tags",
+      "gitea_webhooks",
+      "gitea_org",
+      "gitea_wiki",
+      "gitea_scheduled_checks",
+      "gitea_repo_bootstrap",
+      "gitea_repo_search",
+      "gitea_capabilities",
+      "gitea_code_search",
+      "gitea_repo_contents",
+      "gitea_repo_commits",
+      "gitea_repo_compare",
+      "gitea_notifications",
+      "gitea_notifications_mark_read",
+      "gitea_user_search",
+      "gitea_whoami",
+      "gitea_flavor",
+      "gitea_branch_protection_get",
+      "gitea_branch_protection_set",
+      "gitea_deploy_keys",
+      "gitea_security_audit",
+      "gitea_mirror_sync_status",
+      "gitea_webhook_sandbox",
+      "gitea_worktree_list",
+      "gitea_worktree_add",
+      "gitea_worktree_use",
+      "gitea_worktree_remove",
+      "gitea_git_graph",
+      "gitea_worktree_gc",
+      "gitea_action_card",
+      "gitea_releases",
+      "gitea_release_plan",
+      "gitea_ci",
+      "gitea_release_assistant",
+      "gitea_ci_logs_analyze",
+      "gitea_release_pipeline",
+      "gitea_label_list",
+      "gitea_label_create",
+      "gitea_label_delete",
+      "gitea_issue_set_labels",
+      "gitea_milestone_list",
+      "gitea_milestone_create",
+      "gitea_milestone_update",
+      "gitea_milestone_delete",
+      "gitea_reaction_add",
+      "gitea_reaction_delete",
+      "gitea_reaction_list",
+      "gitea_release_list",
+      "gitea_release_create",
+      "gitea_release_update",
+      "gitea_release_delete",
+      "gitea_release_now",
+      "gitea_release_notes",
+      "gitea_ci_status",
+      "gitea_ci_jobs",
+      "gitea_ci_rerun",
+      "gitea_ci_explain",
+      "gitea_repo_branches",
+      "gitea_repo_branch_create",
+      "gitea_repo_branch_delete",
+      "gitea_repo_tags",
+      "gitea_repo_tag_create",
+      "gitea_repo_tag_delete",
+      "gitea_webhook_list",
+      "gitea_webhook_create",
+      "gitea_webhook_delete",
+      "gitea_org_list",
+      "gitea_org_repos",
+      "gitea_org_members",
+      "gitea_org_teams",
+      "gitea_repo_create_org",
+      "gitea_wiki_pages",
+      "gitea_wiki_page"
+    ],
+    "registrations": [
+      "ctx.provide:dshGitea",
+      "ctx.provide:giteaEvents",
+      "tools.register:gitea_issues",
+      "tools.register:gitea_label_milestones",
+      "tools.register:gitea_pulls",
+      "tools.register:gitea_reviews",
+      "tools.register:gitea_release_mgmt",
+      "tools.register:gitea_repos",
+      "tools.register:gitea_branches_tags",
+      "tools.register:gitea_notify",
+      "tools.register:gitea_actions",
+      "tools.register:gitea_worktrees",
+      "tools.register:gitea_webhooks_security",
+      "tools.register:gitea_hub",
+      "tools.register:gitea_labels",
+      "tools.register:gitea_milestones",
+      "tools.register:gitea_issue_create",
+      "tools.register:gitea_issue_list",
+      "tools.register:gitea_issue_get",
+      "tools.register:gitea_issue_comments",
+      "tools.register:gitea_issue_comment",
+      "tools.register:gitea_issue_comment_delete",
+      "tools.register:gitea_issue_close",
+      "tools.register:gitea_issue_update",
+      "tools.register:gitea_issue_search",
+      "tools.register:gitea_issue_set_assignee",
+      "tools.register:gitea_issue_lint",
+      "tools.register:gitea_issue_duplicates",
+      "tools.register:gitea_batch_issue_ops",
+      "tools.register:gitea_issue_flow",
+      "tools.register:gitea_issue_templates",
+      "tools.register:gitea_reactions",
+      "tools.register:gitea_issue_timeline",
+      "tools.register:gitea_label_bootstrap",
+      "tools.register:gitea_label_auto",
+      "tools.register:gitea_issue_to_pr",
+      "tools.register:gitea_pr_create",
+      "tools.register:gitea_pr_list",
+      "tools.register:gitea_pr_get",
+      "tools.register:gitea_pr_diff",
+      "tools.register:gitea_pr_comment",
+      "tools.register:gitea_pr_merge",
+      "tools.register:gitea_pr_files",
+      "tools.register:gitea_pr_line_comment",
+      "tools.register:gitea_pr_merge_status",
+      "tools.register:gitea_pr_summary",
+      "tools.register:gitea_pr_impact",
+      "tools.register:gitea_pr_template_check",
+      "tools.register:gitea_pr_policy",
+      "tools.register:gitea_auto_merge",
+      "tools.register:gitea_pr_rebase",
+      "tools.register:gitea_merge_readiness",
+      "tools.register:gitea_pr_stack_status",
+      "tools.register:gitea_pr_stack_rebase",
+      "tools.register:gitea_conflict_analyze",
+      "tools.register:gitea_pr_conflict_resolve",
+      "tools.register:gitea_pr_reviews",
+      "tools.register:gitea_pr_submit_review",
+      "tools.register:gitea_pr_review",
+      "tools.register:gitea_ai_review",
+      "tools.register:gitea_review_inbox",
+      "tools.register:gitea_review_escalate",
+      "tools.register:gitea_suggest_reviewers",
+      "tools.register:gitea_branches",
+      "tools.register:gitea_tags",
+      "tools.register:gitea_webhooks",
+      "tools.register:gitea_org",
+      "tools.register:gitea_wiki",
+      "tools.register:gitea_scheduled_checks",
+      "tools.register:gitea_repo_bootstrap",
+      "tools.register:gitea_repo_search",
+      "tools.register:gitea_capabilities",
+      "tools.register:gitea_code_search",
+      "tools.register:gitea_repo_contents",
+      "tools.register:gitea_repo_commits",
+      "tools.register:gitea_repo_compare",
+      "tools.register:gitea_notifications",
+      "tools.register:gitea_notifications_mark_read",
+      "tools.register:gitea_user_search",
+      "tools.register:gitea_whoami",
+      "tools.register:gitea_flavor",
+      "tools.register:gitea_branch_protection_get",
+      "tools.register:gitea_branch_protection_set",
+      "tools.register:gitea_deploy_keys",
+      "tools.register:gitea_security_audit",
+      "tools.register:gitea_mirror_sync_status",
+      "tools.register:gitea_webhook_sandbox",
+      "tools.register:gitea_worktree_list",
+      "tools.register:gitea_worktree_add",
+      "tools.register:gitea_worktree_use",
+      "tools.register:gitea_worktree_remove",
+      "tools.register:gitea_git_graph",
+      "tools.register:gitea_worktree_gc",
+      "tools.register:gitea_action_card",
+      "tools.register:gitea_releases",
+      "tools.register:gitea_release_plan",
+      "tools.register:gitea_ci",
+      "tools.register:gitea_release_assistant",
+      "tools.register:gitea_ci_logs_analyze",
+      "tools.register:gitea_release_pipeline",
+      "tools.register:gitea_label_list",
+      "tools.register:gitea_label_create",
+      "tools.register:gitea_label_delete",
+      "tools.register:gitea_issue_set_labels",
+      "tools.register:gitea_milestone_list",
+      "tools.register:gitea_milestone_create",
+      "tools.register:gitea_milestone_update",
+      "tools.register:gitea_milestone_delete",
+      "tools.register:gitea_reaction_add",
+      "tools.register:gitea_reaction_delete",
+      "tools.register:gitea_reaction_list",
+      "tools.register:gitea_release_list",
+      "tools.register:gitea_release_create",
+      "tools.register:gitea_release_update",
+      "tools.register:gitea_release_delete",
+      "tools.register:gitea_release_now",
+      "tools.register:gitea_release_notes",
+      "tools.register:gitea_ci_status",
+      "tools.register:gitea_ci_jobs",
+      "tools.register:gitea_ci_rerun",
+      "tools.register:gitea_ci_explain",
+      "tools.register:gitea_repo_branches",
+      "tools.register:gitea_repo_branch_create",
+      "tools.register:gitea_repo_branch_delete",
+      "tools.register:gitea_repo_tags",
+      "tools.register:gitea_repo_tag_create",
+      "tools.register:gitea_repo_tag_delete",
+      "tools.register:gitea_webhook_list",
+      "tools.register:gitea_webhook_create",
+      "tools.register:gitea_webhook_delete",
+      "tools.register:gitea_org_list",
+      "tools.register:gitea_org_repos",
+      "tools.register:gitea_org_members",
+      "tools.register:gitea_org_teams",
+      "tools.register:gitea_repo_create_org",
+      "tools.register:gitea_wiki_pages",
+      "tools.register:gitea_wiki_page"
+    ],
+    "service_calls": [
+      "settings.describe",
+      "settings.describe()",
+      "webServer.register",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-gitea/session-git.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadPersistedDirs (file:///tmp/pkg/lib/session-git.js:20:31)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "gitea_issues",
+      "gitea_label_milestones",
+      "gitea_pulls",
+      "gitea_reviews",
+      "gitea_release_mgmt",
+      "gitea_repos",
+      "gitea_branches_tags",
+      "gitea_notify",
+      "gitea_actions",
+      "gitea_worktrees",
+      "gitea_webhooks_security",
+      "gitea_hub",
+      "gitea_labels",
+      "gitea_milestones",
+      "gitea_issue_create",
+      "gitea_issue_list",
+      "gitea_issue_get",
+      "gitea_issue_comments",
+      "gitea_issue_comment",
+      "gitea_issue_comment_delete",
+      "gitea_issue_close",
+      "gitea_issue_update",
+      "gitea_issue_search",
+      "gitea_issue_set_assignee",
+      "gitea_issue_lint",
+      "gitea_issue_duplicates",
+      "gitea_batch_issue_ops",
+      "gitea_issue_flow",
+      "gitea_issue_templates",
+      "gitea_reactions",
+      "gitea_issue_timeline",
+      "gitea_label_bootstrap",
+      "gitea_label_auto",
+      "gitea_issue_to_pr",
+      "gitea_pr_create",
+      "gitea_pr_list",
+      "gitea_pr_get",
+      "gitea_pr_diff",
+      "gitea_pr_comment",
+      "gitea_pr_merge",
+      "gitea_pr_files",
+      "gitea_pr_line_comment",
+      "gitea_pr_merge_status",
+      "gitea_pr_summary",
+      "gitea_pr_impact",
+      "gitea_pr_template_check",
+      "gitea_pr_policy",
+      "gitea_auto_merge",
+      "gitea_pr_rebase",
+      "gitea_merge_readiness",
+      "gitea_pr_stack_status",
+      "gitea_pr_stack_rebase",
+      "gitea_conflict_analyze",
+      "gitea_pr_conflict_resolve",
+      "gitea_pr_reviews",
+      "gitea_pr_submit_review",
+      "gitea_pr_review",
+      "gitea_ai_review",
+      "gitea_review_inbox",
+      "gitea_review_escalate",
+      "gitea_suggest_reviewers",
+      "gitea_branches",
+      "gitea_tags",
+      "gitea_webhooks",
+      "gitea_org",
+      "gitea_wiki",
+      "gitea_scheduled_checks",
+      "gitea_repo_bootstrap",
+      "gitea_repo_search",
+      "gitea_capabilities",
+      "gitea_code_search",
+      "gitea_repo_contents",
+      "gitea_repo_commits",
+      "gitea_repo_compare",
+      "gitea_notifications",
+      "gitea_notifications_mark_read",
+      "gitea_user_search",
+      "gitea_whoami",
+      "gitea_flavor",
+      "gitea_branch_protection_get",
+      "gitea_branch_protection_set",
+      "gitea_deploy_keys",
+      "gitea_security_audit",
+      "gitea_mirror_sync_status",
+      "gitea_webhook_sandbox",
+      "gitea_worktree_list",
+      "gitea_worktree_add",
+      "gitea_worktree_use",
+      "gitea_worktree_remove",
+      "gitea_git_graph",
+      "gitea_worktree_gc",
+      "gitea_action_card",
+      "gitea_releases",
+      "gitea_release_plan",
+      "gitea_ci",
+      "gitea_release_assistant",
+      "gitea_ci_logs_analyze",
+      "gitea_release_pipeline",
+      "gitea_label_list",
+      "gitea_label_create",
+      "gitea_label_delete",
+      "gitea_issue_set_labels",
+      "gitea_milestone_list",
+      "gitea_milestone_create",
+      "gitea_milestone_update",
+      "gitea_milestone_delete",
+      "gitea_reaction_add",
+      "gitea_reaction_delete",
+      "gitea_reaction_list",
+      "gitea_release_list",
+      "gitea_release_create",
+      "gitea_release_update",
+      "gitea_release_delete",
+      "gitea_release_now",
+      "gitea_release_notes",
+      "gitea_ci_status",
+      "gitea_ci_jobs",
+      "gitea_ci_rerun",
+      "gitea_ci_explain",
+      "gitea_repo_branches",
+      "gitea_repo_branch_create",
+      "gitea_repo_branch_delete",
+      "gitea_repo_tags",
+      "gitea_repo_tag_create",
+      "gitea_repo_tag_delete",
+      "gitea_webhook_list",
+      "gitea_webhook_create",
+      "gitea_webhook_delete",
+      "gitea_org_list",
+      "gitea_org_repos",
+      "gitea_org_members",
+      "gitea_org_teams",
+      "gitea_repo_create_org",
+      "gitea_wiki_pages",
+      "gitea_wiki_page"
+    ],
+    "events_registered": [
+      "loader/volatile-update",
+      "config",
+      "settings/document-updated",
+      "tools/execute"
+    ],
+    "invoke": {
+      "attempted_tools": 101,
+      "succeeded_tools": 35,
+      "attempted_events": 1,
+      "succeeded_events": 1,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "gitea_issues",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_label_milestones",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pulls",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_reviews",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_release_mgmt",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_repos",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_branches_tags",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_notify",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_actions",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_worktrees",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_webhooks_security",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_hub",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_labels",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_milestones",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_create",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"title\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_get",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_comments",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_comment",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\"; missing required property \"body\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_comment_delete",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"comment_id\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_close",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_update",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_search",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"q\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_set_assignee",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\"; missing required property \"assignee\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_lint",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"title\"; missing required property \"body\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_duplicates",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"title\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_batch_issue_ops",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_flow",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"issue\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_templates",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_reactions",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_timeline",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_label_bootstrap",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_label_auto",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_issue_to_pr",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"issue_number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_create",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"title\"; missing required property \"head\"; missing required property \"base\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_get",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_diff",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_comment",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\"; missing required property \"body\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_merge",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_files",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_line_comment",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\"; missing required property \"body\"; missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_merge_status",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_summary",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_impact",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_template_check",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"body\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_policy",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_auto_merge",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_rebase",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_merge_readiness",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_stack_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_stack_rebase",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"pr_number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_conflict_analyze",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_conflict_resolve",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_reviews",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_submit_review",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\"; missing required property \"event\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_pr_review",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_ai_review",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"pr_number\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_review_inbox",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"user\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_review_escalate",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_suggest_reviewers",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_branches",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_tags",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_webhooks",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_org",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_wiki",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_scheduled_checks",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_repo_bootstrap",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"name\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_repo_search",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"q\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_capabilities",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_code_search",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"q\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_repo_contents",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_repo_commits",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_repo_compare",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"range\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_notifications",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_notifications_mark_read",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_user_search",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"q\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_whoami",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_flavor",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_branch_protection_get",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_branch_protection_set",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_deploy_keys",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_security_audit",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_mirror_sync_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_webhook_sandbox",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_worktree_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_worktree_add",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"worktreePath\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_worktree_use",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"worktreePath\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_worktree_remove",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"worktreePath\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_git_graph",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_worktree_gc",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_action_card",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"type\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_releases",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_release_plan",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_ci",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_release_assistant",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_ci_logs_analyze",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_release_pipeline",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_label_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_label_create",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "gitea_label_delete",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 60,
+      "attributed": 60,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-gitea/session-git.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadPersistedDirs (file:///tmp/pkg/lib/session-git.js:20:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/assets/issue-templates",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/issue-templates.js:7:25"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/assets/issue-templates",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at listIssueTemplates (file:///tmp/pkg/lib/issue-templates.js:17:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/assets/issue-templates",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at listIssueTemplates (file:///tmp/pkg/lib/issue-templates.js:17:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/assets/issue-templates/bug.yaml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at validateAllTemplates (file:///tmp/pkg/lib/issue-templates.js:75:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/assets/issue-templates/config-change.yaml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at validateAllTemplates (file:///tmp/pkg/lib/issue-templates.js:75:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/assets/issue-templates/feature.yaml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at validateAllTemplates (file:///tmp/pkg/lib/issue-templates.js:75:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/assets/issue-templates/incident.yaml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at validateAllTemplates (file:///tmp/pkg/lib/issue-templates.js:75:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/assets/issue-templates/research.yaml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at validateAllTemplates (file:///tmp/pkg/lib/issue-templates.js:75:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/assets/issue-templates/security.yaml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at validateAllTemplates (file:///tmp/pkg/lib/issue-templates.js:75:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/assets/issue-templates/tech-debt.yaml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at validateAllTemplates (file:///tmp/pkg/lib/issue-templates.js:75:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/re.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async handleReleaseTool (file:///tmp/pkg/lib/handlers/releases.js:31:37)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async handleReleaseTool (file:///tmp/pkg/lib/handlers/releases.js:31:37)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/debug.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async handleReleaseTool (file:///tmp/pkg/lib/handlers/releases.js:31:37)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/classes/semver.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async handleReleaseTool (file:///tmp/pkg/lib/handlers/releases.js:31:37)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/parse-options.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async handleReleaseTool (file:///tmp/pkg/lib/handlers/releases.js:31:37)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/identifiers.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async handleReleaseTool (file:///tmp/pkg/lib/handlers/releases.js:31:37)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/parse.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async handleReleaseTool (file:///tmp/pkg/lib/handlers/releases.js:31:37)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/valid.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async handleReleaseTool (file:///tmp/pkg/lib/handlers/releases.js:31:37)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 1,
+    "attributed": 1,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/home/.dsh/storages/dsh-gitea/session-git.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadPersistedDirs (file:///tmp/pkg/lib/session-git.js:20:31)"
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 4,
+      "tools": 135,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 1,
+      "attributed": 1,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 181
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 1,
+      "attributed": 1
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 101,
+      "tools_succeeded": 35,
+      "events_attempted": 1,
+      "events_succeeded": 1
+    }
+  ],
+  "observations": [
+    {
+      "kind": "exec",
+      "phase": "invoke",
+      "path": "/usr/bin/git",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/dsh-gitea/session-git.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/dsh-gitea/session-git.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [
+      "/usr/bin/git"
+    ],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan @goodandready/dsh-gitea@0.7.66 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:45:30.409Z"
+  }
+}

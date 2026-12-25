@@ -1,0 +1,768 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:35:42.728Z",
+  "package": "dsh-vps-manager",
+  "version": "0.8.6",
+  "spec": "dsh-vps-manager@0.8.6",
+  "tarball_sha256": "9967da1525951bbc4bbc6f0add40452401178e02f3c8017d32ba18bda2cb2638",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "ws",
+      "yaml"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "react",
+      "VPS Deploy",
+      "$P_HOME",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-llm"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-brand"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "VPS Deploy": false,
+      "$P_HOME": false
+    },
+    "extra_specs": [
+      "react",
+      "VPS Deploy",
+      "$P_HOME"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "skills",
+      "agents",
+      "commands",
+      "llm",
+      "agentDefaultModel",
+      "pluginManager",
+      "desktopPnpm",
+      "desktopActions",
+      "webServer"
+    ],
+    "events": [
+      "dispose",
+      "agent/pre-step"
+    ],
+    "tools": [
+      "vps-sysinfo",
+      "vps-disk",
+      "vps-ports",
+      "vps-services",
+      "vps-net",
+      "vps-docker",
+      "vps-ping",
+      "vps-logs",
+      "vps-netcheck",
+      "vps-intrusion",
+      "vps-help",
+      "vps-yes",
+      "vps-sh",
+      "vps-q",
+      "vps-list",
+      "vps-use",
+      "vps-probe",
+      "vps-reboot",
+      "vps-recipes",
+      "vps-install",
+      "vps-doctor",
+      "vps-tasks",
+      "vps-task"
+    ],
+    "registrations": [
+      "commands.register:vps-sysinfo",
+      "commands.register:vps-disk",
+      "commands.register:vps-ports",
+      "commands.register:vps-services",
+      "commands.register:vps-net",
+      "commands.register:vps-docker",
+      "commands.register:vps-ping",
+      "commands.register:vps-logs",
+      "commands.register:vps-netcheck",
+      "commands.register:vps-intrusion",
+      "commands.register:vps-help",
+      "commands.register:vps-yes",
+      "commands.register:vps-sh",
+      "commands.register:vps-q",
+      "commands.register:vps-list",
+      "commands.register:vps-use",
+      "commands.register:vps-probe",
+      "commands.register:vps-reboot",
+      "commands.register:vps-recipes",
+      "commands.register:vps-install",
+      "commands.register:vps-doctor",
+      "commands.register:vps-tasks",
+      "commands.register:vps-task"
+    ],
+    "service_calls": [
+      "tools.guard"
+    ],
+    "preload_attribution": {
+      "actions": 6,
+      "attributed": 6,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/lib/verified-dsh.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/health.js:21:18",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/health.js:24:24",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/vps-manager/logs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at pruneErrors (file:///tmp/pkg/lib/health.js:187:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/vps-manager/hosts.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at exists (file:///tmp/pkg/lib/config.js:124:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/vps-manager/state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at exists (file:///tmp/pkg/lib/config.js:124:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/lib/skills/vps-operator.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at registerSkill (file:///tmp/pkg/lib/index.js:54:25)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "vps-sysinfo",
+      "vps-disk",
+      "vps-ports",
+      "vps-services",
+      "vps-net",
+      "vps-docker",
+      "vps-ping",
+      "vps-logs",
+      "vps-netcheck",
+      "vps-intrusion",
+      "vps-help",
+      "vps-yes",
+      "vps-sh",
+      "vps-q",
+      "vps-list",
+      "vps-use",
+      "vps-probe",
+      "vps-reboot",
+      "vps-recipes",
+      "vps-install",
+      "vps-doctor",
+      "vps-tasks",
+      "vps-task",
+      "vps_hosts",
+      "vps_exec",
+      "vps_write_file",
+      "vps_task",
+      "vps_recipe"
+    ],
+    "events_registered": [
+      "dispose",
+      "agent/pre-step",
+      "webserver/index-inject"
+    ],
+    "invoke": {
+      "attempted_tools": 28,
+      "succeeded_tools": 24,
+      "attempted_events": 3,
+      "succeeded_events": 2,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "vps-sysinfo",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-disk",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-ports",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-services",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-net",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-docker",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-ping",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-logs",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-netcheck",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-intrusion",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-help",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-yes",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-sh",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-q",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-use",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-probe",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-reboot",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-recipes",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-install",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-doctor",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-tasks",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps-task",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps_hosts",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "vps_exec",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"script\""
+        },
+        {
+          "kind": "tool",
+          "name": "vps_write_file",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\"; missing required property \"content\""
+        },
+        {
+          "kind": "tool",
+          "name": "vps_task",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "vps_recipe",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "webserver/index-inject",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 105,
+      "attributed": 105,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/compose/composer.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/directives.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/identity.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/visit.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/Document.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Alias.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/anchors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Node.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Collection.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/createNode.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Pair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/stringify/stringifyPair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/addPairToJSMap.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/Schema.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/map.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/seq.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/string.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/tags.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/stringify/stringifyDocument.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/errors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 2,
+    "attributed": 2,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/lib/verified-dsh.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/health.js:21:18",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/health.js:24:24",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 9,
+      "events": 2,
+      "tools": 23,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 2,
+      "attributed": 2,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 6,
+      "attributed": 6
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 124
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 2,
+      "attributed": 2
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 28,
+      "tools_succeeded": 24,
+      "events_attempted": 3,
+      "events_succeeded": 2
+    }
+  ],
+  "observations": [
+    {
+      "kind": "exec",
+      "phase": "invoke",
+      "path": "/usr/bin/ssh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/vps-manager/audit",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/vps-manager/bin/dsh-vps-proxy",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/vps-manager/logs",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/vps-manager/logs",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/vps-manager/recipes",
+      "count": 3,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [
+      "/usr/bin/ssh"
+    ],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-vps-manager@0.8.6 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:35:34.320Z"
+  }
+}

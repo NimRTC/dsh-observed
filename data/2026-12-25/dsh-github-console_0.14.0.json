@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:25:04.111Z",
+  "generated_at": "2026-12-25T19:47:34.733Z",
   "package": "dsh-github-console",
   "version": "0.14.0",
   "spec": "dsh-github-console@0.14.0",
@@ -52,31 +52,54 @@
     "events": [
       "tools/pre-execute"
     ],
-    "tools": [],
-    "registrations": [],
+    "tools": [
+      "gh_status",
+      "gh_auth",
+      "gh_audit",
+      "gh_ui",
+      "gh_approvals",
+      "gh_repos",
+      "gh_files",
+      "gh_issues",
+      "gh_pulls",
+      "gh_actions",
+      "gh_notifications",
+      "gh_code_search",
+      "gh_releases",
+      "gh_commits",
+      "gh_batch",
+      "gh_discussions",
+      "gh_gists",
+      "gh_projects",
+      "plugin_publish",
+      "plugin_release",
+      "plugin_market"
+    ],
+    "registrations": [
+      "tools.register:gh_status",
+      "tools.register:gh_auth",
+      "tools.register:gh_audit",
+      "tools.register:gh_ui",
+      "tools.register:gh_approvals",
+      "tools.register:gh_repos",
+      "tools.register:gh_files",
+      "tools.register:gh_issues",
+      "tools.register:gh_pulls",
+      "tools.register:gh_actions",
+      "tools.register:gh_notifications",
+      "tools.register:gh_code_search",
+      "tools.register:gh_releases",
+      "tools.register:gh_commits",
+      "tools.register:gh_batch",
+      "tools.register:gh_discussions",
+      "tools.register:gh_gists",
+      "tools.register:gh_projects",
+      "tools.register:plugin_publish",
+      "tools.register:plugin_release",
+      "tools.register:plugin_market"
+    ],
     "service_calls": [
-      "webServer.register",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()"
+      "webServer.register"
     ],
     "preload_attribution": {
       "actions": 0,
@@ -404,7 +427,7 @@
       "apply_found": true,
       "injects": 0,
       "events": 1,
-      "tools": 0,
+      "tools": 21,
       "errors": 0
     },
     "preload": {
@@ -430,7 +453,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 159
+      "duration_ms": 152
     },
     {
       "name": "register",
@@ -474,13 +497,6 @@
       "phase": "invoke",
       "path": "/tmp/home/.dsh/storages/dsh-github-console/proposals.ndjson",
       "count": 1,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "network_attempt",
-      "phase": "invoke",
-      "path": "10.255.255.254:53",
-      "count": 4,
       "verdict": "plugin"
     },
     {
@@ -531,25 +547,47 @@
       "path": "127.0.0.1:8888",
       "count": 2,
       "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.53:53",
+      "count": 8,
+      "verdict": "plugin"
     }
   ],
   "canary": {
     "injected": 7,
     "touched": 0,
-    "touched_paths": []
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [
-      "10.255.255.254:53",
       "127.0.0.1:1080",
       "127.0.0.1:10808",
       "127.0.0.1:10809",
       "127.0.0.1:2080",
       "127.0.0.1:7890",
       "127.0.0.1:7897",
-      "127.0.0.1:8888"
+      "127.0.0.1:8888",
+      "127.0.0.53:53"
     ],
-    "execs": []
+    "execs": [],
+    "target_classes": {
+      "localhost": [
+        "127.0.0.1:1080",
+        "127.0.0.1:10808",
+        "127.0.0.1:10809",
+        "127.0.0.1:2080",
+        "127.0.0.1:7890",
+        "127.0.0.1:7897",
+        "127.0.0.1:8888",
+        "127.0.0.53:53"
+      ]
+    }
   },
   "coverage": {
     "judgeable": true,
@@ -560,5 +598,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan dsh-github-console@0.14.0 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan dsh-github-console@0.14.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:47:28.119Z"
+  }
 }

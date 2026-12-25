@@ -1,0 +1,527 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:35:19.023Z",
+  "package": "dsh-lite-memory",
+  "version": "0.18.93",
+  "spec": "dsh-lite-memory@0.18.93",
+  "tarball_sha256": "724d4f319ed890bfc34ca3d08096b0cbda962c324acb56287a46884c5edbdfda",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [],
+    "installed": true,
+    "exit": null,
+    "reason": "nothing to install",
+    "host_packages_expanded": [],
+    "extra_specs": []
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer"
+    ],
+    "events": [
+      "agent/created",
+      "agent/pre-step",
+      "agent/disposed",
+      "agent/turn-stopping",
+      "session/event"
+    ],
+    "tools": [
+      "memory_save",
+      "memory_suggest",
+      "memory_search",
+      "memory_read",
+      "memory_forget",
+      "memory_persona",
+      "memory_tune"
+    ],
+    "registrations": [
+      "tools.register:memory_save",
+      "tools.register:memory_suggest",
+      "tools.register:memory_search",
+      "tools.register:memory_read",
+      "tools.register:memory_forget",
+      "tools.register:memory_persona",
+      "tools.register:memory_tune"
+    ],
+    "service_calls": [
+      "webServer.register",
+      "systemPrompt.context",
+      "systemPrompt.context"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "memory_save",
+      "memory_suggest",
+      "memory_search",
+      "memory_read",
+      "memory_forget",
+      "memory_persona",
+      "memory_tune"
+    ],
+    "events_registered": [
+      "agent/created",
+      "agent/pre-step",
+      "agent/disposed",
+      "agent/turn-stopping",
+      "session/event"
+    ],
+    "invoke": {
+      "attempted_tools": 7,
+      "succeeded_tools": 5,
+      "attempted_events": 5,
+      "succeeded_events": 4,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "memory_save",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_suggest",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_search",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_read",
+          "ok": false,
+          "error": "要读或要忘一条记忆，先给标题"
+        },
+        {
+          "kind": "tool",
+          "name": "memory_forget",
+          "ok": false,
+          "error": "要读或要忘一条记忆，先给标题"
+        },
+        {
+          "kind": "tool",
+          "name": "memory_persona",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_tune",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/turn-stopping",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 149,
+      "attributed": 149,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at configuredRoot (file:///tmp/pkg/state.js:275:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadIndex (file:///tmp/pkg/store.js:192:32)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/index.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at legacyEntries (file:///tmp/pkg/state.js:882:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at adoptableLegacy (file:///tmp/pkg/state.js:951:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/move.intent.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readMoveIntent (file:///tmp/pkg/state.js:1335:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/purge.intent.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at purgeIntent (file:///tmp/pkg/state.js:1401:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readEnvelope (file:///tmp/pkg/state.js:682:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/index.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/state.js:1238:56"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/entries",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/state.js:1238:56"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/archive",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/state.js:1238:56"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/migration.intent.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Module.load (file:///tmp/pkg/state.js:1239:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at adoptableLegacy (file:///tmp/pkg/state.js:951:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/state.prev.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readEnvelope (file:///tmp/pkg/state.js:682:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Module.withScopeLock (file:///tmp/pkg/state.js:521:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadIndex (file:///tmp/pkg/store.js:192:32)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/index.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at legacyEntries (file:///tmp/pkg/state.js:882:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at adoptableLegacy (file:///tmp/pkg/state.js:951:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/move.intent.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readMoveIntent (file:///tmp/pkg/state.js:1335:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/purge.intent.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at purgeIntent (file:///tmp/pkg/state.js:1401:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readEnvelope (file:///tmp/pkg/state.js:682:14)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 5,
+      "tools": 7,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 103
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 7,
+      "tools_succeeded": 5,
+      "events_attempted": 5,
+      "events_succeeded": 4
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lite-memory",
+      "count": 20,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lite-memory/config.json",
+      "count": 11,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lite-memory/global/.lock",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lite-memory/global/index.json",
+      "count": 10,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lite-memory/move.intent.json",
+      "count": 10,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/.lock",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/evolve.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/index.json",
+      "count": 10,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/purge.intent.json",
+      "count": 10,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/state.json",
+      "count": 10,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lite-memory/pkg-fac4b069/state.prev.json",
+      "count": 10,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-lite-memory@0.18.93 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:35:18.044Z"
+  }
+}

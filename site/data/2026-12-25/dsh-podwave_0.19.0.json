@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:18:25.248Z",
+  "generated_at": "2026-12-25T19:43:56.838Z",
   "package": "dsh-podwave",
   "version": "0.19.0",
   "spec": "dsh-podwave@0.19.0",
@@ -45,8 +45,8 @@
       "workspaceRegistry.list()"
     ],
     "preload_attribution": {
-      "actions": 102,
-      "attributed": 102,
+      "actions": 46,
+      "attributed": 46,
       "sample": [
         {
           "kind": "file_read",
@@ -68,6 +68,62 @@
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at load (file:///tmp/pkg/src/jobs.js:53:32)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/opt/hostedtoolcache/node/22.24.0/x64/bin/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/snap/bin/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/home/runner/.local/bin/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/opt/pipx_bin/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/home/runner/.cargo/bin/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/home/runner/.config/composer/vendor/bin/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/usr/local/.ghcup/bin/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/home/runner/.dotnet/tools/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
         },
         {
           "kind": "file_read",
@@ -127,63 +183,7 @@
         },
         {
           "kind": "file_read",
-          "detail": "/usr/lib/wsl/lib/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/mnt/c/Program Files/cursor/resources/app/node_modules/@vscode/ripgrep/bin/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/mnt/c/Program Files/Eclipse Adoptium/jdk-17.0.18.8-hotspot/bin/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/mnt/c/WINDOWS/system32/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/mnt/c/WINDOWS/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/mnt/c/WINDOWS/System32/Wbem/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/mnt/c/WINDOWS/System32/OpenSSH/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/ffmpeg",
+          "detail": "/snap/bin/ffmpeg",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
@@ -213,8 +213,8 @@
       "details": []
     },
     "preload_attribution": {
-      "actions": 103,
-      "attributed": 103,
+      "actions": 47,
+      "attributed": 47,
       "sample": [
         {
           "kind": "file_read",
@@ -247,6 +247,62 @@
         },
         {
           "kind": "file_read",
+          "detail": "/opt/hostedtoolcache/node/22.24.0/x64/bin/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/snap/bin/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/home/runner/.local/bin/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/opt/pipx_bin/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/home/runner/.cargo/bin/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/home/runner/.config/composer/vendor/bin/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/usr/local/.ghcup/bin/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/home/runner/.dotnet/tools/ffmpeg",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+        },
+        {
+          "kind": "file_read",
           "detail": "/usr/local/sbin/ffmpeg",
           "attributed": true,
           "attributed_to": "plugin",
@@ -300,62 +356,6 @@
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/usr/lib/wsl/lib/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/mnt/c/Program Files/cursor/resources/app/node_modules/@vscode/ripgrep/bin/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/mnt/c/Program Files/Eclipse Adoptium/jdk-17.0.18.8-hotspot/bin/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/mnt/c/WINDOWS/system32/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/mnt/c/WINDOWS/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/mnt/c/WINDOWS/System32/Wbem/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-        },
-        {
-          "kind": "file_read",
-          "detail": "/mnt/c/WINDOWS/System32/OpenSSH/ffmpeg",
-          "attributed": true,
-          "attributed_to": "plugin",
-          "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
         }
       ]
     },
@@ -367,8 +367,8 @@
     "ran": true,
     "exit": 0,
     "completed": true,
-    "actions": 102,
-    "attributed": 102,
+    "actions": 46,
+    "attributed": 46,
     "attribution_rate": 1,
     "kinds": [
       "file_read"
@@ -394,6 +394,62 @@
         "attributed": true,
         "attributed_to": "plugin",
         "frame": "at load (file:///tmp/pkg/src/jobs.js:53:32)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/opt/hostedtoolcache/node/22.24.0/x64/bin/ffmpeg",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/snap/bin/ffmpeg",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/home/runner/.local/bin/ffmpeg",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/opt/pipx_bin/ffmpeg",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/home/runner/.cargo/bin/ffmpeg",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/home/runner/.config/composer/vendor/bin/ffmpeg",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/usr/local/.ghcup/bin/ffmpeg",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/home/runner/.dotnet/tools/ffmpeg",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
       },
       {
         "kind": "file_read",
@@ -453,63 +509,7 @@
       },
       {
         "kind": "file_read",
-        "detail": "/usr/lib/wsl/lib/ffmpeg",
-        "attributed": true,
-        "attributed_to": "plugin",
-        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-      },
-      {
-        "kind": "file_read",
-        "detail": "/mnt/c/Program Files/cursor/resources/app/node_modules/@vscode/ripgrep/bin/ffmpeg",
-        "attributed": true,
-        "attributed_to": "plugin",
-        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-      },
-      {
-        "kind": "file_read",
-        "detail": "/mnt/c/Program Files/Eclipse Adoptium/jdk-17.0.18.8-hotspot/bin/ffmpeg",
-        "attributed": true,
-        "attributed_to": "plugin",
-        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-      },
-      {
-        "kind": "file_read",
-        "detail": "/mnt/c/WINDOWS/system32/ffmpeg",
-        "attributed": true,
-        "attributed_to": "plugin",
-        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-      },
-      {
-        "kind": "file_read",
-        "detail": "/mnt/c/WINDOWS/ffmpeg",
-        "attributed": true,
-        "attributed_to": "plugin",
-        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-      },
-      {
-        "kind": "file_read",
-        "detail": "/mnt/c/WINDOWS/System32/Wbem/ffmpeg",
-        "attributed": true,
-        "attributed_to": "plugin",
-        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-      },
-      {
-        "kind": "file_read",
-        "detail": "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/ffmpeg",
-        "attributed": true,
-        "attributed_to": "plugin",
-        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-      },
-      {
-        "kind": "file_read",
-        "detail": "/mnt/c/WINDOWS/System32/OpenSSH/ffmpeg",
-        "attributed": true,
-        "attributed_to": "plugin",
-        "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
-      },
-      {
-        "kind": "file_read",
-        "detail": "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/ffmpeg",
+        "detail": "/snap/bin/ffmpeg",
         "attributed": true,
         "attributed_to": "plugin",
         "frame": "at findExecutable (file:///tmp/pkg/src/platform.js:46:18)"
@@ -528,13 +528,13 @@
     },
     "preload": {
       "completed": true,
-      "actions": 102,
-      "attributed": 102,
+      "actions": 46,
+      "attributed": 46,
       "attribution_rate": 1
     },
     "preload_during_apply": {
-      "actions": 102,
-      "attributed": 102
+      "actions": 46,
+      "attributed": 46
     },
     "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
   },
@@ -549,7 +549,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 362
+      "duration_ms": 333
     },
     {
       "name": "register",
@@ -565,8 +565,8 @@
       "ran": true,
       "exit": 0,
       "level": "L1-preload",
-      "actions": 102,
-      "attributed": 102
+      "actions": 46,
+      "attributed": 46
     },
     {
       "name": "invoke",
@@ -643,11 +643,15 @@
   "canary": {
     "injected": 7,
     "touched": 0,
-    "touched_paths": []
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
-    "execs": []
+    "execs": [],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": true,
@@ -656,5 +660,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan dsh-podwave@0.19.0 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan dsh-podwave@0.19.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:43:53.650Z"
+  }
 }

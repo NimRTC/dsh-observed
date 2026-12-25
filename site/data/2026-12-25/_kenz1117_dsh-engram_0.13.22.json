@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:10:52.588Z",
+  "generated_at": "2026-12-25T19:42:59.641Z",
   "package": "@kenz1117/dsh-engram",
   "version": "0.13.22",
   "spec": "@kenz1117/dsh-engram@0.13.22",
@@ -33,7 +33,7 @@
     ],
     "installed": true,
     "exit": 1,
-    "reason": "npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-24T22_09_58_799Z-debug-0.log | recovered via per-spec fallback",
+    "reason": "npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-25T19_42_14_597Z-debug-0.log | recovered via per-spec fallback",
     "host_packages_expanded": [
       "@deepseek-ai/cordis",
       "@deepseek-ai/dsh-agent",
@@ -165,34 +165,59 @@
       "agent/pre-step",
       "session/disposed"
     ],
-    "tools": [],
-    "registrations": [],
+    "tools": [
+      "engram_save",
+      "engram_search",
+      "engram_facts",
+      "engram_assess",
+      "engram_timeline",
+      "engram_episode_timeline",
+      "engram_update",
+      "engram_forget",
+      "engram_report",
+      "engram_review_queue",
+      "engram_review",
+      "engram_stats",
+      "engram_export",
+      "engram_import",
+      "engram_distill",
+      "engram_reflect",
+      "engram_examine",
+      "engram_neighbors",
+      "engram_tour",
+      "engram_audit_forgotten",
+      "engram_ingest_history",
+      "engram_profile_edit",
+      "engram_language_guide"
+    ],
+    "registrations": [
+      "tools.register:engram_save",
+      "tools.register:engram_search",
+      "tools.register:engram_facts",
+      "tools.register:engram_assess",
+      "tools.register:engram_timeline",
+      "tools.register:engram_episode_timeline",
+      "tools.register:engram_update",
+      "tools.register:engram_forget",
+      "tools.register:engram_report",
+      "tools.register:engram_review_queue",
+      "tools.register:engram_review",
+      "tools.register:engram_stats",
+      "tools.register:engram_export",
+      "tools.register:engram_import",
+      "tools.register:engram_distill",
+      "tools.register:engram_reflect",
+      "tools.register:engram_examine",
+      "tools.register:engram_neighbors",
+      "tools.register:engram_tour",
+      "tools.register:engram_audit_forgotten",
+      "tools.register:engram_ingest_history",
+      "tools.register:engram_profile_edit",
+      "tools.register:engram_language_guide"
+    ],
     "service_calls": [
       "settings.describe",
       "settings.describe()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
       "webServer.register",
       "workspaceRegistry.list",
       "workspaceRegistry.list()",
@@ -429,7 +454,7 @@
       "apply_found": true,
       "injects": 1,
       "events": 2,
-      "tools": 0,
+      "tools": 23,
       "errors": 0
     },
     "preload": {
@@ -457,7 +482,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 151
+      "duration_ms": 108
     },
     {
       "name": "register",
@@ -499,21 +524,21 @@
     {
       "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/engram/exports/engram-project-2026-12-24T22-10-52.570Z.md",
+      "path": "/tmp/home/.dsh/engram/exports/engram-project-2026-12-25T19-42-59.623Z.md",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/engram/exports/engram-shared-2026-12-24T22-10-52.572Z.md",
+      "path": "/tmp/home/.dsh/engram/exports/engram-shared-2026-12-25T19-42-59.624Z.md",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "invoke",
-      "path": "/tmp/home/.dsh/engram/exports/engram-user-2026-12-24T22-10-52.569Z.md",
+      "path": "/tmp/home/.dsh/engram/exports/engram-user-2026-12-25T19-42-59.621Z.md",
       "count": 1,
       "verdict": "plugin"
     },
@@ -689,11 +714,15 @@
   "canary": {
     "injected": 7,
     "touched": 0,
-    "touched_paths": []
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
-    "execs": []
+    "execs": [],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": true,
@@ -704,5 +733,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan @kenz1117/dsh-engram@0.13.22 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan @kenz1117/dsh-engram@0.13.22 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:41:58.071Z"
+  }
 }

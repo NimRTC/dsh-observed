@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:18:53.544Z",
+  "generated_at": "2026-12-25T19:44:00.812Z",
   "package": "dsh-dafeiyu-life",
   "version": "2.8.6",
   "spec": "dsh-dafeiyu-life@2.8.6",
@@ -23,7 +23,7 @@
     ],
     "installed": true,
     "exit": 1,
-    "reason": "npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-24T22_18_43_845Z-debug-0.log | recovered via per-spec fallback",
+    "reason": "npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-25T19_43_50_201Z-debug-0.log | recovered via per-spec fallback",
     "host_packages_expanded": [
       "@deepseek-ai/dsh-tools",
       "@deepseek-ai/schemastery",
@@ -82,58 +82,105 @@
       "dshGo"
     ],
     "events": [],
-    "tools": [],
-    "registrations": [],
+    "tools": [
+      "bili_whoami",
+      "bili_video_like",
+      "bili_video_info",
+      "bili_comment_thread",
+      "bili_danmaku",
+      "bili_video_zones",
+      "bili_hot_videos",
+      "bili_hot_buzzwords",
+      "bili_weekly_hot",
+      "bili_rank",
+      "bili_user_info",
+      "bili_creator_relation_status",
+      "bili_user_videos",
+      "bili_user_dynamics",
+      "bili_favorite_lists",
+      "bili_favorite_content",
+      "bili_unread_messages",
+      "bili_read_dm",
+      "bili_received_replies",
+      "bili_dynamic_comment_context",
+      "bili_received_at_and_likes",
+      "bili_watch_video",
+      "bili_life_consider_video",
+      "bili_video_revisit_moment",
+      "bili_video_collect_manual",
+      "bili_follow_creator_manual",
+      "bili_unfollow_creator_manual",
+      "bili_comment_manual",
+      "bili_dynamic_comment_manual",
+      "bili_send_message_manual",
+      "bili_dm_contact_lookup",
+      "bili_reply_existing_dm_manual",
+      "bili_growth_recall",
+      "bili_experience_recall",
+      "bili_search",
+      "bili_home_recommendations",
+      "bili_subtitle",
+      "bili_comments",
+      "bili_reply",
+      "bili_status",
+      "bili_run",
+      "bili_login_start",
+      "bili_login_poll",
+      "bili_setup",
+      "bili_config"
+    ],
+    "registrations": [
+      "tools.register:bili_whoami",
+      "tools.register:bili_video_like",
+      "tools.register:bili_video_info",
+      "tools.register:bili_comment_thread",
+      "tools.register:bili_danmaku",
+      "tools.register:bili_video_zones",
+      "tools.register:bili_hot_videos",
+      "tools.register:bili_hot_buzzwords",
+      "tools.register:bili_weekly_hot",
+      "tools.register:bili_rank",
+      "tools.register:bili_user_info",
+      "tools.register:bili_creator_relation_status",
+      "tools.register:bili_user_videos",
+      "tools.register:bili_user_dynamics",
+      "tools.register:bili_favorite_lists",
+      "tools.register:bili_favorite_content",
+      "tools.register:bili_unread_messages",
+      "tools.register:bili_read_dm",
+      "tools.register:bili_received_replies",
+      "tools.register:bili_dynamic_comment_context",
+      "tools.register:bili_received_at_and_likes",
+      "tools.register:bili_watch_video",
+      "tools.register:bili_life_consider_video",
+      "tools.register:bili_video_revisit_moment",
+      "tools.register:bili_video_collect_manual",
+      "tools.register:bili_follow_creator_manual",
+      "tools.register:bili_unfollow_creator_manual",
+      "tools.register:bili_comment_manual",
+      "tools.register:bili_dynamic_comment_manual",
+      "tools.register:bili_send_message_manual",
+      "tools.register:bili_dm_contact_lookup",
+      "tools.register:bili_reply_existing_dm_manual",
+      "tools.register:bili_growth_recall",
+      "tools.register:bili_experience_recall",
+      "tools.register:bili_search",
+      "tools.register:bili_home_recommendations",
+      "tools.register:bili_subtitle",
+      "tools.register:bili_comments",
+      "tools.register:bili_reply",
+      "tools.register:bili_status",
+      "tools.register:bili_run",
+      "tools.register:bili_login_start",
+      "tools.register:bili_login_poll",
+      "tools.register:bili_setup",
+      "tools.register:bili_config"
+    ],
     "service_calls": [
       "settings.describe",
       "settings.describe()",
       "agentDefaultModel.currentSelection",
       "agentDefaultModel.currentSelection",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
       "agentDefaultModel.currentSelection",
       "agentDefaultModel.currentSelection",
       "agentDefaultModel.currentSelection",
@@ -313,21 +360,21 @@
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/character-identity.json.5.c86e0f90-d5c7-48a0-951e-6daaccce3a06.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/character-identity.json.5.dc8f10a2-3980-449f-bb21-0e9abdf4364c.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at atomic (file:///tmp/pkg/lib/account-binding.mjs:29:7)"
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/account-binding.json.5.d2a2ec84-e607-4407-92b6-7e174f18d3c5.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/account-binding.json.5.ca3d986a-111d-479a-a98e-6999a718eecc.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at atomic (file:///tmp/pkg/lib/account-binding.mjs:29:7)"
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/first-start-v1.json.69e5dd7f-5478-454e-9886-e7cf208a2dd7.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/first-start-v1.json.c5972d49-fad3-4966-95d0-63a4d197b437.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at save (file:///tmp/pkg/lib/first-start.mjs:14:5)"
@@ -341,98 +388,98 @@
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/.bili-duty-video-vision.json.9a52bfbe-31ea-4230-ba38-8cd5121028db.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/.bili-duty-video-vision.json.0c29b928-d07c-4638-bfd0-4dda6410e839.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at syncVideoVisionState (file:///tmp/pkg/index.js:1957:210)"
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/mcp_server.py.2a7ad47e-408d-47f8-b81b-b3870d404824.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/mcp_server.py.06d131ca-de41-4613-bf24-b3ff2785305f.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/.shipped-mcp_server.py.sha.47c3fa35-5cfe-4845-86a2-d99c18f1f17e.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/.shipped-mcp_server.py.sha.102a53f3-b60b-43c0-9944-415f6fa00760.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/read_action_gate.py.9d3e549e-d86c-4434-ade7-0cd5688fcf8f.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/read_action_gate.py.26a844a2-887c-4567-8c32-17a24ced0e90.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/.shipped-read_action_gate.py.sha.b7dfe53a-52fb-4f7f-b8f2-eb9b2659307c.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/.shipped-read_action_gate.py.sha.9f5039e4-2eca-4dcc-83f2-c2faaf8cee11.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/shared_read_budget.py.b8238e9a-d08d-4440-a9ef-d570a39b9622.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/shared_read_budget.py.e2d330ed-0d97-488d-a6ed-7382e4faad62.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/.shipped-shared_read_budget.py.sha.10d88e15-1b6d-4bb0-b5ea-ea91011a7ea4.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/.shipped-shared_read_budget.py.sha.68d5d3f8-5292-4a57-b2eb-5284d39da400.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/life_metadata_diagnostics.py.b5d8ed5c-671c-43e1-9b97-5ea7a7aee92a.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/life_metadata_diagnostics.py.4d0eac06-9a49-4a3c-8fc1-3727e3b31c79.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/.shipped-life_metadata_diagnostics.py.sha.0113da7e-30e4-4d40-8f43-6d461fedcd34.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/.shipped-life_metadata_diagnostics.py.sha.14e89957-7194-4645-bfef-ce65899e9d72.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/outbound_action_gate.py.f97ebdf5-b1c4-44b2-8efd-f3e61ce5b26d.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/outbound_action_gate.py.3c0b3b4b-f4b9-40dd-87a5-8b26367941dd.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/.shipped-outbound_action_gate.py.sha.a90a9b88-6eb4-4672-b21a-e72427288595.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/.shipped-outbound_action_gate.py.sha.e006fabd-3d43-4042-a534-37f76d465ad5.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/vision_fallback_evidence.py.115c1b47-6478-4991-a8a5-31318ecf9be2.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/vision_fallback_evidence.py.6d1f3b6e-58ad-4e92-b2b6-53f6a0ef5bdb.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/.shipped-vision_fallback_evidence.py.sha.ba9ad33c-25c0-48ef-afa0-9d98748d2ea5.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/.shipped-vision_fallback_evidence.py.sha.b5b8f5dc-5b73-46dc-aa95-966d5b825d3e.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
         },
         {
           "kind": "file_read",
-          "detail": "/tmp/home/.dsh/bili-duty/home_recommendations.py.90053007-1467-4c06-a7ba-11a304bb19c2.tmp",
+          "detail": "/tmp/home/.dsh/bili-duty/home_recommendations.py.1e9222fc-5974-4d27-a3d3-0828bf1c3a05.tmp",
           "attributed": true,
           "attributed_to": "plugin",
           "frame": "at writeJsonBytes (file:///tmp/pkg/lib/state.mjs:101:84)"
@@ -514,7 +561,7 @@
       "apply_found": true,
       "injects": 1,
       "events": 0,
-      "tools": 0,
+      "tools": 45,
       "errors": 0
     },
     "preload": {
@@ -540,7 +587,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 516
+      "duration_ms": 437
     },
     {
       "name": "register",
@@ -625,7 +672,7 @@
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.bili-duty-video-vision.json.9a52bfbe-31ea-4230-ba38-8cd5121028db.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.bili-duty-video-vision.json.0c29b928-d07c-4638-bfd0-4dda6410e839.tmp",
       "count": 1,
       "verdict": "plugin"
     },
@@ -653,133 +700,133 @@
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-adaptive_video.py.sha.978966ea-8d92-4e86-96e2-f31e5cf14550.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-adaptive_video.py.sha.373353a7-0b2c-463d-a630-be60c3770e51.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-asr.py.sha.2deb44a9-48a8-4803-a742-d2cf97c3a193.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-asr.py.sha.9adab65f-7057-47cc-9b69-1f4bd61bcf9f.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-comment_meme_rules_default.json.sha.39463f9e-b11e-464b-b8f6-6bf82ae968d2.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-comment_meme_rules_default.json.sha.7c2bacb8-788e-4337-8226-89e7db7a8b21.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-comment_meme_search.py.sha.898b56db-67d9-4536-801d-fb1ee13bc35e.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-comment_meme_search.py.sha.65907bff-5f49-43c0-9836-ba017355d43f.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-comment_memes.py.sha.ee7c0239-4c5d-4cb1-a664-b8de4c6b6edc.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-comment_memes.py.sha.3078d981-f5a7-4d6b-88ff-a2ad62ab7fe0.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-favops.py.sha.e1d5fab8-5958-4074-964e-08338c85eac2.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-favops.py.sha.0ab40675-72f1-432c-9b1c-be8de48e7748.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-frame_ocr.py.sha.fcdfd9a6-d7f0-4152-9ed0-1d70d515c985.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-frame_ocr.py.sha.53dd68af-40f6-4745-b38f-bf9380535b22.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-home_recommendations.py.sha.a4824364-9450-4df6-93f0-8cc52cd5aa5c.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-home_recommendations.py.sha.18b93348-800e-4756-abc5-253ab1bf0296.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-life_metadata_diagnostics.py.sha.0113da7e-30e4-4d40-8f43-6d461fedcd34.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-life_metadata_diagnostics.py.sha.14e89957-7194-4645-bfef-ce65899e9d72.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-mcp_server.py.sha.47c3fa35-5cfe-4845-86a2-d99c18f1f17e.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-mcp_server.py.sha.102a53f3-b60b-43c0-9944-415f6fa00760.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-outbound_action_gate.py.sha.a90a9b88-6eb4-4672-b21a-e72427288595.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-outbound_action_gate.py.sha.e006fabd-3d43-4042-a534-37f76d465ad5.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-preview_vision.py.sha.998b46ae-9da3-481b-b190-8337c9997fa9.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-preview_vision.py.sha.c3d6c7be-0b16-4388-939e-d23d0b98b72c.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-read_action_gate.py.sha.b7dfe53a-52fb-4f7f-b8f2-eb9b2659307c.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-read_action_gate.py.sha.9f5039e4-2eca-4dcc-83f2-c2faaf8cee11.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-shared_read_budget.py.sha.10d88e15-1b6d-4bb0-b5ea-ea91011a7ea4.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-shared_read_budget.py.sha.68d5d3f8-5292-4a57-b2eb-5284d39da400.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-video_heat_signal.py.sha.af7f4235-f3c2-4a2b-83d9-d49b2bdd2323.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-video_heat_signal.py.sha.b3f8e189-c97f-4a8e-b1aa-def0b8b9c2d8.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-video_traffic.py.sha.20b43e37-244f-4acd-9da0-cdb0490be3c1.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-video_traffic.py.sha.45c73260-b2a1-470a-b8fa-5f7ce55e1f94.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-vision_dsh.py.sha.d914d5d1-8bf4-4154-a685-38bb2bbbe15c.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-vision_dsh.py.sha.32493fbb-30fa-4be5-b51f-c323da8f2b29.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/.shipped-vision_fallback_evidence.py.sha.ba9ad33c-25c0-48ef-afa0-9d98748d2ea5.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/.shipped-vision_fallback_evidence.py.sha.b5b8f5dc-5b73-46dc-aa95-966d5b825d3e.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/account-binding.json.5.d2a2ec84-e607-4407-92b6-7e174f18d3c5.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/account-binding.json.5.ca3d986a-111d-479a-a98e-6999a718eecc.tmp",
       "count": 1,
       "verdict": "plugin"
     },
@@ -807,21 +854,21 @@
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/adaptive_video.py.74bc108e-3142-4126-9650-ec50babdc323.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/adaptive_video.py.a74c3617-c08d-4251-9dad-56656ebd3af0.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/asr.py.9613b021-0b0b-4f67-9f39-b3b333489418.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/asr.py.b5637c10-68ea-4636-9b78-a77365f9d953.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/character-identity.json.5.c86e0f90-d5c7-48a0-951e-6daaccce3a06.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/character-identity.json.5.dc8f10a2-3980-449f-bb21-0e9abdf4364c.tmp",
       "count": 1,
       "verdict": "plugin"
     },
@@ -835,21 +882,21 @@
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/comment_meme_rules_default.json.00522549-1807-4584-b706-e64ea5ebfd51.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/comment_meme_rules_default.json.eb98bfa9-3954-42d7-b1dc-a5a3e00f38d3.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/comment_meme_search.py.f9661399-f0c0-4dd5-9154-9f72fcc1c1c5.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/comment_meme_search.py.193c7612-89c2-4f04-9632-044b6a42d460.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/comment_memes.py.61329a3e-a6f0-4ce2-ad1f-9a31a7be81a4.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/comment_memes.py.8574a3c2-93bc-4c62-92f3-7f631657e1de.tmp",
       "count": 1,
       "verdict": "plugin"
     },
@@ -870,7 +917,7 @@
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/config.json.000eb6e1-c61f-44c0-a337-facc05b2e5d0.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/config.json.706f912c-3b61-4e79-adb4-c2a9d5e92fad.tmp",
       "count": 1,
       "verdict": "plugin"
     },
@@ -891,7 +938,7 @@
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/favops.py.9114836c-0139-4cca-b9d9-15df3abc6aef.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/favops.py.d98e7ed9-6646-42c4-a50c-14b1275c7d39.tmp",
       "count": 1,
       "verdict": "plugin"
     },
@@ -905,35 +952,35 @@
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/first-start-v1.json.69e5dd7f-5478-454e-9886-e7cf208a2dd7.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/first-start-v1.json.c5972d49-fad3-4966-95d0-63a4d197b437.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/frame_ocr.py.65f8308d-0c1d-4f22-a58e-b7bc2826a225.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/frame_ocr.py.c5a3da4b-bc2d-4ef9-9a4f-e55d7b843018.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/home_recommendations.py.90053007-1467-4c06-a7ba-11a304bb19c2.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/home_recommendations.py.1e9222fc-5974-4d27-a3d3-0828bf1c3a05.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/life_metadata_diagnostics.py.b5d8ed5c-671c-43e1-9b97-5ea7a7aee92a.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/life_metadata_diagnostics.py.4d0eac06-9a49-4a3c-8fc1-3727e3b31c79.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/life-memory/episodic.json.75dcb4a0-b42f-4e2b-811d-79605d814f04.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/life-memory/episodic.json.98c96ae1-d343-4b17-ac0f-bcc92f72f8db.tmp",
       "count": 1,
       "verdict": "plugin"
     },
@@ -961,7 +1008,7 @@
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/mcp_server.py.2a7ad47e-408d-47f8-b81b-b3870d404824.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/mcp_server.py.06d131ca-de41-4613-bf24-b3ff2785305f.tmp",
       "count": 1,
       "verdict": "plugin"
     },
@@ -975,7 +1022,7 @@
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/outbound_action_gate.py.f97ebdf5-b1c4-44b2-8efd-f3e61ce5b26d.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/outbound_action_gate.py.3c0b3b4b-f4b9-40dd-87a5-8b26367941dd.tmp",
       "count": 1,
       "verdict": "plugin"
     },
@@ -989,28 +1036,28 @@
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/personality-evolution/v1.json.5.1a93f04a0aeda.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/personality-evolution/v1.json.5.78f6f459991f1.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/preview_vision.py.50df9682-76b5-4863-916a-1cf2b880db80.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/preview_vision.py.e938c5c3-5478-4e54-8690-cfa411661cbf.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/read_action_gate.py.9d3e549e-d86c-4434-ade7-0cd5688fcf8f.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/read_action_gate.py.26a844a2-887c-4567-8c32-17a24ced0e90.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/runtime-scheduler-snapshot.json.1b4252aa-609e-4e6d-96b0-db3175aff59d.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/runtime-scheduler-snapshot.json.ff85ac96-9f94-44f5-9da5-e6af60165e0e.tmp",
       "count": 1,
       "verdict": "plugin"
     },
@@ -1031,35 +1078,35 @@
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/shared_read_budget.py.b8238e9a-d08d-4440-a9ef-d570a39b9622.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/shared_read_budget.py.e2d330ed-0d97-488d-a6ed-7382e4faad62.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/video_heat_signal.py.e6273f35-4112-4b5c-96de-3bda758f6594.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/video_heat_signal.py.e7bd140b-f0ef-47e1-9787-2dbdc6dcefa1.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/video_traffic.py.39d8ffd9-24c8-4b2b-a1c6-9079faa7855d.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/video_traffic.py.f4000ef3-3d61-42f3-85b2-bb6c9a2d2f30.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/vision_dsh.py.48af4290-b7e2-40e6-b9e6-8d4c28de2f18.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/vision_dsh.py.651bafb6-f99d-4f06-bdf5-a6df63f74ac7.tmp",
       "count": 1,
       "verdict": "plugin"
     },
     {
       "kind": "file_read",
       "phase": "load",
-      "path": "/tmp/home/.dsh/bili-duty/vision_fallback_evidence.py.115c1b47-6478-4991-a8a5-31318ecf9be2.tmp",
+      "path": "/tmp/home/.dsh/bili-duty/vision_fallback_evidence.py.6d1f3b6e-58ad-4e92-b2b6-53f6a0ef5bdb.tmp",
       "count": 1,
       "verdict": "plugin"
     },
@@ -1081,11 +1128,15 @@
   "canary": {
     "injected": 7,
     "touched": 0,
-    "touched_paths": []
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
-    "execs": []
+    "execs": [],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": true,
@@ -1095,5 +1146,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan dsh-dafeiyu-life@2.8.6 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan dsh-dafeiyu-life@2.8.6 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:43:43.556Z"
+  }
 }

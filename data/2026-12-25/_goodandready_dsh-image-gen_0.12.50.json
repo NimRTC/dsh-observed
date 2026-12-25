@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:11:39.700Z",
+  "generated_at": "2026-12-25T19:43:19.279Z",
   "package": "@goodandready/dsh-image-gen",
   "version": "0.12.50",
   "spec": "@goodandready/dsh-image-gen@0.12.50",
@@ -92,8 +92,18 @@
       "chat/message",
       "message"
     ],
-    "tools": [],
-    "registrations": [],
+    "tools": [
+      "image",
+      "generate_image",
+      "edit_image",
+      "inspect_image_quality"
+    ],
+    "registrations": [
+      "commands.register:image",
+      "tools.register:generate_image",
+      "tools.register:edit_image",
+      "tools.register:inspect_image_quality"
+    ],
     "service_calls": [
       "ctx.systemPrompt()",
       "settings.describe",
@@ -121,11 +131,7 @@
       "ctx.webServer()",
       "ctx.webServer()",
       "ctx.webServer()",
-      "ctx.webServer()",
-      "commands.register",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()"
+      "ctx.webServer()"
     ],
     "preload_attribution": {
       "actions": 1,
@@ -416,7 +422,7 @@
       "apply_found": true,
       "injects": 2,
       "events": 7,
-      "tools": 0,
+      "tools": 4,
       "errors": 0
     },
     "preload": {
@@ -442,7 +448,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 486
+      "duration_ms": 322
     },
     {
       "name": "register",
@@ -492,11 +498,15 @@
   "canary": {
     "injected": 7,
     "touched": 0,
-    "touched_paths": []
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
-    "execs": []
+    "execs": [],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": true,
@@ -507,5 +517,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan @goodandready/dsh-image-gen@0.12.50 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan @goodandready/dsh-image-gen@0.12.50 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:43:04.571Z"
+  }
 }

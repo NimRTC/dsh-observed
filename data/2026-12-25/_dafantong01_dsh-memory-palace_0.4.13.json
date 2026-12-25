@@ -1,0 +1,713 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:37:11.740Z",
+  "package": "@dafantong01/dsh-memory-palace",
+  "version": "0.4.13",
+  "spec": "@dafantong01/dsh-memory-palace@0.4.13",
+  "tarball_sha256": "1067267b64d9f9da31f986393c4bba7f113426fad06af71c9484a6f46d495a5c",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery",
+      "fzstd"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-plugin-manager"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "agentPresets",
+      "systemPrompt"
+    ],
+    "events": [
+      "agent/created",
+      "session/event",
+      "agent/pre-step",
+      "agent/turn-stopping"
+    ],
+    "tools": [
+      "palace_archive",
+      "palace_turns",
+      "palace_search",
+      "palace_summary",
+      "palace_read",
+      "palace_config",
+      "memory_core_read",
+      "memory_core_write",
+      "memory_core_candidate",
+      "memory_core_remove",
+      "memory_doc_search",
+      "memory_doc_read",
+      "memory_doc_outline",
+      "memory_doc_create",
+      "memory_doc_update",
+      "memory_doc_remove",
+      "memory_doc_reminder",
+      "memory_trivia_write",
+      "memory_trivia_read",
+      "memory_trivia_search",
+      "memory_trivia_remove",
+      "memory_tag_graph",
+      "memory_family_decide",
+      "palace"
+    ],
+    "registrations": [
+      "tools.register:palace_archive",
+      "tools.register:palace_turns",
+      "tools.register:palace_search",
+      "tools.register:palace_summary",
+      "tools.register:palace_read",
+      "tools.register:palace_config",
+      "tools.register:memory_core_read",
+      "tools.register:memory_core_write",
+      "tools.register:memory_core_candidate",
+      "tools.register:memory_core_remove",
+      "tools.register:memory_doc_search",
+      "tools.register:memory_doc_read",
+      "tools.register:memory_doc_outline",
+      "tools.register:memory_doc_create",
+      "tools.register:memory_doc_update",
+      "tools.register:memory_doc_remove",
+      "tools.register:memory_doc_reminder",
+      "tools.register:memory_trivia_write",
+      "tools.register:memory_trivia_read",
+      "tools.register:memory_trivia_search",
+      "tools.register:memory_trivia_remove",
+      "tools.register:memory_tag_graph",
+      "tools.register:memory_family_decide",
+      "commands.register:palace"
+    ],
+    "service_calls": [
+      "ctx.agents()",
+      "systemPrompt.section",
+      "systemPrompt.context",
+      "systemPrompt.section",
+      "systemPrompt.section",
+      "systemPrompt.section",
+      "systemPrompt.section",
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 8,
+      "attributed": 8,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/capture-filter.zh.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCaptureFilter (file:///tmp/pkg/lib/trivia.js:77:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/stopwords.zh.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadWordSet (file:///tmp/pkg/lib/trivia.js:62:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/generic-tags.zh.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadWordSet (file:///tmp/pkg/lib/trivia.js:62:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/stopwords.en.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadWordSet (file:///tmp/pkg/lib/trivia.js:62:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/pos-function-words.zh.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadWordSet (file:///tmp/pkg/lib/trivia.js:62:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/afinn.zh.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadAfinn (file:///tmp/pkg/lib/trivia.js:133:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/synonyms.v1.json.gz",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at buildMap (file:///tmp/pkg/lib/recall-terms.js:70:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/synonyms.v1.json.gz",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at buildMap (file:///tmp/pkg/lib/recall-terms.js:70:36)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "palace_archive",
+      "palace_turns",
+      "palace_search",
+      "palace_summary",
+      "palace_read",
+      "palace_config",
+      "memory_core_read",
+      "memory_core_write",
+      "memory_core_candidate",
+      "memory_core_remove",
+      "memory_doc_search",
+      "memory_doc_read",
+      "memory_doc_outline",
+      "memory_doc_create",
+      "memory_doc_update",
+      "memory_doc_remove",
+      "memory_doc_reminder",
+      "memory_trivia_write",
+      "memory_trivia_read",
+      "memory_trivia_search",
+      "memory_trivia_remove",
+      "memory_tag_graph",
+      "memory_family_decide",
+      "palace"
+    ],
+    "events_registered": [
+      "agent/created",
+      "session/event",
+      "agent/pre-step",
+      "agent/turn-stopping"
+    ],
+    "invoke": {
+      "attempted_tools": 24,
+      "succeeded_tools": 20,
+      "attempted_events": 4,
+      "succeeded_events": 3,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "palace_archive",
+          "ok": false,
+          "error": "类别必须是英文小写 slug（a-z、0-9、连字符），例如 migration-engineering；或改用 segments 逐段指定类别。"
+        },
+        {
+          "kind": "tool",
+          "name": "palace_turns",
+          "ok": false,
+          "error": "读不到会话日志。"
+        },
+        {
+          "kind": "tool",
+          "name": "palace_search",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "palace_summary",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "palace_read",
+          "ok": false,
+          "error": "要么给 path，要么给 fromTurn（会自动找包含该轮次的归档文件）。"
+        },
+        {
+          "kind": "tool",
+          "name": "palace_config",
+          "ok": false,
+          "error": "读不到当前工作区路径。"
+        },
+        {
+          "kind": "tool",
+          "name": "memory_core_read",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_core_write",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_core_candidate",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_core_remove",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_doc_search",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_doc_read",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_doc_outline",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_doc_create",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_doc_update",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_doc_remove",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_doc_reminder",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_trivia_write",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_trivia_read",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_trivia_search",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_trivia_remove",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_tag_graph",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_family_decide",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "palace",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/turn-stopping",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 21,
+      "attributed": 21,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/capture-filter.zh.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCaptureFilter (file:///tmp/pkg/lib/trivia.js:77:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/stopwords.zh.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadWordSet (file:///tmp/pkg/lib/trivia.js:62:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/generic-tags.zh.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadWordSet (file:///tmp/pkg/lib/trivia.js:62:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/stopwords.en.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadWordSet (file:///tmp/pkg/lib/trivia.js:62:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/pos-function-words.zh.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadWordSet (file:///tmp/pkg/lib/trivia.js:62:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/afinn.zh.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadAfinn (file:///tmp/pkg/lib/trivia.js:133:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/synonyms.v1.json.gz",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at buildMap (file:///tmp/pkg/lib/recall-terms.js:70:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/data/synonyms.v1.json.gz",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at buildMap (file:///tmp/pkg/lib/recall-terms.js:70:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "memory-palace/.namespaces.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadNsMap (file:///tmp/pkg/lib/index.js:505:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "memory-palace/.namespaces.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadNsMap (file:///tmp/pkg/lib/index.js:505:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "memory-palace/.namespaces.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadNsMap (file:///tmp/pkg/lib/index.js:505:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "memory-palace/null/archive-link.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readForkLink (file:///tmp/pkg/lib/index.js:539:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "memory-palace/.namespaces.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadNsMap (file:///tmp/pkg/lib/index.js:505:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "memory-palace/_no-session",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at execute (file:///tmp/pkg/lib/index.js:6703:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "memory-palace/.namespaces.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadNsMap (file:///tmp/pkg/lib/index.js:505:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "memory-palace/.namespaces.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadNsMap (file:///tmp/pkg/lib/index.js:505:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "memory-palace/null/archive-link.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readForkLink (file:///tmp/pkg/lib/index.js:539:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "memory-palace/.namespaces.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadNsMap (file:///tmp/pkg/lib/index.js:505:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "memory-palace/.namespaces.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadNsMap (file:///tmp/pkg/lib/index.js:505:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "memory-palace/.namespaces.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadNsMap (file:///tmp/pkg/lib/index.js:505:31)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 8,
+    "attributed": 8,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/data/capture-filter.zh.txt",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadCaptureFilter (file:///tmp/pkg/lib/trivia.js:77:21)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/data/stopwords.zh.txt",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadWordSet (file:///tmp/pkg/lib/trivia.js:62:21)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/data/generic-tags.zh.txt",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadWordSet (file:///tmp/pkg/lib/trivia.js:62:21)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/data/stopwords.en.txt",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadWordSet (file:///tmp/pkg/lib/trivia.js:62:21)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/data/pos-function-words.zh.txt",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadWordSet (file:///tmp/pkg/lib/trivia.js:62:21)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/data/afinn.zh.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadAfinn (file:///tmp/pkg/lib/trivia.js:133:26)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/data/synonyms.v1.json.gz",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at buildMap (file:///tmp/pkg/lib/recall-terms.js:70:36)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/data/synonyms.v1.json.gz",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at buildMap (file:///tmp/pkg/lib/recall-terms.js:70:36)"
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 2,
+      "events": 4,
+      "tools": 24,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 8,
+      "attributed": 8,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 8,
+      "attributed": 8
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 236
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 8,
+      "attributed": 8
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 24,
+      "tools_succeeded": 20,
+      "events_attempted": 4,
+      "events_succeeded": 3
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan @dafantong01/dsh-memory-palace@0.4.13 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:37:09.010Z"
+  }
+}

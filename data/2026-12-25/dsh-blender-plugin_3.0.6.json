@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:05:44.579Z",
+  "generated_at": "2026-12-25T19:39:32.800Z",
   "package": "dsh-blender-plugin",
   "version": "3.0.6",
   "spec": "dsh-blender-plugin@3.0.6",
@@ -71,28 +71,46 @@
       "tuiCommandTrees"
     ],
     "events": [],
-    "tools": [],
-    "registrations": [],
+    "tools": [
+      "blender",
+      "blender_rt_see",
+      "blender_rt_do",
+      "blender_rt_watch",
+      "blender_rt_cmd",
+      "blender_rt_commands",
+      "blender_rt_loop",
+      "blender_rt_perf",
+      "blender_rt_opt",
+      "blender_rt_headless",
+      "blender_rt_plan",
+      "blender_rt_worker",
+      "blender_rt_txn",
+      "blender_rt_preset",
+      "blender_rt_job",
+      "blender_viewport"
+    ],
+    "registrations": [
+      "commands.register:blender",
+      "tools.register:blender_rt_see",
+      "tools.register:blender_rt_do",
+      "tools.register:blender_rt_watch",
+      "tools.register:blender_rt_cmd",
+      "tools.register:blender_rt_commands",
+      "tools.register:blender_rt_loop",
+      "tools.register:blender_rt_perf",
+      "tools.register:blender_rt_opt",
+      "tools.register:blender_rt_headless",
+      "tools.register:blender_rt_plan",
+      "tools.register:blender_rt_worker",
+      "tools.register:blender_rt_txn",
+      "tools.register:blender_rt_preset",
+      "tools.register:blender_rt_job",
+      "tools.register:blender_viewport"
+    ],
     "service_calls": [
       "skills.registerProvider",
       "tuiMentions.register",
-      "commands.register",
-      "tuiCommandTrees.register",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()"
+      "tuiCommandTrees.register"
     ],
     "preload_attribution": {
       "actions": 3,
@@ -415,7 +433,7 @@
       "apply_found": true,
       "injects": 7,
       "events": 0,
-      "tools": 0,
+      "tools": 16,
       "errors": 0
     },
     "preload": {
@@ -441,7 +459,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 272
+      "duration_ms": 169
     },
     {
       "name": "register",
@@ -498,13 +516,21 @@
   "canary": {
     "injected": 7,
     "touched": 0,
-    "touched_paths": []
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [
       "127.0.0.1:9877"
     ],
-    "execs": []
+    "execs": [],
+    "target_classes": {
+      "localhost": [
+        "127.0.0.1:9877"
+      ]
+    }
   },
   "coverage": {
     "judgeable": true,
@@ -515,5 +541,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan dsh-blender-plugin@3.0.6 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan dsh-blender-plugin@3.0.6 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:39:08.403Z"
+  }
 }

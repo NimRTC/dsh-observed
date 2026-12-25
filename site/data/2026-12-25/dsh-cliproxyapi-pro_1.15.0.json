@@ -1,0 +1,462 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:57:59.507Z",
+  "package": "dsh-cliproxyapi-pro",
+  "version": "1.15.0",
+  "spec": "dsh-cliproxyapi-pro@1.15.0",
+  "tarball_sha256": "dc6cda0b2ad9b85525a2f7bf5cc5657e42bd3390a640647bca2653b5e9d52274",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "commands",
+      "tools",
+      "webServer"
+    ],
+    "events": [
+      "system-prompt/assemble",
+      "llm/stream",
+      "llm/stream",
+      "api-session/status",
+      "agent/status",
+      "credentials/reference-updated"
+    ],
+    "tools": [
+      "cpa-status",
+      "cpa-refresh"
+    ],
+    "registrations": [
+      "commands.register:cpa-status",
+      "commands.register:cpa-refresh"
+    ],
+    "service_calls": [
+      "settings.describe",
+      "settings.describe()",
+      "settings.describe",
+      "settings.describe()",
+      "settings.describe",
+      "settings.describe()",
+      "settings.describe",
+      "settings.describe()",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "cpa-status",
+      "cpa-refresh"
+    ],
+    "events_registered": [
+      "system-prompt/assemble",
+      "llm/stream",
+      "llm/stream",
+      "api-session/status",
+      "agent/status",
+      "credentials/reference-updated"
+    ],
+    "invoke": {
+      "attempted_tools": 2,
+      "succeeded_tools": 2,
+      "attempted_events": 6,
+      "succeeded_events": 3,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "cpa-status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cpa-refresh",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "system-prompt/assemble",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "llm/stream",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "llm/stream",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "api-session/status",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/status",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "credentials/reference-updated",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 9,
+      "attributed": 9,
+      "sample": [
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:8317",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at attempt (file:///tmp/pkg/lib/host/discovery.js:214:28)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:8317",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at discoverCpa (file:///tmp/pkg/lib/host/discovery.js:280:30)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:8317",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at attempt (file:///tmp/pkg/lib/host/discovery.js:214:28)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "localhost:8317",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at attempt (file:///tmp/pkg/lib/host/discovery.js:214:28)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "localhost:8317",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at discoverCpa (file:///tmp/pkg/lib/host/discovery.js:280:30)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "localhost:8317",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at attempt (file:///tmp/pkg/lib/host/discovery.js:214:28)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "::1:8317",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at attempt (file:///tmp/pkg/lib/host/discovery.js:214:28)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "::1:8317",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at discoverCpa (file:///tmp/pkg/lib/host/discovery.js:280:30)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "::1:8317",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at attempt (file:///tmp/pkg/lib/host/discovery.js:214:28)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 3,
+      "events": 6,
+      "tools": 2,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 141
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 2,
+      "tools_succeeded": 2,
+      "events_attempted": 6,
+      "events_succeeded": 3
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-cliproxyapi/model-info.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-cliproxyapi/model-info.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-cliproxyapi/state.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-cliproxyapi/state.json",
+      "count": 18,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-cliproxyapi/state.json.my3excxm.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-cliproxyapi/state.json.my3exd6k.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-cliproxyapi/update-settings.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-cliproxyapi/update-settings.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "::1:?",
+      "count": 9,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.1:0",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.1:8317",
+      "count": 5,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [
+      "127.0.0.1:0",
+      "127.0.0.1:8317",
+      "::1:?"
+    ],
+    "execs": [],
+    "target_classes": {
+      "localhost": [
+        "::1:?",
+        "127.0.0.1:0",
+        "127.0.0.1:8317"
+      ]
+    }
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-cliproxyapi-pro@1.15.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:57:57.971Z"
+  }
+}

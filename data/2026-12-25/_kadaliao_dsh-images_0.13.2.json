@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:09:09.441Z",
+  "generated_at": "2026-12-25T19:41:42.007Z",
   "package": "@kadaliao/dsh-images",
   "version": "0.13.2",
   "spec": "@kadaliao/dsh-images@0.13.2",
@@ -59,12 +59,17 @@
       "webServer"
     ],
     "events": [],
-    "tools": [],
-    "registrations": [],
+    "tools": [
+      "generate_image",
+      "image_recipes",
+      "images"
+    ],
+    "registrations": [
+      "tools.register:generate_image",
+      "tools.register:image_recipes",
+      "commands.register:images"
+    ],
     "service_calls": [
-      "ctx.tools()",
-      "ctx.tools()",
-      "commands.register",
       "webServer.register",
       "webServer.register",
       "webServer.register",
@@ -171,7 +176,7 @@
       "apply_found": true,
       "injects": 1,
       "events": 0,
-      "tools": 0,
+      "tools": 3,
       "errors": 0
     },
     "preload": {
@@ -197,7 +202,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 117
+      "duration_ms": 115
     },
     {
       "name": "register",
@@ -275,11 +280,15 @@
   "canary": {
     "injected": 7,
     "touched": 0,
-    "touched_paths": []
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
-    "execs": []
+    "execs": [],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": true,
@@ -290,5 +299,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan @kadaliao/dsh-images@0.13.2 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan @kadaliao/dsh-images@0.13.2 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:41:32.297Z"
+  }
 }

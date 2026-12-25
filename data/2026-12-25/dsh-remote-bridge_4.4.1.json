@@ -1,0 +1,363 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T19:05:19.860Z",
+  "package": "dsh-remote-bridge",
+  "version": "4.4.1",
+  "spec": "dsh-remote-bridge@4.4.1",
+  "tarball_sha256": "ca625974f64fbf67a8fb3ae1fdef6f4590c63014d73578106eddead3bca0418e",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "lucide-react",
+      "ws"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "dshGo"
+    ],
+    "events": [
+      "approval/request",
+      "user-questions/request",
+      "api-session/added",
+      "api-session/removed",
+      "api-session/status",
+      "agent-preset/selected",
+      "llm/models-updated",
+      "plugin-manager/update-state"
+    ],
+    "tools": [
+      "remote"
+    ],
+    "registrations": [
+      "commands.register:remote"
+    ],
+    "service_calls": [
+      "ctx.workspaceRegistry()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.reflect()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.reflect()",
+      "dshGo.panel",
+      "dshGo.strip"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "effect: registry.register is not a function",
+      "effect: registry.register is not a function",
+      "effect: registry.register is not a function"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "remote"
+    ],
+    "events_registered": [
+      "approval/request",
+      "user-questions/request",
+      "api-session/added",
+      "api-session/removed",
+      "api-session/status",
+      "agent-preset/selected",
+      "llm/models-updated",
+      "plugin-manager/update-state"
+    ],
+    "invoke": {
+      "attempted_tools": 1,
+      "succeeded_tools": 0,
+      "attempted_events": 8,
+      "succeeded_events": 6,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "remote",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'trim')"
+        },
+        {
+          "kind": "event",
+          "name": "approval/request",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'agent')"
+        },
+        {
+          "kind": "event",
+          "name": "user-questions/request",
+          "ok": false,
+          "error": "user-questions/request was dispatched without a next() delegate"
+        },
+        {
+          "kind": "event",
+          "name": "api-session/added",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "api-session/removed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "api-session/status",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent-preset/selected",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "llm/models-updated",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "plugin-manager/update-state",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 5,
+      "attributed": 5,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/buffer-util.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/limiter.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/validation.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/event-target.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "effect: registry.register is not a function",
+      "effect: registry.register is not a function",
+      "effect: registry.register is not a function"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 8,
+      "tools": 1,
+      "errors": 3
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 172
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true,
+      "reason": "effect: registry.register is not a function"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 1,
+      "tools_succeeded": 0,
+      "events_attempted": 8,
+      "events_succeeded": 6,
+      "reason": "effect: registry.register is not a function"
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-remote-bridge@4.4.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:05:15.574Z"
+  }
+}

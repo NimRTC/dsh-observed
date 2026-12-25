@@ -133,7 +133,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @240xu/dsh-websearch@2.45.12 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:09:19.749Z"
+      "generated_at": "2026-12-25T01:09:19.749Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_240xu_dsh-websearch_2.45.12.json",
+          "spec": "@240xu/dsh-websearch@2.45.12"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@aiwayds/dsh-orchestrator",
@@ -209,7 +220,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @aiwayds/dsh-orchestrator@1.15.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:14:18.601Z"
+      "generated_at": "2026-12-25T01:14:18.601Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_aiwayds_dsh-orchestrator_1.15.0.json",
+          "spec": "@aiwayds/dsh-orchestrator@1.15.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@anionex/dsh-vision-toolkit",
@@ -285,7 +307,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @anionex/dsh-vision-toolkit@0.1.56 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:13:11.769Z"
+      "generated_at": "2026-12-25T01:13:11.769Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_anionex_dsh-vision-toolkit_0.1.56.json",
+          "spec": "@anionex/dsh-vision-toolkit@0.1.56"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@anysearch/anysearch-dsh",
@@ -363,7 +396,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @anysearch/anysearch-dsh@0.2.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:08:16.145Z"
+      "generated_at": "2026-12-25T01:08:16.145Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_anysearch_anysearch-dsh_0.2.0.json",
+          "spec": "@anysearch/anysearch-dsh@0.2.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@bananasoldier01/dsh-tidychat",
@@ -441,7 +485,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @bananasoldier01/dsh-tidychat@0.4.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:02:55.596Z"
+      "generated_at": "2026-12-25T01:02:55.596Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_bananasoldier01_dsh-tidychat_0.4.0.json",
+          "spec": "@bananasoldier01/dsh-tidychat@0.4.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@beacon-ai-labs/dsh-explore",
@@ -675,7 +730,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @copylee/dsh-computer-use@1.2.6 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:04:09.873Z"
+      "generated_at": "2026-12-25T01:04:09.873Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_copylee_dsh-computer-use_1.2.6.json",
+          "spec": "@copylee/dsh-computer-use@1.2.6"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@deepseek-harness-tui/dsh-tui",
@@ -749,7 +815,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @deepseek-harness-tui/dsh-tui@0.21.3 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:07:34.046Z"
+      "generated_at": "2026-12-25T01:07:34.046Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_deepseek-harness-tui_dsh-tui_0.21.3.json",
+          "spec": "@deepseek-harness-tui/dsh-tui@0.21.3"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@dougen/dsh-deepseek-usage",
@@ -827,7 +904,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @dougen/dsh-deepseek-usage@0.24.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:13:00.259Z"
+      "generated_at": "2026-12-25T01:13:00.259Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_dougen_dsh-deepseek-usage_0.24.0.json",
+          "spec": "@dougen/dsh-deepseek-usage@0.24.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@dsh-ai-providers/dashscope",
@@ -901,7 +989,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @dsh-ai-providers/dashscope@0.10.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:59:52.690Z"
+      "generated_at": "2026-12-25T00:59:52.690Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_dsh-ai-providers_dashscope_0.10.0.json",
+          "spec": "@dsh-ai-providers/dashscope@0.10.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@dsh-mobile/mobile-remote",
@@ -979,7 +1078,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @dsh-mobile/mobile-remote@3.7.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:13:42.006Z"
+      "generated_at": "2026-12-25T01:13:42.006Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_dsh-mobile_mobile-remote_3.7.0.json",
+          "spec": "@dsh-mobile/mobile-remote@3.7.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@dsh-workbench/core",
@@ -1133,7 +1243,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @furongjun1999/dsh-memory@0.12.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:57:52.824Z"
+      "generated_at": "2026-12-25T00:57:52.824Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_furongjun1999_dsh-memory_0.12.1.json",
+          "spec": "@furongjun1999/dsh-memory@0.12.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@goodandready/dsh-image-gen",
@@ -1211,7 +1332,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @goodandready/dsh-image-gen@0.12.50 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:17:35.506Z"
+      "generated_at": "2026-12-25T01:17:35.506Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_goodandready_dsh-image-gen_0.12.50.json",
+          "spec": "@goodandready/dsh-image-gen@0.12.50"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@goodandready/dsh-model-sync",
@@ -1519,7 +1651,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @hui-xu-ai/dsh-wensu@0.20.6 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:57:32.249Z"
+      "generated_at": "2026-12-25T00:57:32.249Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_hui-xu-ai_dsh-wensu_0.20.6.json",
+          "spec": "@hui-xu-ai/dsh-wensu@0.20.6"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@kadaliao/dsh-images",
@@ -1597,7 +1740,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @kadaliao/dsh-images@0.13.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:14:38.500Z"
+      "generated_at": "2026-12-25T01:14:38.500Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_kadaliao_dsh-images_0.13.2.json",
+          "spec": "@kadaliao/dsh-images@0.13.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@kenz1117/dsh-engram",
@@ -1675,7 +1829,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @kenz1117/dsh-engram@0.13.22 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:16:26.970Z"
+      "generated_at": "2026-12-25T01:16:26.970Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_kenz1117_dsh-engram_0.13.22.json",
+          "spec": "@kenz1117/dsh-engram@0.13.22"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@kenz1117/dsh-ui-usage-billing",
@@ -1753,7 +1918,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @kenz1117/dsh-ui-usage-billing@1.8.17 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:10:59.490Z"
+      "generated_at": "2026-12-25T01:10:59.490Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_kenz1117_dsh-ui-usage-billing_1.8.17.json",
+          "spec": "@kenz1117/dsh-ui-usage-billing@1.8.17"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@laraveladmin/dsh-stay-awake",
@@ -1831,7 +2007,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @laraveladmin/dsh-stay-awake@0.24.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:01:51.351Z"
+      "generated_at": "2026-12-25T01:01:51.351Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_laraveladmin_dsh-stay-awake_0.24.1.json",
+          "spec": "@laraveladmin/dsh-stay-awake@0.24.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@lemoncat7/dsh-partner",
@@ -1907,7 +2094,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @lemoncat7/dsh-partner@2.29.3 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:11:44.687Z"
+      "generated_at": "2026-12-25T01:11:44.687Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_lemoncat7_dsh-partner_2.29.3.json",
+          "spec": "@lemoncat7/dsh-partner@2.29.3"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@lemoncat7/dsh-ssh",
@@ -1983,7 +2181,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @lemoncat7/dsh-ssh@1.25.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:18:14.289Z"
+      "generated_at": "2026-12-25T01:18:14.289Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_lemoncat7_dsh-ssh_1.25.0.json",
+          "spec": "@lemoncat7/dsh-ssh@1.25.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@linxin666/dsh-client-ui-skill-explorer",
@@ -2291,7 +2500,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @linxin666/dsh-remote-web-ui@0.4.21 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:02:17.259Z"
+      "generated_at": "2026-12-25T01:02:17.259Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_linxin666_dsh-remote-web-ui_0.4.21.json",
+          "spec": "@linxin666/dsh-remote-web-ui@0.4.21"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@linxin666/dsh-ssh",
@@ -2521,7 +2741,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @liustack/modlens@3.28.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:47:59.812Z"
+      "generated_at": "2026-12-25T00:47:59.812Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_liustack_modlens_3.28.1.json",
+          "spec": "@liustack/modlens@3.28.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@liustack/modsearch",
@@ -2677,7 +2908,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @lucagiftzek/dsh-artifacts@2.2.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:05:46.902Z"
+      "generated_at": "2026-12-25T01:05:46.902Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_lucagiftzek_dsh-artifacts_2.2.0.json",
+          "spec": "@lucagiftzek/dsh-artifacts@2.2.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@mackwan84/dsh-ui-mockup-bundle",
@@ -2751,7 +2993,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @mackwan84/dsh-ui-mockup-bundle@0.3.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:04:07.071Z"
+      "generated_at": "2026-12-25T01:04:07.071Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_mackwan84_dsh-ui-mockup-bundle_0.3.0.json",
+          "spec": "@mackwan84/dsh-ui-mockup-bundle@0.3.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@mars-sea/dsh-commandcode-provider",
@@ -2985,7 +3238,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @mebular/dsh-plugin@0.3.9 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:46:40.876Z"
+      "generated_at": "2026-12-25T00:46:40.876Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_mebular_dsh-plugin_0.3.9.json",
+          "spec": "@mebular/dsh-plugin@0.3.9"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@meiyukichan/dsh-magica-castboard",
@@ -3063,7 +3327,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @meiyukichan/dsh-magica-castboard@0.2.1-alpha.3 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:48:31.238Z"
+      "generated_at": "2026-12-25T00:48:31.238Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_meiyukichan_dsh-magica-castboard_0.2.1-alpha.3.json",
+          "spec": "@meiyukichan/dsh-magica-castboard@0.2.1-alpha.3"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@meiyukichan/dsh-magica-imp-lark",
@@ -3139,7 +3414,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @meiyukichan/dsh-magica-imp-lark@0.2.1-alpha.4 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:48:17.030Z"
+      "generated_at": "2026-12-25T00:48:17.030Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_meiyukichan_dsh-magica-imp-lark_0.2.1-alpha.4.json",
+          "spec": "@meiyukichan/dsh-magica-imp-lark@0.2.1-alpha.4"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@michengai/dsh-agency-agents",
@@ -3991,7 +4277,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @nanmicoder/dsh-agent-teams@0.1.34 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:50:36.565Z"
+      "generated_at": "2026-12-25T00:50:36.565Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_nanmicoder_dsh-agent-teams_0.1.34.json",
+          "spec": "@nanmicoder/dsh-agent-teams@0.1.34"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@noob-stupid/dsh-plugin-console",
@@ -4069,7 +4366,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @noob-stupid/dsh-plugin-console@0.5.134 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:01:20.376Z"
+      "generated_at": "2026-12-25T01:01:20.376Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_noob-stupid_dsh-plugin-console_0.5.134.json",
+          "spec": "@noob-stupid/dsh-plugin-console@0.5.134"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@openma/deepseek-harness-acp",
@@ -4143,7 +4451,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @openma/deepseek-harness-acp@0.4.45 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:12:12.288Z"
+      "generated_at": "2026-12-25T01:12:12.288Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_openma_deepseek-harness-acp_0.4.45.json",
+          "spec": "@openma/deepseek-harness-acp@0.4.45"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@openviking/dsh-memory-plugin",
@@ -4374,7 +4693,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @smalltailqwq/dsh-client-ui-skin-maid-atelier@0.3.0-rc.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:52:45.308Z"
+      "generated_at": "2026-12-25T00:52:45.308Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_smalltailqwq_dsh-client-ui-skin-maid-atelier_0.3.0-rc.2.json",
+          "spec": "@smalltailqwq/dsh-client-ui-skin-maid-atelier@0.3.0-rc.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@soffits/dsh-telegram-bot",
@@ -4530,7 +4860,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @ssamurias/dsh-fish@1.4.3 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:00:14.053Z"
+      "generated_at": "2026-12-25T01:00:14.053Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_ssamurias_dsh-fish_1.4.3.json",
+          "spec": "@ssamurias/dsh-fish@1.4.3"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@suifei/dsh-ai-team",
@@ -4686,7 +5027,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @tencent-connect/dsh-qqbot@0.5.6 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:56:23.014Z"
+      "generated_at": "2026-12-25T00:56:23.014Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_tencent-connect_dsh-qqbot_0.5.6.json",
+          "spec": "@tencent-connect/dsh-qqbot@0.5.6"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@tmmk/media-qwen",
@@ -4764,7 +5116,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @tmmk/media-qwen@0.1.3 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:05:30.929Z"
+      "generated_at": "2026-12-25T01:05:30.929Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_tmmk_media-qwen_0.1.3.json",
+          "spec": "@tmmk/media-qwen@0.1.3"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@tnnevol/dsh-fnos",
@@ -4918,7 +5281,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @tt-a1i/archify-dsh@1.2.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:51:51.842Z"
+      "generated_at": "2026-12-25T00:51:51.842Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_tt-a1i_archify-dsh_1.2.0.json",
+          "spec": "@tt-a1i/archify-dsh@1.2.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@twinsearth/w2m-dsh-plugin",
@@ -5074,7 +5448,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @v587d/capital-generation@2.42.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:14:44.647Z"
+      "generated_at": "2026-12-25T01:14:44.647Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_v587d_capital-generation_2.42.2.json",
+          "spec": "@v587d/capital-generation@2.42.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@wjj865-code/dsh-orchestrator",
@@ -5152,7 +5537,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @wjj865-code/dsh-orchestrator@2.5.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:00:19.083Z"
+      "generated_at": "2026-12-25T01:00:19.083Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_wjj865-code_dsh-orchestrator_2.5.2.json",
+          "spec": "@wjj865-code/dsh-orchestrator@2.5.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@wxg-prc-cpg/browser-skill-dsh-plugin",
@@ -5228,7 +5624,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @wxg-prc-cpg/browser-skill-dsh-plugin@0.7.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:52:02.837Z"
+      "generated_at": "2026-12-25T00:52:02.837Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_wxg-prc-cpg_browser-skill-dsh-plugin_0.7.1.json",
+          "spec": "@wxg-prc-cpg/browser-skill-dsh-plugin@0.7.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@xmanrui/dsh-im",
@@ -5304,7 +5711,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @xmanrui/dsh-im@5.14.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:07:33.606Z"
+      "generated_at": "2026-12-25T01:07:33.606Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_xmanrui_dsh-im_5.14.1.json",
+          "spec": "@xmanrui/dsh-im@5.14.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@xrn1997/dsh-session-delete",
@@ -5536,7 +5954,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @zhangxij/dsh-plugin-studio@0.10.45 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:14:25.860Z"
+      "generated_at": "2026-12-25T01:14:25.860Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_zhangxij_dsh-plugin-studio_0.10.45.json",
+          "spec": "@zhangxij/dsh-plugin-studio@0.10.45"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "@zilliz/memsearch-dsh",
@@ -5692,7 +6121,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan @zoraxylia/dsh-codex-adapter@0.2.37 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:11:34.454Z"
+      "generated_at": "2026-12-25T01:11:34.454Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "_zoraxylia_dsh-codex-adapter_0.2.37.json",
+          "spec": "@zoraxylia/dsh-codex-adapter@0.2.37"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "balance-dsh",
@@ -5770,7 +6210,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan balance-dsh@2.4.9 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:11:20.368Z"
+      "generated_at": "2026-12-25T01:11:20.368Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "balance-dsh_2.4.9.json",
+          "spec": "balance-dsh@2.4.9"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "billion-context",
@@ -5846,7 +6297,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan billion-context@0.1.219 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:44:02.462Z"
+      "generated_at": "2026-12-25T00:44:02.462Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "billion-context_0.1.219.json",
+          "spec": "billion-context@0.1.219"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "cc-safety-net",
@@ -5998,7 +6460,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan ds-harness-remote@0.6.12 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:46:29.865Z"
+      "generated_at": "2026-12-25T00:46:29.865Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "ds-harness-remote_0.6.12.json",
+          "spec": "ds-harness-remote@0.6.12"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-agent-compare",
@@ -6076,7 +6549,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-agent-compare@4.1.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:44:36.326Z"
+      "generated_at": "2026-12-25T00:44:36.326Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-agent-compare_4.1.0.json",
+          "spec": "dsh-agent-compare@4.1.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-agent-team-playbook",
@@ -6154,7 +6638,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-agent-team-playbook@1.52.15 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:57:08.388Z"
+      "generated_at": "2026-12-25T00:57:08.388Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-agent-team-playbook_1.52.15.json",
+          "spec": "dsh-agent-team-playbook@1.52.15"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-agy-link",
@@ -6312,7 +6807,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-ai4scholar@0.8.10 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:12:08.533Z"
+      "generated_at": "2026-12-25T01:12:08.533Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-ai4scholar_0.8.10.json",
+          "spec": "dsh-ai4scholar@0.8.10"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-aiyayi",
@@ -6546,7 +7052,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-aupdate@1.0.8 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:05:35.603Z"
+      "generated_at": "2026-12-25T01:05:35.603Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-aupdate_1.0.8.json",
+          "spec": "dsh-aupdate@1.0.8"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-auto-archive-cleaner",
@@ -6702,7 +7219,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-auto-memory@1.14.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:55:54.178Z"
+      "generated_at": "2026-12-25T00:55:54.178Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-auto-memory_1.14.1.json",
+          "spec": "dsh-auto-memory@1.14.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-better-sidebar",
@@ -6778,7 +7306,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-better-sidebar@0.36.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:45:10.351Z"
+      "generated_at": "2026-12-25T00:45:10.351Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-better-sidebar_0.36.0.json",
+          "spec": "dsh-better-sidebar@0.36.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-better-workspace",
@@ -6856,7 +7395,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-better-workspace@0.53.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:58:41.893Z"
+      "generated_at": "2026-12-25T00:58:41.893Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-better-workspace_0.53.0.json",
+          "spec": "dsh-better-workspace@0.53.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-bili-scroll",
@@ -6934,7 +7484,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-bili-scroll@2.5.4 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:03:20.206Z"
+      "generated_at": "2026-12-25T01:03:20.206Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-bili-scroll_2.5.4.json",
+          "spec": "dsh-bili-scroll@2.5.4"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-blender-plugin",
@@ -7012,7 +7573,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-blender-plugin@3.0.6 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:11:17.244Z"
+      "generated_at": "2026-12-25T01:11:17.244Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-blender-plugin_3.0.6.json",
+          "spec": "dsh-blender-plugin@3.0.6"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-boot-suite",
@@ -7090,7 +7662,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-boot-suite@2.16.20 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:54:56.657Z"
+      "generated_at": "2026-12-25T00:54:56.657Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-boot-suite_2.16.20.json",
+          "spec": "dsh-boot-suite@2.16.20"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-bottom-info-bar",
@@ -7168,7 +7751,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-bottom-info-bar@1.21.8 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:48:36.888Z"
+      "generated_at": "2026-12-25T00:48:36.888Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-bottom-info-bar_1.21.8.json",
+          "spec": "dsh-bottom-info-bar@1.21.8"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-builtin-browser",
@@ -7246,7 +7840,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-builtin-browser@1.3.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:56:00.501Z"
+      "generated_at": "2026-12-25T00:56:00.501Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-builtin-browser_1.3.0.json",
+          "spec": "dsh-builtin-browser@1.3.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-bundle-antigravity-acp",
@@ -7402,7 +8007,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-cad-studio@0.50.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:58:03.763Z"
+      "generated_at": "2026-12-25T00:58:03.763Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-cad-studio_0.50.1.json",
+          "spec": "dsh-cad-studio@0.50.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-chat-import",
@@ -7480,7 +8096,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-chat-import@0.26.10 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:05:39.262Z"
+      "generated_at": "2026-12-25T01:05:39.262Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-chat-import_0.26.10.json",
+          "spec": "dsh-chat-import@0.26.10"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-cheso-design",
@@ -7556,7 +8183,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-cheso-design@0.1.12 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:06:33.841Z"
+      "generated_at": "2026-12-25T01:06:33.841Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-cheso-design_0.1.12.json",
+          "spec": "dsh-cheso-design@0.1.12"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-cheso-image",
@@ -7630,7 +8268,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-cheso-image@0.1.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:47:22.888Z"
+      "generated_at": "2026-12-25T00:47:22.888Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-cheso-image_0.1.2.json",
+          "spec": "dsh-cheso-image@0.1.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-cheso-poster",
@@ -7704,7 +8353,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-cheso-poster@0.1.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:47:19.961Z"
+      "generated_at": "2026-12-25T00:47:19.961Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-cheso-poster_0.1.2.json",
+          "spec": "dsh-cheso-poster@0.1.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-cheso-ppt",
@@ -7778,7 +8438,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-cheso-ppt@0.1.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:47:17.088Z"
+      "generated_at": "2026-12-25T00:47:17.088Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-cheso-ppt_0.1.2.json",
+          "spec": "dsh-cheso-ppt@0.1.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-cheso-translate",
@@ -7854,7 +8525,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-cheso-translate@0.1.4 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:07:21.594Z"
+      "generated_at": "2026-12-25T01:07:21.594Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-cheso-translate_0.1.4.json",
+          "spec": "dsh-cheso-translate@0.1.4"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-cheso-video",
@@ -7928,7 +8610,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-cheso-video@0.1.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:47:25.798Z"
+      "generated_at": "2026-12-25T00:47:25.798Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-cheso-video_0.1.2.json",
+          "spec": "dsh-cheso-video@0.1.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-cite",
@@ -8006,7 +8699,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-cite@0.15.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:50:44.128Z"
+      "generated_at": "2026-12-25T00:50:44.128Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-cite_0.15.0.json",
+          "spec": "dsh-cite@0.15.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-claude-preset",
@@ -8084,7 +8788,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-claude-preset@1.0.4 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:51:56.206Z"
+      "generated_at": "2026-12-25T00:51:56.206Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-claude-preset_1.0.4.json",
+          "spec": "dsh-claude-preset@1.0.4"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-claude-style",
@@ -8162,7 +8877,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-claude-style@0.23.5 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:07:50.375Z"
+      "generated_at": "2026-12-25T01:07:50.375Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-claude-style_0.23.5.json",
+          "spec": "dsh-claude-style@0.23.5"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-codex-connect",
@@ -8238,7 +8964,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-codex-connect@0.2.0-alpha.16 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:14:45.212Z"
+      "generated_at": "2026-12-25T01:14:45.212Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-codex-connect_0.2.0-alpha.16.json",
+          "spec": "dsh-codex-connect@0.2.0-alpha.16"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-codex-subscription",
@@ -8392,7 +9129,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-compaction-weave@0.9.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:01:05.922Z"
+      "generated_at": "2026-12-25T01:01:05.922Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-compaction-weave_0.9.0.json",
+          "spec": "dsh-compaction-weave@0.9.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-composer-plus",
@@ -8546,7 +9294,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-composer-quill@0.35.14 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:04:17.685Z"
+      "generated_at": "2026-12-25T01:04:17.685Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-composer-quill_0.35.14.json",
+          "spec": "dsh-composer-quill@0.35.14"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-computer-use-win",
@@ -8624,7 +9383,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-computer-use-win@0.7.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:51:00.223Z"
+      "generated_at": "2026-12-25T00:51:00.223Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-computer-use-win_0.7.2.json",
+          "spec": "dsh-computer-use-win@0.7.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-config-manager",
@@ -8704,7 +9474,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-config-manager@0.17.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:10:39.677Z"
+      "generated_at": "2026-12-25T01:10:39.677Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-config-manager_0.17.0.json",
+          "spec": "dsh-config-manager@0.17.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-config-sync-plugin",
@@ -8782,7 +9563,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-config-sync-plugin@0.4.105 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:56:34.875Z"
+      "generated_at": "2026-12-25T00:56:34.875Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-config-sync-plugin_0.4.105.json",
+          "spec": "dsh-config-sync-plugin@0.4.105"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-connect-trae",
@@ -9016,7 +9808,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-console-hm@0.9.3 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:03:59.720Z"
+      "generated_at": "2026-12-25T01:03:59.720Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-console-hm_0.9.3.json",
+          "spec": "dsh-console-hm@0.9.3"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-context",
@@ -9246,7 +10049,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-deep-ptc-mode@3.0.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:00:03.368Z"
+      "generated_at": "2026-12-25T01:00:03.368Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-deep-ptc-mode_3.0.1.json",
+          "spec": "dsh-deep-ptc-mode@3.0.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-design-studio",
@@ -9400,7 +10214,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-douyin-browser-local@1.5.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:11:46.681Z"
+      "generated_at": "2026-12-25T01:11:46.681Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-douyin-browser-local_1.5.2.json",
+          "spec": "dsh-douyin-browser-local@1.5.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-drawai",
@@ -9478,7 +10303,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-drawai@0.5.5 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:01:08.474Z"
+      "generated_at": "2026-12-25T01:01:08.474Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-drawai_0.5.5.json",
+          "spec": "dsh-drawai@0.5.5"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-dream-skin",
@@ -9556,7 +10392,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-dream-skin@11.3.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:05:32.018Z"
+      "generated_at": "2026-12-25T01:05:32.018Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-dream-skin_11.3.0.json",
+          "spec": "dsh-dream-skin@11.3.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-fish-memory",
@@ -9634,7 +10481,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-fish-memory@1.6.9 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:02:45.507Z"
+      "generated_at": "2026-12-25T01:02:45.507Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-fish-memory_1.6.9.json",
+          "spec": "dsh-fish-memory@1.6.9"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-fish-soul",
@@ -9944,7 +10802,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-genui@0.3.6 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:56:14.337Z"
+      "generated_at": "2026-12-25T00:56:14.337Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-genui_0.3.6.json",
+          "spec": "dsh-genui@0.3.6"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-go-exam-helper",
@@ -10022,7 +10891,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-go-exam-helper@1.7.16 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:05:43.233Z"
+      "generated_at": "2026-12-25T01:05:43.233Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-go-exam-helper_1.7.16.json",
+          "spec": "dsh-go-exam-helper@1.7.16"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-guizang-design",
@@ -10100,7 +10980,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-guizang-design@0.1.4 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:04:29.022Z"
+      "generated_at": "2026-12-25T01:04:29.022Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-guizang-design_0.1.4.json",
+          "spec": "dsh-guizang-design@0.1.4"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-hyperframes",
@@ -10178,7 +11069,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-hyperframes@0.15.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:11:11.225Z"
+      "generated_at": "2026-12-25T01:11:11.225Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-hyperframes_0.15.0.json",
+          "spec": "dsh-hyperframes@0.15.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-ide-git",
@@ -10336,7 +11238,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-image-gen@0.14.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:07:30.476Z"
+      "generated_at": "2026-12-25T01:07:30.476Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-image-gen_0.14.2.json",
+          "spec": "dsh-image-gen@0.14.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-laivox-tts",
@@ -10412,7 +11325,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-laivox-tts@0.9.7 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:10:06.419Z"
+      "generated_at": "2026-12-25T01:10:06.419Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-laivox-tts_0.9.7.json",
+          "spec": "dsh-laivox-tts@0.9.7"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-m",
@@ -10795,7 +11719,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-meme@0.2.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:53:47.102Z"
+      "generated_at": "2026-12-25T00:53:47.102Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-meme_0.2.1.json",
+          "spec": "dsh-meme@0.2.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-memu-memory",
@@ -10873,7 +11808,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-memu-memory@1.6.3 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:17:09.811Z"
+      "generated_at": "2026-12-25T01:17:09.811Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-memu-memory_1.6.3.json",
+          "spec": "dsh-memu-memory@1.6.3"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-mermaid",
@@ -10953,7 +11899,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-mermaid@0.6.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:00:04.447Z"
+      "generated_at": "2026-12-25T01:00:04.447Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-mermaid_0.6.0.json",
+          "spec": "dsh-mermaid@0.6.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-metaontic-video",
@@ -11259,7 +12216,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-mobile@0.9.19 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:54:29.737Z"
+      "generated_at": "2026-12-25T00:54:29.737Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-mobile_0.9.19.json",
+          "spec": "dsh-mobile@0.9.19"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-multi-provider-usage",
@@ -11335,7 +12303,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-multi-provider-usage@0.39.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:13:38.569Z"
+      "generated_at": "2026-12-25T01:13:38.569Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-multi-provider-usage_0.39.1.json",
+          "spec": "dsh-multi-provider-usage@0.39.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-neartoken",
@@ -11413,7 +12392,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-neartoken@0.32.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:14:15.279Z"
+      "generated_at": "2026-12-25T01:14:15.279Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-neartoken_0.32.1.json",
+          "spec": "dsh-neartoken@0.32.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-notify-me",
@@ -11567,7 +12557,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-onebot-qq@0.12.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:01:42.256Z"
+      "generated_at": "2026-12-25T01:01:42.256Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-onebot-qq_0.12.1.json",
+          "spec": "dsh-onebot-qq@0.12.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-opencode-go",
@@ -11647,7 +12648,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-opencode-go@0.7.7 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:59:32.632Z"
+      "generated_at": "2026-12-25T00:59:32.632Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-opencode-go_0.7.7.json",
+          "spec": "dsh-opencode-go@0.7.7"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-ops",
@@ -11725,7 +12737,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-ops@0.5.11 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:07:44.221Z"
+      "generated_at": "2026-12-25T01:07:44.221Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-ops_0.5.11.json",
+          "spec": "dsh-ops@0.5.11"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-pdf-mineru",
@@ -11801,7 +12824,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-pdf-mineru@0.2.8 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:18:03.712Z"
+      "generated_at": "2026-12-25T01:18:03.712Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-pdf-mineru_0.2.8.json",
+          "spec": "dsh-pdf-mineru@0.2.8"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-pet",
@@ -11879,7 +12913,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-pet@0.4.14 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:45:35.544Z"
+      "generated_at": "2026-12-25T00:45:35.544Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-pet_0.4.14.json",
+          "spec": "dsh-pet@0.4.14"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-plugin-memory",
@@ -11957,7 +13002,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-plugin-memory@0.22.3 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:58:24.630Z"
+      "generated_at": "2026-12-25T00:58:24.630Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-plugin-memory_0.22.3.json",
+          "spec": "dsh-plugin-memory@0.22.3"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-plugin-model-capability",
@@ -12035,7 +13091,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-plugin-model-capability@1.4.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:05:41.843Z"
+      "generated_at": "2026-12-25T01:05:41.843Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-plugin-model-capability_1.4.0.json",
+          "spec": "dsh-plugin-model-capability@1.4.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-plugin-subscriptions",
@@ -12113,7 +13180,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-plugin-subscriptions@0.11.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:02:45.490Z"
+      "generated_at": "2026-12-25T01:02:45.490Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-plugin-subscriptions_0.11.1.json",
+          "spec": "dsh-plugin-subscriptions@0.11.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-plugin-wallpaper-engine",
@@ -12267,7 +13345,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-pocket@2.13.4 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:58:24.902Z"
+      "generated_at": "2026-12-25T00:58:24.902Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-pocket_2.13.4.json",
+          "spec": "dsh-pocket@2.13.4"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-ppt",
@@ -12345,7 +13434,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-ppt@1.3.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:51:12.309Z"
+      "generated_at": "2026-12-25T00:51:12.309Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-ppt_1.3.2.json",
+          "spec": "dsh-ppt@1.3.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-prompt-rewriter",
@@ -12423,7 +13523,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-prompt-rewriter@1.14.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:01:27.181Z"
+      "generated_at": "2026-12-25T01:01:27.181Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-prompt-rewriter_1.14.0.json",
+          "spec": "dsh-prompt-rewriter@1.14.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-qwenwork-connect",
@@ -12579,7 +13690,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-reading-inbox@0.150.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:55:32.059Z"
+      "generated_at": "2026-12-25T00:55:32.059Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-reading-inbox_0.150.0.json",
+          "spec": "dsh-reading-inbox@0.150.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-remote",
@@ -12809,7 +13931,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-see-now@0.4.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:00:46.323Z"
+      "generated_at": "2026-12-25T01:00:46.323Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-see-now_0.4.2.json",
+          "spec": "dsh-see-now@0.4.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-select-quote",
@@ -12965,7 +14098,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-selfnote@0.16.27 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:14:51.842Z"
+      "generated_at": "2026-12-25T01:14:51.842Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-selfnote_0.16.27.json",
+          "spec": "dsh-selfnote@0.16.27"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-semantic-layer",
@@ -13121,7 +14265,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-session-manager@0.8.4 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:58:31.937Z"
+      "generated_at": "2026-12-25T00:58:31.937Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-session-manager_0.8.4.json",
+          "spec": "dsh-session-manager@0.8.4"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-session-superagent",
@@ -13509,7 +14664,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-sweeper@1.9.38 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:52:20.834Z"
+      "generated_at": "2026-12-25T00:52:20.834Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-sweeper_1.9.38.json",
+          "spec": "dsh-sweeper@1.9.38"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-talk-map",
@@ -13587,7 +14753,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-talk-map@0.8.122 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:54:30.014Z"
+      "generated_at": "2026-12-25T00:54:30.014Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-talk-map_0.8.122.json",
+          "spec": "dsh-talk-map@0.8.122"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-taskboard",
@@ -13665,7 +14842,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-taskboard@0.10.8 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:16:57.931Z"
+      "generated_at": "2026-12-25T01:16:57.931Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-taskboard_0.10.8.json",
+          "spec": "dsh-taskboard@0.10.8"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-trust-check",
@@ -13743,7 +14931,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-trust-check@0.2.8 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:57:29.549Z"
+      "generated_at": "2026-12-25T00:57:29.549Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-trust-check_0.2.8.json",
+          "spec": "dsh-trust-check@0.2.8"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-univer-office",
@@ -13821,7 +15020,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-univer-office@0.8.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:49:28.688Z"
+      "generated_at": "2026-12-25T00:49:28.688Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-univer-office_0.8.2.json",
+          "spec": "dsh-univer-office@0.8.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-unlag",
@@ -13899,7 +15109,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-unlag@1.17.20 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:56:21.102Z"
+      "generated_at": "2026-12-25T00:56:21.102Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-unlag_1.17.20.json",
+          "spec": "dsh-unlag@1.17.20"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-vibe-study",
@@ -13979,7 +15200,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-vibe-study@2.0.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:54:36.773Z"
+      "generated_at": "2026-12-25T00:54:36.773Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-vibe-study_2.0.1.json",
+          "spec": "dsh-vibe-study@2.0.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-video-gen",
@@ -14057,7 +15289,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-video-gen@0.2.4 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:09:11.258Z"
+      "generated_at": "2026-12-25T01:09:11.258Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-video-gen_0.2.4.json",
+          "spec": "dsh-video-gen@0.2.4"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-video-storyboard",
@@ -14135,7 +15378,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-video-storyboard@0.9.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:57:55.810Z"
+      "generated_at": "2026-12-25T00:57:55.810Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-video-storyboard_0.9.0.json",
+          "spec": "dsh-video-storyboard@0.9.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-vision-recognizer",
@@ -14211,7 +15465,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-vision-recognizer@0.2.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:04:02.830Z"
+      "generated_at": "2026-12-25T01:04:02.830Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-vision-recognizer_0.2.0.json",
+          "spec": "dsh-vision-recognizer@0.2.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-vision-router",
@@ -14289,7 +15554,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-vision-router@3.7.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:08:00.771Z"
+      "generated_at": "2026-12-25T01:08:00.771Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-vision-router_3.7.0.json",
+          "spec": "dsh-vision-router@3.7.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-vision-tools",
@@ -14363,7 +15639,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-vision-tools@0.1.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:04:09.575Z"
+      "generated_at": "2026-12-25T01:04:09.575Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-vision-tools_0.1.2.json",
+          "spec": "dsh-vision-tools@0.1.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-whale-widget",
@@ -14441,7 +15728,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-whale-widget@0.4.3 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:06:39.716Z"
+      "generated_at": "2026-12-25T01:06:39.716Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-whale-widget_0.4.3.json",
+          "spec": "dsh-whale-widget@0.4.3"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-windows-mcp",
@@ -14519,7 +15817,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-windows-mcp@0.2.24 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:43:57.206Z"
+      "generated_at": "2026-12-25T00:43:57.206Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-windows-mcp_0.2.24.json",
+          "spec": "dsh-windows-mcp@0.2.24"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-workbench-host",
@@ -14597,7 +15906,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-workbench-host@0.49.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:02:50.287Z"
+      "generated_at": "2026-12-25T01:02:50.287Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-workbench-host_0.49.1.json",
+          "spec": "dsh-workbench-host@0.49.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-workflow-canvas",
@@ -14675,7 +15995,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-workflow-canvas@1.8.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T00:55:57.204Z"
+      "generated_at": "2026-12-25T00:55:57.204Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-workflow-canvas_1.8.0.json",
+          "spec": "dsh-workflow-canvas@1.8.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-world",
@@ -14825,7 +16156,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-xdpool@3.5.8 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:09:05.029Z"
+      "generated_at": "2026-12-25T01:09:05.029Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-xdpool_3.5.8.json",
+          "spec": "dsh-xdpool@3.5.8"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-xiaomi-tts",
@@ -14981,7 +16323,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-zhuoer-theme@0.7.32 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:05:27.339Z"
+      "generated_at": "2026-12-25T01:05:27.339Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-zhuoer-theme_0.7.32.json",
+          "spec": "dsh-zhuoer-theme@0.7.32"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dsh-zotero",
@@ -15057,7 +16410,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan dsh-zotero@1.6.1 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:16:48.307Z"
+      "generated_at": "2026-12-25T01:16:48.307Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "dsh-zotero_1.6.1.json",
+          "spec": "dsh-zotero@1.6.1"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "dshmarket",
@@ -15211,7 +16575,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan huaweicloud-devkit@2.0.5 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:09:50.970Z"
+      "generated_at": "2026-12-25T01:09:50.970Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "huaweicloud-devkit_2.0.5.json",
+          "spec": "huaweicloud-devkit@2.0.5"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "lingshu-skill",
@@ -15367,7 +16742,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan meow-memory@0.37.0 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:04:06.430Z"
+      "generated_at": "2026-12-25T01:04:06.430Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "meow-memory_0.37.0.json",
+          "spec": "meow-memory@0.37.0"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "sage-mem",
@@ -15443,7 +16829,18 @@
       "network_other": 0,
       "host_profile": "dsh@0.2.x",
       "reproduce": "dsh-observed scan sage-mem@3.5.2 --profile dsh@0.2.x",
-      "generated_at": "2026-12-25T01:06:04.518Z"
+      "generated_at": "2026-12-25T01:06:04.518Z",
+      "lifecycle": {
+        "status": "superseded",
+        "reason": null,
+        "superseded_by": {
+          "date": "2026-12-25",
+          "file": "sage-mem_3.5.2.json",
+          "spec": "sage-mem@3.5.2"
+        },
+        "superseded_at": "2026-12-25T20:02:38.627Z",
+        "retracted_at": null
+      }
     },
     {
       "package": "stratagate-dsh",

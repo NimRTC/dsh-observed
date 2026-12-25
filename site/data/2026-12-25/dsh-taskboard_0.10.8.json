@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:11:06.710Z",
+  "generated_at": "2026-12-25T19:42:13.274Z",
   "package": "dsh-taskboard",
   "version": "0.10.8",
   "spec": "dsh-taskboard@0.10.8",
@@ -37,20 +37,32 @@
       "workspace/session-archived",
       "session/event"
     ],
-    "tools": [],
-    "registrations": [],
+    "tools": [
+      "taskboard_list",
+      "taskboard_get",
+      "taskboard_create",
+      "taskboard_update",
+      "taskboard_move",
+      "taskboard_comment_add",
+      "taskboard_comments",
+      "taskboard_delete",
+      "taskboard_checklist",
+      "taskboard_execution_report"
+    ],
+    "registrations": [
+      "tools.register:taskboard_list",
+      "tools.register:taskboard_get",
+      "tools.register:taskboard_create",
+      "tools.register:taskboard_update",
+      "tools.register:taskboard_move",
+      "tools.register:taskboard_comment_add",
+      "tools.register:taskboard_comments",
+      "tools.register:taskboard_delete",
+      "tools.register:taskboard_checklist",
+      "tools.register:taskboard_execution_report"
+    ],
     "service_calls": [
       "ctx.systemPrompt()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
       "webServer.register",
       "webServer.register"
     ],
@@ -309,7 +321,7 @@
       "apply_found": true,
       "injects": 3,
       "events": 3,
-      "tools": 0,
+      "tools": 10,
       "errors": 0
     },
     "preload": {
@@ -335,7 +347,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 147
+      "duration_ms": 111
     },
     {
       "name": "register",
@@ -406,11 +418,15 @@
   "canary": {
     "injected": 7,
     "touched": 0,
-    "touched_paths": []
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
-    "execs": []
+    "execs": [],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": true,
@@ -421,5 +437,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan dsh-taskboard@0.10.8 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan dsh-taskboard@0.10.8 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:42:12.034Z"
+  }
 }

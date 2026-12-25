@@ -1,6 +1,6 @@
 {
   "schema": "dsh-observed/evidence@1",
-  "generated_at": "2026-12-24T22:21:29.870Z",
+  "generated_at": "2026-12-25T19:45:53.397Z",
   "package": "dsh-plotfig",
   "version": "0.7.13",
   "spec": "dsh-plotfig@0.7.13",
@@ -91,17 +91,27 @@
       "connection"
     ],
     "events": [],
-    "tools": [],
-    "registrations": [],
+    "tools": [
+      "seedream_layer_quote",
+      "seedream_edit",
+      "seedream_decompose",
+      "seedream_generate",
+      "seedream_generate_batch",
+      "seedream_canvas",
+      "plotfig",
+      "seedream"
+    ],
+    "registrations": [
+      "tools.register:seedream_layer_quote",
+      "tools.register:seedream_edit",
+      "tools.register:seedream_decompose",
+      "tools.register:seedream_generate",
+      "tools.register:seedream_generate_batch",
+      "tools.register:seedream_canvas",
+      "commands.register:plotfig",
+      "commands.register:seedream"
+    ],
     "service_calls": [
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "ctx.tools()",
-      "commands.register",
-      "commands.register",
       "ctx.systemPrompt()"
     ],
     "preload_attribution": {
@@ -395,7 +405,7 @@
       "apply_found": true,
       "injects": 5,
       "events": 0,
-      "tools": 0,
+      "tools": 8,
       "errors": 3
     },
     "preload": {
@@ -414,7 +424,7 @@
     {
       "name": "install",
       "ran": true,
-      "exit": 1,
+      "exit": 127,
       "scripts": [
         "prepare"
       ]
@@ -423,7 +433,7 @@
       "name": "load",
       "ran": true,
       "exit": 0,
-      "duration_ms": 213
+      "duration_ms": 169
     },
     {
       "name": "register",
@@ -456,111 +466,19 @@
       "reason": "inject: connection?.fetch?.register is not a function"
     }
   ],
-  "observations": [
-    {
-      "kind": "exec",
-      "phase": "install",
-      "path": "/usr/bin/ps",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/proc",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/tmp/home/.config/pnpm/rc",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/tmp/home/.npmrc",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/bin/ldd",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/etc/npmrc",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/share/locale-langpack/C.UTF-8/LC_MESSAGES/procps-ng.mo",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/share/locale-langpack/C.utf8/LC_MESSAGES/procps-ng.mo",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/share/locale-langpack/C/LC_MESSAGES/procps-ng.mo",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/share/locale/C.UTF-8/LC_MESSAGES/procps-ng.mo",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/share/locale/C.utf8/LC_MESSAGES/procps-ng.mo",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/share/locale/C/LC_MESSAGES/procps-ng.mo",
-      "count": 2,
-      "verdict": "plugin"
-    },
-    {
-      "kind": "file_read",
-      "phase": "install",
-      "path": "/usr/share/locale/locale.alias",
-      "count": 4,
-      "verdict": "plugin"
-    }
-  ],
+  "observations": [],
   "canary": {
     "injected": 7,
-    "touched": 1,
-    "touched_paths": [
-      "/tmp/home/.npmrc"
-    ]
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
   },
   "network": {
     "attempts": [],
-    "execs": [
-      "/usr/bin/ps"
-    ]
+    "execs": [],
+    "target_classes": {}
   },
   "coverage": {
     "judgeable": true,
@@ -571,5 +489,54 @@
     ],
     "unjudgeable_reason": null
   },
-  "reproduce": "dsh-observed scan dsh-plotfig@0.7.13 --profile dsh@0.2.x"
+  "reproduce": "dsh-observed scan dsh-plotfig@0.7.13 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "d7e24cab31ca11e715e37fbcbc73225f79ec7350",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-25T19:45:34.481Z"
+  }
 }
