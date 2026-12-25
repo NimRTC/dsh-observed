@@ -49,7 +49,11 @@ jobs:
         run: |
           DATE="$(date -u +%F)"
           echo "DATE=$DATE" >> "$GITHUB_ENV"
-          TOTAL=1000 REDLINE=300 CONCURRENCY=4 CATALOG=/tmp/catalog/package/plugins.json scripts/weekly.sh --date "$DATE"
+          # Invoke through bash: the script's executable bit is not guaranteed by
+          # every checkout (git on Windows cannot set it), and a 126 here would
+          # stop the run before the controls gate even loads.
+          TOTAL=1000 REDLINE=300 CONCURRENCY=4 CATALOG=/tmp/catalog/package/plugins.json \
+            bash scripts/weekly.sh --date "$DATE"
       - name: Gate spot-checks that are mechanical (stratified rates present)
         run: |
           node -e '
