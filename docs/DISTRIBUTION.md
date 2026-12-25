@@ -9,15 +9,16 @@ readable claim**, not a board.
 
 ## 0. Pre-flight
 
-- [ ] `docs/PUBLISHING.md` gate 1–10 all pass on the seeding commit;
-- [ ] the site has a stable entry URL (custom domain or `*.github.io`), and every evidence page
-      has a real `<title>`, a one-sentence `<meta description>`, and an Open Graph image;
-- [ ] `docs/TRUST.md`, `REPRODUCIBILITY.md`, `docs/DISPUTES.md` are linked from the entry page,
-      not buried;
-- [ ] the repository About has topic `dsh-plugin` and `package.json` `keywords` contains
-      `dsh-plugin` and `deepseek-harness`;
-- [ ] nothing in the site or the posts uses a verdict word (`safe`, `unsafe`, `malicious`,
-      `blacklist`, `避雷`, `危险插件`).
+- [x] `docs/PUBLISHING.md` gate 1–10 all pass on the seeding commit (CI green; 54 pass / 7 sandbox-control skips on Windows, controls pass on Linux; 12-item gate enforced by `test/publishing-gate.test.mjs` + `test/leaderboard.test.mjs`; manual spot-checks 6–9 by the release owner);
+- [x] the site has a stable entry URL (`https://nimrtc.github.io/dsh-observed/`), and every evidence page
+      has a real `<title>`, a one-sentence `<meta description>`, and an Open Graph image
+      (`og.svg`, verified after the 2026-12-25 Pages-prefix link fix);
+- [x] `docs/TRUST.md`, `REPRODUCIBILITY.md`, `docs/DISPUTES.md` are linked from the entry page,
+      not buried (nav + footer on every page);
+- [x] the repository About has topic `dsh-plugin` and `package.json` `keywords` contains
+      `dsh-plugin` and `deepseek-harness` (verified via GitHub API 2026-12-25);
+- [x] nothing in the site or the posts uses a verdict word (`safe`, `unsafe`, `malicious`,
+      `blacklist`, `避雷`, `危险插件`) (grep on published site: 0 hits).
 
 Topic + keyword are the collection trigger for at least one registry, which re-scans daily
 (dshai.org). Skipping them breaks every downstream channel.
@@ -44,7 +45,7 @@ Each unit answers a different reader. A board answers none of them on its own.
 | dshx.dev (中文社区目录) | nothing to submit; automatic discovery of public repos | only works if the repo is public and described |
 | dshplugin.app | Submit Plugin with the repo URL | closest neighbour: they publish "security signals" — pitch the evidence files as a data source, not as another listing |
 | dshopen.org / polang233 plugin index | GitHub 收录申请 (public source + npm + license) | 6-hour refresh, can be added as an index source in DSH's 发现 page; offers a badge |
-| `dsh-suite-store-catalog` | PR into the data repo | suite-level exposure, different path than single plugins |
+| `dsh-suite-store-catalog` | **Skipped (2026-12-25)**: requires a plugin *suite* of curated members, not a single evidence tool; see §8 log | suite-level exposure, different path than single plugins |
 | Blue-Whale-Harness third-party directory | follow the pattern used by other listed authors | low bar, Chinese audience |
 
 **T+0 — one post, one place, at a time** (never the same text everywhere on the same day)
@@ -242,6 +243,18 @@ do not edit the numbers — if a new dataset ships, regenerate from its `index.j
 > `dsh_observed_board`. The bundle only constructs evidence-page URLs from the
 > caller's spec; it makes no network calls and emits no verdicts. Packaging and
 > fake-host registration are gated by `test/bundle.test.mjs`.
+
+### T0 submission log (2026-12-25, executed)
+
+| Directory | Action | Result |
+|---|---|---|
+| dshplugin.app | Web form `https://dshplugin.app/submit`, repo + notes from §8 copy | Page reported "This repository is already waiting for review. NimRTC/dsh-observed" — queued for review |
+| dsh.pub | Web form `https://dsh.pub/en/submit/`, repo URL | Opened [dsh-pub/dsh-pub#263](https://github.com/dsh-pub/dsh-pub/pull/263) (`[Plugin submission] NimRTC/dsh-observed`); automated bundle checks started |
+| dshopen.org (polang233 index) | [polang233/dsh-plugin-index#1310](https://github.com/polang233/dsh-plugin-index/issues/1310) (`[plugin-add] NimRTC/dsh-observed`) | Open; 6-hour refresh / manual review |
+| Blue-Whale-Harness | [leenkcool/Blue-Whale-Harness#351](https://github.com/leenkcool/Blue-Whale-Harness/issues/351) (`收录请求：NimRTC/dsh-observed`) | Open |
+| dshai.org | topic `dsh-plugin` + npm keyword already set; no form | **Not listed yet** on `https://dshai.org/plugins?q=dsh-observed` and `?q=NimRTC` as of 2026-12-25 13:00 UTC. Collector is daily; re-check after 48h before assuming it failed |
+| dshx.dev | automatic discovery, no submission | No action available; verify listing separately |
+| `dsh-suite-store-catalog` | **Not eligible / skipped**: catalog accepts plugin *suites* (bundles of member plugins from the curated awesome-dsh-plugin list), not a single evidence tool. Do not open a PR there |
 
 **Common fields (all directories):**
 

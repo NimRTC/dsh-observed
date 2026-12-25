@@ -1,6 +1,11 @@
 # dsh-observed · 设计文档 v0.2
 
-> 状态：M0 完成、M1 双路线与 200 包批量已落地（2026-12-24：真实插件 200 包 judgeable 173/200=86.5% Wilson95 81.1–90.6%，≥L1 126/200=63.0% Wilson95 56.1–69.4%，超过 §7 kill 门槛 50%，M1 判定率目标达成；未判定 27 包全部保留原因）。M2 进行中：L2 invoke 已落地并在 20 包真实批量复验（judgeable 20/20，≥L2 15/20=75.0%）；数据集生成器（`dataset build` → `data/<date>/` + index/manifest）与版本 diff（`diff` → `diff@1`，npm 时间戳日志路径已归一化）已落地并用真实证据验证（`dsh-plugin-guard` 0.1.0→0.1.1、`dsh-plugin-health` 2.2.1→3.4.1 均无行为变化）。红线子集首发已达成（2026-12-25）：目录 `reads credentials/secrets AND has network access` 1,297 条（776 有 npm 包）按下载量取头部 60 包全相位扫描，judgeable 53/60=88.3%（Wilson95 80.2–97.2%），≥L1/≥L2 35/60=58.3%；首发数据集 `data/2026-12-25/`（60 份 evidence@1 + index，CC0）与静态站点 `site/`（60 张三段式证据页）已生成并入库。M3 已落地（2026-12-25）：allowlist 导出（`export allowlist` → `allowlist@1`，仅按观测事实机械筛选，排除项逐条给原因，非安全结论；首发 60 条默认标准入选 29、排除 31）与 GitHub Actions CI（`.github/workflows/ci.yml`：ubuntu-22.04 + bwrap/strace + `npm test` 质量红线）。下一步：扩红线头部跑批、双版本 diff 入数据集、周更自动化。
+> 状态（2026-12-25 同步至 README Status 表）：M0–M3 已落地，当前公开数据集 `2026-12-27`（`top200-two-stratum`，200 行，scanner `5e6d277`），发布阶段为 **Stage 2（可复现发布）**；Stage 3 周更机器已就绪（`.github/workflows/weekly.yml`，top1000 两层重扫出 PR），尚未合并过真实周更 PR，因此对外仍不称 Stage 3。
+> M0：CLI + `evidence@1` + `ctl-evil`/`ctl-clean`/`ctl-invoke-evil` 对照进 CI（48 tests）。
+> M1：L1 fake host + preload 归因落地；200 包 `≥L1` 126/200=63.0%（Wilson95 56.1–69.4%），超过 §7 kill 门槛 50%，判定率目标达成；未判定 27 包保留原因。
+> M2：L2 invoke、200 行两层数据集（`popular` 140 + `redline` 60，judgeable 181/200=90.5%，popular 128/140、redline 53/60，L1 138、L2 136，插件归因 canary 0、网络尝试 12）、三段式证据页 + 覆盖度索引 + 版本 diff 已上线。
+> M3：`allowlist@1`（126 入选 / 74 排除）、CI、lifecycle 戳记、repro 双跑门禁、npm `dsh-observed@0.2.1` 可安装 bundle 已落地。
+> 下一步：T0 目录进站与 2026-12-27 发帖、第一次 weekly PR 人工过 12 项发布门禁；技术债为 §4.2 的双路线书面选型结论、L3 剧本与全量扩容。
 > 日期：2026-12-25（v0.2 修订：竞品事实核查、首发范围收窄、M1 双路线对比、kill 条件）
 > 一句话定位：**dsh 插件生态的「声明 vs 行为」公开证据层** —— 不做判官，只让每次运行都能被复现和核对。
 > 修订依据：`ASSESSMENT.md`（2026-12-25 竞品与可行性评估，含 §7 命名核查：原拟名 `dsh-audit` 因 npm/GitHub 撞名及语义冲突改名为现名）
@@ -88,9 +93,9 @@ S5 发布              data/ + 站点静态生成 + 变更 diff
 
 | 层 | 做什么 | 现状 | 覆盖插件比例（估） |
 |---|---|---|---|
-| **L0 import** | 只 `import` 入口模块 | 已实现 | ~60%（实测 12/20） |
-| **L1 注册** | 提供 `ctx` / `Service` / `Schema` 的最小实现，让插件完成 `apply()` 注册，不触发业务 | 待做 | +20% |
-| **L2 调用** | 按插件声明的工具/命令名发起调用，喂最小合法入参，观察副作用 | 待做 | +10% |
+| **L0 import** | 只 `import` 入口模块 | 已实现 | ~60%（立项前 12/20；当前 200 行可判定 181/200） |
+| **L1 注册** | 提供 `ctx` / `Service` / `Schema` 的最小实现，让插件完成 `apply()` 注册，不触发业务 | 已实现（`lib/l1-runner.mjs`，含 `ctx.tools.register`）；当前 200 行到达 138 | +20% |
+| **L2 调用** | 按插件声明的工具/命令名发起调用，喂最小合法入参，观察副作用 | 已实现（`lib/l2-runner.mjs`）；当前 200 行到达 136 | +10% |
 | **L3 剧本** | 场景化驱动（读文件、起子进程、走网络） | 远期 | 少量 |
 
 **L1/L2 有两条实现路线，不预设其一：**
@@ -98,9 +103,7 @@ S5 发布              data/ + 站点静态生成 + 变更 diff
 - **preload（真实宿主内归因）**：把 dsh 本体跑起来，用 `--import` 预载钩子 + AsyncLocalStorage + stack walk，把每次文件/网络/子进程动作归因到具体插件。保真度高、能覆盖 invoke 相位；代价是与宿主版本和进程模型耦合。
 - **fake host（模拟宿主）**：只有接口、没有副作用的宿主替身，回答「注册了什么、读哪个配置、调哪个外部 API」。不依赖 dsh 版本、完全可控；但「像不像真的」无法自证，宿主内部 API 一变就失真。
 
-默认倾向 **preload 优先、fake host 兜底**：归因可信度是本项目唯一的资产，而 fake host 的保真度只能靠人肉维护。`kipozannaki/DSH-PDR-Plugin` 已经验证了 preload 路线在 dsh 上可行。
-
-**M1 用数据选型，不靠偏好**：同一批 200 包（红线子集头部）同时跑两条路线，用 `judgeable_rate` + 归因可信度（能否把动作唯一归到某插件）选型；输的一方降级为对照手段，不删除。
+**路线现状（2026-12-25 实装复核）**：已落地的是**假宿主 L1/L2 执行器 + `lib/preload.mjs` 进程内 stack/ALS 归因（PID 级工具链排除）**的混合方案，而非两条独立 runner 的 200 包 A/B 对照。归因可信度靠 per-row provenance、manifest 与 `docs/ERRATA.md` 的 2026-12-26 勘误（18 次 `.npmrc` 重归因为 npm 自读）建立。**未完成的书面结论**：仍缺一份按 §7 M1 计划的「同批 200 包 fake host vs 真实宿主 preload」对照报告；这是明确的技术债，不冒充已完成选型。
 
 ### 4.3 沙箱
 
@@ -176,10 +179,10 @@ bwrap --unshare-all --die-with-parent \
 
 | 阶段 | 内容 | 产出 | 估时 |
 |---|---|---|---|
-| **M0** | CLI 骨架、evidence-v1 schema、单包 scan（L0）、对照实验（`ctl-evil`/`ctl-clean`）自动化测试 | 可 `npx dsh-observed scan <pkg>`（本机锁定 `dsh-observed@0.0.1` 占位已备，npm 发布待账号持有人登录） | 2 天 |
-| **M1** | host profiles（0.1.5/0.2.x/0.4.x）+ L1 双路线对比（fake host vs preload）+ 红线子集头部 200 包跑通 | 路线选型结论；`L1_rate` 是否可达 ≥50%（`judgeable_rate` 指 ≥L0） | 2 周（v0.2 放宽，原估 1 周偏乐观） |
-| **M2** | L2 调用驱动、首发子集（高下载 × 红线，几百包）跑批、站点 v1（证据页 + diff，不做总榜） | 首发数据集 + 站点 | 2 周 |
-| **M3** | CI 集成、allowlist 导出、周更自动化、版本 diff | 企业可用 | 1 周 |
+| M0 | CLI 骨架、evidence-v1 schema、单包 scan（L0）、对照实验（`ctl-evil`/`ctl-clean`）自动化测试 | ✅ 完成；`npx dsh-observed` 可装（`dsh-observed@0.2.1`） | 2 天 |
+| M1 | host profiles（0.1.5/0.2.x/0.4.x）+ L1 双路线对比（fake host vs preload）+ 红线子集头部 200 包跑通 | ✅ 200 包 `≥L1` 63.0% 超 kill 门槛；⚠️ 双路线书面对照报告未产出（见 §4.2） | 2 周（v0.2 放宽，原估 1 周偏乐观） |
+| M2 | L2 调用驱动、首发子集（高下载 × 红线，几百包）跑批、站点 v1（证据页 + diff，不做总榜） | ✅ `2026-12-27` 两层 200 行 + 三段式证据页 + 覆盖度索引 | 2 周 |
+| M3 | CI 集成、allowlist 导出、周更自动化、版本 diff | ✅ 落地（48 tests、weekly.yml、repro 双跑门禁、npm bundle）；周更 PR 待真实运行验证 | 1 周 |
 
 **Kill 条件（v0.2 新增，任一触发即停线复盘）**：
 

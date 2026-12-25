@@ -65,6 +65,18 @@ test('dataset: entries carry evidence_sha256/scanner/reproduce; manifest reconci
   assert.equal(fs.readFileSync(path.join(out, '2026-12-25', r.index.entries[0].file), 'utf8'), before);
 });
 
+test('site links use the project Pages prefix (/dsh-observed/)', () => {
+  const batch = tmpdir(), data = tmpdir(), site = tmpdir();
+  fs.writeFileSync(path.join(batch, 'a.json'), JSON.stringify(ev('dsh-a', '1.0.0')));
+  buildDataset({ batchDir: batch, outDir: data, date: '2026-12-25', subset: 'gate' });
+  buildSite({ dataDir: data, outDir: site });
+  for (const f of [path.join(site, 'index.html'), path.join(site, 'leaderboard', 'index.html'), path.join(site, 'p', 'dsh-a_1.0.0', 'index.html')]) {
+    const html = fs.readFileSync(f, 'utf8');
+    assert.ok(html.includes('href="/dsh-observed/leaderboard/"'), `${f}: Pages-prefixed coverage index link`);
+    assert.ok(!/href="\/(?!dsh-observed\/|https?:)/.test(html), `${f}: no root-absolute site links`);
+  }
+});
+
 test('leaderboard + site: header names commit, disclaimer verbatim, no verdict language', () => {
   const batch = tmpdir(), data = tmpdir(), site = tmpdir();
   fs.writeFileSync(path.join(batch, 'a.json'), JSON.stringify(ev('dsh-a', '1.0.0')));

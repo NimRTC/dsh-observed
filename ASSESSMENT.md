@@ -184,6 +184,6 @@ npm 显示空闲只代表此刻无人发布，**不等于已保留**。越拖越
 | 资产 | 状态 | 说明 |
 |---|---|---|
 | GitHub 仓库 | ✅ 已占 | [NimRTC/dsh-observed](https://github.com/NimRTC/dsh-observed) 已建并推送 `DESIGN.md`/`ASSESSMENT.md`/`README.md`/`package.json`（登录账号 `NimRTC`，含 `admin:org` scope） |
-| GitHub org `dsh-observed` | ⏳ 待网页端创建 | 已登录账号通过 API `POST /orgs` 尝试创建返回 404——官方限制 org 只能在网页端创建（`https://github.com/organizations/new`），API 不支持；且 org 名与仓库 owner 是两个 namespace，仓库已占住 `NimRTC/dsh-observed`，org 可择期再建 |
-| npm 包 `dsh-observed@0.0.1` | 🟡 包已就绪，待本人登录发布 | 根目录 `package.json`（name=`dsh-observed`，version=`0.0.1`，files 仅含三份文档）已通过 `npm publish --dry-run` 校验；但当前环境 `npm whoami` 返回 401、既有 `_authToken` 已失效，发布需账号本人完成：`npm login`（或更新 `~/.npmrc` 的 `_authToken`）后执行 `npm publish`。发布前请再次确认 registry 上无同名包（`npm view dsh-observed` 应 404） |
-| 域名 `.dev`/`.org`/`.com`/`.io` | ✅ 均未注册（可注册） | DNS 无记录且 `.com` RDAP 返回 404；注册需付费账号在注册商（如 Cloudflare Registrar / Porkbun / Namecheap）完成，建议优先 `.dev`（本项目为开发者工具、HTTPS 强制）与 `.org` |
+| GitHub org `dsh-observed` | ⏳ 择期再建 | GitHub API 不支持创建 org（网页端 `https://github.com/organizations/new`）；仓库 `NimRTC/dsh-observed` 已占住项目名，org 非阻塞 |
+| npm 包 `dsh-observed` | ✅ 已发布 `0.2.1` | 含 scanner CLI 与可安装 DSH bundle（`dsh.bundle.patch`、`cordis.patch.yml`、`engines.dsh`）；`docs/DISTRIBUTION.md` §8 目录提交已按此版本核对 |
+| 域名 `.dev`/`.org`/`.com`/`.io` | ✅ 均未注册（可注册） | DNS 无记录且 `.com` RDAP 返回 404；注册需付费账号在注册商（如 Cloudflare Registrar / Porkbun / Namecheap）完成，非阻塞 |
