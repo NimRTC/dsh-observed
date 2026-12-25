@@ -105,6 +105,46 @@ diff <(jq -S . /tmp/allowlist.json) <(jq -S . allowlist.json)
 
 If the numbers do not reconcile, treat the dataset as unverified and open an issue.
 
+## Verifying the bundle's tool registration on a real host
+
+`test/bundle.test.mjs` only proves packaging and registration against a fake host. To check the
+published tarball inside a real dsh tree without touching your own profile:
+
+```bash
+export DSH_HOME=$(mktemp -d)                       # isolated Harness home
+dsh plugin --profile verify add dsh-observed       # installs from the registry
+```
+
+Then mount a probe into that profile and boot it — the probe reads the live tool registry back:
+
+```yaml
+# $DSH_HOME/profiles/verify/probe.patch.yml   (a `--patch` overlay)
+- insert:
+    - id: verify-probe
+      name: ./probe.mjs
+```
+
+```js
+// $DSH_HOME/profiles/verify/probe.mjs — print the registered names, then exit
+export const name = 'verify-probe';
+export const inject = ['tools'];
+export async function apply(ctx) {
+  await new Promise((r) => setTimeout(r, 3000));   // let the tree settle
+  const names = ctx.tools.getAll().map((t) => t.name).filter((n) => n.startsWith('dsh_observed'));
+  const ev = ctx.tools.get('dsh_observed_evidence');
+  console.log(JSON.stringify({ names, sample: await ev.execute({ spec: 'dsh-plugin-guard@0.1.1' }, {}) }));
+  process.exit(0);
+}
+```
+
+```bash
+dsh --profile verify --patch "$DSH_HOME/profiles/verify/probe.patch.yml"
+```
+
+A healthy result lists both `dsh_observed_evidence` and `dsh_observed_board` and prints an
+`https://nimrtc.github.io/dsh-observed/p/...` line. Last run 2026-12-26 on dsh `0.3.0-rc.4`
+(Node 22, Windows 11): 31 tools mounted, both names present, both `execute()` calls returned text.
+
 ## Reporting a reproducibility failure
 
 Open a "Reproducibility / evidence dispute" issue with:
