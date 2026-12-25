@@ -7,6 +7,7 @@
 [![Live board](https://img.shields.io/badge/live%20board-nimrtc.github.io-green)](https://nimrtc.github.io/dsh-observed/)
 [![License MIT / CC0](https://img.shields.io/badge/license-MIT%20%2F%20CC0--1.0-lightgrey)](LICENSE)
 [![npm dsh-observed](https://img.shields.io/npm/v/dsh-observed)](https://www.npmjs.com/package/dsh-observed)
+[![Open Plugin Market](https://img.shields.io/endpoint?url=https%3A%2F%2Fdshopen.polang.workers.dev%2Fbadge%2Fdsh-observed.json%3Flang%3Den)](https://dshopen.org/plugins/dsh-observed/)
 
 **A dsh plugin that shows what other dsh plugins actually do at runtime.**
 Ask it about any package and it answers from a public dataset of runtime evidence —
@@ -19,6 +20,11 @@ the sandbox scanner that produces the dataset.
 ```bash
 dsh plugin --profile web add dsh-observed
 ```
+
+It is also listed in the Open Plugin Market — <https://dshopen.org/plugins/dsh-observed/>. To install
+from there, add `https://dshopen.org/index.json` once as an index source
+(Plugins → Experimental → Custom plugin markets → Discover → Add index source), then search
+`dsh-observed` in Discover.
 
 Two tools, both answered from the published evidence pages:
 

@@ -250,7 +250,7 @@ do not edit the numbers — if a new dataset ships, regenerate from its `index.j
 |---|---|---|
 | dshplugin.app | Web form `https://dshplugin.app/submit`, repo + notes from §8 copy | Page reported "This repository is already waiting for review. NimRTC/dsh-observed" — queued for review |
 | dsh.pub | Web form `https://dsh.pub/en/submit/`, repo URL | Opened [dsh-pub/dsh-pub#263](https://github.com/dsh-pub/dsh-pub/pull/263) (`[Plugin submission] NimRTC/dsh-observed`); automated bundle checks started |
-| dshopen.org (polang233 index) | [polang233/dsh-plugin-index#1310](https://github.com/polang233/dsh-plugin-index/issues/1310) (`[plugin-add] NimRTC/dsh-observed`) | Open; 6-hour refresh / manual review |
+| dshopen.org (polang233 index) | [polang233/dsh-plugin-index#1310](https://github.com/polang233/dsh-plugin-index/issues/1310) (`[plugin-add] NimRTC/dsh-observed`) | **Listed** — closed as completed the same day; page live at <https://dshopen.org/plugins/dsh-observed/> (`0.2.2`, category *Development & operations*) |
 | Blue-Whale-Harness | [leenkcool/Blue-Whale-Harness#351](https://github.com/leenkcool/Blue-Whale-Harness/issues/351) (`收录请求：NimRTC/dsh-observed`) | Open |
 | dshai.org | topic `dsh-plugin` + npm keyword already set; no form | **Not listed yet** on `https://dshai.org/plugins?q=dsh-observed` and `?q=NimRTC` as of 2026-12-25 13:00 UTC. Collector is daily; re-check after 48h before assuming it failed |
 | dshx.dev | automatic discovery, no submission | No action available; verify listing separately |
@@ -269,6 +269,16 @@ do not edit the numbers — if a new dataset ships, regenerate from its `index.j
 No submission is blocked on us. The two gaps we controlled are both closed: `assets/icon.png`
 (512×512, declared as `package.json` `icon`, present inside the installed tarball) shipped with
 `0.2.2`, and the npm metadata now matches the repo (`description`, `keywords`, `engines.node`).
+
+### Re-check 2026-12-26 (dshopen listed, others unchanged)
+
+| Directory | State now | Next action |
+|---|---|---|
+| **dshopen.org** | **Listed.** Issue [#1310](https://github.com/polang233/dsh-plugin-index/issues/1310) closed as *completed*; page <https://dshopen.org/plugins/dsh-observed/> resolves with `0.2.2`, category *Development & operations*, the runtime-only-URLs caveat in the summary, and all keywords | none. Maintainer said no *discovery-slot* and no hand-made badge, but the site does expose a shields endpoint (`https://dshopen.polang.workers.dev/badge/dsh-observed.json?lang=en` → `label: Open Plugin Market`, `message: listed · ♥ 0`), so the README carries that badge and the README *Install* section links the listing + `index.json` |
+| dsh.pub | PR [#263](https://github.com/dsh-pub/dsh-pub/pull/263) still open, 0 reviews, preview deploy succeeded | none |
+| dshplugin.app | queued for review since T0 | none |
+| Blue-Whale-Harness | Issue [#351](https://github.com/leenkcool/Blue-Whale-Harness/issues/351) open, status *Backlog*, 0 comments | none |
+| dshai.org / dshx.dev | still unlisted | re-check at 72 h from T0 |
 
 ### How a release is cut
 
