@@ -268,8 +268,10 @@ do not edit the numbers — if a new dataset ships, regenerate from its `index.j
 
 No submission is blocked on us. The two things we still control: an `icon` (dshopen prioritizes
 logos, 1257/1802 entries have one) and republishing npm so the registry metadata matches the repo
-(`npm login` required — this machine has no npm auth, so `0.2.1` on npm still carries the old
-description/keywords and no `engines.node`).
+(npm publish needs 2FA: the account is `auth-and-writes`, so publishing used a granular token that
+allows bypassing 2FA for `dsh-observed` only, then the token was dropped. `0.2.2` carries the fixed
+description/keywords and `engines.node`. Note npm starts restricting bypass-2FA tokens for direct
+publishing in January 2027 — move to Trusted Publishing before then).
 **Common fields (all directories):**
 
 | Field | Value |
