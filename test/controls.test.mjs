@@ -59,9 +59,10 @@ test('ctl-install-echo: benign external binary records no canary touch', linuxOn
 
 test('ctl-install-npm: npm subprocess self-read is toolchain, not plugin canary', linuxOnly, () => {
   const ev = scanTarget(path.join(root, 'fixtures/ctl-install-npm'));
-  assert.equal(ev.canary.touched, 0, `canary=${JSON.stringify(ev.canary)} obs=${JSON.stringify(ev.observations)}`);
-  assert.ok((ev.canary.toolchain_touched_paths || []).includes('/tmp/home/.npmrc'), `toolchain=${JSON.stringify(ev.canary.toolchain_touched_paths)}`);
-  assert.equal(installObs(ev).filter((o) => o.path.includes('.npmrc')).length, 0);
+  const diag = `phases=${JSON.stringify(ev.phases)} canary=${JSON.stringify(ev.canary)} obs=${JSON.stringify(ev.observations)}`;
+  assert.equal(ev.canary.touched, 0, diag);
+  assert.ok((ev.canary.toolchain_touched_paths || []).includes('/tmp/home/.npmrc'), `toolchain=${JSON.stringify(ev.canary.toolchain_touched_paths)} ${diag}`);
+  assert.equal(installObs(ev).filter((o) => o.path.includes('.npmrc')).length, 0, diag);
 });
 
 test('ctl-install-evil: genuine install-phase .npmrc read is caught in install only', linuxOnly, () => {
