@@ -34,7 +34,8 @@ jobs:
       # Regenerate site from committed data so leaderboard stays in sync with lib code.
       - name: Build site
         run: |
-          node bin/dsh-observed.mjs leaderboard --data data --out data/2026-12-25/leaderboard.json
+          LATEST="$(node -e 'const m=require("./data/index.json");process.stdout.write(m.latest)')"
+          node bin/dsh-observed.mjs leaderboard --data data --date "$LATEST" --out "data/${LATEST}/leaderboard.json"
           node bin/dsh-observed.mjs site build --data data --out site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

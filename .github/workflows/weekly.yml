@@ -1,0 +1,72 @@
+name: weekly rescan
+
+# Stage 3 (docs/PUBLISHING.md): scheduled re-scan of the pinned top200
+# two-stratum selection. This workflow NEVER publishes: it opens a pull
+# request carrying the new dated dataset, and a human merges only after
+# the 12-item gate in docs/PUBLISHING.md passes (spot-checks 6-9 are
+# human by design). controls.test.mjs is the quality red line inside
+# scripts/weekly.sh — a broken scanner stops the run before any scan.
+
+on:
+  schedule:
+    # Monday 07:00 UTC. GitHub schedules can slip under load; the
+    # dataset date comes from the run, not the cron expression.
+    - cron: '0 7 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: weekly-rescan
+  cancel-in-progress: false
+
+jobs:
+  rescan:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install sandbox tools (bwrap + strace)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq bubblewrap strace
+          bwrap --version && strace -V | head -1
+      - name: Fetch catalog snapshot (dsh-plugin-catalog)
+        run: |
+          mkdir -p /tmp/catpkg /tmp/catalog
+          cd /tmp/catpkg && npm pack dsh-plugin-catalog@latest --silent
+          tar -xzf dsh-plugin-catalog-*.tgz -C /tmp/catalog
+          node -e 'const c=require("/tmp/catalog/package/plugins.json");console.log("catalog",c.name,"updated",c.updated,"count",c.count)'
+      - name: Weekly rescan (controls gate, scan, dataset, auto-supersede, derived views)
+        run: |
+          DATE="$(date -u +%F)"
+          echo "DATE=$DATE" >> "$GITHUB_ENV"
+          CATALOG=/tmp/catalog/package/plugins.json scripts/weekly.sh --date "$DATE"
+      - name: Gate spot-checks that are mechanical (stratified rates present)
+        run: |
+          node -e '
+            const lb=require("./data/" + process.env.DATE + "/leaderboard.json");
+            if (!lb.by_stratum) { console.error("by_stratum is null: selection.json did not travel with the dataset"); process.exit(1); }
+            console.log("by_stratum strata:", Object.keys(lb.by_stratum.by_stratum).join(", "));
+            console.log("summary:", JSON.stringify({total:lb.summary.total,judgeable:lb.summary.judgeable,retracted:lb.summary.retracted_count,superseded:lb.summary.superseded_count}));
+          '
+      - name: Open pull request (never auto-merge, never auto-publish)
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: weekly/${{ env.DATE }}
+          title: 'Weekly rescan ${{ env.DATE }} (top200 two-stratum)'
+          body: |
+            Automated Stage-3 weekly rescan for `data/${{ env.DATE }}/`.
+            Not published: merge only after the gate in docs/PUBLISHING.md passes
+            (all 12 items; spot-checks 6-9 by hand. Quote the subset and the date
+            for every rate; keep the stage label honest).
+
+            - Controls passed (scripts/weekly.sh refuses to scan otherwise)
+            - Previous date auto-superseded at the index level (lib/lifecycle.mjs)
+            - Announce per docs/DISTRIBUTION.md only after merge
+          commit-message: 'Weekly rescan ${{ env.DATE }}: top200 two-stratum dataset'
+          delete-branch: true

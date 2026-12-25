@@ -6,6 +6,7 @@ import { loadEvidence, diffEvidence, formatDiff } from '../lib/diff.mjs';
 import { buildSite } from '../lib/site.mjs';
 import { buildAllowlist, writeAllowlist } from '../lib/allowlist.mjs';
 import { buildLeaderboard, writeLeaderboard } from '../lib/leaderboard.mjs';
+import { supersedeRow, retractRow, restoreRow, autoSupersede, listLifecycle } from '../lib/lifecycle.mjs';
 
 function usage() {
   console.log(`dsh-observed — declaration vs behavior evidence for dsh plugins
@@ -17,6 +18,11 @@ Usage:
   dsh-observed site build --data <data-dir> --out <site-dir> [--date YYYY-MM-DD] [--json]
   dsh-observed export allowlist --data <data-dir> [--date YYYY-MM-DD] [--min-level L0|L1|L2] [--max-canary N] [--max-network N] [--max-observations N] [--allow-unjudgeable] [--out <file>] [--json]
   dsh-observed leaderboard --data <data-dir> [--date YYYY-MM-DD] [--out <file>] [--json]
+  dsh-observed lifecycle supersede --data <data-dir> --date <d> --spec <pkg@ver> --by-date <newer> [--reason <text>] [--json]
+  dsh-observed lifecycle retract --data <data-dir> --date <d> --spec <pkg@ver> --reason <text> [--json]
+  dsh-observed lifecycle restore --data <data-dir> --date <d> --spec <pkg@ver> [--json]
+  dsh-observed lifecycle auto-supersede --data <data-dir> --date <old> --by-date <newer> [--json]
+  dsh-observed lifecycle list --data <data-dir> [--date <d>] [--json]
 
 Exit codes: 0 completed+judgeable | 1 completed with observations | 2 not executed | 3 internal error
 Sandbox requires Linux (bwrap + strace). On Windows: run inside WSL.
@@ -143,6 +149,36 @@ if (args[0] === 'leaderboard') {
       console.log('  version history top:', lb.axes.version_history.slice(0,5).map(r=>`${r.package} x${r.versions_count}`).join(', '));
       console.log('  note: three axes shown separately, never composited into a total rank/score.');
     }
+    process.exit(0);
+  } catch (e) { console.error(`error: ${e.message}`); process.exit(3); }
+}
+
+if (args[0] === 'lifecycle') {
+  try {
+    const sub = args[1];
+    const opt = {};
+    for (let i = 2; i < args.length; i++) {
+      const a = args[i];
+      if (a === '--data') opt.dataDir = args[++i];
+      else if (a === '--date') opt.date = args[++i];
+      else if (a === '--by-date') opt.byDate = args[++i];
+      else if (a === '--spec') opt.spec = args[++i];
+      else if (a === '--reason') opt.reason = args[++i];
+      else if (a === '--json') opt.json = true;
+      else { console.error(`unknown option: ${a}`); process.exit(3); }
+    }
+    if (!opt.dataDir) { console.error('missing --data'); process.exit(3); }
+    let result;
+    if (sub === 'supersede') result = supersedeRow(opt);
+    else if (sub === 'retract') result = retractRow(opt);
+    else if (sub === 'restore') result = restoreRow(opt);
+    else if (sub === 'auto-supersede') result = autoSupersede(opt);
+    else if (sub === 'list') result = listLifecycle(opt);
+    else { console.error('usage: dsh-observed lifecycle <supersede|retract|restore|auto-supersede|list> --data <dir> ...'); process.exit(3); }
+    if (opt.json) console.log(JSON.stringify(result, null, 2));
+    else if (sub === 'list') { for (const r of result) console.log(`${r.date} ${r.spec}: ${r.lifecycle.status}${r.lifecycle.reason ? ` — ${r.lifecycle.reason}` : ''}`); if (!result.length) console.log('no non-active rows'); }
+    else if (sub === 'auto-supersede') console.log(`auto-supersede ${result.date} -> ${result.by_date}: ${result.superseded} rows superseded, ${result.skipped_retracted.length} retracted skipped, ${result.unmatched_count} unmatched`);
+    else console.log(`${result.spec}: ${result.lifecycle.status}${result.lifecycle.reason ? ` — ${result.lifecycle.reason}` : ''}`);
     process.exit(0);
   } catch (e) { console.error(`error: ${e.message}`); process.exit(3); }
 }

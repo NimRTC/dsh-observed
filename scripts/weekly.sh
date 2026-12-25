@@ -69,6 +69,16 @@ else
   cp "$META" "data/${DATE}/selection.json"
 fi
 
+# 4b. point the previous date at its replacements (lib/lifecycle.mjs).
+#     Superseded rows stay in their own dated board as a historical record;
+#     retracted rows are never re-pointed (restore them first, manually).
+PREV="$(ls data 2>/dev/null | grep -E '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' | grep -vx "$DATE" | sort | tail -1 || true)"
+if [ -n "$PREV" ]; then
+  run node bin/dsh-observed.mjs lifecycle auto-supersede --data data --date "$PREV" --by-date "$DATE"
+else
+  echo "== no previous dated dataset; nothing to supersede"
+fi
+
 # 5. derived views
 run node bin/dsh-observed.mjs site build --data data --out site
 run node bin/dsh-observed.mjs export allowlist --data data --date "$DATE" --min-level L1 --out allowlist.json

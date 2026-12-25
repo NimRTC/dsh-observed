@@ -81,7 +81,11 @@ Rates apply to the subset, not to "all dsh plugins". Say which subset when quoti
 
 - A published `data/<date>/` directory is **append-only for that date**. Re-scans go into a new date.
 - A wrong row is not edited in place. It gets `superseded_by` (new row) or `retracted` (with reason),
-  and an entry in `docs/ERRATA.md`.
+  and an entry in `docs/ERRATA.md`. Both are index-level stamps implemented in `lib/lifecycle.mjs`:
+  rows carry `lifecycle: {status, reason, superseded_by, superseded_at, retracted_at}` (legacy rows
+  normalize to `active`). Retracted rows leave every count, axis, allowlist and site page but stay
+  listed with their reason; superseded rows stay in their dated board and point at the newer row.
+  CLI: `dsh-observed lifecycle <supersede|retract|restore|auto-supersede|list>`.
 - Regenerating `index.json` is allowed only when the counts would change because evidence files were
   added; the change is recorded in `docs/ERRATA.md` with before/after numbers.
 - `allowlist.json` may be regenerated freely — it is a derived view, not evidence. Its `generated_at`

@@ -58,9 +58,15 @@ meets this bar; see `docs/ERRATA.md` 2026-12-27 entry. The earlier Stage-2 datas
 `2026-12-26` (132 rows, scanner `16a8fe2`, tagged `dataset-2026-12-26-v1`) remains
 published for provenance.
 
-**Stage 3 — continuously maintained**
+**Stage 3 — continuously maintained (machinery in place)**
 Scheduled re-scans, version diffs per package, errata review cadence, dispute SLA met,
 published skip reasons. Only here does "dataset" become an accurate word.
+
+Implemented: `.github/workflows/weekly.yml` runs `scripts/weekly.sh` every Monday. It never
+publishes — it opens a pull request carrying the new dated dataset, current date auto-superseded
+against the previous one (`lib/lifecycle.mjs`), and a human merges only after this 12-item gate
+passes (spot-checks 6–9 are human by design). The cadence is real only once a few weekly PRs have
+been merged and announced; until then the honest label stays Stage 2.
 
 Do not skip stages in public messaging. Stage 1 numbers quoted as if Stage 3 exist is the
 single easiest way to lose credibility.
@@ -79,6 +85,6 @@ single easiest way to lose credibility.
 | Cadence | Task |
 |---|---|
 | per release | re-run controls, regenerate index, diff allowlist, update `docs/ERRATA.md` if any count changed |
-| weekly | re-scan the head subset, publish a new date if behaviour moved |
+| weekly | re-scan the head subset (`.github/workflows/weekly.yml` → PR), publish a new date if behaviour moved; previous date auto-superseded via `lifecycle auto-supersede` |
 | per dispute | follow `docs/DISPUTES.md`, land the decision in `docs/ERRATA.md` |
 | per schema change | bump schema id, note it in `docs/ERRATA.md`, keep old files readable |
