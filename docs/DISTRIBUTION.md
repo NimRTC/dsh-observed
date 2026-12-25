@@ -225,6 +225,23 @@ Title: `A continuously maintained runtime-evidence dataset for dsh plugins (200 
 Use these verbatim in submission forms. Re-verify form fields at submit time (§6);
 do not edit the numbers — if a new dataset ships, regenerate from its `index.json`.
 
+**Verified submission addresses (opened & checked 2026-12-25 — use these, do not guess):**
+
+| Directory | Submit address | Mechanism | Eligible now? |
+|---|---|---|---|
+| dshplugin.app (DSH Plugin Registry) | https://dshplugin.app/submit (中文: https://dshplugin.app/zh/submit) | Web form: GitHub repo URL (required) + email (optional) + notes (optional). No account. | ✅ Yes — metadata-based, no bundle requirement stated |
+| dshopen.org (polang233 index) | https://github.com/polang233/dsh-plugin-index/issues/new?template=plugin-add.yml | GitHub Issue, template `plugin-add.yml`. Needs: public npm release **or pinned 40-char commit**, `dsh.bundle.patch` declared in `package.json` with patch file in the published package, public source + license, clear purpose. Screenshots/logo optional (prioritized). | ⚠️ **Risk** — `dsh-observed` has no `dsh.bundle.patch`; may be rejected as non-installable bundle. Submit only if maintainer accepts data-tool exception, else expect `changes requested` |
+| dshai.org | https://dshai.org/submit (info page, not a form) | **No submission**: add GitHub topic `dsh-plugin` (done 2026-12-25) and/or npm keyword `dsh-plugin` (done). Daily collector, ~24h. The /submit page form only builds a pre-filled GitHub issue for corrections. | ✅ Already triggered — verify listing at https://dshai.org/plugins |
+| dsh.pub | https://dsh.pub/en/submit/ | Web form: one GitHub repo URL; auto-validates bundle contract (metadata, patch, entry, README, license), auto-PRs merge. Requires installable DSH bundle at repo root. | ⚠️ Same bundle risk as dshopen — likely fails validation until a bundle shim exists |
+| dshplugin.dev | https://dshplugin.dev/submit | Web form: repo URL (required) + email/note (optional). Editorial review. Appears to be a sibling/overlap of dshplugin.app — submit to **one** of the two first. | ✅ Yes, same as dshplugin.app |
+
+> Honest gap: `dsh-observed` is a scanner + dataset, not an installable DSH plugin
+> bundle (no `dsh.bundle.patch`, no plugin entry). dshai.org + dshplugin.app collect
+> by metadata and will take it; dshopen.org + dsh.pub validate installability and
+> may reject it. Do not fabricate a bundle patch to pass the gate — either pitch it
+> explicitly as a data-source exception in the notes, or ship a tiny real bundle
+> shim later. A rejection with reasons is still a useful signal, not a failure.
+
 **Common fields (all directories):**
 
 | Field | Value |
