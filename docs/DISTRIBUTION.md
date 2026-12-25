@@ -278,7 +278,7 @@ description/keywords and no `engines.node`).
 | Repo URL | https://github.com/NimRTC/dsh-observed |
 | Homepage / live board | https://nimrtc.github.io/dsh-observed/ |
 | Coverage index | https://nimrtc.github.io/dsh-observed/leaderboard/ |
-| npm | https://www.npmjs.com/package/dsh-observed (`dsh-observed@0.2.1`, installable DSH bundle, `engines.dsh` declared) |
+| npm | https://www.npmjs.com/package/dsh-observed (`dsh-observed@0.2.2`, installable DSH bundle, `engines.dsh` + `engines.node` declared, icon published) |
 | License | Code MIT · Data CC0-1.0 |
 | Topics / keywords | `dsh-plugin`, `deepseek-harness`, `dsh`, `plugin-audit`, `sandbox`, `evidence` |
 | One-liner | Sandboxed, phase-by-phase runtime evidence for dsh plugins. Observed / Not observed / Not covered. Every row re-runnable with one command. Never a safety verdict. |
