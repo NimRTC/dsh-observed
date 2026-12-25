@@ -287,13 +287,20 @@ to name this repository and this workflow file (`release.yml`) once; after that 
 publishes. Until that setting exists, a tag push fails at the publish step and nothing is shipped —
 so the workflow is safe to have in place before the setting is flipped.
 
-Status of that one-time setting, 2026-12-25: **not created yet, and the blocker is account-side.** Filling the
-form (NimRTC / dsh-observed / `release.yml`, direct `npm publish` + `dist-tag` allowed) and confirming it leads to
-a password re-confirm, which npm escalates to the "Two-Factor Authentication" account wizard — and that wizard
-offers only a security key / passkey. The account has no 2FA method registered, so a human has to register one
-(Windows Hello, phone passkey, or a USB key) before npm will accept a trusted publisher. Nothing else is pending on
-our side; the workflow stays inert until this is done, and direct publishing keeps working through the existing
-bypass token until npm's January 2027 cutoff.
+Status of that one-time setting:
+
+- **2026-12-25**: npm refused the request. `Set up new trusted publisher connection` → password re-confirm →
+  the "Two-Factor Authentication" account wizard (only a security key / passkey offered). The account had no 2FA
+  method registered, so nothing was created.
+- **2026-12-26**: account 2FA is now enabled (security key registered on the workstation, recovery codes issued).
+  The remaining step is creating the connection itself in the package settings.
+- **Environment constraint learned the hard way**: WebAuthn registration does not work from the built-in
+  automation browser — the platform prompt is dismissed as a non-human gesture and npm reports
+  "Device registration failed". It has to be done from a normal Chrome/Edge window (or a phone passkey).
+  Editing the connection later still works from automation, because no WebAuthn step is involved.
+
+Nothing else is pending on our side; the workflow stays inert until the connection exists, and direct publishing
+keeps working through the existing bypass token until npm's January 2027 cutoff.
 
 **Common fields (all directories):**
 
