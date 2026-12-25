@@ -17,6 +17,7 @@
     }
   },
   "engines": {
+    "node": "^22.19.0 || >=24",
     "dsh": ">=0.2.0-0 || >=0.3.0-0 || >=0.4.0-0"
   },
   "peerDependencies": {
@@ -30,15 +31,17 @@
   "scripts": {
     "test": "node --test test/parse.test.mjs test/controls.test.mjs test/dataset-diff.test.mjs test/allowlist.test.mjs test/leaderboard.test.mjs test/publishing-gate.test.mjs test/select.test.mjs test/lifecycle.test.mjs test/repro.test.mjs test/bundle.test.mjs"
   },
-  "description": "Declaration vs behavior evidence layer for DeepSeek Harness (dsh) plugins. Runs plugins in a bwrap+strace sandbox (install/load phases) with planted canary credentials and emits dsh-observed/evidence@1. Also ships an installable DSH bundle (lib/plugin.mjs) registering evidence-lookup tools. See DESIGN.md.",
+  "description": "dsh plugin + public runtime-evidence dataset for DeepSeek Harness plugins: ask any package for Observed / Not observed / Not covered (never a safety verdict). Repo also ships the bwrap+strace scanner, the CC0 dataset and the coverage index.",
   "license": "MIT",
   "keywords": [
     "deepseek-harness",
     "dsh",
     "dsh-plugin",
-    "plugin-audit",
+    "cordis",
+    "plugin",
     "evidence",
-    "sandbox"
+    "sandbox",
+    "plugin-audit"
   ],
   "homepage": "https://github.com/NimRTC/dsh-observed#readme",
   "repository": {

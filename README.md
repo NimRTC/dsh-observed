@@ -6,7 +6,27 @@
 [![License MIT / CC0](https://img.shields.io/badge/license-MIT%20%2F%20CC0--1.0-lightgrey)](LICENSE)
 [![npm dsh-observed](https://img.shields.io/npm/v/dsh-observed)](https://www.npmjs.com/package/dsh-observed)
 
-**Declaration vs behavior evidence layer for DeepSeek Harness (dsh) plugins.**
+**A dsh plugin that shows what other dsh plugins actually do at runtime.**
+Ask it about any package and it answers from a public dataset of runtime evidence —
+`Observed` / `Not observed` / `Not covered`, every row reproducible with one command,
+never a safety verdict. This repo publishes three things: the plugin, the dataset, and
+the sandbox scanner that produces the dataset.
+
+## Install
+
+```bash
+dsh plugin --profile web add dsh-observed
+```
+
+Two tools, both answered from the published evidence pages:
+
+| Tool | Answers |
+|---|---|
+| `dsh_observed_evidence` | evidence-page URL and coverage level for one `pkg@version` |
+| `dsh_observed_board` | coverage index for the current dataset date |
+
+The plugin only composes URLs to the published pages — no network calls, no filesystem access,
+no scanning, no verdicts. Scanning runs from this repo (`## Use`) on Linux/WSL with `bwrap` + `strace`.
 
 > **Live:** [Board](https://nimrtc.github.io/dsh-observed/) ·
 > [Coverage index](https://nimrtc.github.io/dsh-observed/leaderboard/) ·
