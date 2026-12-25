@@ -34,13 +34,22 @@ ecosystem would be an overreach — the sample was chosen precisely because it i
 Quotas are configuration, not truth: `--total` and `--redline` change them, and every dataset
 records the values it used in `selection@1` so a reader can recompute the sample.
 
-## Why 200 and not 2,000
+## Why 200 first, then 1000 weekly
 
-- 200 full-phase scans is roughly one nightly run at concurrency 3; more would break the weekly cadence.
-- At n=200 the `judgeable` rate carries a Wilson interval of about ±5pp. Publishing that interval is
-  honest; publishing a flat percentage from n=200 is not.
-- Breadth past a few hundred adds rows that nobody opens. **Freshness and per-version diffs are worth
-  more than volume** at this stage, so spend the budget on re-running the same 200 weekly.
+- The first published dataset was 200 (redline 60 + popular 140): roughly one nightly run at
+  concurrency 3, Wilson interval about ±5pp — enough to prove the pipeline end to end.
+- The weekly cadence now runs 1000 (redline 300 + popular 700, the same 30/70 mix) overnight
+  Sunday (Beijing) at concurrency 4: ~2.5–3h on the 4-vCPU runner, PR open before Monday-morning
+  review. The redline pool supports it: 776 pinnable packages declare credentials AND network
+  in the 2026-12-23 catalog snapshot, and the 300th-ranked redline package still has ~2,000
+  weekly downloads — the quota deepens the stratum, it does not pad it with the long tail. If a
+  future snapshot cannot fill the quota, `short_of_quota` is recorded, never silently padded.
+- At n=1000 the pooled `judgeable` rate carries a Wilson interval of about ±2pp; per-stratum
+  intervals (n=300 / n=700) are roughly ±3–4pp. Publishing the interval is honest; publishing a
+  flat percentage is not — at any n.
+- Breadth past 1,000 was not taken: rows nobody opens cost the same scan time as rows everybody
+  opens. **Freshness and per-version diffs are worth more than volume** beyond this point, so
+  the budget after 1,000 goes to re-running the same selection weekly.
 
 ## Version policy
 

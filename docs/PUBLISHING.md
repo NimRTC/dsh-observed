@@ -62,11 +62,14 @@ published for provenance.
 Scheduled re-scans, version diffs per package, errata review cadence, dispute SLA met,
 published skip reasons. Only here does "dataset" become an accurate word.
 
-Implemented: `.github/workflows/weekly.yml` runs `scripts/weekly.sh` every Monday. It never
-publishes — it opens a pull request carrying the new dated dataset, current date auto-superseded
-against the previous one (`lib/lifecycle.mjs`), and a human merges only after this 12-item gate
-passes (spot-checks 6–9 are human by design). The cadence is real only once a few weekly PRs have
-been merged and announced; until then the honest label stays Stage 2.
+Implemented: `.github/workflows/weekly.yml` runs `scripts/weekly.sh` Sunday 12:00 UTC
+(Sunday 20:00 Beijing) over the top1000 two-stratum selection (redline 300 + popular 700 —
+the same 30/70 mix as the 200 dataset). A 1000-spec scan at concurrency 4 takes roughly
+2.5–3h on the 4-vCPU runner, so the PR is open well before Monday-morning (Beijing) review.
+It never publishes — it opens a pull request carrying the new dated dataset, previous date
+auto-superseded against the new one (`lib/lifecycle.mjs`), and a human merges only after this
+12-item gate passes (spot-checks 6–9 are human by design). The cadence is real only once a few
+weekly PRs have been merged and announced; until then the honest label stays Stage 2.
 
 Do not skip stages in public messaging. Stage 1 numbers quoted as if Stage 3 exist is the
 single easiest way to lose credibility.

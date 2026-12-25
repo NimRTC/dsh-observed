@@ -1,7 +1,8 @@
 name: weekly rescan
 
-# Stage 3 (docs/PUBLISHING.md): scheduled re-scan of the pinned top200
-# two-stratum selection. This workflow NEVER publishes: it opens a pull
+# Stage 3 (docs/PUBLISHING.md): scheduled overnight re-scan of the pinned
+# top1000 two-stratum selection (redline 300 + popular 700, the same 30/70
+# mix as the 200 dataset). This workflow NEVER publishes: it opens a pull
 # request carrying the new dated dataset, and a human merges only after
 # the 12-item gate in docs/PUBLISHING.md passes (spot-checks 6-9 are
 # human by design). controls.test.mjs is the quality red line inside
@@ -9,9 +10,12 @@ name: weekly rescan
 
 on:
   schedule:
-    # Monday 07:00 UTC. GitHub schedules can slip under load; the
-    # dataset date comes from the run, not the cron expression.
-    - cron: '0 7 * * 1'
+    # Sunday 12:00 UTC = Sunday 20:00 Beijing. A 1000-spec scan at
+    # concurrency 4 takes roughly 2.5-3h on the 4-vCPU runner, so the PR
+    # is open well before Monday morning (Beijing) review. GitHub
+    # schedules can slip under load; the dataset date comes from the run,
+    # not the cron expression.
+    - cron: '0 12 * * 0'
   workflow_dispatch:
 
 permissions:
@@ -25,7 +29,7 @@ concurrency:
 jobs:
   rescan:
     runs-on: ubuntu-22.04
-    timeout-minutes: 120
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -45,7 +49,7 @@ jobs:
         run: |
           DATE="$(date -u +%F)"
           echo "DATE=$DATE" >> "$GITHUB_ENV"
-          CATALOG=/tmp/catalog/package/plugins.json scripts/weekly.sh --date "$DATE"
+          TOTAL=1000 REDLINE=300 CONCURRENCY=4 CATALOG=/tmp/catalog/package/plugins.json scripts/weekly.sh --date "$DATE"
       - name: Gate spot-checks that are mechanical (stratified rates present)
         run: |
           node -e '
@@ -58,7 +62,7 @@ jobs:
         uses: peter-evans/create-pull-request@v6
         with:
           branch: weekly/${{ env.DATE }}
-          title: 'Weekly rescan ${{ env.DATE }} (top200 two-stratum)'
+          title: 'Weekly rescan ${{ env.DATE }} (top1000 two-stratum)'
           body: |
             Automated Stage-3 weekly rescan for `data/${{ env.DATE }}/`.
             Not published: merge only after the gate in docs/PUBLISHING.md passes
@@ -68,5 +72,5 @@ jobs:
             - Controls passed (scripts/weekly.sh refuses to scan otherwise)
             - Previous date auto-superseded at the index level (lib/lifecycle.mjs)
             - Announce per docs/DISTRIBUTION.md only after merge
-          commit-message: 'Weekly rescan ${{ env.DATE }}: top200 two-stratum dataset'
+          commit-message: 'Weekly rescan ${{ env.DATE }}: top1000 two-stratum dataset'
           delete-branch: true
