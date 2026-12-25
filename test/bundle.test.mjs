@@ -21,6 +21,9 @@ test('package.json declares dsh.bundle.patch pointing at a shipped file', () => 
   assert.match(yml, /- insert:/);
   assert.ok(yml.includes(`name: ${pkg.name}`), `patch must reference package name ${pkg.name}:\n${yml}`);
   assert.ok((pkg.files || []).includes('cordis.patch.yml'), 'cordis.patch.yml must be in files[]');
+  // engines.dsh must admit every current DSH line including prereleases
+  // (the `>=X.Y.0-0` clauses), or a strict host would refuse a working bundle.
+  assert.equal(pkg.engines?.dsh, '>=0.2.0-0 || >=0.3.0-0 || >=0.4.0-0');
   assert.equal(pkg.main, 'lib/plugin.mjs');
   assert.ok(fs.existsSync(path.join(root, pkg.main)), 'bundle entry (main) missing');
 });

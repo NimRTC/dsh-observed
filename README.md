@@ -59,7 +59,7 @@ That gap is the project. It is a data product, not a scanner.
 Live board: <https://nimrtc.github.io/dsh-observed/> ·
 coverage index: <https://nimrtc.github.io/dsh-observed/leaderboard/> ·
 current dataset `2026-12-27` (`top200-two-stratum`, 200 rows, scanner `5e6d277`).
-npm `dsh-observed@0.2.0` is published (installable DSH bundle + scanner CLI);
+npm `dsh-observed@0.2.1` is published (installable DSH bundle + scanner CLI, `engines.dsh` declared);
 the scanner itself is run from the repo (`node bin/dsh-observed.mjs …`) —
 see `docs/DISTRIBUTION.md` for launch sequencing.
 

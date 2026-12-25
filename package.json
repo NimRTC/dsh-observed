@@ -1,6 +1,6 @@
 {
   "name": "dsh-observed",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "module",
   "bin": {
     "dsh-observed": "bin/dsh-observed.mjs"
@@ -15,6 +15,9 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
+  },
+  "engines": {
+    "dsh": ">=0.2.0-0 || >=0.3.0-0 || >=0.4.0-0"
   },
   "peerDependencies": {
     "@deepseek-ai/dsh-tools": "*"
