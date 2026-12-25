@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -u
-cd /mnt/d/MyOpen/dsh-audit || exit 1
+cd /mnt/d/MyOpen/dsh-observed || exit 1
 for f in ctl-install-empty ctl-install-echo ctl-install-npm ctl-install-evil ctl-clean; do
   echo "=== $f ==="
   node bin/dsh-observed.mjs scan "fixtures/$f" --json --out "/tmp/${f}.json" >/dev/null 2>/tmp/${f}.err || true

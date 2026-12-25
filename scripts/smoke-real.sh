@@ -2,7 +2,7 @@
 # Real-plugin verification: download several published dsh plugins from npm
 # and scan each end-to-end (deps assembly + L0 import + L1 fake-host register).
 set -u
-cd /mnt/d/MyOpen/dsh-audit || exit 99
+cd /mnt/d/MyOpen/dsh-observed || exit 99
 OUT=/tmp/dsh-observed-real
 mkdir -p "$OUT"
 PKGS=("$@")

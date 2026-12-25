@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -u
-cd /mnt/d/MyOpen/dsh-audit || exit 99
+cd /mnt/d/MyOpen/dsh-observed || exit 99
 echo "=== ctl-evil ==="
 node bin/dsh-observed.mjs scan fixtures/ctl-evil
 echo "EXIT_EVIL=$?"

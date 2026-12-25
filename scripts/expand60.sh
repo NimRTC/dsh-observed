@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -u
-cd /mnt/d/MyOpen/dsh-audit || exit 1
+cd /mnt/d/MyOpen/dsh-observed || exit 1
 curl -s "https://registry.npmjs.org/-/v1/search?text=dsh-plugin&size=100" -o /tmp/search1.json || true
 curl -s "https://registry.npmjs.org/-/v1/search?text=deepseek-harness&size=100" -o /tmp/search2.json || true
 curl -s "https://registry.npmjs.org/-/v1/search?text=dsh-audit&size=50" -o /tmp/search3.json || true

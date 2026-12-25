@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -u
-cd /mnt/d/MyOpen/dsh-audit || exit 1
+cd /mnt/d/MyOpen/dsh-observed || exit 1
 echo "--- registry search dsh-plugin ---"
 curl -s "https://registry.npmjs.org/-/v1/search?text=dsh-plugin&size=60" -o /tmp/search1.json || true
 echo "--- registry search deepseek-harness ---"

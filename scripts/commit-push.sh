@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -ux
-cd /mnt/d/MyOpen/dsh-audit || exit 1
+cd /mnt/d/MyOpen/dsh-observed || exit 1
 git config user.name "NimRTC" || true
 git config user.email "cursoragent@cursor.com" || true
 git add -A
