@@ -1,14 +1,33 @@
 {
   "name": "dsh-observed",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "bin": {
     "dsh-observed": "bin/dsh-observed.mjs"
   },
-  "scripts": {
-    "test": "node --test test/parse.test.mjs test/controls.test.mjs test/dataset-diff.test.mjs test/allowlist.test.mjs test/leaderboard.test.mjs test/publishing-gate.test.mjs test/select.test.mjs test/lifecycle.test.mjs test/repro.test.mjs"
+  "main": "lib/plugin.mjs",
+  "exports": {
+    ".": "./lib/plugin.mjs",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
   },
-  "description": "Declaration vs behavior evidence layer for DeepSeek Harness (dsh) plugins. Runs plugins in a bwrap+strace sandbox (install/load phases) with planted canary credentials and emits dsh-observed/evidence@1. See DESIGN.md.",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "test": "node --test test/parse.test.mjs test/controls.test.mjs test/dataset-diff.test.mjs test/allowlist.test.mjs test/leaderboard.test.mjs test/publishing-gate.test.mjs test/select.test.mjs test/lifecycle.test.mjs test/repro.test.mjs test/bundle.test.mjs"
+  },
+  "description": "Declaration vs behavior evidence layer for DeepSeek Harness (dsh) plugins. Runs plugins in a bwrap+strace sandbox (install/load phases) with planted canary credentials and emits dsh-observed/evidence@1. Also ships an installable DSH bundle (lib/plugin.mjs) registering evidence-lookup tools. See DESIGN.md.",
   "license": "MIT",
   "keywords": [
     "deepseek-harness",
@@ -29,6 +48,7 @@
   "files": [
     "bin/",
     "lib/",
+    "cordis.patch.yml",
     "README.md",
     "DESIGN.md",
     "ASSESSMENT.md"

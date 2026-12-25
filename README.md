@@ -54,12 +54,14 @@ That gap is the project. It is a data product, not a scanner.
 | Allowlist export (`lib/allowlist.mjs`, `export allowlist`) | ✅ mechanical filter over observed facts only (default: judgeable + ≥L1 + canary=0 + network=0), excluded packages listed with per-criterion reasons — not a safety verdict. Real check on current dataset (200): included 126, excluded 74 (`allowlist.json`) |
 | CI (`.github/workflows/ci.yml`) | ✅ ubuntu-22.04 + bwrap/strace + `npm test` (48 tests: 41 platform-independent + 7 sandbox control fixtures that skip, never silently pass, on hosts without bwrap/strace — ctl-evil / ctl-clean / ctl-invoke-evil are the quality red line) on push/PR |
 | Trust docs (`docs/`, `REPRODUCIBILITY.md`, `DATASET.md`) | ✅ 2026-12-25 — trust model, dispute/errata process, board vocabulary, 12-item publish gate, issue templates. Per-row provenance (scanner commit/version, Node/npm, OS/kernel, bwrap/strace, timeouts/concurrency) + per-file evidence manifest now generated for new scans; `data/2026-12-25/` rows predate it and say so (see `docs/EVIDENCE.md`, `docs/ERRATA.md`) |
+| DSH bundle (`lib/plugin.mjs` + `cordis.patch.yml`, `dsh.bundle.patch`) | ✅ installable bundle registering `dsh_observed_evidence` / `dsh_observed_board` tools (evidence-page lookup, facts only); verified by `test/bundle.test.mjs` (packaging + fake-host registration) |
 
 Live board: <https://nimrtc.github.io/dsh-observed/> ·
 coverage index: <https://nimrtc.github.io/dsh-observed/leaderboard/> ·
 current dataset `2026-12-27` (`top200-two-stratum`, 200 rows, scanner `5e6d277`).
-npm `dsh-observed@0.1.0` is published; the scanner itself is run from the repo
-(`node bin/dsh-observed.mjs …`) — see `docs/DISTRIBUTION.md` for launch sequencing.
+npm `dsh-observed@0.2.0` is published (installable DSH bundle + scanner CLI);
+the scanner itself is run from the repo (`node bin/dsh-observed.mjs …`) —
+see `docs/DISTRIBUTION.md` for launch sequencing.
 
 ## Trust & reproducibility
 

@@ -230,17 +230,18 @@ do not edit the numbers — if a new dataset ships, regenerate from its `index.j
 | Directory | Submit address | Mechanism | Eligible now? |
 |---|---|---|---|
 | dshplugin.app (DSH Plugin Registry) | https://dshplugin.app/submit (中文: https://dshplugin.app/zh/submit) | Web form: GitHub repo URL (required) + email (optional) + notes (optional). No account. | ✅ Yes — metadata-based, no bundle requirement stated |
-| dshopen.org (polang233 index) | https://github.com/polang233/dsh-plugin-index/issues/new?template=plugin-add.yml | GitHub Issue, template `plugin-add.yml`. Needs: public npm release **or pinned 40-char commit**, `dsh.bundle.patch` declared in `package.json` with patch file in the published package, public source + license, clear purpose. Screenshots/logo optional (prioritized). | ⚠️ **Risk** — `dsh-observed` has no `dsh.bundle.patch`; may be rejected as non-installable bundle. Submit only if maintainer accepts data-tool exception, else expect `changes requested` |
+| dshopen.org (polang233 index) | https://github.com/polang233/dsh-plugin-index/issues/new?template=plugin-add.yml | GitHub Issue, template `plugin-add.yml`. Needs: public npm release **or pinned 40-char commit**, `dsh.bundle.patch` declared in `package.json` with patch file in the published package, public source + license, clear purpose. Screenshots/logo optional (prioritized). | ✅ Yes — since `0.2.0` the package is a real installable bundle (`dsh.bundle.patch: ./cordis.patch.yml`, entry `lib/plugin.mjs`, patch in `files[]`, verified by `test/bundle.test.mjs`) |
 | dshai.org | https://dshai.org/submit (info page, not a form) | **No submission**: add GitHub topic `dsh-plugin` (done 2026-12-25) and/or npm keyword `dsh-plugin` (done). Daily collector, ~24h. The /submit page form only builds a pre-filled GitHub issue for corrections. | ✅ Already triggered — verify listing at https://dshai.org/plugins |
-| dsh.pub | https://dsh.pub/en/submit/ | Web form: one GitHub repo URL; auto-validates bundle contract (metadata, patch, entry, README, license), auto-PRs merge. Requires installable DSH bundle at repo root. | ⚠️ Same bundle risk as dshopen — likely fails validation until a bundle shim exists |
+| dsh.pub | https://dsh.pub/en/submit/ | Web form: one GitHub repo URL; auto-validates bundle contract (metadata, patch, entry, README, license), auto-PRs merge. Requires installable DSH bundle at repo root. | ✅ Yes — since `0.2.0` the repo root is a real installable bundle (patch + entry + README + LICENSE all present; `test/bundle.test.mjs` gates packaging) |
 | dshplugin.dev | https://dshplugin.dev/submit | Web form: repo URL (required) + email/note (optional). Editorial review. Appears to be a sibling/overlap of dshplugin.app — submit to **one** of the two first. | ✅ Yes, same as dshplugin.app |
 
-> Honest gap: `dsh-observed` is a scanner + dataset, not an installable DSH plugin
-> bundle (no `dsh.bundle.patch`, no plugin entry). dshai.org + dshplugin.app collect
-> by metadata and will take it; dshopen.org + dsh.pub validate installability and
-> may reject it. Do not fabricate a bundle patch to pass the gate — either pitch it
-> explicitly as a data-source exception in the notes, or ship a tiny real bundle
-> shim later. A rejection with reasons is still a useful signal, not a failure.
+> Since `0.2.0` (2026-12-25) this is no longer a gap: the package ships a real
+> installable DSH bundle alongside the scanner CLI — `dsh.bundle.patch` in
+> `package.json`, `cordis.patch.yml` at the repo root (in `files[]`), and a
+> working plugin entry `lib/plugin.mjs` registering `dsh_observed_evidence` /
+> `dsh_observed_board`. The bundle only constructs evidence-page URLs from the
+> caller's spec; it makes no network calls and emits no verdicts. Packaging and
+> fake-host registration are gated by `test/bundle.test.mjs`.
 
 **Common fields (all directories):**
 
@@ -250,7 +251,7 @@ do not edit the numbers — if a new dataset ships, regenerate from its `index.j
 | Repo URL | https://github.com/NimRTC/dsh-observed |
 | Homepage / live board | https://nimrtc.github.io/dsh-observed/ |
 | Coverage index | https://nimrtc.github.io/dsh-observed/leaderboard/ |
-| npm | https://www.npmjs.com/package/dsh-observed (`dsh-observed@0.1.0`) |
+| npm | https://www.npmjs.com/package/dsh-observed (`dsh-observed@0.2.0`, installable DSH bundle) |
 | License | Code MIT · Data CC0-1.0 |
 | Topics / keywords | `dsh-plugin`, `deepseek-harness`, `dsh`, `plugin-audit`, `sandbox`, `evidence` |
 | One-liner | Sandboxed, phase-by-phase runtime evidence for dsh plugins. Observed / Not observed / Not covered. Every row re-runnable with one command. Never a safety verdict. |
