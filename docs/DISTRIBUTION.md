@@ -256,6 +256,20 @@ do not edit the numbers — if a new dataset ships, regenerate from its `index.j
 | dshx.dev | automatic discovery, no submission | No action available; verify listing separately |
 | `dsh-suite-store-catalog` | **Not eligible / skipped**: catalog accepts plugin *suites* (bundles of member plugins from the curated awesome-dsh-plugin list), not a single evidence tool. Do not open a PR there |
 
+### Re-check 2026-12-25 13:30 UTC (after the T0 submissions)
+
+| Directory | State now | Next action |
+|---|---|---|
+| dshopen.org | Issue [polang233/dsh-plugin-index#1310](https://github.com/polang233/dsh-plugin-index/issues/1310) **open, no labels, no comments**; `https://dshopen.org/plugins/dsh-observed/` still 404 → not in the index yet | none — index rebuilds every 6 h, review is manual; re-check 48 h after opening before pinging |
+| dsh.pub | PR [dsh-pub/dsh-pub#263](https://github.com/dsh-pub/dsh-pub/pull/263) **open**, bot-submitted, preview deploy succeeded, 0 reviews, 0 labels | none — merge is theirs; re-check 48 h |
+| dshplugin.app | queued for review since T0 ("already waiting for review") | none |
+| Blue-Whale-Harness | Issue [leenkcool/Blue-Whale-Harness#351](https://github.com/leenkcool/Blue-Whale-Harness/issues/351) open | none |
+| dshai.org / dshx.dev | still unlisted | re-check at 48 h, then verify topic spelling `dsh-plugin` before any resubmit |
+
+No submission is blocked on us. The two things we still control: an `icon` (dshopen prioritizes
+logos, 1257/1802 entries have one) and republishing npm so the registry metadata matches the repo
+(`npm login` required — this machine has no npm auth, so `0.2.1` on npm still carries the old
+description/keywords and no `engines.node`).
 **Common fields (all directories):**
 
 | Field | Value |
