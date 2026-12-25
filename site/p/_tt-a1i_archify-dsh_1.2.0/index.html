@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@tt-a1i/archify-dsh@1.2.0 · dsh-observed</title>
+<style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#111}
+table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:left;vertical-align:top}
+code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
+.notice{border:2px solid #900;padding:.6rem 1rem;background:#fff5f5}section{margin-top:1.5rem}h1{font-size:1.5rem}</style>
+</head><body>
+<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">coverage index</a> · <a href="/diff/">version diffs</a></nav>
+<h1>@tt-a1i/archify-dsh@1.2.0</h1>
+<p>Evidence generated 2026-12-25T00:51:51.842Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>6dbe684f5723d7ea07b1d66a0d3b1d4f810f4c58b889d3f2db1ea41d1f4d342a</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.1.0</code> commit <code>5e6d277</code> · node <code>v22.23.5</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-25T00:51:47.457Z</code></p>
+<div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
+<section><h2>Observed</h2><p>No plugin-attributed observations in the phases that ran.</p>
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
+Network attempts observed: 0.</p>
+<p>Registered tools: none captured · events: none captured</p></section>
+<section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
+<li>No file reads, network attempts, or process spawns were observed in the phases that ran.</li>
+<li>Levels reached: L0.</li></ul></section>
+<section><h2>Not covered</h2><ul><li>Phase <code>install</code> did not run: no install lifecycle scripts declared.</li>
+<li>Judgeable here means at least L0 (the entry imported successfully); it does not imply L1 registration or L2 invocation was reached.</li>
+<li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
+<section><h2>Phases</h2><table><tr><th>phase</th><th>state</th><th>exit</th><th>reason</th></tr><tr><td>install</td><td>did not run</td><td>-</td><td>no install lifecycle scripts declared</td></tr>
+<tr><td>load</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>register</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
+<section><h2>Reproduce</h2><p><code>dsh-observed scan @tt-a1i/archify-dsh@1.2.0 --profile dsh@0.2.x</code></p>
+<p>Raw evidence: <a href="/data/2026-12-27/_tt-a1i_archify-dsh_1.2.0.json"><code>_tt-a1i_archify-dsh_1.2.0.json</code></a></p></section>
+<footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT.</p></footer>
+</body></html>

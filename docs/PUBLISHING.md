@@ -48,13 +48,15 @@ Announcement is a separate, gated step: nothing is posted until every item above
 sequence, channels and copy are fixed in `docs/DISTRIBUTION.md`. Distribution before the gate is
 how a dataset loses credibility on day one.
 
-**Stage 2 — reproducible release (current, dataset `2026-12-26`)**
+**Stage 2 — reproducible release (current, dataset `2026-12-27`)**
 Per-row provenance (scanner commit, Node/npm, OS/kernel, `bwrap`/`strace`,
 concurrency, timeouts) embedded in every row, plus a manifest with per-file hashes
 (`evidence-manifest.txt`, `manifest_sha256` in `index.json`).
 Then a stranger can re-run and compare hashes instead of trusting prose.
-Dataset `2026-12-26` (132 rows, subset `redline-head-120-pairs`, scanner `16a8fe2`)
-meets this bar; see `docs/ERRATA.md` 2026-12-26 entry for the canary restatement.
+Dataset `2026-12-27` (200 rows, subset `top200-two-stratum`, scanner `5e6d277`)
+meets this bar; see `docs/ERRATA.md` 2026-12-27 entry. The earlier Stage-2 dataset
+`2026-12-26` (132 rows, scanner `16a8fe2`, tagged `dataset-2026-12-26-v1`) remains
+published for provenance.
 
 **Stage 3 — continuously maintained**
 Scheduled re-scans, version diffs per package, errata review cadence, dispute SLA met,

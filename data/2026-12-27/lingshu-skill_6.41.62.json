@@ -1,0 +1,415 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T00:51:17.534Z",
+  "package": "lingshu-skill",
+  "version": "6.41.62",
+  "spec": "lingshu-skill@6.41.62",
+  "tarball_sha256": "2fe74d4329b469e8210f255f5868e53d2507c8ccc463e1e5c6c0fc66330ef26d",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis"
+    ],
+    "discovered": [
+      "react",
+      "fs"
+    ],
+    "installed": false,
+    "exit": 1,
+    "reason": "npm error notarget In most cases you or one of your dependencies are requesting | npm error notarget a package version that doesn't exist. | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-25T00_51_16_559Z-debug-0.log",
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis"
+    ],
+    "core_per_spec": {
+      "@deepseek-ai/cordis@^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1 || ^0.2.1-rc.2 || ^0.2.1-rc.3": false
+    },
+    "core_fallback": true,
+    "extra_results": {},
+    "extra_specs": [
+      "react",
+      "fs"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "agent/created",
+      "agent/pre-step",
+      "agent/turn-stopping",
+      "agent/pre-step",
+      "agent/dispose",
+      "dsh-im/session-pre-bind",
+      "dsh-im/session-unbind",
+      "agent/disposed",
+      "agent/dispose",
+      "agent/pre-step",
+      "dsh-im/session-pre-bind",
+      "dsh-im/session-unbind",
+      "agent/created"
+    ],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [
+      "ctx.skills()",
+      "agents.list"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:8765",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/cordis-plugin/panel-host.js:58:22"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [],
+    "events_registered": [
+      "agent/created",
+      "agent/pre-step",
+      "agent/turn-stopping",
+      "agent/pre-step",
+      "agent/dispose",
+      "dsh-im/session-pre-bind",
+      "dsh-im/session-unbind",
+      "agent/disposed",
+      "agent/dispose",
+      "agent/pre-step",
+      "dsh-im/session-pre-bind",
+      "dsh-im/session-unbind",
+      "agent/created"
+    ],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 13,
+      "succeeded_events": 13,
+      "details": [
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/turn-stopping",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dsh-im/session-pre-bind",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dsh-im/session-pre-bind",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dsh-im/session-unbind",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dsh-im/session-unbind",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:8765",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/cordis-plugin/panel-host.js:58:22"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 13,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 128
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 13,
+      "events_succeeded": 13
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.brain-memory/.home",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.brain-memory/.home",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.brain-memory/.host-heartbeat.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.brain-memory/config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.brain-memory/config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/lingshu-cron-state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lingshu-cron-state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/lingshu-cron-state.json.1acb4033-763c-4f69-a117-b39ba294af81.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lingshu-cron-state.json.6fcc2477-99f0-45d0-a6dd-6a58c330f58a.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lingshu-cron-state.json.f39ab5a1-ee42-46ae-9b18-46f5af695c62.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan lingshu-skill@6.41.62 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.1.0",
+      "git_commit": "5e6d277",
+      "git_dirty": true
+    },
+    "runtime": {
+      "node": "v22.23.5",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.6.87.2-microsoft-standard-WSL2",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 3
+    },
+    "started_at": "2026-12-25T00:51:13.619Z"
+  }
+}

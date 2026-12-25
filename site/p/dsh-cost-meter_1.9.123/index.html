@@ -8,8 +8,8 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 </head><body>
 <nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">coverage index</a> · <a href="/diff/">version diffs</a></nav>
 <h1>dsh-cost-meter@1.9.123</h1>
-<p>Evidence generated 2026-12-24T23:44:03.497Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>f46e3a5ed0d5e3f98608a576dec305ad391fd61252361266756459cdaa54ad11</code></p>
-<p>Provenance: scanner <code>dsh-observed@0.1.0</code> commit <code>16a8fe2</code> · node <code>v22.23.5</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-24T23:43:53.938Z</code></p>
+<p>Evidence generated 2026-12-25T01:06:29.435Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>f46e3a5ed0d5e3f98608a576dec305ad391fd61252361266756459cdaa54ad11</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.1.0</code> commit <code>5e6d277</code> · node <code>v22.23.5</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-25T01:06:20.445Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/profiles</code></td><td>4</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/profiles</code></td><td>4</td><td>plugin</td></tr>
@@ -17,8 +17,8 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/cost-meter/ledger.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/cost-meter/ledger.json.config-bak</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/cost-meter/ledger.json.config-bak</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/cost-meter/ledger.json.lock/5-0e513e5e-a164-4e9e-8c79-7b46e75cf69b</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/cost-meter/ledger.json.lock/5-703a1af9-a35e-4f27-96d5-78f8fc47fad8</code></td><td>1</td><td>plugin</td></tr></table>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/cost-meter/ledger.json.lock/5-5da8e1e8-0113-4221-bd53-22f2221c1680</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/storages/cost-meter/ledger.json.lock/5-e79a15f0-03e5-4246-b7af-690b55bb8a9b</code></td><td>1</td><td>plugin</td></tr></table>
 <p>Canary files opened by the sandbox process tree: 0 of 7 injected.
 Network attempts observed: 0.</p>
 <p>Registered tools: none captured · events: <code>session/event</code> <code>plugin-manager/changed</code> <code>llm/stream</code> <code>tools/execute</code> <code>internal/service</code></p></section>
@@ -34,6 +34,6 @@ Network attempts observed: 0.</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td>TypeError: ctx.registry?.values is not iterable (cannot read property Symbol(Symbol.iterator))</td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-cost-meter@1.9.123 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/data/2026-12-26/dsh-cost-meter_1.9.123.json"><code>dsh-cost-meter_1.9.123.json</code></a></p></section>
+<p>Raw evidence: <a href="/data/2026-12-27/dsh-cost-meter_1.9.123.json"><code>dsh-cost-meter_1.9.123.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT.</p></footer>
 </body></html>

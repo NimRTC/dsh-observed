@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@marsken/dsh-studio@0.25.6 · dsh-observed</title>
+<style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#111}
+table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:left;vertical-align:top}
+code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
+.notice{border:2px solid #900;padding:.6rem 1rem;background:#fff5f5}section{margin-top:1.5rem}h1{font-size:1.5rem}</style>
+</head><body>
+<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">coverage index</a> · <a href="/diff/">version diffs</a></nav>
+<h1>@marsken/dsh-studio@0.25.6</h1>
+<p>Evidence generated 2026-12-25T01:03:05.995Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>71d05c9e2a2019b5097dea90fba3a5a1725019ae4f95c1212f78e03c089636c3</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.1.0</code> commit <code>5e6d277</code> · node <code>v22.23.5</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-25T01:02:56.481Z</code></p>
+<div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
+<section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh</code></td><td>2</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-studio-skills.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-studio-skills.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-studio-skills.json.5.tmp</code></td><td>3</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-studio.db</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-studio.db-journal</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-studio.db-shm</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-studio.db-wal</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-studio.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-studio.secrets.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-studio.secrets.json.5.tmp</code></td><td>42</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/profiles</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/profiles</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/arch-contract-drift-and-baseline-recheck/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/arch-design-non-author-review-and-unblock/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/arch-review-revert-and-transplant-port/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/arch-review-verification-suite-mutation-and-diff-scope/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/arch-verification-only-card-tier-and-preexisting-triage/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/deployed-service-branch-mismatch-bug-triage/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/dev-audit-write-failure-failclosed/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/dev-changes-requested-fix-round/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/dev-concurrency-bug-repro-negative-control/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/dev-contract-drift-revert-and-port/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/dev-false-premise-card-verification/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/dev-metadata-field-silent-noop-fix/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/dev-multistep-case-missing-cookie-401/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/dsh-studio-boardui-page-migration/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/dsh-studio-card-creation-checklist-paths/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/dsh-studio-case-authoring/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/dsh-studio-ci-loop/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/dsh-studio-deploy-verify/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/dsh-studio-numbering-and-schema-migration/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/dsh-studio-probe-forensics/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/dsh-workspace-session-grouping/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/feishu-artifact-sync-traps/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/gitlab-mr-review/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/gitlab-real-instance-checklist/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/product-accept-human-signoff-predates-fix/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/product-accept-probe-blindspot-and-bom/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/product-accept-real-child-bug-gate-order/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/product-acceptance-ai-signoff-human-gate/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/product-acceptance-child-card-signoff-order/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/product-acceptance-clear-env-red-cases/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/product-caliber-ratification-on-dev-card/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/product-convergence-after-arch-review/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/product-duplicate-bug-closure/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/product-false-defect-signoff-close/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/qa-ac-shell-probe-unmounted-module/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/qa-audit-failure-failclosed-acceptance/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/qa-batch-close-derivative-bug-cards/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/qa-duplicate-bug-triage/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/qa-load-acceptance-oracle/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/qa-own-probe-flake-triage/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/qa-pure-logic-slice-mutation-acceptance/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/qa-real-browser-and-platform-cases/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/qa-single-request-case-scenario-host/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/qa-stale-deploy-fix-verification/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/qa-stateful-source-case-rerun/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/qa-testability-gate/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/requirement-elicitation/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/runzeyuan-homework-automation/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-acceptance-env-blocked/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-acceptance-plugin-external-service/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-acceptance-signoff-human-and-stale-cases/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-artifact-fallback/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-bugfix-probe-vs-regression/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-card-lossless-json-repair/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-clarify-existing-impl-gap-audit/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-concurrent-writes-and-state-io/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-config-write-gate-design/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-design-review-probe-first/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-http-integration-probe/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-layout-overlap-audit/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-panel-e2e-shell-tier/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-product-clarify-relay/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-pure-function-executable-cases/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-qa-bugfix-three-point-red-green/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-qa-tree-pinning-and-gated-acceptance/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-relay-design-verify/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-relay-dev-verify/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-relay-test-verify/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-review-boot-migration-gap/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-review-bugfix-mr/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-review-note-600-char-cap/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-secret-surface-hardening/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-stale-dispatch-after-own-completion/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/studio-task-update-artifacts-clobber/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/weknora-selfhost-retrieval/SKILL.md</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/skills/worktree-parallel-dev/SKILL.md</code></td><td>1</td><td>plugin</td></tr></table>
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
+Network attempts observed: 0.</p>
+<p>Registered tools: <code>studio_config_get</code> <code>studio_access_save</code> <code>studio_config_set</code> <code>studio_requirement_review</code> <code>studio_requirement_split</code> <code>studio_requirement_list</code> <code>studio_requirement_get</code> <code>studio_requirement_save</code> <code>studio_requirement_comment</code> <code>studio_requirement_doc</code> <code>studio_requirement_requester</code> <code>studio_requirement_questions</code> <code>studio_requirement_assist</code> <code>studio_requirement_signoff</code> <code>studio_requirement_folder</code> <code>studio_task_list</code> <code>studio_task_get</code> <code>studio_task_create</code> <code>studio_task_update</code> <code>studio_task_design</code> <code>studio_task_signoff</code> <code>studio_task_generate_cases</code> <code>studio_task_add_cases</code> <code>studio_task_test_plan</code> <code>studio_bug_duplicate</code> <code>studio_dashboard</code> <code>studio_workload</code> <code>studio_burndown</code> <code>studio_costs</code> <code>studio_release_list</code> <code>studio_release_get</code> <code>studio_release_save</code> <code>studio_release_publish</code> <code>studio_release_gray</code> <code>studio_task_block</code> <code>studio_task_unblock</code> <code>studio_task_mention</code> <code>studio_task_comment</code> <code>studio_project_save</code> <code>studio_project_list</code> <code>studio_analytics</code> <code>studio_task_artifact</code> <code>studio_task_check</code> <code>studio_task_coding</code> <code>studio_task_quality</code> <code>studio_merge_gate</code> <code>studio_task_case</code> <code>studio_test_suite</code> <code>studio_test_run</code> <code>studio_session_start</code> <code>studio_skill_list</code> <code>studio_skill_get</code> <code>studio_skill_save</code> <code>studio_skill_mine</code> <code>studio_skill_delete</code> · events: <code>agent/status</code> <code>session/event</code> <code>approval/request</code></p></section>
+<section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
+<li>Kinds not observed beyond file_read: none claimed.</li>
+<li>Levels reached: L0, L1, L2.</li></ul></section>
+<section><h2>Not covered</h2><ul><li>Phase <code>install</code> did not run: no install lifecycle scripts declared.</li>
+<li>Judgeable here means at least L0 (the entry imported successfully); it does not imply L1 registration or L2 invocation was reached.</li>
+<li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
+<section><h2>Phases</h2><table><tr><th>phase</th><th>state</th><th>exit</th><th>reason</th></tr><tr><td>install</td><td>did not run</td><td>-</td><td>no install lifecycle scripts declared</td></tr>
+<tr><td>load</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>register</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
+<section><h2>Reproduce</h2><p><code>dsh-observed scan @marsken/dsh-studio@0.25.6 --profile dsh@0.2.x</code></p>
+<p>Raw evidence: <a href="/data/2026-12-27/_marsken_dsh-studio_0.25.6.json"><code>_marsken_dsh-studio_0.25.6.json</code></a></p></section>
+<footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT.</p></footer>
+</body></html>

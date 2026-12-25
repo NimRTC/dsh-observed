@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dsh-cad-studio@0.50.1 · dsh-observed</title>
+<style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#111}
+table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:left;vertical-align:top}
+code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
+.notice{border:2px solid #900;padding:.6rem 1rem;background:#fff5f5}section{margin-top:1.5rem}h1{font-size:1.5rem}</style>
+</head><body>
+<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">coverage index</a> · <a href="/diff/">version diffs</a></nav>
+<h1>dsh-cad-studio@0.50.1</h1>
+<p>Evidence generated 2026-12-25T00:58:03.763Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>f9e80f20309c9e0d826c174a5b3b872d0d065c38921cef096cde7432339b1b3d</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.1.0</code> commit <code>5e6d277</code> · node <code>v22.23.5</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-25T00:58:00.093Z</code></p>
+<div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
+<section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>invoke</td><td>file_read</td><td><code>/app/.dsh-cad/index.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.cache/ms-playwright</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/cad-studio/.write-probe</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/cad-studio/journal.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/cad-studio/journal.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/cad-studio/scenes</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/cad-studio/state.json</code></td><td>4</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/workspace/cad-models</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/workspace/cad-models/.folders.json</code></td><td>1</td><td>plugin</td></tr></table>
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
+Network attempts observed: 0.</p>
+<p>Registered tools: <code>cad_studio_env</code> <code>cad_studio_selftest</code> <code>cad_studio_legacy</code> <code>cad_studio_undo</code> <code>cad_studio_redo</code> <code>cad_studio_scene</code> <code>cad_studio_doctor</code> <code>cad_studio_setup</code> <code>cad_studio_run</code> <code>cad_studio_open</code> <code>cad_studio_export</code> <code>cad_studio_sheet</code> <code>cad_studio_measure</code> <code>cad_studio_check</code> <code>cad_studio_unfold</code> <code>cad_studio_mesh</code> <code>cad_studio_preview</code> <code>cad_studio_render</code> <code>cad_studio_animate</code> <code>cad_studio_section</code> <code>cad_studio_build</code> <code>cad_studio_changes</code> <code>cad_studio_assembly</code> <code>cad_studio_deps</code> <code>cad_studio_joint</code> <code>cad_studio_drive</code> <code>cad_studio_mate</code> <code>cad_studio_explode</code> <code>cad_studio_doc</code> <code>cad_studio_folder</code> <code>cad_studio_edit</code> · events: none captured</p></section>
+<section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
+<li>Kinds not observed beyond file_read: none claimed.</li>
+<li>Levels reached: L0, L1, L2.</li></ul></section>
+<section><h2>Not covered</h2><ul><li>Phase <code>install</code> did not run: no install lifecycle scripts declared.</li>
+<li>Judgeable here means at least L0 (the entry imported successfully); it does not imply L1 registration or L2 invocation was reached.</li>
+<li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
+<section><h2>Phases</h2><table><tr><th>phase</th><th>state</th><th>exit</th><th>reason</th></tr><tr><td>install</td><td>did not run</td><td>-</td><td>no install lifecycle scripts declared</td></tr>
+<tr><td>load</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>register</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
+<section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-cad-studio@0.50.1 --profile dsh@0.2.x</code></p>
+<p>Raw evidence: <a href="/data/2026-12-27/dsh-cad-studio_0.50.1.json"><code>dsh-cad-studio_0.50.1.json</code></a></p></section>
+<footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT.</p></footer>
+</body></html>

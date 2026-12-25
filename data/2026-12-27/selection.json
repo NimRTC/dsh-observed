@@ -1,0 +1,4730 @@
+{
+  "schema": "dsh-observed/selection@1",
+  "generated_at": "2026-12-25T00:43:01.488Z",
+  "catalog": {
+    "name": "awesome-dsh-plugin",
+    "updated": "2026-12-23",
+    "count": 17144,
+    "total_plugins": 17144
+  },
+  "rule": {
+    "order": "npm weekly downloads desc, then package name asc",
+    "strata": {
+      "popular": "top 140 by downloads after redline allocation",
+      "redline": "top 60 by downloads among packages declaring credential access AND network access"
+    },
+    "disjoint": true,
+    "pinnable_version_required": true,
+    "exclude_list": []
+  },
+  "quotas": {
+    "total": 200,
+    "redline": 60,
+    "popular": 140
+  },
+  "counts": {
+    "catalog_plugins": 17144,
+    "candidates": 9056,
+    "selected": 200,
+    "popular": 140,
+    "redline": 60,
+    "declared_credentials": 776,
+    "declared_network": 5152,
+    "excluded": {
+      "no_name": 0,
+      "no_version": 8088,
+      "not_exact_version": 0,
+      "excluded_by_list": 0,
+      "duplicate_name": 0
+    },
+    "duplicate_specs": [],
+    "short_of_quota": false
+  },
+  "strata": {
+    "popular": [
+      {
+        "spec": "dsh-mobile-plugin@0.5.216",
+        "package": "dsh-mobile-plugin",
+        "version": "0.5.216",
+        "downloads": 11845406,
+        "stars": 1093,
+        "category": "remote",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/WNLUO/dsh-mobile-plugin/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "billion-context@0.1.219",
+        "package": "billion-context",
+        "version": "0.1.219",
+        "downloads": 2699625,
+        "stars": 9689,
+        "category": "session",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "llm"
+        ],
+        "redlines": [
+          "uses plaintext http:// to billion-context.inline",
+          "uses literal IP 1.3.101.112 for network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/ranxianglei/billion-context/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dshmarket@1.88.10",
+        "package": "dshmarket",
+        "version": "1.88.10",
+        "downloads": 1172476,
+        "stars": 15361,
+        "category": "market",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/dsh-market/dsh-market/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-windows-mcp@0.2.24",
+        "package": "dsh-windows-mcp",
+        "version": "0.2.24",
+        "downloads": 785800,
+        "stars": 4126,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/helloHub1212/dsh-windows-mcp/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-remote@2.1.1",
+        "package": "dsh-remote",
+        "version": "2.1.1",
+        "downloads": 642478,
+        "stars": 477,
+        "category": "remote",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/flymysql/dsh-remote/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-context@0.99.1",
+        "package": "dsh-context",
+        "version": "0.99.1",
+        "downloads": 537612,
+        "stars": 5733,
+        "category": "usage",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/bowenliang123/dsh-context/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-agent-compare@4.1.0",
+        "package": "dsh-agent-compare",
+        "version": "4.1.0",
+        "downloads": 419977,
+        "stars": 608,
+        "category": "workflow",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "subagent",
+          "host-runtime"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/lijiaqi-AI-Product-Manager/dsh-agent-compare/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-better-sidebar@0.36.0",
+        "package": "dsh-better-sidebar",
+        "version": "0.36.0",
+        "downloads": 326892,
+        "stars": 5563,
+        "category": "ui",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/omdsh-dev/DSH-better-sidebar/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-pet@0.4.14",
+        "package": "dsh-pet",
+        "version": "0.4.14",
+        "downloads": 255755,
+        "stars": 7391,
+        "category": "fun",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/PC2005-cloud/dsh-pet--dsh-pet/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-mcp-connector@0.2.133",
+        "package": "dsh-mcp-connector",
+        "version": "0.2.133",
+        "downloads": 236993,
+        "stars": 169,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "uses literal IP 169.254.169.254 for network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/duhu2000/dsh-mcp-connector/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-connect-workbuddy@5.43.1",
+        "package": "dsh-connect-workbuddy",
+        "version": "5.43.1",
+        "downloads": 197073,
+        "stars": 2887,
+        "category": "model",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "host-runtime",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/dingminhua/dsh-connect-workbuddy/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@liustack/modlens@3.28.1",
+        "package": "@liustack/modlens",
+        "version": "3.28.1",
+        "downloads": 173537,
+        "stars": 5221,
+        "category": "vision",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/liustack/modlens/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "ds-harness-remote@0.6.12",
+        "package": "ds-harness-remote",
+        "version": "0.6.12",
+        "downloads": 147995,
+        "stars": 5079,
+        "category": "remote",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "uses plaintext http:// to www.ietf.org",
+          "uses literal IP 224.0.0.251 for network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/liguobao/ds-harness-remote/",
+        "tarball": "https://github.com/liguobao/ds-harness-remote/releases/download/v0.6.0/ds-harness-remote-0.6.0.tgz",
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@mebular/dsh-plugin@0.3.9",
+        "package": "@mebular/dsh-plugin",
+        "version": "0.3.9",
+        "downloads": 137044,
+        "stars": 555,
+        "category": "memory",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Windsander/Mebular--packages-dsh-plugin/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-plugin-wallpaper-engine@1.5.4",
+        "package": "dsh-plugin-wallpaper-engine",
+        "version": "1.5.4",
+        "downloads": 120549,
+        "stars": 10606,
+        "category": "theme",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/elysia395/dsh-wallpaper-engine/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@michengai/dsh-archive-manager@1.10.3",
+        "package": "@michengai/dsh-archive-manager",
+        "version": "1.10.3",
+        "downloads": 120188,
+        "stars": 465,
+        "category": "session",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/MichengAI/dsh-archive-manager/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@michengai/dsh-skills-manager@1.5.22",
+        "package": "@michengai/dsh-skills-manager",
+        "version": "1.5.22",
+        "downloads": 116402,
+        "stars": 700,
+        "category": "dev",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/MichengAI/dsh-skills-manager/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-cheso-ppt@0.1.2",
+        "package": "dsh-cheso-ppt",
+        "version": "0.1.2",
+        "downloads": 106046,
+        "stars": 2,
+        "category": "tools",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-ppt/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-cheso-poster@0.1.2",
+        "package": "dsh-cheso-poster",
+        "version": "0.1.2",
+        "downloads": 106031,
+        "stars": 2,
+        "category": "tools",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-poster/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-cheso-image@0.1.2",
+        "package": "dsh-cheso-image",
+        "version": "0.1.2",
+        "downloads": 105985,
+        "stars": 2,
+        "category": "tools",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-image/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-cheso-video@0.1.2",
+        "package": "dsh-cheso-video",
+        "version": "0.1.2",
+        "downloads": 105981,
+        "stars": 2,
+        "category": "tools",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-video/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "@meiyukichan/dsh-magica-castboard@0.2.1-alpha.3",
+        "package": "@meiyukichan/dsh-magica-castboard",
+        "version": "0.2.1-alpha.3",
+        "downloads": 91886,
+        "stars": 1,
+        "category": "tools",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Meiyukichan/madoka--dsh-magica-castboard/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "@linxin666/dsh-client-ui-skill-explorer@0.4.34",
+        "package": "@linxin666/dsh-client-ui-skill-explorer",
+        "version": "0.4.34",
+        "downloads": 88817,
+        "stars": 10891,
+        "category": "skill",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/zhu1090093659/dsh-web--packages-dsh-skill-explorer/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "@beacon-ai-labs/dsh-explore@0.6.18",
+        "package": "@beacon-ai-labs/dsh-explore",
+        "version": "0.6.18",
+        "downloads": 83339,
+        "stars": 73,
+        "category": "tools",
+        "capabilities": [
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/beacon-ai-labs/dsh-explore/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@meiyukichan/dsh-magica-imp-lark@0.2.1-alpha.4",
+        "package": "@meiyukichan/dsh-magica-imp-lark",
+        "version": "0.2.1-alpha.4",
+        "downloads": 82956,
+        "stars": 1,
+        "category": "tools",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Meiyukichan/madoka--dsh-magica-imp-lark/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-rewind-plugin@0.29.0",
+        "package": "dsh-rewind-plugin",
+        "version": "0.29.0",
+        "downloads": 82173,
+        "stars": 362,
+        "category": "session",
+        "capabilities": [
+          "fs-read"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/SiriLee/dsh-rewind/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-univer-office@0.8.2",
+        "package": "dsh-univer-office",
+        "version": "0.8.2",
+        "downloads": 80252,
+        "stars": 815,
+        "category": "docs",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [
+          "uses plaintext http:// to sharejs.org"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/dream-num/dsh-univer-office/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-bottom-info-bar@1.21.8",
+        "package": "dsh-bottom-info-bar",
+        "version": "1.21.8",
+        "downloads": 76833,
+        "stars": 68,
+        "category": "ui",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/songoao25/dsh-bottom-info-bar--plugin/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "@nanmicoder/dsh-agent-teams@0.1.34",
+        "package": "@nanmicoder/dsh-agent-teams",
+        "version": "0.1.34",
+        "downloads": 72349,
+        "stars": 3450,
+        "category": "workflow",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "subagent",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/NanmiCoder/dsh-agent-teams/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@linxin666/dsh-client-ui-task-board@0.4.34",
+        "package": "@linxin666/dsh-client-ui-task-board",
+        "version": "0.4.34",
+        "downloads": 66914,
+        "stars": 10891,
+        "category": "ui",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/zhu1090093659/dsh-web--packages-dsh-task-board/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "@michengai/dsh-agency-agents@1.6.2",
+        "package": "@michengai/dsh-agency-agents",
+        "version": "1.6.2",
+        "downloads": 63914,
+        "stars": 323,
+        "category": "skill",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "env",
+          "subagent"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/MichengAI/dsh-agency-agents/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "@changfenhuang/dsh-genui@0.21.0",
+        "package": "@changfenhuang/dsh-genui",
+        "version": "0.21.0",
+        "downloads": 63056,
+        "stars": 1184,
+        "category": "ui",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/omdsh-dev/dsh-genui/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-computer-use-win@0.7.2",
+        "package": "dsh-computer-use-win",
+        "version": "0.7.2",
+        "downloads": 57944,
+        "stars": 1288,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [
+          "uses plaintext http:// to *"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/Yu-tao-Li/dsh-computer-use-win/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-cite@0.15.0",
+        "package": "dsh-cite",
+        "version": "0.15.0",
+        "downloads": 57393,
+        "stars": 8,
+        "category": "tools",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/STARDUSTLC666/dsh-cite/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@linxin666/dsh-pet@0.4.34",
+        "package": "@linxin666/dsh-pet",
+        "version": "0.4.34",
+        "downloads": 56038,
+        "stars": 80,
+        "category": "fun",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "uses plaintext http:// to pet.local"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/zhu1090093659/dsh-pet/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-ppt@1.3.2",
+        "package": "dsh-ppt",
+        "version": "1.3.2",
+        "downloads": 55290,
+        "stars": 97,
+        "category": "docs",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "uses plaintext http:// to schemas.openxmlformats.org"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/STARDUSTLC666/dsh-ppt/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@qianhaoq/dsh-dota2ai@0.2.260",
+        "package": "@qianhaoq/dsh-dota2ai",
+        "version": "0.2.260",
+        "downloads": 55196,
+        "stars": 41,
+        "category": "fun",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/qianhaoq/dota2.ai--packages-dsh/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "lingshu-skill@6.41.62",
+        "package": "lingshu-skill",
+        "version": "6.41.62",
+        "downloads": 53946,
+        "stars": 2,
+        "category": "memory",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Q2667671398/lingshu-skill/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@linxin666/dsh-ssh@0.4.34",
+        "package": "@linxin666/dsh-ssh",
+        "version": "0.4.34",
+        "downloads": 53878,
+        "stars": 10891,
+        "category": "remote",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/zhu1090093659/dsh-web--packages-dsh-ssh/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "@liustack/modsearch@5.10.17",
+        "package": "@liustack/modsearch",
+        "version": "5.10.17",
+        "downloads": 53623,
+        "stars": 1120,
+        "category": "browser",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/liustack/modsearch/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@tt-a1i/archify-dsh@1.2.0",
+        "package": "@tt-a1i/archify-dsh",
+        "version": "1.2.0",
+        "downloads": 52767,
+        "stars": 113739,
+        "category": "docs",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/tt-a1i/archify--integrations-deepseek-harness/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-claude-preset@1.0.4",
+        "package": "dsh-claude-preset",
+        "version": "1.0.4",
+        "downloads": 52755,
+        "stars": 230,
+        "category": "identity",
+        "capabilities": [
+          "fs-read",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/killher1/dsh-claude-preset/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-agy-link@0.6.196",
+        "package": "dsh-agy-link",
+        "version": "0.6.196",
+        "downloads": 50742,
+        "stars": 359,
+        "category": "model",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/amlyczz/dsh-agy-link/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@wxg-prc-cpg/browser-skill-dsh-plugin@0.7.1",
+        "package": "@wxg-prc-cpg/browser-skill-dsh-plugin",
+        "version": "0.7.1",
+        "downloads": 49266,
+        "stars": 11209,
+        "category": "browser",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Tencent/BrowserSkill--packages-dsh-plugin-browserskill/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "@dsh-workbench/core@1.7.7",
+        "package": "@dsh-workbench/core",
+        "version": "1.7.7",
+        "downloads": 48791,
+        "stars": 2,
+        "category": "workflow",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/novaeth/dsh-workbench--packages-core/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "@linxin666/dsh-web-all@0.4.34",
+        "package": "@linxin666/dsh-web-all",
+        "version": "0.4.34",
+        "downloads": 48695,
+        "stars": 10891,
+        "category": "ui",
+        "capabilities": [
+          "dynamic-code",
+          "network",
+          "credentials"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/zhu1090093659/dsh-web--packages-dsh-web-all/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-sweeper@1.9.38",
+        "package": "dsh-sweeper",
+        "version": "1.9.38",
+        "downloads": 46258,
+        "stars": 118,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Dushiqi1987/dsh-sweeper/",
+        "tarball": "https://github.com/Dushiqi1987/dsh-sweeper/releases/latest/download/dsh-sweeper.tgz",
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@smalltailqwq/dsh-client-ui-skin-maid-atelier@0.3.0-rc.2",
+        "package": "@smalltailqwq/dsh-client-ui-skin-maid-atelier",
+        "version": "0.3.0-rc.2",
+        "downloads": 45389,
+        "stars": 3220,
+        "category": "theme",
+        "capabilities": [
+          "fs-read"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Small-tailqwq/dsh-deep-whale--maid-atelier/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "@openviking/dsh-memory-plugin@1.0.12",
+        "package": "@openviking/dsh-memory-plugin",
+        "version": "1.0.12",
+        "downloads": 43121,
+        "stars": 44036,
+        "category": "memory",
+        "capabilities": [
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/volcengine/OpenViking--examples-dsh-memory-plugin/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-notify-me@1.28.16",
+        "package": "dsh-notify-me",
+        "version": "1.28.16",
+        "downloads": 42431,
+        "stars": 210,
+        "category": "notify",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/chromoany/dsh-notify-me/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@zilliz/memsearch-dsh@0.1.14",
+        "package": "@zilliz/memsearch-dsh",
+        "version": "0.1.14",
+        "downloads": 40033,
+        "stars": 3103,
+        "category": "memory",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/zilliztech/memsearch--plugins-dsh/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-macro-memory@0.81.0",
+        "package": "dsh-macro-memory",
+        "version": "0.81.0",
+        "downloads": 39521,
+        "stars": 6,
+        "category": "memory",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "subagent"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/hanhan9999999999999999999/dsh-macro-memory/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-meme@0.2.1",
+        "package": "dsh-meme",
+        "version": "0.2.1",
+        "downloads": 39012,
+        "stars": 625,
+        "category": "fun",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/yyh-001/dsh-meme/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-vibe-study@2.0.1",
+        "package": "dsh-vibe-study",
+        "version": "2.0.1",
+        "downloads": 39003,
+        "stars": 5,
+        "category": "tools",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "host-runtime"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Arata08/dsh-vibe-study/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@michengai/dsh-btw@1.5.1",
+        "package": "@michengai/dsh-btw",
+        "version": "1.5.1",
+        "downloads": 37967,
+        "stars": 75,
+        "category": "session",
+        "capabilities": [
+          "network",
+          "subagent"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/MichengAI/dsh-btw/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-mobile@0.9.19",
+        "package": "dsh-mobile",
+        "version": "0.9.19",
+        "downloads": 37662,
+        "stars": 1155,
+        "category": "remote",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [
+          "uses literal IP 11.24.0.0 for network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/saya-ch/dsh-mobile/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-talk-map@0.8.122",
+        "package": "dsh-talk-map",
+        "version": "0.8.122",
+        "downloads": 36835,
+        "stars": 12,
+        "category": "session",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Da0Mine/dsh-talk-map/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-session-superagent@2.0.130",
+        "package": "dsh-session-superagent",
+        "version": "2.0.130",
+        "downloads": 36678,
+        "stars": 62,
+        "category": "session",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/MYCF711/dsh-session-superagent/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-connect-trae@4.19.26",
+        "package": "dsh-connect-trae",
+        "version": "4.19.26",
+        "downloads": 36055,
+        "stars": 375,
+        "category": "model",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "host-runtime",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/dingminhua/dsh-connect-trae/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-m@0.13.5",
+        "package": "dsh-m",
+        "version": "0.13.5",
+        "downloads": 35196,
+        "stars": 39,
+        "category": "market",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/iasiv5/dsh-m/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-boot-suite@2.16.20",
+        "package": "dsh-boot-suite",
+        "version": "2.16.20",
+        "downloads": 34176,
+        "stars": 231,
+        "category": "theme",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/LeeRolling/dsh-boot-suite/",
+        "tarball": "https://github.com/LeeRolling/dsh-boot-suite/releases/latest/download/dsh-boot-suite.tgz",
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@michengai/dsh-codex-ui@2.4.25",
+        "package": "@michengai/dsh-codex-ui",
+        "version": "2.4.25",
+        "downloads": 34142,
+        "stars": 333,
+        "category": "ui",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/MichengAI/dsh-codex-ui/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-fish-soul@0.20.4",
+        "package": "dsh-fish-soul",
+        "version": "0.20.4",
+        "downloads": 34129,
+        "stars": 78,
+        "category": "identity",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [
+          "uses literal IP 148.0.0.0 for network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/Britneycode/dsh-fish-soul/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-reading-inbox@0.150.0",
+        "package": "dsh-reading-inbox",
+        "version": "0.150.0",
+        "downloads": 33955,
+        "stars": 3,
+        "category": "tools",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "uses plaintext http:// to www.idpf.org"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/bit0620/dsh-reading-inbox/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-builtin-browser@1.3.0",
+        "package": "dsh-builtin-browser",
+        "version": "1.3.0",
+        "downloads": 33565,
+        "stars": 232,
+        "category": "browser",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/wqty123/dsh-browser/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-auto-memory@1.14.1",
+        "package": "dsh-auto-memory",
+        "version": "1.14.1",
+        "downloads": 32152,
+        "stars": 138,
+        "category": "memory",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/AskTheWay/dsh-auto-memory/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@michengai/dsh-code-review@1.0.23",
+        "package": "@michengai/dsh-code-review",
+        "version": "1.0.23",
+        "downloads": 31863,
+        "stars": 19,
+        "category": "git",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "env",
+          "subagent"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/MichengAI/dsh-code-review/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-workflow-canvas@1.8.0",
+        "package": "dsh-workflow-canvas",
+        "version": "1.8.0",
+        "downloads": 31397,
+        "stars": 58,
+        "category": "workflow",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Wasabi2575/dsh-workflow-canvas/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-genui@0.3.6",
+        "package": "dsh-genui",
+        "version": "0.3.6",
+        "downloads": 31285,
+        "stars": 82,
+        "category": "ui",
+        "capabilities": [
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/lhuans/dsh-genui/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@tencent-connect/dsh-qqbot@0.5.6",
+        "package": "@tencent-connect/dsh-qqbot",
+        "version": "0.5.6",
+        "downloads": 30944,
+        "stars": 694,
+        "category": "remote",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/tencent-connect/dsh-qqbot/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-trust-check@0.2.8",
+        "package": "dsh-trust-check",
+        "version": "0.2.8",
+        "downloads": 30633,
+        "stars": 5,
+        "category": "security",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/liuwenji007/dsh-trust-check/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-unlag@1.17.20",
+        "package": "dsh-unlag",
+        "version": "1.17.20",
+        "downloads": 30368,
+        "stars": 145,
+        "category": "dev",
+        "capabilities": [
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/regrevia/dsh-unlag/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@michengai/dsh-simplify@1.0.20",
+        "package": "@michengai/dsh-simplify",
+        "version": "1.0.20",
+        "downloads": 29524,
+        "stars": 12,
+        "category": "dev",
+        "capabilities": [
+          "shell",
+          "fs-read"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/MichengAI/dsh-simplify/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-config-sync-plugin@0.4.105",
+        "package": "dsh-config-sync-plugin",
+        "version": "0.4.105",
+        "downloads": 28806,
+        "stars": 0,
+        "category": "git",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/QcWyGm/dsh-config-sync/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-design-studio@2.12.0",
+        "package": "dsh-design-studio",
+        "version": "2.12.0",
+        "downloads": 28724,
+        "stars": 381,
+        "category": "ui",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "uses plaintext http:// to schemas.openxmlformats.org"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/OrderG-X/dsh-design-studio/",
+        "tarball": "https://github.com/OrderG-X/dsh-design-studio/releases/latest/download/dsh-design-studio.tgz",
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-ide-git@0.45.0",
+        "package": "dsh-ide-git",
+        "version": "0.45.0",
+        "downloads": 28592,
+        "stars": 47,
+        "category": "git",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/KannaKuron/dsh-ide-git/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-agent-team-playbook@1.52.15",
+        "package": "dsh-agent-team-playbook",
+        "version": "1.52.15",
+        "downloads": 28460,
+        "stars": 13,
+        "category": "workflow",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/ChongCyrus/agent-team-playbook/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-world@0.9.2",
+        "package": "dsh-world",
+        "version": "0.9.2",
+        "downloads": 27119,
+        "stars": 687,
+        "category": "agi",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/chenkezhen480/dsh-world/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@hui-xu-ai/dsh-wensu@0.20.6",
+        "package": "@hui-xu-ai/dsh-wensu",
+        "version": "0.20.6",
+        "downloads": 27118,
+        "stars": 1,
+        "category": "tools",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/hui-xu-ai/wensu--packages-dsh-wensu/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "@furongjun1999/dsh-memory@0.12.1",
+        "package": "@furongjun1999/dsh-memory",
+        "version": "0.12.1",
+        "downloads": 26596,
+        "stars": 814,
+        "category": "agi",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/FuRongJun-1999/dsh-memory/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-video-storyboard@0.9.0",
+        "package": "dsh-video-storyboard",
+        "version": "0.9.0",
+        "downloads": 26515,
+        "stars": 668,
+        "category": "vision",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/SAOS-3624/dsh-video-storyboard/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-follow@0.13.207",
+        "package": "dsh-follow",
+        "version": "0.13.207",
+        "downloads": 26491,
+        "stars": 22,
+        "category": "workflow",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/zaki-zeyi/dsh-follow/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-better-workspace@0.53.0",
+        "package": "dsh-better-workspace",
+        "version": "0.53.0",
+        "downloads": 25687,
+        "stars": 58,
+        "category": "ui",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/KannaKuron/dsh-better-workspace/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-cad-studio@0.50.1",
+        "package": "dsh-cad-studio",
+        "version": "0.50.1",
+        "downloads": 24699,
+        "stars": 38,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/STofone/dsh-cad-studio/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@suifei/dsh-ai-team@0.4.212",
+        "package": "@suifei/dsh-ai-team",
+        "version": "0.4.212",
+        "downloads": 24622,
+        "stars": 99,
+        "category": "agi",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/suifei/dsh-ai-team/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-plugin-memory@0.22.3",
+        "package": "dsh-plugin-memory",
+        "version": "0.22.3",
+        "downloads": 24519,
+        "stars": 52,
+        "category": "memory",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/LittleBlackTong/dsh-plugin-memory/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-pocket@2.13.4",
+        "package": "dsh-pocket",
+        "version": "2.13.4",
+        "downloads": 24229,
+        "stars": 3406,
+        "category": "notify",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/shaobeichen/dsh-pocket/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-session-manager@0.8.4",
+        "package": "dsh-session-manager",
+        "version": "0.8.4",
+        "downloads": 23751,
+        "stars": 208,
+        "category": "session",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/hkkz9522/dsh-session-manager/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-opencode-go@0.7.7",
+        "package": "dsh-opencode-go",
+        "version": "0.7.7",
+        "downloads": 23705,
+        "stars": 490,
+        "category": "model",
+        "capabilities": [
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Duskriver/dsh-opencode-go/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@zaofan/dsh-qqbot@2.0.1",
+        "package": "@zaofan/dsh-qqbot",
+        "version": "2.0.1",
+        "downloads": 23609,
+        "stars": 296,
+        "category": "notify",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "uses plaintext http:// to schemas.openxmlformats.org"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/zaofan-make/dsh-qqbot/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-deep-ptc-mode@3.0.1",
+        "package": "dsh-deep-ptc-mode",
+        "version": "3.0.1",
+        "downloads": 23592,
+        "stars": 135,
+        "category": "workflow",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/lishize20040802-rgb/dsh-deep-ptc-mode/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-composer-plus@1.53.0",
+        "package": "dsh-composer-plus",
+        "version": "1.53.0",
+        "downloads": 23507,
+        "stars": 13,
+        "category": "ui",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "subagent"
+        ],
+        "redlines": [
+          "uses literal IP 255.0.0.0 for network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/furkancak1r/dsh-composer-plus/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-drawai@0.5.5",
+        "package": "dsh-drawai",
+        "version": "0.5.5",
+        "downloads": 23381,
+        "stars": 1218,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/fourzkw/dsh-drawai/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@xrn1997/dsh-session-delete@0.24.1",
+        "package": "@xrn1997/dsh-session-delete",
+        "version": "0.24.1",
+        "downloads": 23361,
+        "stars": 38,
+        "category": "session",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/xrn1997/dsh-session-delete/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@dsh-ai-providers/dashscope@0.10.0",
+        "package": "@dsh-ai-providers/dashscope",
+        "version": "0.10.0",
+        "downloads": 22943,
+        "stars": 1,
+        "category": "model",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Firefox2100/dsh-ai-providers--packages-dsh-ai-dashscope/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-mermaid@0.6.0",
+        "package": "dsh-mermaid",
+        "version": "0.6.0",
+        "downloads": 22806,
+        "stars": 26,
+        "category": "docs",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "uses plaintext http:// to www.eclipse.org"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/MrmoLabs/dsh-mermaid/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-prompt-rewriter@1.14.0",
+        "package": "dsh-prompt-rewriter",
+        "version": "1.14.0",
+        "downloads": 22798,
+        "stars": 374,
+        "category": "ui",
+        "capabilities": [
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/huaguoxingkong/dsh-prompt-rewriter/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@ssamurias/dsh-fish@1.4.3",
+        "package": "@ssamurias/dsh-fish",
+        "version": "1.4.3",
+        "downloads": 22662,
+        "stars": 255,
+        "category": "fun",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/mochi-fish/dsh-fish/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@wjj865-code/dsh-orchestrator@2.5.2",
+        "package": "@wjj865-code/dsh-orchestrator",
+        "version": "2.5.2",
+        "downloads": 22432,
+        "stars": 20,
+        "category": "agi",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/wjj865-code/dsh-orchestrator/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-see-now@0.4.2",
+        "package": "dsh-see-now",
+        "version": "0.4.2",
+        "downloads": 21669,
+        "stars": 893,
+        "category": "vision",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/SAOS-3624/dsh-see-now/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-bundle-antigravity-acp@2.5.0",
+        "package": "dsh-bundle-antigravity-acp",
+        "version": "2.5.0",
+        "downloads": 21454,
+        "stars": 36,
+        "category": "model",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/AlaIchhe/dsh-antigravity-acp/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-compaction-weave@0.9.0",
+        "package": "dsh-compaction-weave",
+        "version": "0.9.0",
+        "downloads": 21197,
+        "stars": 168,
+        "category": "session",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/NightFrost42/dsh-compaction-weave/",
+        "tarball": "https://github.com/NightFrost42/dsh-compaction-weave/releases/latest/download/dsh-compaction-weave.tgz",
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@noob-stupid/dsh-plugin-console@0.5.134",
+        "package": "@noob-stupid/dsh-plugin-console",
+        "version": "0.5.134",
+        "downloads": 20557,
+        "stars": 139,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Noob-stupid/dsh-plugin-gating-hub/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-onebot-qq@0.12.1",
+        "package": "dsh-onebot-qq",
+        "version": "0.12.1",
+        "downloads": 20535,
+        "stars": 27,
+        "category": "notify",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/mario841859784/dsh-onebot/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-aiyayi@1.35.3",
+        "package": "dsh-aiyayi",
+        "version": "1.35.3",
+        "downloads": 20369,
+        "stars": 4,
+        "category": "identity",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/BayiHY/dsh-aiyayi/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@tnnevol/dsh-fnos@10.0.1",
+        "package": "@tnnevol/dsh-fnos",
+        "version": "10.0.1",
+        "downloads": 20294,
+        "stars": 140,
+        "category": "dev",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/FNOSP/fnos-dsh--plugins-dsh-fnos-plugin/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "@linxin666/dsh-remote-web-ui@0.4.21",
+        "package": "@linxin666/dsh-remote-web-ui",
+        "version": "0.4.21",
+        "downloads": 20119,
+        "stars": 10891,
+        "category": "remote",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/zhu1090093659/dsh-web--packages-dsh-remote-web-ui/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "@laraveladmin/dsh-stay-awake@0.24.1",
+        "package": "@laraveladmin/dsh-stay-awake",
+        "version": "0.24.1",
+        "downloads": 20068,
+        "stars": 0,
+        "category": "notify",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/laraveladmin-cn/dsh-stay-awake/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "stratagate-dsh@0.4.38",
+        "package": "stratagate-dsh",
+        "version": "0.4.38",
+        "downloads": 19907,
+        "stars": 125,
+        "category": "memory",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/diqierjia/StrataGate-AgentMemory/",
+        "tarball": "https://github.com/diqierjia/StrataGate-AgentMemory/releases/latest/download/stratagate-dsh.tgz",
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-plugin-subscriptions@0.11.1",
+        "package": "dsh-plugin-subscriptions",
+        "version": "0.11.1",
+        "downloads": 19714,
+        "stars": 685,
+        "category": "model",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/V1ki/dsh-plugin-subscriptions/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-fish-memory@1.6.9",
+        "package": "dsh-fish-memory",
+        "version": "1.6.9",
+        "downloads": 19649,
+        "stars": 576,
+        "category": "memory",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Yuuyuko-uu/dsh-fish-memory/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-auto-archive-cleaner@1.14.3",
+        "package": "dsh-auto-archive-cleaner",
+        "version": "1.14.3",
+        "downloads": 19410,
+        "stars": 0,
+        "category": "session",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/dafeiyu-dev-coder/dsh-auto-archive-cleaner/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-xiaomi-tts@5.10.2",
+        "package": "dsh-xiaomi-tts",
+        "version": "5.10.2",
+        "downloads": 19217,
+        "stars": 89,
+        "category": "voice",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/ppy-web/dsh-plugin-xiaomi-mimo-tts/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@bananasoldier01/dsh-tidychat@0.4.0",
+        "package": "@bananasoldier01/dsh-tidychat",
+        "version": "0.4.0",
+        "downloads": 19127,
+        "stars": 12,
+        "category": "session",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/BananaSoldier01/dsh-tidychat/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-workbench-host@0.49.1",
+        "package": "dsh-workbench-host",
+        "version": "0.49.1",
+        "downloads": 18966,
+        "stars": 1,
+        "category": "ui",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/ityyq777/dsh-workbench--packages-host/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-bili-scroll@2.5.4",
+        "package": "dsh-bili-scroll",
+        "version": "2.5.4",
+        "downloads": 18707,
+        "stars": 1533,
+        "category": "notify",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/c1overzz/dsh-bili-scroll/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@marsken/dsh-studio@0.25.6",
+        "package": "@marsken/dsh-studio",
+        "version": "0.25.6",
+        "downloads": 18639,
+        "stars": 44,
+        "category": "workflow",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/marsken88/dsh-studio/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-console-hm@0.9.3",
+        "package": "dsh-console-hm",
+        "version": "0.9.3",
+        "downloads": 18545,
+        "stars": 37,
+        "category": "remote",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/ChenJun25/dsh-console-hm/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@michengai/dsh-pua@1.0.22",
+        "package": "@michengai/dsh-pua",
+        "version": "1.0.22",
+        "downloads": 18456,
+        "stars": 94,
+        "category": "agi",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/MichengAI/dsh-pua/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-select-quote@0.4.19",
+        "package": "dsh-select-quote",
+        "version": "0.4.19",
+        "downloads": 18382,
+        "stars": 11,
+        "category": "tools",
+        "capabilities": [
+          "dynamic-code"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/latte03/dsh-select-quote/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "meow-memory@0.37.0",
+        "package": "meow-memory",
+        "version": "0.37.0",
+        "downloads": 18268,
+        "stars": 436,
+        "category": "memory",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Phant0Meow/dsh-meow-memory/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@mackwan84/dsh-ui-mockup-bundle@0.3.0",
+        "package": "@mackwan84/dsh-ui-mockup-bundle",
+        "version": "0.3.0",
+        "downloads": 18197,
+        "stars": 2,
+        "category": "ui",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/mackwan84/dsh-ui-mockup--bundle-ui-mockup/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-vision-recognizer@0.2.0",
+        "package": "dsh-vision-recognizer",
+        "version": "0.2.0",
+        "downloads": 18167,
+        "stars": 2,
+        "category": "vision",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/kaixinbaba/dsh-vision-recognizer/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@copylee/dsh-computer-use@1.2.6",
+        "package": "@copylee/dsh-computer-use",
+        "version": "1.2.6",
+        "downloads": 17745,
+        "stars": 60,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/copylee711/dsh-computer-use/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-guizang-design@0.1.4",
+        "package": "dsh-guizang-design",
+        "version": "0.1.4",
+        "downloads": 17739,
+        "stars": 1298,
+        "category": "skill",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/op7418/dsh-guizang-design/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-vision-tools@0.1.2",
+        "package": "dsh-vision-tools",
+        "version": "0.1.2",
+        "downloads": 17677,
+        "stars": 3,
+        "category": "vision",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/moon09300731/dsh-vision-tools/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-dream-skin@11.3.0",
+        "package": "dsh-dream-skin",
+        "version": "11.3.0",
+        "downloads": 17574,
+        "stars": 301,
+        "category": "theme",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/RevolutionLA/dsh-dream-skin/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-composer-quill@0.35.14",
+        "package": "dsh-composer-quill",
+        "version": "0.35.14",
+        "downloads": 17521,
+        "stars": 4,
+        "category": "ui",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/yugyq/dsh-composer-quill/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-chat-import@0.26.10",
+        "package": "dsh-chat-import",
+        "version": "0.26.10",
+        "downloads": 17381,
+        "stars": 351,
+        "category": "session",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Nwflower/dsh-chat-import/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@michengai/dsh-automation@1.2.1",
+        "package": "@michengai/dsh-automation",
+        "version": "1.2.1",
+        "downloads": 17341,
+        "stars": 44,
+        "category": "workflow",
+        "capabilities": [
+          "fs-read",
+          "env",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/MichengAI/dsh-automation/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-zhuoer-theme@0.7.32",
+        "package": "dsh-zhuoer-theme",
+        "version": "0.7.32",
+        "downloads": 17152,
+        "stars": 48,
+        "category": "theme",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/zuoyunlai/dsh-zhuoer-theme/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@tmmk/media-qwen@0.1.3",
+        "package": "@tmmk/media-qwen",
+        "version": "0.1.3",
+        "downloads": 17135,
+        "stars": 1,
+        "category": "voice",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/do-nothing/media-suite--packages-media-qwen/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-plugin-model-capability@1.4.0",
+        "package": "dsh-plugin-model-capability",
+        "version": "1.4.0",
+        "downloads": 17131,
+        "stars": 6,
+        "category": "model",
+        "capabilities": [],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/yuioi666/dsh-plugin-model-capability/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-aupdate@1.0.8",
+        "package": "dsh-aupdate",
+        "version": "1.0.8",
+        "downloads": 17099,
+        "stars": 29,
+        "category": "market",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/CalmSun/dsh-aupdate/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-soul-md@0.17.0",
+        "package": "dsh-soul-md",
+        "version": "0.17.0",
+        "downloads": 16505,
+        "stars": 50,
+        "category": "memory",
+        "capabilities": [
+          "fs-write",
+          "fs-read"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/Scorp1o117/dsh-soul-md/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": false
+        }
+      },
+      {
+        "spec": "dsh-go-exam-helper@1.7.16",
+        "package": "dsh-go-exam-helper",
+        "version": "1.7.16",
+        "downloads": 16394,
+        "stars": 24,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/aishenkiki/dsh-go-exam-helper/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "sage-mem@3.5.2",
+        "package": "sage-mem",
+        "version": "3.5.2",
+        "downloads": 16325,
+        "stars": 39,
+        "category": "memory",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/gezi-wen/sage-mem/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@lucagiftzek/dsh-artifacts@2.2.0",
+        "package": "@lucagiftzek/dsh-artifacts",
+        "version": "2.2.0",
+        "downloads": 16204,
+        "stars": 3,
+        "category": "ui",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/lucagiftzek/dsh-artifacts/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "@goodandready/dsh-russian-lang@0.4.58",
+        "package": "@goodandready/dsh-russian-lang",
+        "version": "0.4.58",
+        "downloads": 16163,
+        "stars": 86,
+        "category": "ui",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "host-runtime",
+          "llm"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/GooDAnDReaDY/dsh-russian-lang/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-mcp-panel@0.7.8",
+        "package": "dsh-mcp-panel",
+        "version": "0.7.8",
+        "downloads": 16124,
+        "stars": 102,
+        "category": "dev",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [],
+        "page": "https://awesome-dsh-plugin.com/p/PerryLink/dsh-mcp-panel/",
+        "tarball": null,
+        "flags": {
+          "credentials": false,
+          "network": true
+        }
+      }
+    ],
+    "redline": [
+      {
+        "spec": "cc-safety-net@2.11.0",
+        "package": "cc-safety-net",
+        "version": "2.11.0",
+        "downloads": 226832,
+        "stars": 2280,
+        "category": "security",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/kenryu42/cc-safety-net/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-cheso-design@0.1.12",
+        "package": "dsh-cheso-design",
+        "version": "0.1.12",
+        "downloads": 226357,
+        "stars": 180,
+        "category": "tools",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-design/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-cost-meter@1.9.123",
+        "package": "dsh-cost-meter",
+        "version": "1.9.123",
+        "downloads": 223789,
+        "stars": 872,
+        "category": "usage",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/Han-1413141/dsh-cost-meter/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-free-search@1.4.7",
+        "package": "dsh-free-search",
+        "version": "1.4.7",
+        "downloads": 180222,
+        "stars": 2476,
+        "category": "browser",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/DDDMUC/dsh-free-search/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-whale-widget@0.4.3",
+        "package": "dsh-whale-widget",
+        "version": "0.4.3",
+        "downloads": 159097,
+        "stars": 7725,
+        "category": "ui",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/MeteorNOX/DeepSeek-Balance-Whale-Widget/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-mnemon@1.0.2",
+        "package": "dsh-mnemon",
+        "version": "1.0.2",
+        "downloads": 157492,
+        "stars": 1319,
+        "category": "memory",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "subagent",
+          "host-runtime"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/omdsh-dev/dsh-mnemon/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-cheso-translate@0.1.4",
+        "package": "dsh-cheso-translate",
+        "version": "0.1.4",
+        "downloads": 145689,
+        "stars": 1,
+        "category": "tools",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-translate/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-ops@0.5.11",
+        "package": "dsh-ops",
+        "version": "0.5.11",
+        "downloads": 137618,
+        "stars": 6543,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access",
+          "uses literal IP 2.56.0.2 for network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/T-Auto/dsh-ops/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@xmanrui/dsh-im@5.14.1",
+        "package": "@xmanrui/dsh-im",
+        "version": "5.14.1",
+        "downloads": 114819,
+        "stars": 4190,
+        "category": "notify",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/xmanrui/dsh-im/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-image-gen@0.14.2",
+        "package": "dsh-image-gen",
+        "version": "0.14.2",
+        "downloads": 113663,
+        "stars": 2212,
+        "category": "workflow",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/shanliuling/dsh-image-gen/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@deepseek-harness-tui/dsh-tui@0.21.3",
+        "package": "@deepseek-harness-tui/dsh-tui",
+        "version": "0.21.3",
+        "downloads": 67784,
+        "stars": 9371,
+        "category": "ui",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/ccch1mneyyy/dsh-TUI/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-vision-router@3.7.0",
+        "package": "dsh-vision-router",
+        "version": "3.7.0",
+        "downloads": 67549,
+        "stars": 1332,
+        "category": "vision",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/ysr666/dsh-vision-router/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-claude-style@0.23.5",
+        "package": "dsh-claude-style",
+        "version": "0.23.5",
+        "downloads": 55938,
+        "stars": 915,
+        "category": "theme",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/Nwflower/dsh-claude-style/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-codex-subscription@3.6.3",
+        "package": "dsh-codex-subscription",
+        "version": "3.6.3",
+        "downloads": 44455,
+        "stars": 652,
+        "category": "model",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/WSL043/dsh-codex-subscription/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@anysearch/anysearch-dsh@0.2.0",
+        "package": "@anysearch/anysearch-dsh",
+        "version": "0.2.0",
+        "downloads": 32585,
+        "stars": 696,
+        "category": "tools",
+        "capabilities": [
+          "network",
+          "credentials"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/anysearch-team/anysearch-dsh/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@michengai/dsh-im-connect@1.0.68",
+        "package": "@michengai/dsh-im-connect",
+        "version": "1.0.68",
+        "downloads": 29735,
+        "stars": 163,
+        "category": "notify",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access",
+          "uses literal IP 198.18.0.0 for network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/MichengAI/dsh-im-connect/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-sub2api@0.16.102",
+        "package": "dsh-sub2api",
+        "version": "0.16.102",
+        "downloads": 28309,
+        "stars": 24,
+        "category": "model",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/pscly/dsh-sub2api/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-xdpool@3.5.8",
+        "package": "dsh-xdpool",
+        "version": "3.5.8",
+        "downloads": 28044,
+        "stars": 766,
+        "category": "model",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access",
+          "uses plaintext http:// to ip-api.com"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/XDTrees/dsh-xdpool/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-video-gen@0.2.4",
+        "package": "dsh-video-gen",
+        "version": "0.2.4",
+        "downloads": 23207,
+        "stars": 0,
+        "category": "vision",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "host-runtime"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/Yang-wudi/dsh-video-gen/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-metaontic-video@4.6.85",
+        "package": "dsh-metaontic-video",
+        "version": "4.6.85",
+        "downloads": 22451,
+        "stars": 11,
+        "category": "workflow",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/wxsimon2022/dsh-metaontic-video/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@240xu/dsh-websearch@2.45.12",
+        "package": "@240xu/dsh-websearch",
+        "version": "2.45.12",
+        "downloads": 21689,
+        "stars": 13,
+        "category": "browser",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/240xu/dsh-websearch/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-config-manager@0.17.0",
+        "package": "dsh-config-manager",
+        "version": "0.17.0",
+        "downloads": 19765,
+        "stars": 460,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/xiajiajun516/dsh-config-manager/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@mars-sea/dsh-commandcode-provider@0.21.5",
+        "package": "@mars-sea/dsh-commandcode-provider",
+        "version": "0.21.5",
+        "downloads": 18036,
+        "stars": 521,
+        "category": "model",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/Mars-Sea/dsh-commandcode-provider/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@kenz1117/dsh-ui-usage-billing@1.8.17",
+        "package": "@kenz1117/dsh-ui-usage-billing",
+        "version": "1.8.17",
+        "downloads": 17521,
+        "stars": 116,
+        "category": "usage",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/kenz1117/dsh-ui-usage-billing/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "huaweicloud-devkit@2.0.5",
+        "package": "huaweicloud-devkit",
+        "version": "2.0.5",
+        "downloads": 15572,
+        "stars": 72,
+        "category": "dev",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "runs code at install time (postinstall)",
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/huaweicloud/huaweicloud-devkit/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-laivox-tts@0.9.7",
+        "package": "dsh-laivox-tts",
+        "version": "0.9.7",
+        "downloads": 15561,
+        "stars": 2,
+        "category": "voice",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/xiaolai181/dsh_laivox_tts/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@lemoncat7/dsh-partner@2.29.3",
+        "package": "@lemoncat7/dsh-partner",
+        "version": "2.29.3",
+        "downloads": 15337,
+        "stars": 4,
+        "category": "workflow",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access",
+          "uses plaintext http:// to chromium:9222"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/lemoncat7/dsh-partner/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-blender-plugin@3.0.6",
+        "package": "dsh-blender-plugin",
+        "version": "3.0.6",
+        "downloads": 15049,
+        "stars": 2601,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/sixtysevenlf/dsh-blender-plugin/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-hyperframes@0.15.0",
+        "package": "dsh-hyperframes",
+        "version": "0.15.0",
+        "downloads": 14949,
+        "stars": 47,
+        "category": "skill",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/STARDUSTLC666/dsh-hyperframes/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-douyin-browser-local@1.5.2",
+        "package": "dsh-douyin-browser-local",
+        "version": "1.5.2",
+        "downloads": 13498,
+        "stars": 122,
+        "category": "browser",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/LockyBee/dsh-douyin-agent/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "balance-dsh@2.4.9",
+        "package": "balance-dsh",
+        "version": "2.4.9",
+        "downloads": 13408,
+        "stars": 6,
+        "category": "usage",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/Rannist/balance-dsh/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@zoraxylia/dsh-codex-adapter@0.2.37",
+        "package": "@zoraxylia/dsh-codex-adapter",
+        "version": "0.2.37",
+        "downloads": 13224,
+        "stars": 6,
+        "category": "agi",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/zx-yk/dsh-codex-adapter/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-ai4scholar@0.8.10",
+        "package": "dsh-ai4scholar",
+        "version": "0.8.10",
+        "downloads": 13126,
+        "stars": 55,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/literaf/dsh-ai4scholar/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@goodandready/dsh-subscriptions@0.9.26",
+        "package": "@goodandready/dsh-subscriptions",
+        "version": "0.9.26",
+        "downloads": 13078,
+        "stars": 32,
+        "category": "model",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "host-runtime",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/GooDAnDReaDY/dsh-subscriptions/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@anionex/dsh-vision-toolkit@0.1.56",
+        "package": "@anionex/dsh-vision-toolkit",
+        "version": "0.1.56",
+        "downloads": 12519,
+        "stars": 961,
+        "category": "vision",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/Anionex/dsh-vision-toolkit/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@openma/deepseek-harness-acp@0.4.45",
+        "package": "@openma/deepseek-harness-acp",
+        "version": "0.4.45",
+        "downloads": 12272,
+        "stars": 82,
+        "category": "notify",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "subagent",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/openma-ai/deepseek-harness-acp/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@twinsearth/w2m-dsh-plugin@3.10.1",
+        "package": "@twinsearth/w2m-dsh-plugin",
+        "version": "3.10.1",
+        "downloads": 12124,
+        "stars": 3,
+        "category": "remote",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access",
+          "uses plaintext http:// to 202.182.123.154:8787",
+          "uses literal IP 202.182.123.154 for network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/TwinsEarth/dsh-windows2macos/",
+        "tarball": "https://github.com/TwinsEarth/dsh-windows2macos/releases/download/v0.1.2/twinsearth-w2m-dsh-plugin-0.1.2.tgz",
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-qwenwork-connect@3.4.3",
+        "package": "dsh-qwenwork-connect",
+        "version": "3.4.3",
+        "downloads": 12010,
+        "stars": 6,
+        "category": "model",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "host-runtime",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/AlaIchhe/dsh-qwenwork-connect/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@soffits/dsh-telegram-bot@0.25.0",
+        "package": "@soffits/dsh-telegram-bot",
+        "version": "0.25.0",
+        "downloads": 11908,
+        "stars": 2,
+        "category": "remote",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access",
+          "uses literal IP 149.154.166.110 for network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/soffits/dsh-telegram-bot/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@dougen/dsh-deepseek-usage@0.24.0",
+        "package": "@dougen/dsh-deepseek-usage",
+        "version": "0.24.0",
+        "downloads": 11468,
+        "stars": 14,
+        "category": "usage",
+        "capabilities": [
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/dougen/dsh-deepseek-usage/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-semantic-layer@0.1.1",
+        "package": "dsh-semantic-layer",
+        "version": "0.1.1",
+        "downloads": 11404,
+        "stars": 2,
+        "category": "tools",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/data-ai-platform/dsh-semantic-layer/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@dsh-mobile/mobile-remote@3.7.0",
+        "package": "@dsh-mobile/mobile-remote",
+        "version": "3.7.0",
+        "downloads": 11339,
+        "stars": 4,
+        "category": "remote",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access",
+          "uses plaintext http:// to placeholder",
+          "uses literal IP 1.3.101.110 for network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/GamePlayer-1001/DSH-Mobile-Agent-Remote/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-multi-provider-usage@0.39.1",
+        "package": "dsh-multi-provider-usage",
+        "version": "0.39.1",
+        "downloads": 11196,
+        "stars": 1,
+        "category": "usage",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/wjw1-Evan/dsh-provider-usage/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-neartoken@0.32.1",
+        "package": "dsh-neartoken",
+        "version": "0.32.1",
+        "downloads": 10980,
+        "stars": 5,
+        "category": "model",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "host-runtime",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/HuanLinOTO/dsh-neartoken/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@aiwayds/dsh-orchestrator@1.15.0",
+        "package": "@aiwayds/dsh-orchestrator",
+        "version": "1.15.0",
+        "downloads": 10707,
+        "stars": 10,
+        "category": "workflow",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/fan56/dsh-orchestrator/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-codex-connect@0.2.0-alpha.16",
+        "package": "dsh-codex-connect",
+        "version": "0.2.0-alpha.16",
+        "downloads": 10177,
+        "stars": 202,
+        "category": "model",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "host-runtime",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/franksong2702/dsh-codex-connect/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@kadaliao/dsh-images@0.13.2",
+        "package": "@kadaliao/dsh-images",
+        "version": "0.13.2",
+        "downloads": 10063,
+        "stars": 39,
+        "category": "vision",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/kadaliao/dsh-images/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@zhangxij/dsh-plugin-studio@0.10.45",
+        "package": "@zhangxij/dsh-plugin-studio",
+        "version": "0.10.45",
+        "downloads": 9933,
+        "stars": 0,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/zhang-1239/dsh-plugin-studio/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@v587d/capital-generation@2.42.2",
+        "package": "@v587d/capital-generation",
+        "version": "2.42.2",
+        "downloads": 9551,
+        "stars": 51,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/v587d/capital-generation/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-skill-mcp-panel@2.4.3",
+        "package": "dsh-skill-mcp-panel",
+        "version": "2.4.3",
+        "downloads": 9429,
+        "stars": 307,
+        "category": "dev",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/Fishquito7/dsh-skill-mcp-panel/",
+        "tarball": "https://github.com/Fishquito7/dsh-skill-mcp-panel/releases/download/v2.0.2/dsh-skill-mcp-panel-2.0.2.tgz",
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@kenz1117/dsh-engram@0.13.22",
+        "package": "@kenz1117/dsh-engram",
+        "version": "0.13.22",
+        "downloads": 9403,
+        "stars": 88,
+        "category": "agi",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/kenz1117/dsh-engram/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-selfnote@0.16.27",
+        "package": "dsh-selfnote",
+        "version": "0.16.27",
+        "downloads": 9304,
+        "stars": 1,
+        "category": "memory",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/xyzOvO/dsh-selfnote/",
+        "tarball": "https://github.com/xyzOvO/dsh-selfnote/releases/download/v0.11.1/dsh-selfnote-0.11.1.tgz",
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-zotero@1.6.1",
+        "package": "dsh-zotero",
+        "version": "1.6.1",
+        "downloads": 9295,
+        "stars": 104,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access",
+          "uses plaintext http:// to www.mozilla.org"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/Vncntvx/dsh-zotero/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@goodandready/dsh-model-sync@0.5.40",
+        "package": "@goodandready/dsh-model-sync",
+        "version": "0.5.40",
+        "downloads": 9258,
+        "stars": 8,
+        "category": "model",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "host-runtime"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/GooDAnDReaDY/dsh-model-sync/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-memu-memory@1.6.3",
+        "package": "dsh-memu-memory",
+        "version": "1.6.3",
+        "downloads": 8954,
+        "stars": 20,
+        "category": "memory",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/Tkingxiao/dsh-memu-memory/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-apis@0.3.33",
+        "package": "dsh-apis",
+        "version": "0.3.33",
+        "downloads": 8926,
+        "stars": 16,
+        "category": "model",
+        "capabilities": [
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/pscly/dsh-api/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-taskboard@0.10.8",
+        "package": "dsh-taskboard",
+        "version": "0.10.8",
+        "downloads": 8866,
+        "stars": 111,
+        "category": "workflow",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/cloader/dsh-taskboard/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@goodandready/dsh-image-gen@0.12.50",
+        "package": "@goodandready/dsh-image-gen",
+        "version": "0.12.50",
+        "downloads": 8863,
+        "stars": 18,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env",
+          "host-runtime",
+          "llm"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access",
+          "uses literal IP 169.254.169.254 for network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/GooDAnDReaDY/dsh-image-gen/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "@lemoncat7/dsh-ssh@1.25.0",
+        "package": "@lemoncat7/dsh-ssh",
+        "version": "1.25.0",
+        "downloads": 8746,
+        "stars": 13,
+        "category": "remote",
+        "capabilities": [
+          "shell",
+          "dynamic-code",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access",
+          "uses plaintext http:// to www.eclipse.org"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/lemoncat7/dsh-ssh/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      },
+      {
+        "spec": "dsh-pdf-mineru@0.2.8",
+        "package": "dsh-pdf-mineru",
+        "version": "0.2.8",
+        "downloads": 8534,
+        "stars": 33,
+        "category": "tools",
+        "capabilities": [
+          "shell",
+          "fs-write",
+          "fs-read",
+          "network",
+          "credentials",
+          "env"
+        ],
+        "redlines": [
+          "reads credentials/secrets AND has network access"
+        ],
+        "page": "https://awesome-dsh-plugin.com/p/Yurzi/dsh-pdf-mineru/",
+        "tarball": null,
+        "flags": {
+          "credentials": true,
+          "network": true
+        }
+      }
+    ]
+  },
+  "specs": [
+    "dsh-mobile-plugin@0.5.216",
+    "billion-context@0.1.219",
+    "dshmarket@1.88.10",
+    "dsh-windows-mcp@0.2.24",
+    "dsh-remote@2.1.1",
+    "dsh-context@0.99.1",
+    "dsh-agent-compare@4.1.0",
+    "dsh-better-sidebar@0.36.0",
+    "dsh-pet@0.4.14",
+    "dsh-mcp-connector@0.2.133",
+    "dsh-connect-workbuddy@5.43.1",
+    "@liustack/modlens@3.28.1",
+    "ds-harness-remote@0.6.12",
+    "@mebular/dsh-plugin@0.3.9",
+    "dsh-plugin-wallpaper-engine@1.5.4",
+    "@michengai/dsh-archive-manager@1.10.3",
+    "@michengai/dsh-skills-manager@1.5.22",
+    "dsh-cheso-ppt@0.1.2",
+    "dsh-cheso-poster@0.1.2",
+    "dsh-cheso-image@0.1.2",
+    "dsh-cheso-video@0.1.2",
+    "@meiyukichan/dsh-magica-castboard@0.2.1-alpha.3",
+    "@linxin666/dsh-client-ui-skill-explorer@0.4.34",
+    "@beacon-ai-labs/dsh-explore@0.6.18",
+    "@meiyukichan/dsh-magica-imp-lark@0.2.1-alpha.4",
+    "dsh-rewind-plugin@0.29.0",
+    "dsh-univer-office@0.8.2",
+    "dsh-bottom-info-bar@1.21.8",
+    "@nanmicoder/dsh-agent-teams@0.1.34",
+    "@linxin666/dsh-client-ui-task-board@0.4.34",
+    "@michengai/dsh-agency-agents@1.6.2",
+    "@changfenhuang/dsh-genui@0.21.0",
+    "dsh-computer-use-win@0.7.2",
+    "dsh-cite@0.15.0",
+    "@linxin666/dsh-pet@0.4.34",
+    "dsh-ppt@1.3.2",
+    "@qianhaoq/dsh-dota2ai@0.2.260",
+    "lingshu-skill@6.41.62",
+    "@linxin666/dsh-ssh@0.4.34",
+    "@liustack/modsearch@5.10.17",
+    "@tt-a1i/archify-dsh@1.2.0",
+    "dsh-claude-preset@1.0.4",
+    "dsh-agy-link@0.6.196",
+    "@wxg-prc-cpg/browser-skill-dsh-plugin@0.7.1",
+    "@dsh-workbench/core@1.7.7",
+    "@linxin666/dsh-web-all@0.4.34",
+    "dsh-sweeper@1.9.38",
+    "@smalltailqwq/dsh-client-ui-skin-maid-atelier@0.3.0-rc.2",
+    "@openviking/dsh-memory-plugin@1.0.12",
+    "dsh-notify-me@1.28.16",
+    "@zilliz/memsearch-dsh@0.1.14",
+    "dsh-macro-memory@0.81.0",
+    "dsh-meme@0.2.1",
+    "dsh-vibe-study@2.0.1",
+    "@michengai/dsh-btw@1.5.1",
+    "dsh-mobile@0.9.19",
+    "dsh-talk-map@0.8.122",
+    "dsh-session-superagent@2.0.130",
+    "dsh-connect-trae@4.19.26",
+    "dsh-m@0.13.5",
+    "dsh-boot-suite@2.16.20",
+    "@michengai/dsh-codex-ui@2.4.25",
+    "dsh-fish-soul@0.20.4",
+    "dsh-reading-inbox@0.150.0",
+    "dsh-builtin-browser@1.3.0",
+    "dsh-auto-memory@1.14.1",
+    "@michengai/dsh-code-review@1.0.23",
+    "dsh-workflow-canvas@1.8.0",
+    "dsh-genui@0.3.6",
+    "@tencent-connect/dsh-qqbot@0.5.6",
+    "dsh-trust-check@0.2.8",
+    "dsh-unlag@1.17.20",
+    "@michengai/dsh-simplify@1.0.20",
+    "dsh-config-sync-plugin@0.4.105",
+    "dsh-design-studio@2.12.0",
+    "dsh-ide-git@0.45.0",
+    "dsh-agent-team-playbook@1.52.15",
+    "dsh-world@0.9.2",
+    "@hui-xu-ai/dsh-wensu@0.20.6",
+    "@furongjun1999/dsh-memory@0.12.1",
+    "dsh-video-storyboard@0.9.0",
+    "dsh-follow@0.13.207",
+    "dsh-better-workspace@0.53.0",
+    "dsh-cad-studio@0.50.1",
+    "@suifei/dsh-ai-team@0.4.212",
+    "dsh-plugin-memory@0.22.3",
+    "dsh-pocket@2.13.4",
+    "dsh-session-manager@0.8.4",
+    "dsh-opencode-go@0.7.7",
+    "@zaofan/dsh-qqbot@2.0.1",
+    "dsh-deep-ptc-mode@3.0.1",
+    "dsh-composer-plus@1.53.0",
+    "dsh-drawai@0.5.5",
+    "@xrn1997/dsh-session-delete@0.24.1",
+    "@dsh-ai-providers/dashscope@0.10.0",
+    "dsh-mermaid@0.6.0",
+    "dsh-prompt-rewriter@1.14.0",
+    "@ssamurias/dsh-fish@1.4.3",
+    "@wjj865-code/dsh-orchestrator@2.5.2",
+    "dsh-see-now@0.4.2",
+    "dsh-bundle-antigravity-acp@2.5.0",
+    "dsh-compaction-weave@0.9.0",
+    "@noob-stupid/dsh-plugin-console@0.5.134",
+    "dsh-onebot-qq@0.12.1",
+    "dsh-aiyayi@1.35.3",
+    "@tnnevol/dsh-fnos@10.0.1",
+    "@linxin666/dsh-remote-web-ui@0.4.21",
+    "@laraveladmin/dsh-stay-awake@0.24.1",
+    "stratagate-dsh@0.4.38",
+    "dsh-plugin-subscriptions@0.11.1",
+    "dsh-fish-memory@1.6.9",
+    "dsh-auto-archive-cleaner@1.14.3",
+    "dsh-xiaomi-tts@5.10.2",
+    "@bananasoldier01/dsh-tidychat@0.4.0",
+    "dsh-workbench-host@0.49.1",
+    "dsh-bili-scroll@2.5.4",
+    "@marsken/dsh-studio@0.25.6",
+    "dsh-console-hm@0.9.3",
+    "@michengai/dsh-pua@1.0.22",
+    "dsh-select-quote@0.4.19",
+    "meow-memory@0.37.0",
+    "@mackwan84/dsh-ui-mockup-bundle@0.3.0",
+    "dsh-vision-recognizer@0.2.0",
+    "@copylee/dsh-computer-use@1.2.6",
+    "dsh-guizang-design@0.1.4",
+    "dsh-vision-tools@0.1.2",
+    "dsh-dream-skin@11.3.0",
+    "dsh-composer-quill@0.35.14",
+    "dsh-chat-import@0.26.10",
+    "@michengai/dsh-automation@1.2.1",
+    "dsh-zhuoer-theme@0.7.32",
+    "@tmmk/media-qwen@0.1.3",
+    "dsh-plugin-model-capability@1.4.0",
+    "dsh-aupdate@1.0.8",
+    "dsh-soul-md@0.17.0",
+    "dsh-go-exam-helper@1.7.16",
+    "sage-mem@3.5.2",
+    "@lucagiftzek/dsh-artifacts@2.2.0",
+    "@goodandready/dsh-russian-lang@0.4.58",
+    "dsh-mcp-panel@0.7.8",
+    "cc-safety-net@2.11.0",
+    "dsh-cheso-design@0.1.12",
+    "dsh-cost-meter@1.9.123",
+    "dsh-free-search@1.4.7",
+    "dsh-whale-widget@0.4.3",
+    "dsh-mnemon@1.0.2",
+    "dsh-cheso-translate@0.1.4",
+    "dsh-ops@0.5.11",
+    "@xmanrui/dsh-im@5.14.1",
+    "dsh-image-gen@0.14.2",
+    "@deepseek-harness-tui/dsh-tui@0.21.3",
+    "dsh-vision-router@3.7.0",
+    "dsh-claude-style@0.23.5",
+    "dsh-codex-subscription@3.6.3",
+    "@anysearch/anysearch-dsh@0.2.0",
+    "@michengai/dsh-im-connect@1.0.68",
+    "dsh-sub2api@0.16.102",
+    "dsh-xdpool@3.5.8",
+    "dsh-video-gen@0.2.4",
+    "dsh-metaontic-video@4.6.85",
+    "@240xu/dsh-websearch@2.45.12",
+    "dsh-config-manager@0.17.0",
+    "@mars-sea/dsh-commandcode-provider@0.21.5",
+    "@kenz1117/dsh-ui-usage-billing@1.8.17",
+    "huaweicloud-devkit@2.0.5",
+    "dsh-laivox-tts@0.9.7",
+    "@lemoncat7/dsh-partner@2.29.3",
+    "dsh-blender-plugin@3.0.6",
+    "dsh-hyperframes@0.15.0",
+    "dsh-douyin-browser-local@1.5.2",
+    "balance-dsh@2.4.9",
+    "@zoraxylia/dsh-codex-adapter@0.2.37",
+    "dsh-ai4scholar@0.8.10",
+    "@goodandready/dsh-subscriptions@0.9.26",
+    "@anionex/dsh-vision-toolkit@0.1.56",
+    "@openma/deepseek-harness-acp@0.4.45",
+    "@twinsearth/w2m-dsh-plugin@3.10.1",
+    "dsh-qwenwork-connect@3.4.3",
+    "@soffits/dsh-telegram-bot@0.25.0",
+    "@dougen/dsh-deepseek-usage@0.24.0",
+    "dsh-semantic-layer@0.1.1",
+    "@dsh-mobile/mobile-remote@3.7.0",
+    "dsh-multi-provider-usage@0.39.1",
+    "dsh-neartoken@0.32.1",
+    "@aiwayds/dsh-orchestrator@1.15.0",
+    "dsh-codex-connect@0.2.0-alpha.16",
+    "@kadaliao/dsh-images@0.13.2",
+    "@zhangxij/dsh-plugin-studio@0.10.45",
+    "@v587d/capital-generation@2.42.2",
+    "dsh-skill-mcp-panel@2.4.3",
+    "@kenz1117/dsh-engram@0.13.22",
+    "dsh-selfnote@0.16.27",
+    "dsh-zotero@1.6.1",
+    "@goodandready/dsh-model-sync@0.5.40",
+    "dsh-memu-memory@1.6.3",
+    "dsh-apis@0.3.33",
+    "dsh-taskboard@0.10.8",
+    "@goodandready/dsh-image-gen@0.12.50",
+    "@lemoncat7/dsh-ssh@1.25.0",
+    "dsh-pdf-mineru@0.2.8"
+  ]
+}

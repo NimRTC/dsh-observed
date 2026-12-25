@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@beacon-ai-labs/dsh-explore@0.6.18 · dsh-observed</title>
+<style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#111}
+table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:left;vertical-align:top}
+code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
+.notice{border:2px solid #900;padding:.6rem 1rem;background:#fff5f5}section{margin-top:1.5rem}h1{font-size:1.5rem}</style>
+</head><body>
+<nav><a href="/">dsh-observed</a> · <a href="/leaderboard/">coverage index</a> · <a href="/diff/">version diffs</a></nav>
+<h1>@beacon-ai-labs/dsh-explore@0.6.18</h1>
+<p>Evidence generated 2026-12-25T00:48:03.298Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>91dc8ebce25d25f34ea6757d3a3f14d0078ccfe65987b2366facec20e76ce35b</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.1.0</code> commit <code>5e6d277</code> · node <code>v22.23.5</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-25T00:48:00.764Z</code></p>
+<div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
+<section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-apps/package-updates/auto</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-apps/package-updates/auto</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-apps/package-updates/dismissed</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-apps/package-updates/dismissed</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-apps/services.cache.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-apps/services.cache.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-apps/services.json</code></td><td>3</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-apps/services.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-apps/usage.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-apps/usage.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>network_attempt</td><td><code>10.255.255.254:53</code></td><td>2</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>network_attempt</td><td><code>10.255.255.254:53</code></td><td>2</td><td>plugin</td></tr></table>
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
+Network attempts observed: 1 (target classes: sandbox_dns=1).</p>
+<p>Registered tools: <code>dshapp_list_channels</code> <code>dshapp_create_work</code> <code>dshapp_update_work</code> <code>dshapp_publish_work</code> <code>dshapp_list_my_works</code> <code>dshapp_get_my_work</code> <code>dshapp_list_content_versions</code> <code>dshapp_list_publications</code> <code>dshapp_export_work</code> <code>dshapp_get_submission</code> <code>dshapp_get_latest_submission</code> · events: <code>system-prompt/assemble</code> <code>session/event</code> <code>session/disposed</code> <code>deepseek-account/signed-out</code></p></section>
+<section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
+<li>Kinds not observed beyond file_read, network_attempt: none claimed.</li>
+<li>Levels reached: L0, L1, L2.</li></ul></section>
+<section><h2>Not covered</h2><ul><li>Phase <code>install</code> did not run: no install lifecycle scripts declared.</li>
+<li>Judgeable here means at least L0 (the entry imported successfully); it does not imply L1 registration or L2 invocation was reached.</li>
+<li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
+<section><h2>Phases</h2><table><tr><th>phase</th><th>state</th><th>exit</th><th>reason</th></tr><tr><td>install</td><td>did not run</td><td>-</td><td>no install lifecycle scripts declared</td></tr>
+<tr><td>load</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>register</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
+<section><h2>Reproduce</h2><p><code>dsh-observed scan @beacon-ai-labs/dsh-explore@0.6.18 --profile dsh@0.2.x</code></p>
+<p>Raw evidence: <a href="/data/2026-12-27/_beacon-ai-labs_dsh-explore_0.6.18.json"><code>_beacon-ai-labs_dsh-explore_0.6.18.json</code></a></p></section>
+<footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT.</p></footer>
+</body></html>

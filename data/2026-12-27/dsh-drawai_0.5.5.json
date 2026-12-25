@@ -1,0 +1,724 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T01:01:08.474Z",
+  "package": "dsh-drawai",
+  "version": "0.5.5",
+  "spec": "dsh-drawai@0.5.5",
+  "tarball_sha256": "684444183ccc69106cb923fe712307ce527610c367acdff1489b261ed1b9505a",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@babel/parser",
+      "@babel/traverse",
+      "@resvg/resvg-js",
+      "parse5",
+      "postcss",
+      "npm"
+    ],
+    "host_packages": [
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "@deepseek-ai/dsh-tools",
+      "puppeteer-core",
+      "react",
+      "remotion",
+      "three",
+      "@react-three/fiber",
+      "puppeteer",
+      "fs",
+      "path",
+      "url",
+      "@drawai/motion",
+      "@remotion/bundler",
+      "@remotion/renderer"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "puppeteer-core": true,
+      "react": true,
+      "remotion": true,
+      "three": true,
+      "@react-three/fiber": true,
+      "puppeteer": true,
+      "fs": true,
+      "path": true,
+      "url": true,
+      "@drawai/motion": false,
+      "@remotion/bundler": true,
+      "@remotion/renderer": true
+    },
+    "extra_specs": [
+      "puppeteer-core",
+      "react",
+      "remotion",
+      "three",
+      "@react-three/fiber",
+      "puppeteer",
+      "fs",
+      "path",
+      "url",
+      "@drawai/motion",
+      "@remotion/bundler",
+      "@remotion/renderer"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "tools.register",
+      "skills.register",
+      "skills.register",
+      "skills.register"
+    ],
+    "preload_attribution": {
+      "actions": 7,
+      "attributed": 7,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/lib/trace-image.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/drawing-tasks.js:10:18"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/lib/video-trace-reuse.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/drawing-tasks.js:10:18"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/lib/drawing-runner.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/drawing-tasks.js:10:18"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/lib/video-trace-worker.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/drawing-tasks.js:10:18"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/lib/style-kernel.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/drawing-tasks.js:10:18"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/lib/raster.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/drawing-tasks.js:10:18"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/lib/motion/runtime/package-lock.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/motion/video-runtime.js:13:49"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "shotcraft_search",
+      "mg_style",
+      "audio_asset",
+      "diagram_read",
+      "diagram_export",
+      "motion_task",
+      "motion_project",
+      "motion_edit",
+      "motion_spec",
+      "motion_setup",
+      "motion_preview",
+      "motion_render",
+      "motion_qa",
+      "motion_export",
+      "motion_assets",
+      "motion_sfx",
+      "motion_audio",
+      "motion_sync",
+      "motion_audio_verify",
+      "motion_voice",
+      "diagram_apply"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 21,
+      "succeeded_tools": 1,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "shotcraft_search",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "mg_style",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "audio_asset",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "diagram_read",
+          "ok": false,
+          "error": "未指定画布路径且当前会话没有聚焦画布，请传入 path 或先打开目标画布"
+        },
+        {
+          "kind": "tool",
+          "name": "diagram_export",
+          "ok": false,
+          "error": "未指定画布路径且当前会话没有聚焦画布，请传入 path 或先打开目标画布"
+        },
+        {
+          "kind": "tool",
+          "name": "motion_task",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "motion_project",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "motion_edit",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "motion_spec",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "motion_setup",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "motion_preview",
+          "ok": false,
+          "error": "请选择当前会话工作区中的 .drawai 画布"
+        },
+        {
+          "kind": "tool",
+          "name": "motion_render",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "motion_qa",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "motion_export",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "motion_assets",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "motion_sfx",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "motion_audio",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "motion_sync",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "motion_audio_verify",
+          "ok": false,
+          "error": "请选择当前会话工作区中的 .drawai 画布"
+        },
+        {
+          "kind": "tool",
+          "name": "motion_voice",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "diagram_apply",
+          "ok": false,
+          "error": "The \"paths[0]\" argument must be of type string. Received function stub"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 39,
+      "attributed": 39,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/postcss/lib/at-rule.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/postcss/lib/container.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/postcss/lib/comment.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/postcss/lib/node.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/postcss/lib/declaration.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/postcss/lib/document.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/postcss/lib/fromJSON.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/postcss/lib/input.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/nanoid/non-secure/index.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/source-map-js/source-map.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/source-map-js/lib/source-map-generator.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/source-map-js/lib/source-map-consumer.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/source-map-js/lib/source-node.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/postcss/lib/previous-map.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/postcss/lib/root.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/postcss/lib/rule.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/postcss/lib/list.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/postcss/lib/lazy-result.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/postcss/lib/map-generator.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 7,
+    "attributed": 7,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/lib/trace-image.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/drawing-tasks.js:10:18"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/lib/video-trace-reuse.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/drawing-tasks.js:10:18"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/lib/drawing-runner.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/drawing-tasks.js:10:18"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/lib/video-trace-worker.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/drawing-tasks.js:10:18"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/lib/style-kernel.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/drawing-tasks.js:10:18"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/lib/raster.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/drawing-tasks.js:10:18"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/lib/motion/runtime/package-lock.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/motion/video-runtime.js:13:49"
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 7,
+      "attributed": 7,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 7,
+      "attributed": 7
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 773
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 7,
+      "attributed": 7
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 21,
+      "tools_succeeded": 1,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-drawai@0.5.5 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.1.0",
+      "git_commit": "5e6d277",
+      "git_dirty": true
+    },
+    "runtime": {
+      "node": "v22.23.5",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.6.87.2-microsoft-standard-WSL2",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 3
+    },
+    "started_at": "2026-12-25T00:59:35.156Z"
+  }
+}

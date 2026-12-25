@@ -1,0 +1,480 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T00:48:03.298Z",
+  "package": "@beacon-ai-labs/dsh-explore",
+  "version": "0.6.18",
+  "spec": "@beacon-ai-labs/dsh-explore@0.6.18",
+  "tarball_sha256": "91dc8ebce25d25f34ea6757d3a3f14d0078ccfe65987b2366facec20e76ce35b",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "fflate",
+      "qrcode"
+    ],
+    "host_packages": [],
+    "discovered": [],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {},
+    "extra_specs": []
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer",
+      "webServer"
+    ],
+    "events": [
+      "system-prompt/assemble",
+      "session/event",
+      "session/disposed",
+      "session/event",
+      "deepseek-account/signed-out"
+    ],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [
+      "webServer.register",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "webServer.register",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()",
+      "ctx.tools()"
+    ],
+    "preload_attribution": {
+      "actions": 4,
+      "attributed": 4,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at yc (file:///tmp/pkg/dist/index.js:117:25835)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-apps/package-updates/dismissed",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Eo (file:///tmp/pkg/dist/index.js:117:22656)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-apps/package-updates/auto",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at c (file:///tmp/pkg/dist/index.js:117:22719)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-apps/usage.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at A (file:///tmp/pkg/dist/index.js:5:88194)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "dshapp_list_channels",
+      "dshapp_create_work",
+      "dshapp_update_work",
+      "dshapp_publish_work",
+      "dshapp_list_my_works",
+      "dshapp_get_my_work",
+      "dshapp_list_content_versions",
+      "dshapp_list_publications",
+      "dshapp_export_work",
+      "dshapp_get_submission",
+      "dshapp_get_latest_submission"
+    ],
+    "events_registered": [
+      "system-prompt/assemble",
+      "session/event",
+      "session/disposed",
+      "session/event",
+      "deepseek-account/signed-out"
+    ],
+    "invoke": {
+      "attempted_tools": 11,
+      "succeeded_tools": 11,
+      "attempted_events": 5,
+      "succeeded_events": 4,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "dshapp_list_channels",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dshapp_create_work",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dshapp_update_work",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dshapp_publish_work",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dshapp_list_my_works",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dshapp_get_my_work",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dshapp_list_content_versions",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dshapp_list_publications",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dshapp_export_work",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dshapp_get_submission",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dshapp_get_latest_submission",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "system-prompt/assemble",
+          "ok": false,
+          "error": "m is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "deepseek-account/signed-out",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 4,
+      "attributed": 4,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at yc (file:///tmp/pkg/dist/index.js:117:25835)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-apps/package-updates/dismissed",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Eo (file:///tmp/pkg/dist/index.js:117:22656)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-apps/package-updates/auto",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at c (file:///tmp/pkg/dist/index.js:117:22719)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-apps/usage.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at A (file:///tmp/pkg/dist/index.js:5:88194)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 2,
+      "events": 5,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 4,
+      "attributed": 4
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 113
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 11,
+      "tools_succeeded": 11,
+      "events_attempted": 5,
+      "events_succeeded": 4
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-apps/package-updates/auto",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-apps/package-updates/auto",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-apps/package-updates/dismissed",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-apps/package-updates/dismissed",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-apps/services.cache.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-apps/services.cache.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-apps/services.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-apps/services.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-apps/usage.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-apps/usage.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "load",
+      "path": "10.255.255.254:53",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "10.255.255.254:53",
+      "count": 2,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [
+      "10.255.255.254:53"
+    ],
+    "execs": [],
+    "target_classes": {
+      "sandbox_dns": [
+        "10.255.255.254:53"
+      ]
+    }
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan @beacon-ai-labs/dsh-explore@0.6.18 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.1.0",
+      "git_commit": "5e6d277",
+      "git_dirty": true
+    },
+    "runtime": {
+      "node": "v22.23.5",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.6.87.2-microsoft-standard-WSL2",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 3
+    },
+    "started_at": "2026-12-25T00:48:00.764Z"
+  }
+}

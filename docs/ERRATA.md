@@ -17,6 +17,14 @@ Newest first. Every dataset-affecting correction gets an entry, including "no ch
 
 ## Entries
 
+### 2026-12-27 — Dataset 2026-12-27 top200 two-stratum supersedes 2026-12-26 as current board
+- Artifact: `data/2026-12-27/` (200 rows, subset `top200-two-stratum`), `data/2026-12-27/selection.json`, `data/2026-12-27/evidence-manifest.txt`, `data/2026-12-27/leaderboard.json`, `allowlist.json`, `site/`
+- Kind: superseded
+- Trigger: self-review (Stage-2 gate, `docs/PUBLISHING.md`; selection per `docs/SELECTION.md`)
+- Before → After: current board was `2026-12-26` single-stratum `redline-head-120-pairs` (132 rows: 120 packages + 12 previous-version rows; judgeable 117/132, L1 78, L2 77) → `2026-12-27` two-stratum `top200-two-stratum` (200 rows / 200 packages; judgeable 181/200 = 90.5%, Wilson 95% 86.5–94.7%; L1 138, L2 136; failed/not-covered 19). Per stratum: `popular` 128/140 judgeable (91.4%, Wilson 86.8–96.3%, L1 103, L2 101); `redline` 53/60 (88.3%, Wilson 80.2–97.2%, L1 35, L2 35). Canary plugin-attributed: 0 specs (15 rows record `.npmrc` under `toolchain_canary_touched_paths`). Network: 12 specs/12 packages (localhost 1, sandbox_dns 11, other 0). Allowlist (L1, canary=0, network=0): 126 included / 74 excluded. `manifest_sha256` = `4bee749312a299d26c5c9741552cddc3520fa749acd52c227c670ccb1375b9b5` (200 files); scanner `5e6d277`. The 60 specs shared with `2026-12-26` reproduce identical headline fields (judgeable/canary/network). `git_dirty=true` again reflects CRLF churn in unrelated tracked text files at scan time; `lib/`/`bin/` unmodified, commit pinned via env.
+- Reason: broaden the board from the declaration-filtered head sample to the documented two-stratum 200 (redline 60 + popular 140, catalog snapshot 2026-12-23) so pooled numbers are never read as ecosystem rates.
+- Follow-up: 2026-12-26 remains published and tagged `dataset-2026-12-26-v1`; weekly re-scan cadence per Stage 3 remains future work.
+
 ### 2026-12-26 — Board renamed and de-ranked: `/leaderboard/` is a coverage index; per-stratum rates added
 - Artifact: `site/leaderboard/index.html`, `data/2026-12-26/leaderboard.json`, `data/2026-12-26/selection.json` (new), `lib/site.mjs`, `lib/leaderboard.mjs`
 - Kind: clarification

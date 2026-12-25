@@ -1,0 +1,155 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T01:09:50.970Z",
+  "package": "huaweicloud-devkit",
+  "version": "2.0.5",
+  "spec": "huaweicloud-devkit@2.0.5",
+  "tarball_sha256": "38bc52ae7aec41ca9f4e5d5f8a5b61dabc7ac544944b68480353fc5cf3eafcc4",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "undici"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "zod",
+      "en catalog not downloaded",
+      "not configured",
+      "@modelcontextprotocol/sdk",
+      "the call never completed"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "zod": true,
+      "en catalog not downloaded": false,
+      "not configured": false,
+      "@modelcontextprotocol/sdk": true,
+      "the call never completed": false
+    },
+    "extra_specs": [
+      "zod",
+      "en catalog not downloaded",
+      "not configured",
+      "@modelcontextprotocol/sdk",
+      "the call never completed"
+    ]
+  },
+  "l1": null,
+  "l2": null,
+  "preload": null,
+  "route_compare": {
+    "fake_host": null,
+    "preload": null,
+    "preload_during_apply": null,
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 0,
+      "scripts": [
+        "postinstall"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": false,
+      "exit": null,
+      "reason": "no entry point detected (no main/exports/index)"
+    },
+    {
+      "name": "register",
+      "ran": false,
+      "exit": null,
+      "level": "L1",
+      "reason": "no entry point"
+    },
+    {
+      "name": "preload",
+      "ran": false,
+      "exit": null,
+      "level": "L1-preload",
+      "reason": "no entry point"
+    },
+    {
+      "name": "invoke",
+      "ran": false,
+      "exit": null,
+      "level": "L2",
+      "reason": "no entry point"
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": false,
+    "levels_reached": [],
+    "unjudgeable_reason": "load phase did not run (no entry point or sandbox unavailable)"
+  },
+  "reproduce": "dsh-observed scan huaweicloud-devkit@2.0.5 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.1.0",
+      "git_commit": "5e6d277",
+      "git_dirty": true
+    },
+    "runtime": {
+      "node": "v22.23.5",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.6.87.2-microsoft-standard-WSL2",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 3
+    },
+    "started_at": "2026-12-25T01:09:45.154Z"
+  }
+}

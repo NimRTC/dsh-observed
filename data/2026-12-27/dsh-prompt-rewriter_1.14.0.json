@@ -1,0 +1,347 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-25T01:01:27.181Z",
+  "package": "dsh-prompt-rewriter",
+  "version": "1.14.0",
+  "spec": "dsh-prompt-rewriter@1.14.0",
+  "tarball_sha256": "1c2968af7041e7d6f19ae1393a4008affc0485a03a89813326a669b82da5273a",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery"
+    ],
+    "host_packages": [
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-client-ui-conversation",
+      "@deepseek-ai/dsh-client-locale"
+    ],
+    "discovered": [
+      "react",
+      "react-dom"
+    ],
+    "installed": true,
+    "exit": 1,
+    "reason": "npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-25T01_00_49_693Z-debug-0.log | recovered via per-spec fallback",
+    "host_packages_expanded": [
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-client-ui-conversation",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-compact",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-llm-retry",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-token-meter",
+      "@deepseek-ai/dsh-client-runtime",
+      "@deepseek-ai/dsh-client-ui-slash",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-type-meta",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-compaction",
+      "@deepseek-ai/dsh-typert-registry",
+      "@deepseek-ai/dsh-api-gateway",
+      "@deepseek-ai/dsh-api-remotes",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-goal",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-agent-presets",
+      "@deepseek-ai/dsh-message-feedback",
+      "@deepseek-ai/dsh-cordis-host-runner",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-host-plugin-inventory",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/dsh-atomic-write",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-storage"
+    ],
+    "core_per_spec": {
+      "@deepseek-ai/schemastery@^3.18.1": true,
+      "@deepseek-ai/dsh-client-ui-conversation@*": true,
+      "@deepseek-ai/dsh-client-locale@*": true,
+      "@deepseek-ai/cordis@^4.0.1-rc.1": true,
+      "@deepseek-ai/dsh-agent@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-brand@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-tools@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-compact@^0.0.1-rc.1": false,
+      "@deepseek-ai/dsh-commands@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-llm-retry@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-attachment@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-invariants@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-token-meter@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-client-runtime@^0.0.1-rc.1": false,
+      "@deepseek-ai/dsh-client-ui-slash@^0.0.1-rc.1": false,
+      "@deepseek-ai/dsh-client-ui-slots@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-client-connection@^0.0.1-rc.1": false,
+      "@deepseek-ai/dsh-client-ui-primitives@^0.0.1-rc.1": true,
+      "@deepseek-ai/cordis-plugin-loader@~1.2.1": true,
+      "@deepseek-ai/cordis-plugin-include@~1.2.1": true,
+      "@deepseek-ai/dsh-llm@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-scope@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-session@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-type-meta@^0.0.1-rc.2": false,
+      "@deepseek-ai/dsh-system-prompt@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-typert-protocol@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-code-runtime@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-user-approval@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-timeout@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-session-projection@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-compaction@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-typert-registry@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-api-gateway@^0.0.1-rc.2": true,
+      "@deepseek-ai/dsh-api-remotes@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-host-webserver@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-goal@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-settings@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-credentials@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-agent-presets@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-message-feedback@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-cordis-host-runner@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-session-persistence@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-host-plugin-inventory@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-home-paths@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-atomic-write@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-storage-domain@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-storage@^0.0.1-rc.5": true
+    },
+    "core_fallback": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "llm",
+      "llm",
+      "dshGo",
+      "llm",
+      "commands"
+    ],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [
+      "dshGo.on",
+      "dshGo.on",
+      "dshGo.panel",
+      "commands.register"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "effect: ctx.connection.fetch.register is not a function",
+      "effect: ctx.connection.fetch.register is not a function",
+      "effect: scope.connection.fetch.register is not a function",
+      "effect: scope.connection.fetch.register is not a function"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "rewrite"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 1,
+      "succeeded_tools": 1,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "rewrite",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "effect: ctx.connection.fetch.register is not a function",
+      "effect: ctx.connection.fetch.register is not a function",
+      "effect: scope.connection.fetch.register is not a function",
+      "effect: scope.connection.fetch.register is not a function"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 5,
+      "events": 0,
+      "tools": 0,
+      "errors": 4
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 82
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true,
+      "reason": "effect: ctx.connection.fetch.register is not a function"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 1,
+      "tools_succeeded": 1,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "effect: ctx.connection.fetch.register is not a function"
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null
+  },
+  "reproduce": "dsh-observed scan dsh-prompt-rewriter@1.14.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.1.0",
+      "git_commit": "5e6d277",
+      "git_dirty": true
+    },
+    "runtime": {
+      "node": "v22.23.5",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.6.87.2-microsoft-standard-WSL2",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 3
+    },
+    "started_at": "2026-12-25T01:00:05.791Z"
+  }
+}
