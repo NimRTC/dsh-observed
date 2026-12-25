@@ -278,7 +278,7 @@ No submission is blocked on us. The two gaps we controlled are both closed: `ass
 | dsh.pub | PR [#263](https://github.com/dsh-pub/dsh-pub/pull/263) still open, 0 reviews, preview deploy succeeded | none |
 | dshplugin.app | queued for review since T0 | none |
 | Blue-Whale-Harness | Issue [#351](https://github.com/leenkcool/Blue-Whale-Harness/issues/351) open, status *Backlog*, 0 comments | none |
-| dshai.org / dshx.dev | both still unlisted, but neither has a form to submit | see below — no action available beyond keeping the signals they crawl |
+| dshai.org / dshx.dev | both still unlisted, but neither has a form to submit | dshx: note emailed 2026-12-26 (below); dshai: re-check the crawl at 72 h |
 
 **dshai.org** crawls the GitHub `dsh-plugin` topic plus the matching npm keyword, daily, and its
 search returns nothing for `dsh-observed` or `NimRTC` as of 2026-12-26 (the repo has had
@@ -290,7 +290,11 @@ reporting.
 `package.json` declares `dsh.bundle` / `dsh.plugin` / `dsh.profile`, the README carries a runnable
 `dsh plugin` install line, or it is a monorepo sub-package. We satisfy the first two. Its own page
 states the data was last synced **2026-11-18**, so a repo published in December cannot be in that
-snapshot yet; the only human channel they offer is `ai@dshx.dev`. Paste-ready note:
+snapshot yet; the only human channel they offer is `ai@dshx.dev`.
+
+**Sent 2026-12-26** from `realdesktop@163.com` to `ai@dshx.dev` — awaiting reply. If dshai.org's
+crawl still misses the repo at 72 h, the same note goes to the dshx address as a cross-check, since
+neither site exposes a form.
 
 ```text
 主题：收录请求：NimRTC/dsh-observed（DSH 插件导航）
@@ -300,16 +304,20 @@ snapshot yet; the only human channel they offer is `ai@dshx.dev`. Paste-ready no
 想请站点在下一轮同步时收录 NimRTC/dsh-observed（也请确认它是否已进入采集队列）：
 https://github.com/NimRTC/dsh-observed
 
-它是 DSH 插件沙箱运行时证据数据集：在 bubblewrap + strace 里按 install/load/invoke 分阶段跑
-插件、埋假凭据，逐包输出 Observed / Not observed / Not covered，每行附一条可复现命令，不给安全
-结论。npm 包 dsh-observed@0.2.2 含可安装 bundle（package.json 声明 dsh.bundle.patch、根目录
+它是 DSH 插件沙箱运行时证据数据集：在 bubblewrap + strace 里按 install/load/invoke 分阶段跑插件、
+埋假凭据，逐包输出 Observed / Not observed / Not covered，每行附一条可复现命令，不给安全结论。
+npm 包 dsh-observed@0.2.2 含可安装 bundle（package.json 声明 dsh.bundle.patch、根目录
 cordis.patch.yml），README 给出 `dsh plugin --profile web add dsh-observed`；站点
 https://nimrtc.github.io/dsh-observed/ ，分类建议 security / 开发运维。
 
 按你们「收录标准」的三条，前两条（dsh.* 清单字段、可执行安装命令）都满足；如果采集脚本只认
 `dsh.bundle` 这种标量写法，而我们用的是 `dsh.bundle.patch`，麻烦告知字段形态，我们改。
 
-谢谢。
+另外一个小问题：站点「关于」页写的数据更新是 2026-11-18，如果同步周期是月级，我们下个月再来
+看，不催。
+
+谢谢！
+NimRTC
 ```
 
 ### How a release is cut
