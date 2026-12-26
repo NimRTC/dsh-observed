@@ -1,0 +1,431 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:26:03.141Z",
+  "package": "dsh-neartoken",
+  "version": "0.32.1",
+  "spec": "dsh-neartoken@0.32.1",
+  "tarball_sha256": "5a6b81691283bca25d1053abbecfeadcea92281e3b5d2642b3046c342c1737af",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-api-remotes",
+      "@deepseek-ai/dsh-api-session-controller",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-store",
+      "@deepseek-ai/dsh-client-ui-conversation",
+      "@deepseek-ai/dsh-client-ui-model-selection",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-brand"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-api-remotes",
+      "@deepseek-ai/dsh-api-session-controller",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-store",
+      "@deepseek-ai/dsh-client-ui-conversation",
+      "@deepseek-ai/dsh-client-ui-model-selection",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/schemastery",
+      "dsh-unified-model",
+      "react",
+      "react-dom"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-api-remotes",
+      "@deepseek-ai/dsh-api-session-controller",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-store",
+      "@deepseek-ai/dsh-client-ui-conversation",
+      "@deepseek-ai/dsh-client-ui-model-selection",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-subagent",
+      "@deepseek-ai/dsh-util-time",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-api-gateway",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-query",
+      "@deepseek-ai/dsh-session-title",
+      "@deepseek-ai/dsh-typert-registry",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-file-upload",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-agent-default-model",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-util-workspace-path",
+      "@deepseek-ai/dsh-agent-preset-registry",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-launch-environment",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-permission-presets",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-tool-todo",
+      "@deepseek-ai/dsh-session-store",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-shell",
+      "@deepseek-ai/dsh-subprocess",
+      "@deepseek-ai/dsh-http-proxy"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "systemPrompt",
+      "tools",
+      "attachments",
+      "tools",
+      "attachments",
+      "tools",
+      "tools",
+      "credentials",
+      "webServer",
+      "connection.authentication",
+      "sessionController",
+      "dshGo",
+      "settings"
+    ],
+    "events": [],
+    "tools": [
+      "read_audio"
+    ],
+    "registrations": [
+      "tools.register:read_audio"
+    ],
+    "service_calls": [
+      "systemPrompt.section",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "dshGo.panel",
+      "dshGo.panel",
+      "settings.configure"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:3083:51",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "inject: Cannot read properties of undefined (reading 'get')",
+      "inject: Cannot read properties of undefined (reading 'get')",
+      "inject: Cannot read properties of undefined (reading 'get')"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "read_audio"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 1,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "read_audio",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"file_path\""
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:3083:51",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "inject: Cannot read properties of undefined (reading 'get')",
+      "inject: Cannot read properties of undefined (reading 'get')",
+      "inject: Cannot read properties of undefined (reading 'get')"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 1,
+    "attributed": 1,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:3083:51",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 13,
+      "events": 0,
+      "tools": 1,
+      "errors": 3
+    },
+    "preload": {
+      "completed": true,
+      "actions": 1,
+      "attributed": 1,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 151
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true,
+      "reason": "inject: Cannot read properties of undefined (reading 'get')"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 1,
+      "attributed": 1
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 1,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "inject: Cannot read properties of undefined (reading 'get')"
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-neartoken@0.32.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:25:34.019Z"
+  }
+}

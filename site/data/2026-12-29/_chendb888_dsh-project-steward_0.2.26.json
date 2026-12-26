@@ -1,0 +1,673 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:33:38.023Z",
+  "package": "@chendb888/dsh-project-steward",
+  "version": "0.2.26",
+  "spec": "@chendb888/dsh-project-steward@0.2.26",
+  "tarball_sha256": "789427ece79171132930ad37c212c84abeb6e2e98733cffa3649788de26abfdc",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "edge-tts",
+      "zod"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [],
+    "tools": [
+      "steward_list",
+      "steward_get",
+      "steward_register",
+      "steward_scan",
+      "steward_deploy_all",
+      "steward_versions",
+      "steward_rollback",
+      "steward_fill_version_notes",
+      "steward_set_version_notes",
+      "steward_ai_card",
+      "steward_set_ai_card",
+      "steward_overview",
+      "steward_release_start",
+      "steward_release_auto",
+      "steward_release_step",
+      "steward_release_manual",
+      "steward_release_waive",
+      "steward_release_cancel",
+      "steward_listing_create",
+      "steward_listing_check",
+      "steward_listing_update",
+      "steward_channel_add",
+      "steward_channel_update",
+      "steward_channel_remove",
+      "steward_channel_get",
+      "steward_channel_import",
+      "steward_metric_add",
+      "steward_event_add",
+      "steward_reminder_add",
+      "steward_reminder_bind",
+      "steward_comment_list",
+      "steward_collect",
+      "steward_collect_interval",
+      "steward_store_summary",
+      "steward_market_scan",
+      "steward_market_compare",
+      "steward_market_gaps",
+      "steward_doc_check",
+      "steward_doc_scaffold",
+      "steward_doc_complete",
+      "steward_maintenance_report",
+      "steward_doc_update_image",
+      "steward_doc_cover",
+      "steward_website_list",
+      "steward_website_add",
+      "steward_website_check",
+      "steward_website_remove",
+      "steward_website_showcase",
+      "steward_website_sync"
+    ],
+    "registrations": [
+      "tools.register:steward_list",
+      "tools.register:steward_get",
+      "tools.register:steward_register",
+      "tools.register:steward_scan",
+      "tools.register:steward_deploy_all",
+      "tools.register:steward_versions",
+      "tools.register:steward_rollback",
+      "tools.register:steward_fill_version_notes",
+      "tools.register:steward_set_version_notes",
+      "tools.register:steward_ai_card",
+      "tools.register:steward_set_ai_card",
+      "tools.register:steward_overview",
+      "tools.register:steward_release_start",
+      "tools.register:steward_release_auto",
+      "tools.register:steward_release_step",
+      "tools.register:steward_release_manual",
+      "tools.register:steward_release_waive",
+      "tools.register:steward_release_cancel",
+      "tools.register:steward_listing_create",
+      "tools.register:steward_listing_check",
+      "tools.register:steward_listing_update",
+      "tools.register:steward_channel_add",
+      "tools.register:steward_channel_update",
+      "tools.register:steward_channel_remove",
+      "tools.register:steward_channel_get",
+      "tools.register:steward_channel_import",
+      "tools.register:steward_metric_add",
+      "tools.register:steward_event_add",
+      "tools.register:steward_reminder_add",
+      "tools.register:steward_reminder_bind",
+      "tools.register:steward_comment_list",
+      "tools.register:steward_collect",
+      "tools.register:steward_collect_interval",
+      "tools.register:steward_store_summary",
+      "tools.register:steward_market_scan",
+      "tools.register:steward_market_compare",
+      "tools.register:steward_market_gaps",
+      "tools.register:steward_doc_check",
+      "tools.register:steward_doc_scaffold",
+      "tools.register:steward_doc_complete",
+      "tools.register:steward_maintenance_report",
+      "tools.register:steward_doc_update_image",
+      "tools.register:steward_doc_cover",
+      "tools.register:steward_website_list",
+      "tools.register:steward_website_add",
+      "tools.register:steward_website_check",
+      "tools.register:steward_website_remove",
+      "tools.register:steward_website_showcase",
+      "tools.register:steward_website_sync"
+    ],
+    "service_calls": [
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "steward_list",
+      "steward_get",
+      "steward_register",
+      "steward_scan",
+      "steward_deploy_all",
+      "steward_versions",
+      "steward_rollback",
+      "steward_fill_version_notes",
+      "steward_set_version_notes",
+      "steward_ai_card",
+      "steward_set_ai_card",
+      "steward_overview",
+      "steward_release_start",
+      "steward_release_auto",
+      "steward_release_step",
+      "steward_release_manual",
+      "steward_release_waive",
+      "steward_release_cancel",
+      "steward_listing_create",
+      "steward_listing_check",
+      "steward_listing_update",
+      "steward_channel_add",
+      "steward_channel_update",
+      "steward_channel_remove",
+      "steward_channel_get",
+      "steward_channel_import",
+      "steward_metric_add",
+      "steward_event_add",
+      "steward_reminder_add",
+      "steward_reminder_bind",
+      "steward_comment_list",
+      "steward_collect",
+      "steward_collect_interval",
+      "steward_store_summary",
+      "steward_market_scan",
+      "steward_market_compare",
+      "steward_market_gaps",
+      "steward_doc_check",
+      "steward_doc_scaffold",
+      "steward_doc_complete",
+      "steward_maintenance_report",
+      "steward_doc_update_image",
+      "steward_doc_cover",
+      "steward_website_list",
+      "steward_website_add",
+      "steward_website_check",
+      "steward_website_remove",
+      "steward_website_showcase",
+      "steward_website_sync"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 49,
+      "succeeded_tools": 48,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "steward_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_get",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_register",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_scan",
+          "ok": false,
+          "error": "roots is not iterable"
+        },
+        {
+          "kind": "tool",
+          "name": "steward_deploy_all",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_versions",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_rollback",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_fill_version_notes",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_set_version_notes",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_ai_card",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_set_ai_card",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_overview",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_release_start",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_release_auto",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_release_step",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_release_manual",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_release_waive",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_release_cancel",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_listing_create",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_listing_check",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_listing_update",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_channel_add",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_channel_update",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_channel_remove",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_channel_get",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_channel_import",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_metric_add",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_event_add",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_reminder_add",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_reminder_bind",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_comment_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_collect",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_collect_interval",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_store_summary",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_market_scan",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_market_compare",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_market_gaps",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_doc_check",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_doc_scaffold",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_doc_complete",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_maintenance_report",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_doc_update_image",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_doc_cover",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_website_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_website_add",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_website_check",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_website_remove",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_website_showcase",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "steward_website_sync",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 49,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 121
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 49,
+      "tools_succeeded": 48,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.53:53",
+      "count": 96,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [
+      "127.0.0.53:53"
+    ],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {
+      "dns_resolver": [
+        "127.0.0.53:53"
+      ]
+    }
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @chendb888/dsh-project-steward@0.2.26 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:33:35.077Z"
+  }
+}

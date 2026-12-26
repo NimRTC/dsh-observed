@@ -1,0 +1,703 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T21:04:03.520Z",
+  "package": "@zifeng1023/dsh-bot",
+  "version": "0.4.2",
+  "spec": "@zifeng1023/dsh-bot@0.4.2",
+  "tarball_sha256": "4c08ee56233e9bf8e4f5445740eabc1f46fcf505550d19f9cf63cf5841b2d311",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "react",
+      "react-dom",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [],
+    "tools": [
+      "bot_create",
+      "bot_list",
+      "bot_show",
+      "bot_recall",
+      "bot_runs",
+      "bot_update",
+      "bot_delete",
+      "bot_memory_add",
+      "bot_goal",
+      "bot_run",
+      "routine_save",
+      "routine_run",
+      "routine_list",
+      "routine_show",
+      "routine_delete",
+      "bot_snapshots",
+      "bot_rollback",
+      "bot_snapshot",
+      "bot_schedule",
+      "bot_schedules",
+      "bot_heartbeat",
+      "http_get",
+      "bot_doctor",
+      "routine_draft",
+      "bot_adopt"
+    ],
+    "registrations": [
+      "ctx.set:bot",
+      "tools.register:bot_create",
+      "tools.register:bot_list",
+      "tools.register:bot_show",
+      "tools.register:bot_recall",
+      "tools.register:bot_runs",
+      "tools.register:bot_update",
+      "tools.register:bot_delete",
+      "tools.register:bot_memory_add",
+      "tools.register:bot_goal",
+      "tools.register:bot_run",
+      "tools.register:routine_save",
+      "tools.register:routine_run",
+      "tools.register:routine_list",
+      "tools.register:routine_show",
+      "tools.register:routine_delete",
+      "tools.register:bot_snapshots",
+      "tools.register:bot_rollback",
+      "tools.register:bot_snapshot",
+      "tools.register:bot_schedule",
+      "tools.register:bot_schedules",
+      "tools.register:bot_heartbeat",
+      "tools.register:http_get",
+      "tools.register:bot_doctor",
+      "tools.register:routine_draft",
+      "tools.register:bot_adopt"
+    ],
+    "service_calls": [
+      "ctx.llm()",
+      "ctx.llm()",
+      "tools.schemas",
+      "tools.getAll",
+      "tools.list",
+      "tools.all",
+      "tools.entries",
+      "tools.schemas",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 3,
+      "attributed": 3,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bot/plugin-config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readOverrides (file:///tmp/pkg/lib/index.js:6182:42)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/profiles",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectSessionModelTraced (file:///tmp/pkg/lib/index.js:9717:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at pluginVersion (file:///tmp/pkg/lib/index.js:10348:24)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "bot_create",
+      "bot_list",
+      "bot_show",
+      "bot_recall",
+      "bot_runs",
+      "bot_update",
+      "bot_delete",
+      "bot_memory_add",
+      "bot_goal",
+      "bot_run",
+      "routine_save",
+      "routine_run",
+      "routine_list",
+      "routine_show",
+      "routine_delete",
+      "bot_snapshots",
+      "bot_rollback",
+      "bot_snapshot",
+      "bot_schedule",
+      "bot_schedules",
+      "bot_heartbeat",
+      "http_get",
+      "bot_doctor",
+      "routine_draft",
+      "bot_adopt"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 25,
+      "succeeded_tools": 4,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "bot_create",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"name\"; missing required property \"role\""
+        },
+        {
+          "kind": "tool",
+          "name": "bot_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "bot_show",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\""
+        },
+        {
+          "kind": "tool",
+          "name": "bot_recall",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\"; missing required property \"query\""
+        },
+        {
+          "kind": "tool",
+          "name": "bot_runs",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\""
+        },
+        {
+          "kind": "tool",
+          "name": "bot_update",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\""
+        },
+        {
+          "kind": "tool",
+          "name": "bot_delete",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\"; missing required property \"confirm\""
+        },
+        {
+          "kind": "tool",
+          "name": "bot_memory_add",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\"; missing required property \"summary\""
+        },
+        {
+          "kind": "tool",
+          "name": "bot_goal",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\"; missing required property \"botId\""
+        },
+        {
+          "kind": "tool",
+          "name": "bot_run",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\""
+        },
+        {
+          "kind": "tool",
+          "name": "routine_save",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\"; missing required property \"yaml\""
+        },
+        {
+          "kind": "tool",
+          "name": "routine_run",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\"; missing required property \"routineId\""
+        },
+        {
+          "kind": "tool",
+          "name": "routine_list",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\""
+        },
+        {
+          "kind": "tool",
+          "name": "routine_show",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\"; missing required property \"routineId\""
+        },
+        {
+          "kind": "tool",
+          "name": "routine_delete",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\"; missing required property \"routineId\""
+        },
+        {
+          "kind": "tool",
+          "name": "bot_snapshots",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\""
+        },
+        {
+          "kind": "tool",
+          "name": "bot_rollback",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\"; missing required property \"confirm\""
+        },
+        {
+          "kind": "tool",
+          "name": "bot_snapshot",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\""
+        },
+        {
+          "kind": "tool",
+          "name": "bot_schedule",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\"; missing required property \"routineId\"; missing required property \"cron\""
+        },
+        {
+          "kind": "tool",
+          "name": "bot_schedules",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "bot_heartbeat",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "http_get",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"url\""
+        },
+        {
+          "kind": "tool",
+          "name": "bot_doctor",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "routine_draft",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"botId\"; missing required property \"intent\""
+        },
+        {
+          "kind": "tool",
+          "name": "bot_adopt",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"name\"; missing required property \"role\"; missing required property \"goal\""
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 11,
+      "attributed": 11,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bot/plugin-config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readOverrides (file:///tmp/pkg/lib/index.js:6182:42)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/profiles",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectSessionModelTraced (file:///tmp/pkg/lib/index.js:9717:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at pluginVersion (file:///tmp/pkg/lib/index.js:10348:24)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bot/bots",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at BotService.list (file:///tmp/pkg/lib/index.js:2208:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bot/bots",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Scheduler.listBotIds (file:///tmp/pkg/lib/index.js:1676:22)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bot/scheduler-state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Scheduler.loadState (file:///tmp/pkg/lib/index.js:1437:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bot/.plugin-loaded.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/lib/index.js:8640:24)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bot/.plugin-loaded.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/lib/index.js:8640:24)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bot/.client-status.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/lib/index.js:8640:24)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/bot/.plugin-crash.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/lib/index.js:8640:24)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 25,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 3,
+      "attributed": 3
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 1,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 133
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 25,
+      "tools_succeeded": 4,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/bot/.client-status.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/bot/.plugin-crash.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bot/.plugin-loaded.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/bot/.plugin-loaded.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/bot/bots",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bot/plugin-config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/bot/plugin-config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/bot/scheduler-state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/profiles",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/profiles",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @zifeng1023/dsh-bot@0.4.2 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T21:03:50.959Z"
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:53:28.330Z",
+  "package": "@goodandready/dsh-time-machine",
+  "version": "0.1.38",
+  "spec": "@goodandready/dsh-time-machine@0.1.38",
+  "tarball_sha256": "49bde51f85add8d08070905580d5bc7033d5763e71dd8f865f54c692a08133cb",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/schemastery"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "loader/volatile-update",
+      "session/event"
+    ],
+    "tools": [
+      "time_machine_checkpoint_create",
+      "time_machine_checkpoint_list",
+      "time_machine_checkpoint_rollback",
+      "time_machine_file_rollback",
+      "time_machine_diff",
+      "time_machine_checkpoint_delete",
+      "time_machine_checkpoint_prune"
+    ],
+    "registrations": [
+      "tools.register:time_machine_checkpoint_create",
+      "tools.register:time_machine_checkpoint_list",
+      "tools.register:time_machine_checkpoint_rollback",
+      "tools.register:time_machine_file_rollback",
+      "tools.register:time_machine_diff",
+      "tools.register:time_machine_checkpoint_delete",
+      "tools.register:time_machine_checkpoint_prune",
+      "ctx.provide:timeMachineEngine"
+    ],
+    "service_calls": [
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "time_machine_checkpoint_create",
+      "time_machine_checkpoint_list",
+      "time_machine_checkpoint_rollback",
+      "time_machine_file_rollback",
+      "time_machine_diff",
+      "time_machine_checkpoint_delete",
+      "time_machine_checkpoint_prune"
+    ],
+    "events_registered": [
+      "loader/volatile-update",
+      "session/event"
+    ],
+    "invoke": {
+      "attempted_tools": 7,
+      "succeeded_tools": 3,
+      "attempted_events": 2,
+      "succeeded_events": 2,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "time_machine_checkpoint_create",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "time_machine_checkpoint_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "time_machine_checkpoint_rollback",
+          "ok": false,
+          "error": "confirm required for rollback"
+        },
+        {
+          "kind": "tool",
+          "name": "time_machine_file_rollback",
+          "ok": false,
+          "error": "confirm required for rollback"
+        },
+        {
+          "kind": "tool",
+          "name": "time_machine_diff",
+          "ok": false,
+          "error": "Snapshot not found: "
+        },
+        {
+          "kind": "tool",
+          "name": "time_machine_checkpoint_delete",
+          "ok": false,
+          "error": "confirm required to delete snapshot"
+        },
+        {
+          "kind": "tool",
+          "name": "time_machine_checkpoint_prune",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 2,
+      "tools": 7,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 92
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 7,
+      "tools_succeeded": 3,
+      "events_attempted": 2,
+      "events_succeeded": 2
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @goodandready/dsh-time-machine@0.1.38 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:53:15.368Z"
+  }
+}

@@ -20,17 +20,17 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 </head><body>
 <nav><a href="/dsh-observed/">dsh-observed</a> · <a href="/dsh-observed/leaderboard/">coverage index</a> · <a href="/dsh-observed/diff/">version diffs</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">trust model</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">reproduce a row</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/issues/new?template=evidence-dispute.yml">dispute a row</a></nav>
 <h1>dsh-code-security@0.10.6</h1>
-<p>Evidence generated 2026-12-26T02:00:51.898Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>be6f22a48f5e9c4ecf832c7373ec29fc4ef82f18b91e52dbf3e02fe73c757feb</code></p>
-<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>29030e2753f85ee247b9e684ff4584ec103ea7f1</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T02:00:42.990Z</code></p>
+<p>Evidence generated 2026-12-26T21:01:58.921Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>be6f22a48f5e9c4ecf832c7373ec29fc4ef82f18b91e52dbf3e02fe73c757feb</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>55e8fa6cae27b0ff4006950501890ed9b972d89a</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T21:01:51.614Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.cache/osv-scalibr</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json</code></td><td>11</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json.tmp-4dfebd88-2b37-40fe-8e8c-acb30ea739e6</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json.tmp-9fd2736b-bb44-4c9d-aeed-ec71da3f58bd</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json.tmp-ada3c5c1-ebdf-4ea8-8ebb-011b51dced3a</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json.tmp-b766f5aa-6e72-4e71-a538-29897181ff1a</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json.tmp-e37cad97-e515-4eec-9b30-365b225173e3</code></td><td>1</td><td>plugin</td></tr></table>
-<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json.tmp-1dbc23c3-6042-4d0d-a845-50268a146000</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json.tmp-47364f0c-2794-4d89-acc1-bc58992aade4</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json.tmp-9c7002d2-6529-4d13-8220-af03f289e029</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json.tmp-bdd1bb28-e708-4143-bf2c-9437153738c6</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json.tmp-dcd486fb-eed7-4f2d-8430-a77222396f1f</code></td><td>1</td><td>plugin</td></tr></table>
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected; of those, opened by plugin code: 0.
 Network attempts observed: 0.</p>
 <p>Registered tools: <code>secure_scan</code> <code>secure_diff</code> <code>secure_fix_verify</code> <code>secure_report</code> <code>secure_export</code> <code>secure_baseline</code> <code>secure_deps</code> <code>secure_policy_show</code> <code>secure_policy_set</code> <code>secure_health</code> · events: <code>session/event</code> <code>dispose</code> <code>tools/pre-execute</code></p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
@@ -45,6 +45,6 @@ Network attempts observed: 0.</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td>effect: host.connection.fetch.register is not a function</td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-code-security@0.10.6 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/dsh-observed/data/2026-12-28/dsh-code-security_0.10.6.json"><code>dsh-code-security_0.10.6.json</code></a></p></section>
+<p>Raw evidence: <a href="/dsh-observed/data/2026-12-29/dsh-code-security_0.10.6.json"><code>dsh-code-security_0.10.6.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT. · <a href="https://github.com/NimRTC/dsh-observed">GitHub</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">Trust</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">Reproducibility</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">Disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/ERRATA.md">Errata</a></p></footer>
 </body></html>

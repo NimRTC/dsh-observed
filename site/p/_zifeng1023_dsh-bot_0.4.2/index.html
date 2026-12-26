@@ -1,0 +1,52 @@
+<!doctype html>
+    <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@zifeng1023/dsh-bot@0.4.2 · dsh-observed</title>
+<meta name="description" content="@zifeng1023/dsh-bot@0.4.2 — 10 plugin-attributed observations, canary touched 0, network attempts 0. Observed / Not observed / Not covered.">
+<link rel="canonical" href="https://nimrtc.github.io/dsh-observed/p/_zifeng1023_dsh-bot_0.4.2/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="dsh-observed">
+<meta property="og:title" content="@zifeng1023/dsh-bot@0.4.2 · dsh-observed">
+<meta property="og:description" content="@zifeng1023/dsh-bot@0.4.2 — 10 plugin-attributed observations, canary touched 0, network attempts 0. Observed / Not observed / Not covered.">
+<meta property="og:url" content="https://nimrtc.github.io/dsh-observed/p/_zifeng1023_dsh-bot_0.4.2/">
+<meta property="og:image" content="https://nimrtc.github.io/dsh-observed/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="@zifeng1023/dsh-bot@0.4.2 · dsh-observed">
+<meta name="twitter:description" content="@zifeng1023/dsh-bot@0.4.2 — 10 plugin-attributed observations, canary touched 0, network attempts 0. Observed / Not observed / Not covered.">
+<meta name="twitter:image" content="https://nimrtc.github.io/dsh-observed/og.svg">
+<style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#111}
+table{border-collapse:collapse;width:100%;font-size:.9em}td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:left;vertical-align:top}
+code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wrap;word-break:break-all}
+.notice{border:2px solid #900;padding:.6rem 1rem;background:#fff5f5}section{margin-top:1.5rem}h1{font-size:1.5rem}</style>
+</head><body>
+<nav><a href="/dsh-observed/">dsh-observed</a> · <a href="/dsh-observed/leaderboard/">coverage index</a> · <a href="/dsh-observed/diff/">version diffs</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">trust model</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">reproduce a row</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/issues/new?template=evidence-dispute.yml">dispute a row</a></nav>
+<h1>@zifeng1023/dsh-bot@0.4.2</h1>
+<p>Evidence generated 2026-12-26T21:04:03.520Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>4c08ee56233e9bf8e4f5445740eabc1f46fcf505550d19f9cf63cf5841b2d311</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>55e8fa6cae27b0ff4006950501890ed9b972d89a</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T21:03:50.959Z</code></p>
+<div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
+<section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/bot/.client-status.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/bot/.plugin-crash.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/bot/.plugin-loaded.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/bot/.plugin-loaded.json</code></td><td>3</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/bot/bots</code></td><td>2</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/bot/plugin-config.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/bot/plugin-config.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/bot/scheduler-state.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/profiles</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/profiles</code></td><td>1</td><td>plugin</td></tr></table>
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected; of those, opened by plugin code: 0.
+Network attempts observed: 0.</p>
+<p>Registered tools: <code>bot_create</code> <code>bot_list</code> <code>bot_show</code> <code>bot_recall</code> <code>bot_runs</code> <code>bot_update</code> <code>bot_delete</code> <code>bot_memory_add</code> <code>bot_goal</code> <code>bot_run</code> <code>routine_save</code> <code>routine_run</code> <code>routine_list</code> <code>routine_show</code> <code>routine_delete</code> <code>bot_snapshots</code> <code>bot_rollback</code> <code>bot_snapshot</code> <code>bot_schedule</code> <code>bot_schedules</code> <code>bot_heartbeat</code> <code>http_get</code> <code>bot_doctor</code> <code>routine_draft</code> <code>bot_adopt</code> · events: none captured</p></section>
+<section><h2>Not observed</h2><ul><li>Phases that ran: install, load, register, preload, invoke.</li>
+<li>Kinds not observed beyond file_read: none claimed.</li>
+<li>Levels reached: L0, L1, L2.</li></ul></section>
+<section><h2>Not covered</h2><ul><li>Judgeable here means at least L0 (the entry imported successfully); it does not imply L1 registration or L2 invocation was reached.</li>
+<li>Behavior that triggers only under real credentials, real network, specific tools, arguments, or timing is outside this sandbox run.</li></ul></section>
+<section><h2>Phases</h2><table><tr><th>phase</th><th>state</th><th>exit</th><th>reason</th></tr><tr><td>install</td><td>ran</td><td>1</td><td></td></tr>
+<tr><td>load</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>register</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
+<tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
+<section><h2>Reproduce</h2><p><code>dsh-observed scan @zifeng1023/dsh-bot@0.4.2 --profile dsh@0.2.x</code></p>
+<p>Raw evidence: <a href="/dsh-observed/data/2026-12-29/_zifeng1023_dsh-bot_0.4.2.json"><code>_zifeng1023_dsh-bot_0.4.2.json</code></a></p></section>
+<footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT. · <a href="https://github.com/NimRTC/dsh-observed">GitHub</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">Trust</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">Reproducibility</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">Disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/ERRATA.md">Errata</a></p></footer>
+</body></html>

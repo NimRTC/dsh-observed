@@ -1,0 +1,259 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T21:04:40.373Z",
+  "package": "dsh-qqbot-muu",
+  "version": "0.1.36",
+  "spec": "dsh-qqbot-muu@0.1.36",
+  "tarball_sha256": "bcdd50a6e584fe4b13ecb9a6155362b49bfa7a41694a4c869f8cfacb5143d2cb",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery",
+      "@tencent-connect/qqbot-connector",
+      "@tencent-connect/qqbot-nodejs",
+      "js-yaml",
+      "lamejs-fixed",
+      "qrcode",
+      "abogus",
+      "silk-wasm"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-tools",
+      "dsh-qqbot-muu",
+      "child_process",
+      "fs",
+      "path",
+      "@deepseek-ai/dsh-llm",
+      "@huggingface/transformers",
+      "sharp",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-session",
+      "ws"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true,
+      "dsh-qqbot-muu": true,
+      "child_process": true,
+      "fs": true,
+      "path": true,
+      "@huggingface/transformers": true,
+      "sharp": true,
+      "ws": true
+    },
+    "extra_specs": [
+      "react",
+      "dsh-qqbot-muu",
+      "child_process",
+      "fs",
+      "path",
+      "@huggingface/transformers",
+      "sharp",
+      "ws"
+    ]
+  },
+  "l1": {
+    "import_ok": false,
+    "apply_found": false,
+    "completed": false,
+    "injects": [],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-llm' imported from /tmp/pkg/dist/features/ext-capabilities.js"
+    ]
+  },
+  "l2": {
+    "import_ok": false,
+    "apply_found": false,
+    "completed": false,
+    "tools_registered": [],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-llm' imported from /tmp/pkg/dist/features/ext-capabilities.js"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 1,
+    "completed": false,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": false,
+      "import_ok": false,
+      "apply_found": false,
+      "injects": 0,
+      "events": 0,
+      "tools": 0,
+      "errors": 1
+    },
+    "preload": {
+      "completed": false,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 1,
+      "duration_ms": 504,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-llm' imported from /tmp/pkg/dist/features/ext-capabilities.js"
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 1,
+      "level": "L1",
+      "apply_found": false,
+      "completed": false,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-llm' imported from /tmp/pkg/dist/features/ext-capabilities.js"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 1,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 1,
+      "level": "L2",
+      "apply_found": false,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-llm' imported from /tmp/pkg/dist/features/ext-capabilities.js"
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": false,
+    "levels_reached": [],
+    "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-llm' imported from /tmp/pkg/dist/features/ext-capabilities.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-llm' imported from /tmp/pkg/dist/features/ext-capabilities.js",
+    "not_covered_cause": "undeclared_host_dep",
+    "missing_packages": [
+      "@deepseek-ai/dsh-llm"
+    ],
+    "host_dep_declaration": {
+      "@deepseek-ai/dsh-llm": "none"
+    }
+  },
+  "reproduce": "dsh-observed scan dsh-qqbot-muu@0.1.36 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T21:04:06.688Z"
+  }
+}

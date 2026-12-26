@@ -1,0 +1,711 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:39:11.078Z",
+  "package": "dsh-excel-chat",
+  "version": "0.47.2",
+  "spec": "dsh-excel-chat@0.47.2",
+  "tarball_sha256": "91b01f3dc6284868ec8f4cf8fd3e31e2225146821ecbc89b33559a12eadf01f3",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "exceljs",
+      "fflate"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools",
+      "react"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-typert-protocol"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [],
+    "tools": [
+      "excel-set",
+      "excel-undo",
+      "excel-doctor",
+      "excel_create_pivot",
+      "excel_undo",
+      "excel_operate",
+      "excel_read",
+      "excel_profile",
+      "excel_semantic_profile",
+      "excel_preview",
+      "excel_find",
+      "excel_menu",
+      "excel_insight",
+      "excel_validate_charts_visual",
+      "excel_create_chart",
+      "excel_modify_chart",
+      "excel_export_charts",
+      "excel_export_pdf",
+      "excel_validate_charts",
+      "excel_diff_workbook",
+      "excel_repair_formulas",
+      "excel_health_report",
+      "excel_autofix",
+      "excel_task",
+      "excel_explain_formula",
+      "excel_compile_formula",
+      "excel_validate_formulas",
+      "excel_trace",
+      "excel_find_errors"
+    ],
+    "registrations": [
+      "commands.register:excel-set",
+      "commands.register:excel-undo",
+      "commands.register:excel-doctor",
+      "tools.register:excel_create_pivot",
+      "tools.register:excel_undo",
+      "tools.register:excel_operate",
+      "tools.register:excel_read",
+      "tools.register:excel_profile",
+      "tools.register:excel_semantic_profile",
+      "tools.register:excel_preview",
+      "tools.register:excel_find",
+      "tools.register:excel_menu",
+      "tools.register:excel_insight",
+      "tools.register:excel_validate_charts_visual",
+      "tools.register:excel_create_chart",
+      "tools.register:excel_modify_chart",
+      "tools.register:excel_export_charts",
+      "tools.register:excel_export_pdf",
+      "tools.register:excel_validate_charts",
+      "tools.register:excel_diff_workbook",
+      "tools.register:excel_repair_formulas",
+      "tools.register:excel_health_report",
+      "tools.register:excel_autofix",
+      "tools.register:excel_task",
+      "tools.register:excel_explain_formula",
+      "tools.register:excel_compile_formula",
+      "tools.register:excel_validate_formulas",
+      "tools.register:excel_trace",
+      "tools.register:excel_find_errors"
+    ],
+    "service_calls": [
+      "ctx.systemPrompt()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "excel-set",
+      "excel-undo",
+      "excel-doctor",
+      "excel_create_pivot",
+      "excel_undo",
+      "excel_operate",
+      "excel_read",
+      "excel_profile",
+      "excel_semantic_profile",
+      "excel_preview",
+      "excel_find",
+      "excel_menu",
+      "excel_insight",
+      "excel_validate_charts_visual",
+      "excel_create_chart",
+      "excel_modify_chart",
+      "excel_export_charts",
+      "excel_export_pdf",
+      "excel_validate_charts",
+      "excel_diff_workbook",
+      "excel_repair_formulas",
+      "excel_health_report",
+      "excel_autofix",
+      "excel_task",
+      "excel_explain_formula",
+      "excel_compile_formula",
+      "excel_validate_formulas",
+      "excel_trace",
+      "excel_find_errors"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 29,
+      "succeeded_tools": 3,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "excel-set",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "excel-undo",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "excel-doctor",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "excel_create_pivot",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\"; missing required property \"sheet\"; missing required property \"range\"; missing required property \"rows\"; missing required property \"values\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_undo",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_operate",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\"; missing required property \"operations\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_read",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_profile",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_semantic_profile",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_preview",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_find",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\"; missing required property \"query\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_menu",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_insight",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_validate_charts_visual",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\"; missing required property \"model\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_create_chart",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\"; missing required property \"range\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_modify_chart",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\"; missing required property \"chartName\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_export_charts",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_export_pdf",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_validate_charts",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_diff_workbook",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"beforePath\"; missing required property \"afterPath\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_repair_formulas",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_health_report",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_autofix",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_task",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\"; missing required property \"steps\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_explain_formula",
+          "ok": false,
+          "error": "exactly one of formula or path+cell must be provided"
+        },
+        {
+          "kind": "tool",
+          "name": "excel_compile_formula",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"ir\"; missing required property \"baseCell\"; missing required property \"table\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_validate_formulas",
+          "ok": false,
+          "error": "exactly one of path or cells must be provided"
+        },
+        {
+          "kind": "tool",
+          "name": "excel_trace",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\"; missing required property \"cell\""
+        },
+        {
+          "kind": "tool",
+          "name": "excel_find_errors",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 70,
+      "attributed": 70,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/doc/workbook.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/doc/worksheet.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/utils/under-dash.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/utils/col-cache.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/doc/range.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/doc/row.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/doc/column.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/doc/image.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/doc/table.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/doc/data-validations.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/utils/encryptor.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/utils/copy-style.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/doc/defined-names.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/utils/cell-matrix.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/xlsx/xlsx.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/readable-stream/readable.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/utils/zip-stream.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/utils/xml-stream.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/exceljs/lib/utils/browser-buffer-decode.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 29,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 1,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 809
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 29,
+      "tools_succeeded": 3,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "exec",
+      "phase": "install",
+      "path": "/usr/local/bin/tsc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "exec",
+      "phase": "install",
+      "path": "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/share/locale/locale.alias",
+      "count": 2,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [
+      "/tmp/home/.npmrc"
+    ],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [
+      "/usr/local/bin/tsc",
+      "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc"
+    ],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-excel-chat@0.47.2 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:38:52.781Z"
+  }
+}

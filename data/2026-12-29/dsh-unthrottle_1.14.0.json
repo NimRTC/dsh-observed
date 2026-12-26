@@ -1,0 +1,772 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:52:20.898Z",
+  "package": "dsh-unthrottle",
+  "version": "1.14.0",
+  "spec": "dsh-unthrottle@1.14.0",
+  "tarball_sha256": "5042e693624b25bbca50e795615bd28ccb1aba4f55b30871878b6591935e28c1",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-llm",
+      "yaml"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/schemastery"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "yaml": true
+    },
+    "extra_specs": [
+      "react",
+      "yaml"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "tools",
+      "connection"
+    ],
+    "events": [
+      "credentials/record-updated",
+      "credentials/reference-updated",
+      "llm/adapters-updated",
+      "agent/request-error"
+    ],
+    "tools": [
+      "unthrottle_status"
+    ],
+    "registrations": [
+      "tools.register:unthrottle_status"
+    ],
+    "service_calls": [
+      "credentials.readRecord",
+      "credentials.modifyRecord",
+      "credentials.readRecord",
+      "credentials.deleteRecord",
+      "credentials.readRecord",
+      "credentials.modifyRecord",
+      "credentials.readRecord",
+      "credentials.deleteRecord",
+      "credentials.readRecord",
+      "credentials.modifyRecord",
+      "credentials.readRecord",
+      "credentials.deleteRecord",
+      "credentials.readRecord",
+      "credentials.modifyRecord",
+      "credentials.readRecord",
+      "credentials.deleteRecord",
+      "credentials.resolve",
+      "credentials.readRecord",
+      "credentials.resolve",
+      "credentials.readRecord",
+      "credentials.resolve",
+      "credentials.readRecord",
+      "credentials.resolve",
+      "credentials.readRecord",
+      "credentials.readRecord",
+      "credentials.readRecord",
+      "credentials.readRecord",
+      "credentials.readRecord",
+      "credentials.readRecord",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "credentials.resolve",
+      "ctx.llm()",
+      "ctx.llm()",
+      "ctx.llm()",
+      "ctx.llm()"
+    ],
+    "preload_attribution": {
+      "actions": 36,
+      "attributed": 36,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/unthrottle-plan-rates.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readRatesFileAt (file:///tmp/pkg/lib/plan-rate.js:258:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/unthrottle-meter-drift.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readSeries (file:///tmp/pkg/lib/meter-drift.js:187:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/unthrottle-ledger.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readState (file:///tmp/pkg/lib/ledger.js:284:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/unthrottle-roi.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readFileMonths (file:///tmp/pkg/lib/cockpit/roi.js:97:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/abo-providers.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at migrateLegacyGrants (file:///tmp/pkg/lib/credentials.js:1017:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/unthrottle-plan-features.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readFeatureFileAt (file:///tmp/pkg/lib/plan-rate.js:302:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:45:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/abliteratedllm.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/anthropic.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/antigravity.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/cerebras.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/deepseek.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/fireworks.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/google.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/groq.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/kimi-code.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/lmstudio.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/minimax-coding.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/mistral.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/ollama.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "unthrottle_status"
+    ],
+    "events_registered": [
+      "credentials/record-updated",
+      "credentials/reference-updated",
+      "llm/adapters-updated",
+      "agent/request-error"
+    ],
+    "invoke": {
+      "attempted_tools": 1,
+      "succeeded_tools": 1,
+      "attempted_events": 4,
+      "succeeded_events": 3,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "unthrottle_status",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "credentials/record-updated",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "credentials/reference-updated",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "llm/adapters-updated",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/request-error",
+          "ok": false,
+          "error": "next is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 38,
+      "attributed": 38,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/unthrottle-plan-rates.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readRatesFileAt (file:///tmp/pkg/lib/plan-rate.js:258:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/unthrottle-meter-drift.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readSeries (file:///tmp/pkg/lib/meter-drift.js:187:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/unthrottle-ledger.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readState (file:///tmp/pkg/lib/ledger.js:284:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/unthrottle-roi.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readFileMonths (file:///tmp/pkg/lib/cockpit/roi.js:97:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/abo-providers.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at migrateLegacyGrants (file:///tmp/pkg/lib/credentials.js:1017:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/unthrottle-plan-features.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readFeatureFileAt (file:///tmp/pkg/lib/plan-rate.js:302:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:45:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/abliteratedllm.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/anthropic.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/antigravity.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/cerebras.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/deepseek.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/fireworks.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/google.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/groq.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/kimi-code.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/lmstudio.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/minimax-coding.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/providers.d/mistral.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDirectory (file:///tmp/pkg/lib/hub/registry.js:65:26)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 2,
+      "events": 4,
+      "tools": 1,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 36,
+      "attributed": 36
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 245
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 1,
+      "tools_succeeded": 1,
+      "events_attempted": 4,
+      "events_succeeded": 3
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/abo-providers.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/abo-providers.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/providers.d",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/providers.d",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/unthrottle-accounts.json",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/unthrottle-accounts.json",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/unthrottle-ledger.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/unthrottle-ledger.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/unthrottle-meter-drift.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/unthrottle-meter-drift.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/unthrottle-plan-features.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/unthrottle-plan-features.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/unthrottle-plan-rates.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/unthrottle-plan-rates.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/unthrottle-roi.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/unthrottle-roi.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "load",
+      "path": "127.0.0.1:11434",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.1:11434",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "load",
+      "path": "127.0.0.1:1234",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.1:1234",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [
+      "127.0.0.1:11434",
+      "127.0.0.1:1234"
+    ],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {
+      "localhost": [
+        "127.0.0.1:11434",
+        "127.0.0.1:1234"
+      ]
+    }
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-unthrottle@1.14.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:52:14.442Z"
+  }
+}

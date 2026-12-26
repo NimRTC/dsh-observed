@@ -1,0 +1,463 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:36:16.496Z",
+  "package": "dsh-learning-coach",
+  "version": "0.18.2",
+  "spec": "dsh-learning-coach@0.18.2",
+  "tarball_sha256": "a7c5f740acf3779434b861ab6bd000dcc9100536a347202e69b16fadad3db1f1",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@xmldom/xmldom",
+      "fflate",
+      "pdfjs-dist"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "@deepseek-ai/cordis"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer",
+      "connection",
+      "webServer",
+      "connection",
+      "webServer",
+      "connection",
+      "webServer",
+      "connection",
+      "webServer",
+      "connection",
+      "webServer",
+      "connection",
+      "webServer",
+      "connection",
+      "webServer",
+      "connection"
+    ],
+    "events": [],
+    "tools": [
+      "learn_status",
+      "learn_probe",
+      "learn_research",
+      "learn_plan_set",
+      "learn_self_test",
+      "learn_lesson_progress",
+      "learn_verify",
+      "learn_complete_lesson",
+      "learn_note",
+      "learn_review",
+      "learn_lecture_progress",
+      "learn_material",
+      "learn_lecture_save",
+      "learn_enter_classroom"
+    ],
+    "registrations": [
+      "tools.register:learn_status",
+      "tools.register:learn_probe",
+      "tools.register:learn_research",
+      "tools.register:learn_plan_set",
+      "tools.register:learn_self_test",
+      "tools.register:learn_lesson_progress",
+      "tools.register:learn_verify",
+      "tools.register:learn_complete_lesson",
+      "tools.register:learn_note",
+      "tools.register:learn_review",
+      "tools.register:learn_lecture_progress",
+      "tools.register:learn_material",
+      "tools.register:learn_lecture_save",
+      "tools.register:learn_enter_classroom"
+    ],
+    "service_calls": [
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "ctx.skills()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "learn_status",
+      "learn_probe",
+      "learn_research",
+      "learn_plan_set",
+      "learn_self_test",
+      "learn_lesson_progress",
+      "learn_verify",
+      "learn_complete_lesson",
+      "learn_note",
+      "learn_review",
+      "learn_lecture_progress",
+      "learn_material",
+      "learn_lecture_save",
+      "learn_enter_classroom"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 14,
+      "succeeded_tools": 1,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "learn_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "learn_probe",
+          "ok": false,
+          "error": "subject 必须是小写英文/数字/连字符组成的科目名，例如 \"vue\" 或 \"java-web\""
+        },
+        {
+          "kind": "tool",
+          "name": "learn_research",
+          "ok": false,
+          "error": "subject 必须是小写英文/数字/连字符组成的科目名，例如 \"vue\" 或 \"java-web\""
+        },
+        {
+          "kind": "tool",
+          "name": "learn_plan_set",
+          "ok": false,
+          "error": "subject 必须是小写英文/数字/连字符组成的科目名，例如 \"vue\" 或 \"java-web\""
+        },
+        {
+          "kind": "tool",
+          "name": "learn_self_test",
+          "ok": false,
+          "error": "subject 必须是小写英文/数字/连字符组成的科目名，例如 \"vue\" 或 \"java-web\""
+        },
+        {
+          "kind": "tool",
+          "name": "learn_lesson_progress",
+          "ok": false,
+          "error": "subject 必须是小写英文/数字/连字符组成的科目名，例如 \"vue\" 或 \"java-web\""
+        },
+        {
+          "kind": "tool",
+          "name": "learn_verify",
+          "ok": false,
+          "error": "subject 必须是小写英文/数字/连字符组成的科目名，例如 \"vue\" 或 \"java-web\""
+        },
+        {
+          "kind": "tool",
+          "name": "learn_complete_lesson",
+          "ok": false,
+          "error": "subject 必须是小写英文/数字/连字符组成的科目名，例如 \"vue\" 或 \"java-web\""
+        },
+        {
+          "kind": "tool",
+          "name": "learn_note",
+          "ok": false,
+          "error": "subject 必须是小写英文/数字/连字符组成的科目名，例如 \"vue\" 或 \"java-web\""
+        },
+        {
+          "kind": "tool",
+          "name": "learn_review",
+          "ok": false,
+          "error": "subject 必须是小写英文/数字/连字符组成的科目名，例如 \"vue\" 或 \"java-web\""
+        },
+        {
+          "kind": "tool",
+          "name": "learn_lecture_progress",
+          "ok": false,
+          "error": "subject 必须是小写英文/数字/连字符组成的科目名，例如 \"vue\" 或 \"java-web\""
+        },
+        {
+          "kind": "tool",
+          "name": "learn_material",
+          "ok": false,
+          "error": "subject 必须是小写英文/数字/连字符组成的科目名，例如 \"vue\" 或 \"java-web\""
+        },
+        {
+          "kind": "tool",
+          "name": "learn_lecture_save",
+          "ok": false,
+          "error": "subject 必须是小写英文/数字/连字符组成的科目名，例如 \"vue\" 或 \"java-web\""
+        },
+        {
+          "kind": "tool",
+          "name": "learn_enter_classroom",
+          "ok": false,
+          "error": "subject 必须是小写英文/数字/连字符组成的科目名，例如 \"vue\" 或 \"java-web\""
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 8,
+      "attributed": 8,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@xmldom/xmldom/lib/conventions.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@xmldom/xmldom/lib/errors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@xmldom/xmldom/lib/dom.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@xmldom/xmldom/lib/grammar.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@xmldom/xmldom/lib/dom-parser.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@xmldom/xmldom/lib/entities.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@xmldom/xmldom/lib/sax.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/study/learning",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at listSubjects (file:///tmp/pkg/lib/store.js:530:22)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 16,
+      "events": 0,
+      "tools": 14,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 181
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 14,
+      "tools_succeeded": 1,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/study/learning",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-learning-coach@0.18.2 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:36:12.744Z"
+  }
+}

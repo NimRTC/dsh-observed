@@ -1,0 +1,767 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T21:21:05.945Z",
+  "package": "dsh-jumpserver",
+  "version": "0.12.2",
+  "spec": "dsh-jumpserver@0.12.2",
+  "tarball_sha256": "248d0c3b6991e68cd0fae0dc8aabb5b11f720b8d3d10fe71ded4d43ab1ed7b6c",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery"
+    ],
+    "host_packages": [
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/dsh-tools"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "settings"
+    ],
+    "events": [
+      "tools/pre-execute"
+    ],
+    "tools": [
+      "jumpserver_sources",
+      "jumpserver_list_assets",
+      "jumpserver_get_asset",
+      "jumpserver_list_users",
+      "jumpserver_get_user",
+      "jumpserver_list_accounts",
+      "jumpserver_get_account",
+      "jumpserver_list_permissions",
+      "jumpserver_get_permission",
+      "jumpserver_list_sessions",
+      "jumpserver_create_asset",
+      "jumpserver_update_asset",
+      "jumpserver_delete_asset",
+      "jumpserver_create_account",
+      "jumpserver_update_account",
+      "jumpserver_delete_account",
+      "jumpserver_create_user",
+      "jumpserver_delete_user",
+      "jumpserver_update_user",
+      "jumpserver_reset_user_mfa",
+      "jumpserver_reset_user_ssh_key",
+      "jumpserver_create_permission",
+      "jumpserver_update_permission",
+      "jumpserver_delete_permission",
+      "jumpserver_list_commands",
+      "jumpserver_list_user_groups",
+      "jumpserver_get_user_group",
+      "jumpserver_create_user_group",
+      "jumpserver_update_user_group",
+      "jumpserver_delete_user_group",
+      "jumpserver_list_command_groups",
+      "jumpserver_get_command_group",
+      "jumpserver_create_command_group",
+      "jumpserver_update_command_group",
+      "jumpserver_delete_command_group",
+      "jumpserver_list_command_filters",
+      "jumpserver_get_command_filter",
+      "jumpserver_create_command_filter",
+      "jumpserver_update_command_filter",
+      "jumpserver_delete_command_filter",
+      "jumpserver_list_nodes",
+      "jumpserver_get_node",
+      "jumpserver_create_node",
+      "jumpserver_update_node",
+      "jumpserver_delete_node",
+      "jumpserver_move_node",
+      "jumpserver_list_roles",
+      "jumpserver_get_role",
+      "jumpserver_create_role",
+      "jumpserver_update_role",
+      "jumpserver_delete_role",
+      "jumpserver_list_role_bindings",
+      "jumpserver_create_role_binding",
+      "jumpserver_delete_role_binding"
+    ],
+    "registrations": [
+      "settings.register:jumpserver",
+      "tools.register:jumpserver_sources",
+      "tools.register:jumpserver_list_assets",
+      "tools.register:jumpserver_get_asset",
+      "tools.register:jumpserver_list_users",
+      "tools.register:jumpserver_get_user",
+      "tools.register:jumpserver_list_accounts",
+      "tools.register:jumpserver_get_account",
+      "tools.register:jumpserver_list_permissions",
+      "tools.register:jumpserver_get_permission",
+      "tools.register:jumpserver_list_sessions",
+      "tools.register:jumpserver_create_asset",
+      "tools.register:jumpserver_update_asset",
+      "tools.register:jumpserver_delete_asset",
+      "tools.register:jumpserver_create_account",
+      "tools.register:jumpserver_update_account",
+      "tools.register:jumpserver_delete_account",
+      "tools.register:jumpserver_create_user",
+      "tools.register:jumpserver_delete_user",
+      "tools.register:jumpserver_update_user",
+      "tools.register:jumpserver_reset_user_mfa",
+      "tools.register:jumpserver_reset_user_ssh_key",
+      "tools.register:jumpserver_create_permission",
+      "tools.register:jumpserver_update_permission",
+      "tools.register:jumpserver_delete_permission",
+      "tools.register:jumpserver_list_commands",
+      "tools.register:jumpserver_list_user_groups",
+      "tools.register:jumpserver_get_user_group",
+      "tools.register:jumpserver_create_user_group",
+      "tools.register:jumpserver_update_user_group",
+      "tools.register:jumpserver_delete_user_group",
+      "tools.register:jumpserver_list_command_groups",
+      "tools.register:jumpserver_get_command_group",
+      "tools.register:jumpserver_create_command_group",
+      "tools.register:jumpserver_update_command_group",
+      "tools.register:jumpserver_delete_command_group",
+      "tools.register:jumpserver_list_command_filters",
+      "tools.register:jumpserver_get_command_filter",
+      "tools.register:jumpserver_create_command_filter",
+      "tools.register:jumpserver_update_command_filter",
+      "tools.register:jumpserver_delete_command_filter",
+      "tools.register:jumpserver_list_nodes",
+      "tools.register:jumpserver_get_node",
+      "tools.register:jumpserver_create_node",
+      "tools.register:jumpserver_update_node",
+      "tools.register:jumpserver_delete_node",
+      "tools.register:jumpserver_move_node",
+      "tools.register:jumpserver_list_roles",
+      "tools.register:jumpserver_get_role",
+      "tools.register:jumpserver_create_role",
+      "tools.register:jumpserver_update_role",
+      "tools.register:jumpserver_delete_role",
+      "tools.register:jumpserver_list_role_bindings",
+      "tools.register:jumpserver_create_role_binding",
+      "tools.register:jumpserver_delete_role_binding"
+    ],
+    "service_calls": [
+      "ctx.systemPrompt()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "jumpserver_sources",
+      "jumpserver_list_assets",
+      "jumpserver_get_asset",
+      "jumpserver_list_users",
+      "jumpserver_get_user",
+      "jumpserver_list_accounts",
+      "jumpserver_get_account",
+      "jumpserver_list_permissions",
+      "jumpserver_get_permission",
+      "jumpserver_list_sessions",
+      "jumpserver_create_asset",
+      "jumpserver_update_asset",
+      "jumpserver_delete_asset",
+      "jumpserver_create_account",
+      "jumpserver_update_account",
+      "jumpserver_delete_account",
+      "jumpserver_create_user",
+      "jumpserver_delete_user",
+      "jumpserver_update_user",
+      "jumpserver_reset_user_mfa",
+      "jumpserver_reset_user_ssh_key",
+      "jumpserver_create_permission",
+      "jumpserver_update_permission",
+      "jumpserver_delete_permission",
+      "jumpserver_list_commands",
+      "jumpserver_list_user_groups",
+      "jumpserver_get_user_group",
+      "jumpserver_create_user_group",
+      "jumpserver_update_user_group",
+      "jumpserver_delete_user_group",
+      "jumpserver_list_command_groups",
+      "jumpserver_get_command_group",
+      "jumpserver_create_command_group",
+      "jumpserver_update_command_group",
+      "jumpserver_delete_command_group",
+      "jumpserver_list_command_filters",
+      "jumpserver_get_command_filter",
+      "jumpserver_create_command_filter",
+      "jumpserver_update_command_filter",
+      "jumpserver_delete_command_filter",
+      "jumpserver_list_nodes",
+      "jumpserver_get_node",
+      "jumpserver_create_node",
+      "jumpserver_update_node",
+      "jumpserver_delete_node",
+      "jumpserver_move_node",
+      "jumpserver_list_roles",
+      "jumpserver_get_role",
+      "jumpserver_create_role",
+      "jumpserver_update_role",
+      "jumpserver_delete_role",
+      "jumpserver_list_role_bindings",
+      "jumpserver_create_role_binding",
+      "jumpserver_delete_role_binding"
+    ],
+    "events_registered": [
+      "tools/pre-execute"
+    ],
+    "invoke": {
+      "attempted_tools": 54,
+      "succeeded_tools": 1,
+      "attempted_events": 1,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "jumpserver_sources",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_list_assets",
+          "ok": false,
+          "error": "JumpServer base URL is not configured. Set it in Settings → Plugins or provide baseUrl in the plugin configuration."
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_get_asset",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_list_users",
+          "ok": false,
+          "error": "JumpServer base URL is not configured. Set it in Settings → Plugins or provide baseUrl in the plugin configuration."
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_get_user",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_list_accounts",
+          "ok": false,
+          "error": "JumpServer base URL is not configured. Set it in Settings → Plugins or provide baseUrl in the plugin configuration."
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_get_account",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_list_permissions",
+          "ok": false,
+          "error": "JumpServer base URL is not configured. Set it in Settings → Plugins or provide baseUrl in the plugin configuration."
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_get_permission",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_list_sessions",
+          "ok": false,
+          "error": "JumpServer base URL is not configured. Set it in Settings → Plugins or provide baseUrl in the plugin configuration."
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_create_asset",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"name\"; missing required property \"address\"; missing required property \"platform\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_update_asset",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_delete_asset",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_create_account",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"username\"; missing required property \"asset\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_update_account",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_delete_account",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_create_user",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"name\"; missing required property \"username\"; missing required property \"email\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_delete_user",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_update_user",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_reset_user_mfa",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_reset_user_ssh_key",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_create_permission",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"name\"; missing required property \"assets\"; missing required property \"accounts\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_update_permission",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_delete_permission",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_list_commands",
+          "ok": false,
+          "error": "JumpServer base URL is not configured. Set it in Settings → Plugins or provide baseUrl in the plugin configuration."
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_list_user_groups",
+          "ok": false,
+          "error": "JumpServer base URL is not configured. Set it in Settings → Plugins or provide baseUrl in the plugin configuration."
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_get_user_group",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_create_user_group",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"name\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_update_user_group",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_delete_user_group",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_list_command_groups",
+          "ok": false,
+          "error": "JumpServer base URL is not configured. Set it in Settings → Plugins or provide baseUrl in the plugin configuration."
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_get_command_group",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_create_command_group",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"name\"; missing required property \"content\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_update_command_group",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_delete_command_group",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_list_command_filters",
+          "ok": false,
+          "error": "JumpServer base URL is not configured. Set it in Settings → Plugins or provide baseUrl in the plugin configuration."
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_get_command_filter",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_create_command_filter",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"name\"; missing required property \"users\"; missing required property \"assets\"; missing required property \"accounts\"; missing required property \"commandGroupIds\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_update_command_filter",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_delete_command_filter",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_list_nodes",
+          "ok": false,
+          "error": "JumpServer base URL is not configured. Set it in Settings → Plugins or provide baseUrl in the plugin configuration."
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_get_node",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_create_node",
+          "ok": false,
+          "error": "Provide either value or fullValue."
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_update_node",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\"; missing required property \"value\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_delete_node",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_move_node",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\"; missing required property \"targetParentId\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_list_roles",
+          "ok": false,
+          "error": "JumpServer base URL is not configured. Set it in Settings → Plugins or provide baseUrl in the plugin configuration."
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_get_role",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_create_role",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"name\"; missing required property \"scope\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_update_role",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_delete_role",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_list_role_bindings",
+          "ok": false,
+          "error": "JumpServer base URL is not configured. Set it in Settings → Plugins or provide baseUrl in the plugin configuration."
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_create_role_binding",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"userId\"; missing required property \"roleId\""
+        },
+        {
+          "kind": "tool",
+          "name": "jumpserver_delete_role_binding",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 1,
+      "tools": 54,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 91
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 54,
+      "tools_succeeded": 1,
+      "events_attempted": 1,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-jumpserver@0.12.2 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T21:20:53.115Z"
+  }
+}
