@@ -2,9 +2,9 @@
 # Weekly rescan of the pinned selection. Produces evidence and a dataset directory.
 # It does NOT publish: publishing is gated by docs/PUBLISHING.md and announced per docs/DISTRIBUTION.md.
 #
-#   CATALOG=/tmp/catalog/package/plugins.json scripts/weekly.sh [--dry-run] [--date YYYY-MM-DD]
+#   CATALOG=/tmp/catalog/package/plugins.json scripts/weekly.sh [--dry-run] [--next-free-date] [--date YYYY-MM-DD]
 #
-# Exit codes: 0 ok | 2 sandbox/gate unavailable or failed | 3 bad usage | 4 date dir already holds a dataset | other: underlying command
+# Exit codes: 0 ok | 2 sandbox/gate unavailable or failed | 3 bad usage | 4 date dir already holds a dataset (hand runs) | other: underlying command
 set -euo pipefail
 
 CATALOG="${CATALOG:-/tmp/catalog/package/plugins.json}"
@@ -14,14 +14,20 @@ CONCURRENCY="${CONCURRENCY:-3}"
 REPRO_N="${REPRO_N:-36}"
 DATE="${DATE:-$(date -u +%F)}"
 DRY_RUN=0
+NEXT_FREE=0
 
 while [ $# -gt 0 ]; do
   case "$1" in
     --dry-run) DRY_RUN=1; shift ;;
+    --next-free-date) NEXT_FREE=1; shift ;;
     --date) DATE="${2:?--date needs a value}"; shift 2 ;;
-    *) echo "usage: CATALOG=... scripts/weekly.sh [--dry-run] [--date YYYY-MM-DD]" >&2; exit 3 ;;
+    *) echo "usage: CATALOG=... scripts/weekly.sh [--dry-run] [--next-free-date] [--date YYYY-MM-DD]" >&2; exit 3 ;;
   esac
 done
+
+# The date may have advanced past published directories; record what this run used so the
+# workflow's later steps (gate, branch name) talk about the same dataset.
+printf '%s\n' "$DATE" > .weekly-date
 
 run() {
   if [ "$DRY_RUN" = "1" ]; then echo "[dry-run] $*"; else echo "+ $*"; "$@"; fi
@@ -32,13 +38,20 @@ run() {
 # Refuse to reuse a date directory that already holds a dataset. A rescan writes into
 # data/<date>/, so a repeated UTC date (a re-run on the same day, or a date already used
 # by a hand-cut release) would silently replace published evidence with a different
-# subset. Fail fast instead; a human picks the date when re-cutting by hand.
-if [ -f "data/${DATE}/index.json" ]; then
+# subset. With --next-free-date (what the scheduled workflow uses) the date advances to
+# the next day that is free, and says so out loud; a hand run without the flag stops.
+while [ -f "data/${DATE}/index.json" ]; do
   EXISTING="$(node -e 'const j=require(process.argv[1]);process.stdout.write(`${j.subset||"unknown subset"}, ${(j.entries||[]).length} rows`)' "data/${DATE}/index.json" 2>/dev/null || echo 'subset not readable without node')"
-  echo "data/${DATE}/ already holds a dataset ($EXISTING)." >&2
-  echo "Refusing to overwrite published evidence. Pass a different --date, or supersede that dataset explicitly." >&2
-  exit 4
-fi
+  if [ "$NEXT_FREE" = "1" ]; then
+    NEXT="$(date -u -d "${DATE} +1 day" +%F)"
+    echo "== data/${DATE}/ is occupied ($EXISTING); moving this run to ${NEXT}. The dataset date is the cycle the rows were written, not a promise about the calendar."
+    DATE="$NEXT"
+  else
+    echo "data/${DATE}/ already holds a dataset ($EXISTING)." >&2
+    echo "Refusing to overwrite published evidence. Pass a different --date, or supersede that dataset explicitly." >&2
+    exit 4
+  fi
+done
 
 # Snapshot tag comes from the catalog, so re-running the same catalog cannot look like a new selection.
 SNAPSHOT="$(node -e 'const c=require(process.argv[1]);process.stdout.write(String(c.updated||c.generated_at||"").slice(0,10))' "$CATALOG")"

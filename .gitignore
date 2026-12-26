@@ -1,0 +1,7 @@
+# Written by scripts/weekly.sh: the dataset date this cycle actually used
+# (it advances past dates that are already published).
+.weekly-date
+
+# Local scratch
+node_modules/
+*.log

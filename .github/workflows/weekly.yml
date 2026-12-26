@@ -59,7 +59,13 @@ jobs:
           # every checkout (git on Windows cannot set it), and a 126 here would
           # stop the run before the controls gate even loads.
           TOTAL=1000 REDLINE=300 CONCURRENCY=4 CATALOG=/tmp/catalog/package/plugins.json \
-            bash scripts/weekly.sh --date "$DATE"
+            bash scripts/weekly.sh --next-free-date --date "$DATE"
+          # The script may have advanced past dates that already hold a published dataset.
+          EFFECTIVE="$(cat .weekly-date)"
+          if [ -n "$EFFECTIVE" ] && [ "$EFFECTIVE" != "$DATE" ]; then
+            echo "== this run wrote data/$EFFECTIVE/ (nominal date $DATE was occupied)"
+            echo "DATE=$EFFECTIVE" >> "$GITHUB_ENV"
+          fi
       - name: Gate spot-checks that are mechanical (stratified rates present, rate not collapsed)
         run: |
           node -e '

@@ -82,10 +82,12 @@ against a 90% baseline, with the message "treat as environment failure, not plug
 
 **Date collisions are refused, not overwritten.** The dataset date is the run's UTC date, so a
 re-run on the same day — or a date already used by a hand-cut release — would write a different
-subset into `data/<date>/` and replace published evidence. `scripts/weekly.sh` therefore exits 4
-with the existing subset and row count if `data/<date>/index.json` already exists. To rehearse,
-dispatch the workflow with an explicit `date` input on a day that is still free; to re-cut a
-published date by hand, supersede it explicitly instead of rewriting it.
+subset into `data/<date>/` and replace published evidence. The scheduled run passes
+`--next-free-date`: if `data/<date>/index.json` already exists it advances to the next free day,
+prints which date was occupied by which subset and how many rows, and the workflow's branch, PR
+title and gate all use the advanced date (`scripts/weekly.sh` writes `.weekly-date`). A hand run
+without that flag exits 4 instead, so a person cannot quietly rewrite a published date; to
+re-cut one, supersede it explicitly.
 
 Do not skip stages in public messaging. Stage 1 numbers quoted as if Stage 3 exist is the
 single easiest way to lose credibility.
