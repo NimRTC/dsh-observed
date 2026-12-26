@@ -60,13 +60,22 @@ jobs:
           # stop the run before the controls gate even loads.
           TOTAL=1000 REDLINE=300 CONCURRENCY=4 CATALOG=/tmp/catalog/package/plugins.json \
             bash scripts/weekly.sh --date "$DATE"
-      - name: Gate spot-checks that are mechanical (stratified rates present)
+      - name: Gate spot-checks that are mechanical (stratified rates present, rate not collapsed)
         run: |
           node -e '
             const lb=require("./data/" + process.env.DATE + "/leaderboard.json");
             if (!lb.by_stratum) { console.error("by_stratum is null: selection.json did not travel with the dataset"); process.exit(1); }
             console.log("by_stratum strata:", Object.keys(lb.by_stratum.by_stratum).join(", "));
-            console.log("summary:", JSON.stringify({total:lb.summary.total,judgeable:lb.summary.judgeable,retracted:lb.summary.retracted_count,superseded:lb.summary.superseded_count}));
+            console.log("summary:", JSON.stringify({total:lb.summary.total,judgeable:lb.summary.judgeable,retracted:lb.summary.retracted_count,superseded:lb.summary.superseded_count,not_covered_by_cause:lb.summary.not_covered_by_cause}));
+            // A per-plugin failure is data (it becomes a Not covered row). A collapse of the
+            // pooled rate is the environment: npm down, DNS out, sandbox gone. Do not open a
+            // PR for that week -- a dataset nobody can reproduce is worse than no dataset.
+            const rate = lb.summary.judgeable / lb.summary.total;
+            if (!(rate >= 0.60)) {
+              console.error(`judgeable rate ${(rate*100).toFixed(1)}% is below the 60% floor: treat as environment failure, not plugin news. Check failed_to_scan reasons, then re-run with a free --date.`);
+              process.exit(1);
+            }
+            console.log("judgeable rate:", (rate*100).toFixed(1) + "% (floor 60%)");
           '
       - name: Open pull request (never auto-merge, never auto-publish)
         uses: peter-evans/create-pull-request@v6

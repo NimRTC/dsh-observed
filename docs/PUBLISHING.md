@@ -72,6 +72,14 @@ auto-superseded against the new one (`lib/lifecycle.mjs`), and a human merges on
 12-item gate passes (spot-checks 6–9 are human by design). The cadence is real only once a few
 weekly PRs have been merged and announced; until then the honest label stays Stage 2.
 
+**A per-plugin failure is data; a collapsed rate is the environment.** A package that will not
+load, imports packages it never declared, or crashes on entry is a row with a reason — the
+2026-12-28 rehearsal produced 100 such rows out of 1000 and still finished, because
+`scripts/batch.mjs` runs each spec as its own child process. What must not happen is shipping a
+week where the scanner itself was degraded (npm unreachable, DNS out, sandbox unusable): the
+mechanical gate therefore refuses to open a PR when the pooled judgeable rate drops below 60%
+against a 90% baseline, with the message "treat as environment failure, not plugin news".
+
 **Date collisions are refused, not overwritten.** The dataset date is the run's UTC date, so a
 re-run on the same day — or a date already used by a hand-cut release — would write a different
 subset into `data/<date>/` and replace published evidence. `scripts/weekly.sh` therefore exits 4
