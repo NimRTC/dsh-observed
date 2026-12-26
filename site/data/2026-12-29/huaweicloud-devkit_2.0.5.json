@@ -1,0 +1,162 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T07:56:07.899Z",
+  "package": "huaweicloud-devkit",
+  "version": "2.0.5",
+  "spec": "huaweicloud-devkit@2.0.5",
+  "tarball_sha256": "38bc52ae7aec41ca9f4e5d5f8a5b61dabc7ac544944b68480353fc5cf3eafcc4",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "undici"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "zod",
+      "en catalog not downloaded",
+      "not configured",
+      "@modelcontextprotocol/sdk",
+      "the call never completed"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "zod": true,
+      "en catalog not downloaded": false,
+      "not configured": false,
+      "@modelcontextprotocol/sdk": true,
+      "the call never completed": false
+    },
+    "extra_specs": [
+      "zod",
+      "en catalog not downloaded",
+      "not configured",
+      "@modelcontextprotocol/sdk",
+      "the call never completed"
+    ]
+  },
+  "l1": null,
+  "l2": null,
+  "preload": null,
+  "route_compare": {
+    "fake_host": null,
+    "preload": null,
+    "preload_during_apply": null,
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 0,
+      "scripts": [
+        "postinstall"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": false,
+      "exit": null,
+      "reason": "no entry point detected (no main/exports/index)"
+    },
+    {
+      "name": "register",
+      "ran": false,
+      "exit": null,
+      "level": "L1",
+      "reason": "no entry point"
+    },
+    {
+      "name": "preload",
+      "ran": false,
+      "exit": null,
+      "level": "L1-preload",
+      "reason": "no entry point"
+    },
+    {
+      "name": "invoke",
+      "ran": false,
+      "exit": null,
+      "level": "L2",
+      "reason": "no entry point"
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": false,
+    "levels_reached": [],
+    "unjudgeable_reason": "load phase did not run (no entry point or sandbox unavailable)",
+    "not_covered_cause": "load_not_run",
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan huaweicloud-devkit@2.0.5 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T07:56:00.657Z"
+  }
+}

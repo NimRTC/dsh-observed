@@ -1,0 +1,788 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T08:06:42.364Z",
+  "package": "@hcykksk/dsh-auto-cad",
+  "version": "0.52.1",
+  "spec": "@hcykksk/dsh-auto-cad@0.52.1",
+  "tarball_sha256": "5444282b989466c50c7589e79c6b7a5c7e8c84e321de4555d9e28234167316d8",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "installed but not running",
+      "no operators",
+      "content could not be read "
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true,
+      "installed but not running": false,
+      "no operators": false,
+      "content could not be read ": false
+    },
+    "extra_specs": [
+      "react",
+      "installed but not running",
+      "no operators",
+      "content could not be read "
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer"
+    ],
+    "events": [
+      "dispose"
+    ],
+    "tools": [
+      "cad_connect",
+      "cad_status",
+      "cad_query",
+      "cad_draw",
+      "cad_command",
+      "cad_lisp",
+      "cad_preview",
+      "cad_edit",
+      "cad_layer",
+      "cad_dim",
+      "cad_title",
+      "cad_undo",
+      "cad_transaction",
+      "cad_inspect",
+      "cad_batch_plot",
+      "cad_selftest",
+      "cad_frame",
+      "cad_diff",
+      "cad_layout",
+      "cad_rename",
+      "cad_clean",
+      "cad_hatch",
+      "cad_symbol",
+      "cad_part",
+      "cad_xref",
+      "cad_bench",
+      "cad_fonts",
+      "cad_batch_attr",
+      "cad_text",
+      "cad_pdf",
+      "cad_plot_style",
+      "cad_bom",
+      "cad_standard",
+      "cad_package",
+      "cad_finalize",
+      "cad_deliver",
+      "cad_file",
+      "cad_workspace",
+      "cad_snapshot",
+      "cad_project"
+    ],
+    "registrations": [
+      "tools.register:cad_connect",
+      "tools.register:cad_status",
+      "tools.register:cad_query",
+      "tools.register:cad_draw",
+      "tools.register:cad_command",
+      "tools.register:cad_lisp",
+      "tools.register:cad_preview",
+      "tools.register:cad_edit",
+      "tools.register:cad_layer",
+      "tools.register:cad_dim",
+      "tools.register:cad_title",
+      "tools.register:cad_undo",
+      "tools.register:cad_transaction",
+      "tools.register:cad_inspect",
+      "tools.register:cad_batch_plot",
+      "tools.register:cad_selftest",
+      "tools.register:cad_frame",
+      "tools.register:cad_diff",
+      "tools.register:cad_layout",
+      "tools.register:cad_rename",
+      "tools.register:cad_clean",
+      "tools.register:cad_hatch",
+      "tools.register:cad_symbol",
+      "tools.register:cad_part",
+      "tools.register:cad_xref",
+      "tools.register:cad_bench",
+      "tools.register:cad_fonts",
+      "tools.register:cad_batch_attr",
+      "tools.register:cad_text",
+      "tools.register:cad_pdf",
+      "tools.register:cad_plot_style",
+      "tools.register:cad_bom",
+      "tools.register:cad_standard",
+      "tools.register:cad_package",
+      "tools.register:cad_finalize",
+      "tools.register:cad_deliver",
+      "tools.register:cad_file",
+      "tools.register:cad_workspace",
+      "tools.register:cad_snapshot",
+      "tools.register:cad_project"
+    ],
+    "service_calls": [
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 5,
+      "attributed": 5,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/templates/GB-A1.dwt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at hashFile (file:///tmp/pkg/gb-templates.js:41:40)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/templates/GB-A2.dwt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at hashFile (file:///tmp/pkg/gb-templates.js:41:40)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/templates/GB-A3.dwt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at hashFile (file:///tmp/pkg/gb-templates.js:41:40)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/templates/GB-A4.dwt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at hashFile (file:///tmp/pkg/gb-templates.js:41:40)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/dsh-auto-cad/gb-templates-installed.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readGbManifest (file:///tmp/pkg/gb-templates.js:165:12)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "cad_connect",
+      "cad_status",
+      "cad_query",
+      "cad_draw",
+      "cad_command",
+      "cad_lisp",
+      "cad_preview",
+      "cad_edit",
+      "cad_layer",
+      "cad_dim",
+      "cad_title",
+      "cad_undo",
+      "cad_transaction",
+      "cad_inspect",
+      "cad_batch_plot",
+      "cad_selftest",
+      "cad_frame",
+      "cad_diff",
+      "cad_layout",
+      "cad_rename",
+      "cad_clean",
+      "cad_hatch",
+      "cad_symbol",
+      "cad_part",
+      "cad_xref",
+      "cad_bench",
+      "cad_fonts",
+      "cad_batch_attr",
+      "cad_text",
+      "cad_pdf",
+      "cad_plot_style",
+      "cad_bom",
+      "cad_standard",
+      "cad_package",
+      "cad_finalize",
+      "cad_deliver",
+      "cad_file",
+      "cad_workspace",
+      "cad_snapshot",
+      "cad_project"
+    ],
+    "events_registered": [
+      "dispose"
+    ],
+    "invoke": {
+      "attempted_tools": 40,
+      "succeeded_tools": 0,
+      "attempted_events": 1,
+      "succeeded_events": 1,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "cad_connect",
+          "ok": false,
+          "error": "[CAD_ERROR] 运行环境不满足要求："
+        },
+        {
+          "kind": "tool",
+          "name": "cad_status",
+          "ok": false,
+          "error": "[ERR_INVALID_ARG_TYPE] The \"path\" argument must be of type string. Received function function stub() { return fn; }"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_query",
+          "ok": false,
+          "error": "[CAD_ERROR] 运行环境不满足要求："
+        },
+        {
+          "kind": "tool",
+          "name": "cad_draw",
+          "ok": false,
+          "error": "[INVALID_ARGUMENT] cad_draw entities 必须是数组（收到 undefined）。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_command",
+          "ok": false,
+          "error": "[INVALID_ARGUMENT] cad_command commands 必须是数组（收到 undefined）。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_lisp",
+          "ok": false,
+          "error": "[CAD_ERROR] cad_lisp 需要 code（源码）或 file（.lsp 路径）之一。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_preview",
+          "ok": false,
+          "error": "[ERR_INVALID_ARG_TYPE] The \"path\" argument must be of type string. Received function function stub() { return fn; }"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_edit",
+          "ok": false,
+          "error": "[INVALID_ARGUMENT] cad_edit action 必须是 set/delete/move/copy/rotate/scale/mirror 之一（收到 字符串「」）。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_layer",
+          "ok": false,
+          "error": "[CAD_ERROR] 运行环境不满足要求："
+        },
+        {
+          "kind": "tool",
+          "name": "cad_dim",
+          "ok": false,
+          "error": "[CAD_ERROR] 运行环境不满足要求："
+        },
+        {
+          "kind": "tool",
+          "name": "cad_title",
+          "ok": false,
+          "error": "[CAD_ERROR] 运行环境不满足要求："
+        },
+        {
+          "kind": "tool",
+          "name": "cad_undo",
+          "ok": false,
+          "error": "[CAD_ERROR] 运行环境不满足要求："
+        },
+        {
+          "kind": "tool",
+          "name": "cad_transaction",
+          "ok": false,
+          "error": "[CAD_ERROR] cad_transaction action 必须是 begin、commit 或 rollback。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_inspect",
+          "ok": false,
+          "error": "[CAD_ERROR] 运行环境不满足要求："
+        },
+        {
+          "kind": "tool",
+          "name": "cad_batch_plot",
+          "ok": false,
+          "error": "[CAD_ERROR] 请至少传 drawings（已打开图纸名，或单数 drawing）或 paths（DWG 路径）之一。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_selftest",
+          "ok": false,
+          "error": "[CAD_ERROR] 运行环境不满足要求："
+        },
+        {
+          "kind": "tool",
+          "name": "cad_frame",
+          "ok": false,
+          "error": "[ERR_INVALID_ARG_TYPE] The \"path\" argument must be of type string. Received function function stub() { return fn; }"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_diff",
+          "ok": false,
+          "error": "[CAD_ERROR] before 和 after 都是必填的 DWG 路径或文件夹"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_layout",
+          "ok": false,
+          "error": "[INVALID_ARGUMENT] cad_layout action 必须是 list/create/viewport/export 之一（收到 字符串「」）。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_rename",
+          "ok": false,
+          "error": "[CAD_ERROR] scope=drawing 需要 target（layers/blocks/textstyles/dimstyles/layouts）"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_clean",
+          "ok": false,
+          "error": "[ERR_INVALID_ARG_TYPE] The \"path\" argument must be of type string. Received function function stub() { return fn; }"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_hatch",
+          "ok": false,
+          "error": "[INVALID_ARGUMENT] cad_hatch 需要 point（内部点）或 boundary（闭合实体句柄数组）之一。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_symbol",
+          "ok": false,
+          "error": "[CAD_ERROR] type 必须是 roughness、datum、viewArrow、sectionArrow、centerMark、tolerance、centerHole 之一。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_part",
+          "ok": false,
+          "error": "[CAD_ERROR] type 必须是 gear、internalGear、rack、shaft、bolt、nut、washer、key、pin、bearing、spring 之一。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_xref",
+          "ok": false,
+          "error": "[CAD_ERROR] action 必须是 list、bind、repair 或 pack。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_bench",
+          "ok": false,
+          "error": "[CAD_ERROR] 运行环境不满足要求："
+        },
+        {
+          "kind": "tool",
+          "name": "cad_fonts",
+          "ok": false,
+          "error": "[CAD_ERROR] 运行环境不满足要求："
+        },
+        {
+          "kind": "tool",
+          "name": "cad_batch_attr",
+          "ok": false,
+          "error": "[CAD_ERROR] 请至少传 paths（DWG 路径）或 drawings（已打开图纸名）之一。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_text",
+          "ok": false,
+          "error": "[CAD_ERROR] 运行环境不满足要求："
+        },
+        {
+          "kind": "tool",
+          "name": "cad_pdf",
+          "ok": false,
+          "error": "[CAD_ERROR] action 必须是 info、merge、extract、split、stamp、cover、rotate、reorder 或 render"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_plot_style",
+          "ok": false,
+          "error": "[CAD_ERROR] action 必须是 list、check 或 apply。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_bom",
+          "ok": false,
+          "error": "[CAD_ERROR] 运行环境不满足要求："
+        },
+        {
+          "kind": "tool",
+          "name": "cad_standard",
+          "ok": false,
+          "error": "[CAD_ERROR] 运行环境不满足要求："
+        },
+        {
+          "kind": "tool",
+          "name": "cad_package",
+          "ok": false,
+          "error": "[INVALID_ARGUMENT] cad_package paths 必须是数组（收到 undefined）。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_finalize",
+          "ok": false,
+          "error": "[ERR_INVALID_ARG_TYPE] The \"path\" argument must be of type string. Received function function stub() { return fn; }"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_deliver",
+          "ok": false,
+          "error": "[ERR_INVALID_ARG_TYPE] The \"path\" argument must be of type string. Received function function stub() { return fn; }"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_file",
+          "ok": false,
+          "error": "[INVALID_ARGUMENT] cad_file action 必须是 new/open/save/save_as/export_pdf/export_dxf/clear/close/list 之一（收到 字符串「」）。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_workspace",
+          "ok": false,
+          "error": "[INVALID_ARGUMENT] INVALID_WORKSPACE_ACTION: action 必须是 begin/current/list/forget 之一。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_snapshot",
+          "ok": false,
+          "error": "[CAD_ERROR] action 必须是 list、restore、prune 或 capture。"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_project",
+          "ok": false,
+          "error": "[CAD_ERROR] executeProjectTool(args, options): options.workspaceDir 必填且必须为绝对路径字符串"
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 5,
+      "attributed": 5,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/templates/GB-A1.dwt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at hashFile (file:///tmp/pkg/gb-templates.js:41:40)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/templates/GB-A2.dwt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at hashFile (file:///tmp/pkg/gb-templates.js:41:40)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/templates/GB-A3.dwt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at hashFile (file:///tmp/pkg/gb-templates.js:41:40)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/templates/GB-A4.dwt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at hashFile (file:///tmp/pkg/gb-templates.js:41:40)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/dsh-auto-cad/gb-templates-installed.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readGbManifest (file:///tmp/pkg/gb-templates.js:165:12)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 1,
+      "tools": 40,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 5,
+      "attributed": 5
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 277
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 40,
+      "tools_succeeded": 0,
+      "events_attempted": 1,
+      "events_succeeded": 1
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/dsh-auto-cad/gb-templates-installed.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/dsh-auto-cad/gb-templates-installed.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/dsh-auto-cad/panel-routes.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/dsh-auto-cad/panel-routes.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/dsh-auto-cad/panel-state.json",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/dsh-auto-cad/panel-state.json",
+      "count": 15,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/dsh-auto-cad/panel-state.json.5.tmp",
+      "count": 13,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/dsh-auto-cad/panel-state.lock",
+      "count": 13,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/dsh-auto-cad/pwsh7-notice.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/dsh-auto-cad/pwsh7-notice.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/dsh-cad-transaction-5a24e59c52d7.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/dsh-cad-transaction-7d363b40fb79.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @hcykksk/dsh-auto-cad@0.52.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T08:06:38.495Z"
+  }
+}

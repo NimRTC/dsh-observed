@@ -1,0 +1,520 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T07:44:37.535Z",
+  "package": "dsh-memcore",
+  "version": "0.3.6",
+  "spec": "dsh-memcore@0.3.6",
+  "tarball_sha256": "3765c3cd900f1da2a93258958987e01b6d4bac68e2587f2798ff1aac20c25a33",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": 1,
+    "reason": "npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-26T07_44_29_411Z-debug-0.log | recovered via per-spec fallback",
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-type-meta",
+      "@deepseek-ai/dsh-typert-protocol"
+    ],
+    "core_per_spec": {
+      "@deepseek-ai/dsh-tools@*": true,
+      "@deepseek-ai/cordis@^4.0.1-rc.1": true,
+      "@deepseek-ai/dsh-llm@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-agent@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-scope@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-session@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-invariants@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-code-runtime@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-system-prompt@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-user-approval@^0.0.1-rc.1": true,
+      "@deepseek-ai/cordis-plugin-loader@~1.2.1": true,
+      "@deepseek-ai/cordis-plugin-include@~1.2.1": true,
+      "@deepseek-ai/dsh-brand@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-timeout@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-attachment@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-type-meta@^0.0.1-rc.2": false,
+      "@deepseek-ai/dsh-typert-protocol@^0.0.1-rc.5": true
+    },
+    "core_fallback": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "commands",
+      "webServer",
+      "connection"
+    ],
+    "events": [
+      "agent/inbox/claimed",
+      "session/disposed"
+    ],
+    "tools": [
+      "memory_remember",
+      "memory_recall",
+      "memory_forget",
+      "memory_consolidate",
+      "memory_chat",
+      "memory_sync_chat",
+      "memory_diary",
+      "memory_insights",
+      "memory_timeline",
+      "memory_graph",
+      "memory_daily",
+      "memory_admin",
+      "memory"
+    ],
+    "registrations": [
+      "tools.register:memory_remember",
+      "tools.register:memory_recall",
+      "tools.register:memory_forget",
+      "tools.register:memory_consolidate",
+      "tools.register:memory_chat",
+      "tools.register:memory_sync_chat",
+      "tools.register:memory_diary",
+      "tools.register:memory_insights",
+      "tools.register:memory_timeline",
+      "tools.register:memory_graph",
+      "tools.register:memory_daily",
+      "tools.register:memory_admin",
+      "commands.register:memory"
+    ],
+    "service_calls": [
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "ctx.skills()",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "memory_remember",
+      "memory_recall",
+      "memory_forget",
+      "memory_consolidate",
+      "memory_chat",
+      "memory_sync_chat",
+      "memory_diary",
+      "memory_insights",
+      "memory_timeline",
+      "memory_graph",
+      "memory_daily",
+      "memory_admin",
+      "memory"
+    ],
+    "events_registered": [
+      "agent/inbox/claimed",
+      "session/disposed"
+    ],
+    "invoke": {
+      "attempted_tools": 13,
+      "succeeded_tools": 13,
+      "attempted_events": 2,
+      "succeeded_events": 2,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "memory_remember",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_recall",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_forget",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_consolidate",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_chat",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_sync_chat",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_diary",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_insights",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_timeline",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_graph",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_daily",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_admin",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/inbox/claimed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 3,
+      "events": 2,
+      "tools": 13,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 91
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 13,
+      "tools_succeeded": 13,
+      "events_attempted": 2,
+      "events_succeeded": 2
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-core",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-core/config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-core/graph.html",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-core/jobs.log",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-core/jobs.log",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-core/memes-site.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-core/memes-site.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-core/memory.db",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-core/memory.db",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-core/memory.db-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-core/memory.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-core/memory.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-core/memory.db-wal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-core/memory.db-wal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-core/memory.md",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-memcore@0.3.6 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T07:44:21.714Z"
+  }
+}

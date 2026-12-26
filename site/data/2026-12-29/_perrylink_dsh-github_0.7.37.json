@@ -1,0 +1,309 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T08:13:58.617Z",
+  "package": "@perrylink/dsh-github",
+  "version": "0.7.37",
+  "spec": "@perrylink/dsh-github@0.7.37",
+  "tarball_sha256": "f80394b80d8b9bc0333899c46ba8106187865591186a0da793354cbaad2be299",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-client-ui-plugin-manager",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-jobs",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-subagent",
+      "@deepseek-ai/dsh-tool-jobs",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "@deepseek-ai/dsh-tools",
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-credentials"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-client-ui-plugin-manager",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-jobs",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-subagent",
+      "@deepseek-ai/dsh-tool-jobs",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-launch-environment",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-util-time",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-agent-presets",
+      "@deepseek-ai/dsh-session-query",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-session-projection-cache",
+      "@deepseek-ai/dsh-permission-presets",
+      "@deepseek-ai/dsh-agent-preset-registry",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/dsh-output-retention",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/dsh-atomic-write",
+      "@deepseek-ai/dsh-tool-todo",
+      "@deepseek-ai/dsh-session-store",
+      "@deepseek-ai/dsh-session-title",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-shell",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-subprocess",
+      "@deepseek-ai/dsh-http-proxy"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": false,
+    "injects": [],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "TypeError: Cannot read properties of undefined (reading 'replace')"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": false,
+    "tools_registered": [],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "TypeError: Cannot read properties of undefined (reading 'replace')"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": false,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 0,
+      "errors": 1
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 0,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 122
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": false,
+      "reason": "TypeError: Cannot read properties of undefined (reading 'replace')"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "TypeError: Cannot read properties of undefined (reading 'replace')"
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @perrylink/dsh-github@0.7.37 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T08:13:30.430Z"
+  }
+}

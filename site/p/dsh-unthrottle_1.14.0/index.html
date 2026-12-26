@@ -20,8 +20,8 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 </head><body>
 <nav><a href="/dsh-observed/">dsh-observed</a> · <a href="/dsh-observed/leaderboard/">coverage index</a> · <a href="/dsh-observed/diff/">version diffs</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">trust model</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">reproduce a row</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/issues/new?template=evidence-dispute.yml">dispute a row</a></nav>
 <h1>dsh-unthrottle@1.14.0</h1>
-<p>Evidence generated 2026-12-26T02:25:10.233Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>5042e693624b25bbca50e795615bd28ccb1aba4f55b30871878b6591935e28c1</code></p>
-<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>29030e2753f85ee247b9e684ff4584ec103ea7f1</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T02:25:02.466Z</code></p>
+<p>Evidence generated 2026-12-26T08:06:23.133Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>5042e693624b25bbca50e795615bd28ccb1aba4f55b30871878b6591935e28c1</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>3464c5c8c50c45ab4e2106dc47fae034e8270dd0</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T08:06:14.915Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/abo-providers.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/abo-providers.json</code></td><td>1</td><td>plugin</td></tr>
@@ -43,7 +43,7 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>network_attempt</td><td><code>127.0.0.1:11434</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>network_attempt</td><td><code>127.0.0.1:1234</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>network_attempt</td><td><code>127.0.0.1:1234</code></td><td>1</td><td>plugin</td></tr></table>
-<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected; of those, opened by plugin code: 0.
 Network attempts observed: 2 (target classes: localhost=2).</p>
 <p>Registered tools: <code>unthrottle_status</code> · events: <code>credentials/record-updated</code> <code>credentials/reference-updated</code> <code>llm/adapters-updated</code> <code>agent/request-error</code></p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
@@ -58,6 +58,6 @@ Network attempts observed: 2 (target classes: localhost=2).</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-unthrottle@1.14.0 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/dsh-observed/data/2026-12-28/dsh-unthrottle_1.14.0.json"><code>dsh-unthrottle_1.14.0.json</code></a></p></section>
+<p>Raw evidence: <a href="/dsh-observed/data/2026-12-29/dsh-unthrottle_1.14.0.json"><code>dsh-unthrottle_1.14.0.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT. · <a href="https://github.com/NimRTC/dsh-observed">GitHub</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">Trust</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">Reproducibility</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">Disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/ERRATA.md">Errata</a></p></footer>
 </body></html>

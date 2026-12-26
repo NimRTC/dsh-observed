@@ -1,0 +1,603 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T07:27:28.938Z",
+  "package": "dsh-pdf-workbench",
+  "version": "2.2.2",
+  "spec": "dsh-pdf-workbench@2.2.2",
+  "tarball_sha256": "27629e4f326fb535dc18a8cf3e1cc4631d93f92e5c7e765688a34e49d368b365",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "@deepseek-ai/cordis",
+      "left the reader",
+      "unreadable",
+      "react",
+      "react-dom",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "never injected",
+      "not building",
+      "the\n * turn never ran",
+      "{}",
+      "this package shape is unsupported"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "left the reader": false,
+      "unreadable": true,
+      "react": true,
+      "react-dom": true,
+      "never injected": false,
+      "not building": false,
+      "the\n * turn never ran": false,
+      "{}": false,
+      "this package shape is unsupported": false
+    },
+    "extra_specs": [
+      "left the reader",
+      "unreadable",
+      "react",
+      "react-dom",
+      "never injected",
+      "not building",
+      "the\n * turn never ran",
+      "{}",
+      "this package shape is unsupported"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": false,
+    "injects": [],
+    "events": [
+      "agent/created",
+      "agent/disposed",
+      "session/event"
+    ],
+    "tools": [],
+    "registrations": [
+      "ctx.provide:pdfdesk"
+    ],
+    "service_calls": [
+      "systemPrompt.section",
+      "ctx.webServer()",
+      "tools.include",
+      "agents.list",
+      "agents.list()"
+    ],
+    "preload_attribution": {
+      "actions": 9,
+      "attributed": 9,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/pending.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readFileEntries (file:///tmp/pkg/src/host/stores/pending.js:81:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/general/sessions.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readFileEntries (file:///tmp/pkg/src/host/stores/general.js:87:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/general/documents.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readSessions (file:///tmp/pkg/src/host/stores/general-documents.js:130:22)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/general/attachment-settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at GeneralAttachmentSettingsStore.load (file:///tmp/pkg/src/host/stores/general-attachment-settings.js:83:33)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/links.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readLinkFile (file:///tmp/pkg/src/host/stores/links.js:97:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/pressure.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at PressureStore.load (file:///tmp/pkg/src/host/pressure.js:74:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/shelves.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ShelfGroups.load (file:///tmp/pkg/src/host/stores/shelves.js:50:33)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/libraries.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at LibrariesStore.load (file:///tmp/pkg/src/host/libraries.js:122:33)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readState (file:///tmp/pkg/src/host/stores/state.js:175:24)"
+        }
+      ]
+    },
+    "errors": [
+      "TypeError: function is not iterable (cannot read property Symbol(Symbol.iterator))"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": false,
+    "tools_registered": [],
+    "events_registered": [
+      "agent/created",
+      "agent/disposed",
+      "session/event"
+    ],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 9,
+      "attributed": 9,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/pending.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readFileEntries (file:///tmp/pkg/src/host/stores/pending.js:81:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/general/sessions.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readFileEntries (file:///tmp/pkg/src/host/stores/general.js:87:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/general/documents.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readSessions (file:///tmp/pkg/src/host/stores/general-documents.js:130:22)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/general/attachment-settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at GeneralAttachmentSettingsStore.load (file:///tmp/pkg/src/host/stores/general-attachment-settings.js:83:33)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/links.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readLinkFile (file:///tmp/pkg/src/host/stores/links.js:97:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/pressure.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at PressureStore.load (file:///tmp/pkg/src/host/pressure.js:74:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/shelves.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ShelfGroups.load (file:///tmp/pkg/src/host/stores/shelves.js:50:33)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/libraries.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at LibrariesStore.load (file:///tmp/pkg/src/host/libraries.js:122:33)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/pdfdesk/state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readState (file:///tmp/pkg/src/host/stores/state.js:175:24)"
+        }
+      ]
+    },
+    "errors": [
+      "TypeError: function is not iterable (cannot read property Symbol(Symbol.iterator))"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": false,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 3,
+      "tools": 0,
+      "errors": 1
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 9,
+      "attributed": 9
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 452
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": false,
+      "reason": "TypeError: function is not iterable (cannot read property Symbol(Symbol.iterator))"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "TypeError: function is not iterable (cannot read property Symbol(Symbol.iterator))"
+    }
+  ],
+  "observations": [
+    {
+      "kind": "exec",
+      "phase": "load",
+      "path": "/usr/bin/python",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "exec",
+      "phase": "invoke",
+      "path": "/usr/bin/python",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/pdfdesk/general/attachment-settings.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/pdfdesk/general/attachment-settings.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/pdfdesk/general/documents.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/pdfdesk/general/documents.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/pdfdesk/general/sessions.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/pdfdesk/general/sessions.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/pdfdesk/libraries.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/pdfdesk/libraries.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/pdfdesk/links.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/pdfdesk/links.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/pdfdesk/pending.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/pdfdesk/pending.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/pdfdesk/pressure.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/pdfdesk/pressure.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/pdfdesk/shelves.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/pdfdesk/shelves.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/pdfdesk/state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/pdfdesk/state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/pdfdesk/typeset.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/pdfdesk/typeset.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/bin/pybuilddir.txt",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/bin/pybuilddir.txt",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/bin/pyvenv.cfg",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/bin/pyvenv.cfg",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/pyvenv.cfg",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/pyvenv.cfg",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/share/locale/locale.alias",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/share/locale/locale.alias",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [
+      "/usr/bin/python"
+    ],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-pdf-workbench@2.2.2 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T07:27:20.906Z"
+  }
+}

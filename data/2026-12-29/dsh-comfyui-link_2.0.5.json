@@ -1,0 +1,370 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T08:10:20.799Z",
+  "package": "dsh-comfyui-link",
+  "version": "2.0.5",
+  "spec": "dsh-comfyui-link@2.0.5",
+  "tarball_sha256": "5f1a320460c527d88a6a9305bbc866c32b1b0886fbd481343cd94e303306bd60",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "connection"
+    ],
+    "events": [],
+    "tools": [
+      "comfy_status",
+      "comfy_models",
+      "comfy_capabilities",
+      "comfy_node",
+      "comfy_run",
+      "comfy_result",
+      "comfy_control",
+      "comfy_review",
+      "comfy_upscale",
+      "comfy_lora_doc",
+      "comfy_inspect",
+      "comfy_learn",
+      "comfy_workflow_recommend",
+      "comfy_workflow_validate",
+      "comfy_workflow_repair",
+      "comfy_prompt"
+    ],
+    "registrations": [
+      "tools.register:comfy_status",
+      "tools.register:comfy_models",
+      "tools.register:comfy_capabilities",
+      "tools.register:comfy_node",
+      "tools.register:comfy_run",
+      "tools.register:comfy_result",
+      "tools.register:comfy_control",
+      "tools.register:comfy_review",
+      "tools.register:comfy_upscale",
+      "tools.register:comfy_lora_doc",
+      "tools.register:comfy_inspect",
+      "tools.register:comfy_learn",
+      "tools.register:comfy_workflow_recommend",
+      "tools.register:comfy_workflow_validate",
+      "tools.register:comfy_workflow_repair",
+      "tools.register:comfy_prompt"
+    ],
+    "service_calls": [
+      "ctx.dshHomePath()",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "comfy_status",
+      "comfy_models",
+      "comfy_capabilities",
+      "comfy_node",
+      "comfy_run",
+      "comfy_result",
+      "comfy_control",
+      "comfy_review",
+      "comfy_upscale",
+      "comfy_lora_doc",
+      "comfy_inspect",
+      "comfy_learn",
+      "comfy_workflow_recommend",
+      "comfy_workflow_validate",
+      "comfy_workflow_repair",
+      "comfy_prompt"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 16,
+      "succeeded_tools": 2,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "comfy_status",
+          "ok": false,
+          "error": "The \"signals[0]\" argument must be an instance of AbortSignal. Received function function stub() { return fn; }"
+        },
+        {
+          "kind": "tool",
+          "name": "comfy_models",
+          "ok": false,
+          "error": "The \"signals[0]\" argument must be an instance of AbortSignal. Received function function stub() { return fn; }"
+        },
+        {
+          "kind": "tool",
+          "name": "comfy_capabilities",
+          "ok": false,
+          "error": "必须给 task（任务描述或关键词）。"
+        },
+        {
+          "kind": "tool",
+          "name": "comfy_node",
+          "ok": false,
+          "error": "The \"signals[0]\" argument must be an instance of AbortSignal. Received function function stub() { return fn; }"
+        },
+        {
+          "kind": "tool",
+          "name": "comfy_run",
+          "ok": false,
+          "error": "mode=\"template\" 时必须给 prompt（正面提示词）"
+        },
+        {
+          "kind": "tool",
+          "name": "comfy_result",
+          "ok": false,
+          "error": "The \"signals[0]\" argument must be an instance of AbortSignal. Received function function stub() { return fn; }"
+        },
+        {
+          "kind": "tool",
+          "name": "comfy_control",
+          "ok": false,
+          "error": "不认识的 action \"undefined\""
+        },
+        {
+          "kind": "tool",
+          "name": "comfy_review",
+          "ok": false,
+          "error": "审图功能没开启，请在插件设置页把「review」开关打开。"
+        },
+        {
+          "kind": "tool",
+          "name": "comfy_upscale",
+          "ok": false,
+          "error": "放大功能没开启，请在插件设置页把「upscale」开关打开。"
+        },
+        {
+          "kind": "tool",
+          "name": "comfy_lora_doc",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "comfy_inspect",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "comfy_learn",
+          "ok": false,
+          "error": "不认识的 action \"undefined\"，只能是 learn / recall / list / get / feedback"
+        },
+        {
+          "kind": "tool",
+          "name": "comfy_workflow_recommend",
+          "ok": false,
+          "error": "必须给 task（绘图需求描述）"
+        },
+        {
+          "kind": "tool",
+          "name": "comfy_workflow_validate",
+          "ok": false,
+          "error": "必须给 graph 或 workflow_id（二选一）"
+        },
+        {
+          "kind": "tool",
+          "name": "comfy_workflow_repair",
+          "ok": false,
+          "error": "必须给 graph（API 格式工作流）"
+        },
+        {
+          "kind": "tool",
+          "name": "comfy_prompt",
+          "ok": false,
+          "error": "必须给 text（自然语言绘图需求）"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 0,
+      "tools": 16,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 132
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 16,
+      "tools_succeeded": 2,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-comfyui-link@2.0.5 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T08:10:18.700Z"
+  }
+}

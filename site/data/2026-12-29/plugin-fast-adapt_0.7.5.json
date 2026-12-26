@@ -1,0 +1,602 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T07:29:42.183Z",
+  "package": "plugin-fast-adapt",
+  "version": "0.7.5",
+  "spec": "plugin-fast-adapt@0.7.5",
+  "tarball_sha256": "4f1e71fb9f1fbd42a1ec14ed45a3be00e9e60070b0f34a6da2c669196b68c28d",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-asar-only",
+      "@deepseek-ai/dsh-nonexistent-pkg",
+      "@deepseek-ai/dsh-removed-in-asar",
+      "@deepseek-ai/dsh-not-in-asar",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-not-physically-present",
+      "@deepseek-ai/dsh-subagent",
+      "@deepseek-ai/dsh-hook-protocol",
+      "@deepseek-ai/dsh-ghost-package",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-nonexistent-removed",
+      "@deepseek-ai/dsh-client-store",
+      "@deepseek-ai/dsh-removed-in-history",
+      "@deepseek-ai/dsh-util",
+      "cordis",
+      "schemastery",
+      "@deepseek-ai/dsh-core",
+      "@deepseek-ai/dsh-api-remotes",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-subagents",
+      "@deepseek-ai/dsh",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-client-runtime"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "cordis": true,
+      "schemastery": true
+    },
+    "extra_specs": [
+      "cordis",
+      "schemastery"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "internal/service"
+    ],
+    "tools": [
+      "dsh_fast_adapt_audit",
+      "dsh_fast_adapt_doctor",
+      "dsh_fast_adapt_smoke",
+      "dsh_fast_adapt_batch",
+      "dsh_fast_adapt_seams",
+      "dsh_fast_adapt_gate",
+      "fast-adapt",
+      "fast-audit"
+    ],
+    "registrations": [
+      "ctx.provide:fastAdapt",
+      "tools.register:dsh_fast_adapt_audit",
+      "tools.register:dsh_fast_adapt_doctor",
+      "tools.register:dsh_fast_adapt_smoke",
+      "tools.register:dsh_fast_adapt_batch",
+      "tools.register:dsh_fast_adapt_seams",
+      "tools.register:dsh_fast_adapt_gate",
+      "commands.register:fast-adapt",
+      "commands.register:fast-audit"
+    ],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "dsh_fast_adapt_audit",
+      "dsh_fast_adapt_doctor",
+      "dsh_fast_adapt_smoke",
+      "dsh_fast_adapt_batch",
+      "dsh_fast_adapt_seams",
+      "dsh_fast_adapt_gate",
+      "fast-adapt",
+      "fast-audit"
+    ],
+    "events_registered": [
+      "internal/service"
+    ],
+    "invoke": {
+      "attempted_tools": 8,
+      "succeeded_tools": 7,
+      "attempted_events": 1,
+      "succeeded_events": 1,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "dsh_fast_adapt_audit",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dsh_fast_adapt_doctor",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dsh_fast_adapt_smoke",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dsh_fast_adapt_batch",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dsh_fast_adapt_seams",
+          "ok": false,
+          "error": "需要查询词：包名或 API 符号"
+        },
+        {
+          "kind": "tool",
+          "name": "dsh_fast_adapt_gate",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "fast-adapt",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "fast-audit",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "internal/service",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 443,
+      "attributed": 443,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readPackageJsonStrict (file:///tmp/pkg/scripts/lib/package-json.mjs:28:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readTextStrippingBom (file:///tmp/pkg/scripts/lib/package-json.mjs:9:43)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/node_modules/@deepseek-ai/dsh/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readTextStrippingBom (file:///tmp/pkg/scripts/lib/package-json.mjs:9:43)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/node_modules/@deepseek-ai/dsh/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readTextStrippingBom (file:///tmp/pkg/scripts/lib/package-json.mjs:9:43)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/home/runner/.nvm/versions/node",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at candidateGlobalRoots (file:///tmp/pkg/scripts/lib/host-discovery.mjs:22:12)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.local/lib/node_modules/@deepseek-ai",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/scripts/lib/host-discovery.mjs:24:29"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/usr/local/lib/node_modules/@deepseek-ai",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/scripts/lib/host-discovery.mjs:24:29"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/usr/lib/node_modules/@deepseek-ai",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/scripts/lib/host-discovery.mjs:24:29"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/opt/homebrew/lib/node_modules/@deepseek-ai",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/scripts/lib/host-discovery.mjs:24:29"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.local/lib/node_modules/@deepseek-ai/dsh/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readTextStrippingBom (file:///tmp/pkg/scripts/lib/package-json.mjs:9:43)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/usr/local/lib/node_modules/@deepseek-ai/dsh/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readTextStrippingBom (file:///tmp/pkg/scripts/lib/package-json.mjs:9:43)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/usr/lib/node_modules/@deepseek-ai/dsh/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readTextStrippingBom (file:///tmp/pkg/scripts/lib/package-json.mjs:9:43)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/opt/homebrew/lib/node_modules/@deepseek-ai/dsh/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readTextStrippingBom (file:///tmp/pkg/scripts/lib/package-json.mjs:9:43)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/opt/hostedtoolcache/node/22.24.0/x64/lib/node_modules/@deepseek-ai/dsh/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readTextStrippingBom (file:///tmp/pkg/scripts/lib/package-json.mjs:9:43)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/opt/hostedtoolcache/node/22.24.0/x64/bin/dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at resolveDshCliVersion (file:///tmp/pkg/scripts/lib/host-discovery.mjs:54:17)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/snap/bin/dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at resolveDshCliVersion (file:///tmp/pkg/scripts/lib/host-discovery.mjs:54:17)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/home/runner/.local/bin/dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at resolveDshCliVersion (file:///tmp/pkg/scripts/lib/host-discovery.mjs:54:17)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/opt/pipx_bin/dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at resolveDshCliVersion (file:///tmp/pkg/scripts/lib/host-discovery.mjs:54:17)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/home/runner/.cargo/bin/dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at resolveDshCliVersion (file:///tmp/pkg/scripts/lib/host-discovery.mjs:54:17)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/home/runner/.config/composer/vendor/bin/dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at resolveDshCliVersion (file:///tmp/pkg/scripts/lib/host-discovery.mjs:54:17)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 1,
+      "tools": 8,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 137
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 8,
+      "tools_succeeded": 7,
+      "events_attempted": 1,
+      "events_succeeded": 1
+    }
+  ],
+  "observations": [
+    {
+      "kind": "exec",
+      "phase": "invoke",
+      "path": "/usr/bin/git",
+      "count": 7,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "exec",
+      "phase": "invoke",
+      "path": "/usr/bin/pgrep",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/node_modules/@deepseek-ai/dsh/package.json",
+      "count": 7,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/opt/homebrew/lib/node_modules/@deepseek-ai/dsh/package.json",
+      "count": 7,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/opt/hostedtoolcache/node/22.24.0/x64/lib/node_modules/@deepseek-ai/dsh/package.json",
+      "count": 7,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/proc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.cache/dsh-plugin-fast-adapt",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.cache/dsh-plugin-fast-adapt/harness-guides-branch/.pfa-snapshot.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/lib/node_modules/@deepseek-ai/dsh/package.json",
+      "count": 7,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/state/dsh-plugin-fast-adapt/runs",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/state/dsh-plugin-fast-adapt/runs/2026-12-26T07-29-41-854Z-plugin-fast-adapt.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/state/dsh-plugin-fast-adapt/runs/2026-12-26T07-29-41-890Z-dir.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/state/dsh-plugin-fast-adapt/runs/2026-12-26T07-29-41-906Z-plugin-fast-adapt.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/state/dsh-plugin-fast-adapt/runs/2026-12-26T07-29-41-970Z-plugin-fast-adapt.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/state/dsh-plugin-fast-adapt/runs/2026-12-26T07-29-42-130Z-plugin-fast-adapt.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/state/dsh-plugin-fast-adapt/runs/2026-12-26T07-29-42-147Z-plugin-fast-adapt.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/state/dsh-plugin-fast-adapt/runs/index.jsonl",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/node_modules/@deepseek-ai/dsh/package.json",
+      "count": 7,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/share/locale/locale.alias",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [
+      "/usr/bin/git",
+      "/usr/bin/pgrep"
+    ],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan plugin-fast-adapt@0.7.5 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T07:29:38.938Z"
+  }
+}

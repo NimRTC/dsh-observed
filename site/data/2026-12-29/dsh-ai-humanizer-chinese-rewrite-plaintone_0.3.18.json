@@ -1,0 +1,338 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T07:37:08.880Z",
+  "package": "dsh-ai-humanizer-chinese-rewrite-plaintone",
+  "version": "0.3.18",
+  "spec": "dsh-ai-humanizer-chinese-rewrite-plaintone@0.3.18",
+  "tarball_sha256": "aeb4a96a4f196033931f4a20b25af7aff00c0b80eb49934b7b08d75a564d0af1",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "{@link http:",
+      "react"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "{@link http:": false,
+      "react": true
+    },
+    "extra_specs": [
+      "{@link http:",
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "llm",
+      "agentDefaultModel",
+      "tools",
+      "skills",
+      "webServer",
+      "connection",
+      "sessions",
+      "fs"
+    ],
+    "events": [],
+    "tools": [
+      "plaintone_scan_ai_tone",
+      "plaintone_rewrite_document",
+      "plaintone_get_rewrite_batch",
+      "plaintone_submit_rewrites",
+      "plaintone_review_full_text",
+      "plaintone_suggest_sentences",
+      "plaintone_export_rewrite",
+      "plaintone_voice_samples",
+      "plaintone_list_tone_rules"
+    ],
+    "registrations": [
+      "tools.register:plaintone_scan_ai_tone",
+      "tools.register:plaintone_rewrite_document",
+      "tools.register:plaintone_get_rewrite_batch",
+      "tools.register:plaintone_submit_rewrites",
+      "tools.register:plaintone_review_full_text",
+      "tools.register:plaintone_suggest_sentences",
+      "tools.register:plaintone_export_rewrite",
+      "tools.register:plaintone_voice_samples",
+      "tools.register:plaintone_list_tone_rules"
+    ],
+    "service_calls": [
+      "skills.registerProvider",
+      "ctx.command()",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "plaintone_scan_ai_tone",
+      "plaintone_rewrite_document",
+      "plaintone_get_rewrite_batch",
+      "plaintone_submit_rewrites",
+      "plaintone_review_full_text",
+      "plaintone_suggest_sentences",
+      "plaintone_export_rewrite",
+      "plaintone_voice_samples",
+      "plaintone_list_tone_rules"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 9,
+      "succeeded_tools": 1,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "plaintone_scan_ai_tone",
+          "ok": false,
+          "error": "BAD_INPUT: 需要 path（本机文件路径，支持 .docx .md .txt）或 text。"
+        },
+        {
+          "kind": "tool",
+          "name": "plaintone_rewrite_document",
+          "ok": false,
+          "error": "BAD_INPUT: 需要 path（本机文件路径，支持 .docx .md .txt）、text 或 job_id。"
+        },
+        {
+          "kind": "tool",
+          "name": "plaintone_get_rewrite_batch",
+          "ok": false,
+          "error": "UNKNOWN_JOB: 还没有检查过稿件，请先检查一份。"
+        },
+        {
+          "kind": "tool",
+          "name": "plaintone_submit_rewrites",
+          "ok": false,
+          "error": "✖ Invalid input: expected string, received undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "plaintone_review_full_text",
+          "ok": false,
+          "error": "✖ Invalid input: expected string, received undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "plaintone_suggest_sentences",
+          "ok": false,
+          "error": "✖ Invalid input: expected string, received undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "plaintone_export_rewrite",
+          "ok": false,
+          "error": "✖ Invalid input: expected string, received undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "plaintone_voice_samples",
+          "ok": false,
+          "error": "✖ Invalid option: expected one of \"add\"|\"list\"|\"remove\""
+        },
+        {
+          "kind": "tool",
+          "name": "plaintone_list_tone_rules",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 8,
+      "events": 0,
+      "tools": 9,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 353
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 9,
+      "tools_succeeded": 1,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.plaintone/jobs",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.plaintone/jobs/.probe-5-4f01",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.plaintone/jobs/pending",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-ai-humanizer-chinese-rewrite-plaintone@0.3.18 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T07:37:05.591Z"
+  }
+}

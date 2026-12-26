@@ -1,0 +1,299 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T07:14:32.401Z",
+  "package": "dsh-memento",
+  "version": "0.6.9",
+  "spec": "dsh-memento@0.6.9",
+  "tarball_sha256": "f2b29021096e3e755f02524ee21ba43f85677b69b15f846c0db7cde1aee30eb6",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-user-approval"
+    ],
+    "installed": true,
+    "exit": 1,
+    "reason": "npm error notarget In most cases you or one of your dependencies are requesting | npm error notarget a package version that doesn't exist. | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-26T07_14_16_640Z-debug-0.log | recovered via per-spec fallback",
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "core_per_spec": {
+      "@deepseek-ai/cordis@^4.0.3 || ~4.2.0-alpha.3 || ~4.2.2-alpha.3": true,
+      "@deepseek-ai/dsh-session@>=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0": true,
+      "@deepseek-ai/dsh-settings@>=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0": false,
+      "@deepseek-ai/dsh-tools@>=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0": true,
+      "@deepseek-ai/schemastery@^3.18.3 || ~3.20.0-alpha.3 || ~3.20.2-alpha.3": true,
+      "@deepseek-ai/cordis-plugin-loader@~1.2.2-alpha.4": true,
+      "@deepseek-ai/cordis-plugin-include@~1.2.2-alpha.4": true,
+      "@deepseek-ai/dsh-scope@0.2.3-alpha.3": true,
+      "@deepseek-ai/dsh-llm@0.4.0-alpha.2": false,
+      "@deepseek-ai/dsh-brand@0.4.0-alpha.2": true,
+      "@deepseek-ai/dsh-invariants@0.2.0-rc.2": true,
+      "@deepseek-ai/dsh-agent@0.4.0-alpha.2": true,
+      "@deepseek-ai/dsh-code-runtime@^0.1.5-rc.3": true,
+      "@deepseek-ai/dsh-system-prompt@0.4.0-alpha.2": true,
+      "@deepseek-ai/dsh-user-approval@0.4.0-alpha.2": true,
+      "@deepseek-ai/dsh-sandbox@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-ptc-runtime@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-sandbox-policy@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-working-directory@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-error@0.4.0-alpha.2": true,
+      "@deepseek-ai/dsh-workspace@0.4.0-alpha.2": true,
+      "@deepseek-ai/dsh-util-values@0.4.0-alpha.2": true,
+      "@deepseek-ai/dsh-session-data@0.4.0-alpha.2": true,
+      "@deepseek-ai/dsh-typert-protocol@0.4.0-alpha.2": true,
+      "@deepseek-ai/dsh-session-projection@0.4.0-alpha.2": true,
+      "@deepseek-ai/dsh-fs@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-storage@0.4.0-alpha.2": true,
+      "@deepseek-ai/dsh-storage-domain@0.4.0-alpha.2": true,
+      "@deepseek-ai/dsh-session-persistence@0.4.0-alpha.2": true,
+      "@deepseek-ai/dsh-timeout@0.4.0-alpha.2": true
+    },
+    "core_fallback": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": false,
+    "apply_found": false,
+    "completed": false,
+    "injects": [],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-settings' imported from /tmp/pkg/index.mjs"
+    ]
+  },
+  "l2": {
+    "import_ok": false,
+    "apply_found": false,
+    "completed": false,
+    "tools_registered": [],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-settings' imported from /tmp/pkg/index.mjs"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 1,
+    "completed": false,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": false,
+      "import_ok": false,
+      "apply_found": false,
+      "injects": 0,
+      "events": 0,
+      "tools": 0,
+      "errors": 1
+    },
+    "preload": {
+      "completed": false,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 1,
+      "duration_ms": 164,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-settings' imported from /tmp/pkg/index.mjs"
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 1,
+      "level": "L1",
+      "apply_found": false,
+      "completed": false,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-settings' imported from /tmp/pkg/index.mjs"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 1,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 1,
+      "level": "L2",
+      "apply_found": false,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-settings' imported from /tmp/pkg/index.mjs"
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": false,
+    "levels_reached": [],
+    "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-settings' imported from /tmp/pkg/index.mjs; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-settings' imported from /tmp/pkg/index.mjs",
+    "not_covered_cause": "undeclared_host_dep",
+    "missing_packages": [
+      "@deepseek-ai/dsh-settings"
+    ],
+    "host_dep_declaration": {
+      "@deepseek-ai/dsh-settings": "peer"
+    }
+  },
+  "reproduce": "dsh-observed scan dsh-memento@0.6.9 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T07:14:02.954Z"
+  }
+}

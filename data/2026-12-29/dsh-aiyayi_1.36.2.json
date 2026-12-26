@@ -1,0 +1,354 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T07:03:56.172Z",
+  "package": "dsh-aiyayi",
+  "version": "1.36.2",
+  "spec": "dsh-aiyayi@1.36.2",
+  "tarball_sha256": "2fcd640473f3329040e445cb2a187326ac08980b16de9bfd1009153754485df1",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-settings"
+    ],
+    "discovered": [
+      "child_process",
+      "fs",
+      "path",
+      "react",
+      "@deepseek-ai/dsh-llm",
+      "@larksuiteoapi/node-sdk",
+      "http",
+      "https",
+      "zlib",
+      "onnxruntime-web"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "child_process": true,
+      "fs": true,
+      "path": true,
+      "react": true,
+      "@larksuiteoapi/node-sdk": true,
+      "http": true,
+      "https": true,
+      "zlib": true,
+      "onnxruntime-web": true
+    },
+    "extra_specs": [
+      "child_process",
+      "fs",
+      "path",
+      "react",
+      "@larksuiteoapi/node-sdk",
+      "http",
+      "https",
+      "zlib",
+      "onnxruntime-web"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "connection",
+      "webServer",
+      "connection"
+    ],
+    "events": [],
+    "tools": [
+      "remember",
+      "recall",
+      "memory_organize",
+      "memory_location",
+      "memory_relocate",
+      "engine_whoami"
+    ],
+    "registrations": [
+      "tools.register:remember",
+      "tools.register:recall",
+      "tools.register:memory_organize",
+      "tools.register:memory_location",
+      "tools.register:memory_relocate",
+      "tools.register:engine_whoami"
+    ],
+    "service_calls": [
+      "ctx.systemPrompt()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "inject: scope.connection.fetch.register is not a function",
+      "inject: scope.connection.fetch.register is not a function"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "remember",
+      "recall",
+      "memory_organize",
+      "memory_location",
+      "memory_relocate",
+      "engine_whoami"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 6,
+      "succeeded_tools": 3,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "remember",
+          "ok": false,
+          "error": "remember 需要一条非空的 content"
+        },
+        {
+          "kind": "tool",
+          "name": "recall",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_organize",
+          "ok": false,
+          "error": "未知的 action \"\"，可用：tree / read / move / index / forget / edit / rules-edit / rules-forget / index-check / index-edit / suggest-path / read-docs / write-docs / clean / schema / baks / check / check-docs / graft / sanitize / size / batch-delete / annotate / triage / session-tail"
+        },
+        {
+          "kind": "tool",
+          "name": "memory_location",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_relocate",
+          "ok": false,
+          "error": "memory_relocate 是写操作（会改记忆位置、会动文件系统）：确认要对用户说明，并显式传 confirm: true 再调；只想先看计划就传 dryRun: true（不需要 confirm）。"
+        },
+        {
+          "kind": "tool",
+          "name": "engine_whoami",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "inject: scope.connection.fetch.register is not a function",
+      "inject: scope.connection.fetch.register is not a function"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 3,
+      "events": 0,
+      "tools": 6,
+      "errors": 2
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 104
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true,
+      "reason": "inject: scope.connection.fetch.register is not a function"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 6,
+      "tools_succeeded": 3,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "inject: scope.connection.fetch.register is not a function"
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/aiyayi/logs/recall-usage-runnervmqxpcs.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/aiyayi/memories",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/profiles/web/node_modules/.self-boot-model.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/profiles/web/node_modules/.self-boot-model.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-aiyayi@1.36.2 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T07:03:24.597Z"
+  }
+}

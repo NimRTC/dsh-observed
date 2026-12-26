@@ -1,0 +1,441 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T07:47:43.547Z",
+  "package": "dsh-watch-together",
+  "version": "0.3.9",
+  "spec": "dsh-watch-together@0.3.9",
+  "tarball_sha256": "f85e42ce75f2b9d86d63e935d0371d110ec05b8c317c06ff486e131117f49409",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "dsh-video-storyboard"
+    ],
+    "host_packages": [
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-typert-protocol"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer"
+    ],
+    "events": [
+      "session/event",
+      "webserver/index-inject"
+    ],
+    "tools": [
+      "watch_together",
+      "watch_together_settings"
+    ],
+    "registrations": [
+      "tools.register:watch_together",
+      "tools.register:watch_together_settings"
+    ],
+    "service_calls": [
+      "webServer.register",
+      "webServer.getOrigin"
+    ],
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async loadDefineTool (file:///tmp/pkg/src/index.js:37:17)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/watch-settings-token",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at settingsToken (file:///tmp/pkg/src/settings/token.js:30:5)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "watch_together",
+      "watch_together_settings"
+    ],
+    "events_registered": [
+      "session/event",
+      "webserver/index-inject"
+    ],
+    "invoke": {
+      "attempted_tools": 2,
+      "succeeded_tools": 1,
+      "attempted_events": 2,
+      "succeeded_events": 1,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "watch_together",
+          "ok": false,
+          "error": "invoke-timeout"
+        },
+        {
+          "kind": "tool",
+          "name": "watch_together_settings",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "webserver/index-inject",
+          "ok": false,
+          "error": "table.push is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 13,
+      "attributed": 13,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async loadDefineTool (file:///tmp/pkg/src/index.js:37:17)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.cache/dsh-video-storyboard/position.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBridge (file:///tmp/pkg/src/position-bridge.js:114:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.cache/dsh-video-storyboard/position.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBridge (file:///tmp/pkg/src/position-bridge.js:114:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.cache/dsh-video-storyboard/position.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBridge (file:///tmp/pkg/src/position-bridge.js:114:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.cache/dsh-video-storyboard/position.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBridge (file:///tmp/pkg/src/position-bridge.js:114:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.cache/dsh-video-storyboard/position.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBridge (file:///tmp/pkg/src/position-bridge.js:114:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.cache/dsh-video-storyboard/position.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBridge (file:///tmp/pkg/src/position-bridge.js:114:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.cache/dsh-video-storyboard/position.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBridge (file:///tmp/pkg/src/position-bridge.js:114:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.cache/dsh-video-storyboard/position.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBridge (file:///tmp/pkg/src/position-bridge.js:114:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.cache/dsh-video-storyboard/position.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBridge (file:///tmp/pkg/src/position-bridge.js:114:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.cache/dsh-video-storyboard/position.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBridge (file:///tmp/pkg/src/position-bridge.js:114:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.cache/dsh-video-storyboard/position.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBridge (file:///tmp/pkg/src/position-bridge.js:114:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.cache/dsh-video-storyboard/position.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBridge (file:///tmp/pkg/src/position-bridge.js:114:28)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 2,
+      "tools": 2,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 2,
+      "attributed": 2
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 283
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 2,
+      "tools_succeeded": 1,
+      "events_attempted": 2,
+      "events_succeeded": 1
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.cache/dsh-video-storyboard/chat.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.cache/dsh-video-storyboard/position.json",
+      "count": 12,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/video.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/voice.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/voice.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/watch-settings-token",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/watch-settings-token",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-watch-together@0.3.9 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T07:47:31.392Z"
+  }
+}

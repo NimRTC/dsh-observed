@@ -20,21 +20,21 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 </head><body>
 <nav><a href="/dsh-observed/">dsh-observed</a> · <a href="/dsh-observed/leaderboard/">coverage index</a> · <a href="/dsh-observed/diff/">version diffs</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">trust model</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">reproduce a row</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/issues/new?template=evidence-dispute.yml">dispute a row</a></nav>
 <h1>dsh-cliproxyapi-pro@1.15.0</h1>
-<p>Evidence generated 2026-12-26T02:37:27.045Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>dc6cda0b2ad9b85525a2f7bf5cc5657e42bd3390a640647bca2653b5e9d52274</code></p>
-<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>29030e2753f85ee247b9e684ff4584ec103ea7f1</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T02:37:25.028Z</code></p>
+<p>Evidence generated 2026-12-26T08:19:04.455Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>dc6cda0b2ad9b85525a2f7bf5cc5657e42bd3390a640647bca2653b5e9d52274</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>3464c5c8c50c45ab4e2106dc47fae034e8270dd0</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T08:19:02.383Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-cliproxyapi/model-info.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-cliproxyapi/model-info.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-cliproxyapi/state.json</code></td><td>3</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-cliproxyapi/state.json</code></td><td>18</td><td>plugin</td></tr>
-<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-cliproxyapi/state.json.my3t728j.tmp</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-cliproxyapi/state.json.my3t72mk.tmp</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-cliproxyapi/state.json.my45ee6n.tmp</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-cliproxyapi/state.json.my45eeil.tmp</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-cliproxyapi/update-settings.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/dsh-cliproxyapi/update-settings.json</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>network_attempt</td><td><code>::1:?</code></td><td>9</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>network_attempt</td><td><code>127.0.0.1:0</code></td><td>3</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>network_attempt</td><td><code>127.0.0.1:8317</code></td><td>5</td><td>plugin</td></tr></table>
-<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
+<tr><td>invoke</td><td>network_attempt</td><td><code>::1:?</code></td><td>7</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>network_attempt</td><td><code>127.0.0.1:0</code></td><td>2</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>network_attempt</td><td><code>127.0.0.1:8317</code></td><td>4</td><td>plugin</td></tr></table>
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected; of those, opened by plugin code: 0.
 Network attempts observed: 3 (target classes: localhost=3).</p>
 <p>Registered tools: <code>cpa-status</code> <code>cpa-refresh</code> · events: <code>system-prompt/assemble</code> <code>llm/stream</code> <code>api-session/status</code> <code>agent/status</code> <code>credentials/reference-updated</code></p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
@@ -49,6 +49,6 @@ Network attempts observed: 3 (target classes: localhost=3).</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-cliproxyapi-pro@1.15.0 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/dsh-observed/data/2026-12-28/dsh-cliproxyapi-pro_1.15.0.json"><code>dsh-cliproxyapi-pro_1.15.0.json</code></a></p></section>
+<p>Raw evidence: <a href="/dsh-observed/data/2026-12-29/dsh-cliproxyapi-pro_1.15.0.json"><code>dsh-cliproxyapi-pro_1.15.0.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT. · <a href="https://github.com/NimRTC/dsh-observed">GitHub</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">Trust</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">Reproducibility</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">Disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/ERRATA.md">Errata</a></p></footer>
 </body></html>

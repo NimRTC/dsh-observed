@@ -1,0 +1,661 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T07:01:49.010Z",
+  "package": "dsh-composer-plus",
+  "version": "1.55.0",
+  "spec": "dsh-composer-plus@1.55.0",
+  "tarball_sha256": "884aa3a4fb9fc0396c84054394fc87bd3cc4633e92cd85dda3c575d67588a11e",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "react-dom",
+      " + p.name)\n    const t = setTimeout(() => { if (pending.has(p.id)) { record(p, "
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true,
+      "react-dom": true,
+      " + p.name)\n    const t = setTimeout(() => { if (pending.has(p.id)) { record(p, ": false
+    },
+    "extra_specs": [
+      "react",
+      "react-dom",
+      " + p.name)\n    const t = setTimeout(() => { if (pending.has(p.id)) { record(p, "
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": false,
+    "injects": [
+      "connection",
+      "connection.authentication",
+      "connection",
+      "connection:authentication"
+    ],
+    "events": [
+      "agent/pre-step"
+    ],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 39,
+      "attributed": 39,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/client.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/tether/gateway/server.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/backup.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/pdos/engine/reconciler.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/pdos/engine/leases.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/pdos/domain/records.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/pdos/domain/ids.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/pdos/domain/state.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/pdos/domain/refs.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/merged-worktree-cleanup.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/pdos/store/event-log.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/desktop-request.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/host/services.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/agent-profiles.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/audit-policy.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/profile-schedules.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/diagnostics.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/markup.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/watchers.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        }
+      ]
+    },
+    "errors": [
+      "TypeError: ctx.connection.fetch.register is not a function"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": false,
+    "tools_registered": [],
+    "events_registered": [
+      "agent/pre-step"
+    ],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 39,
+      "attributed": 39,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/client.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/tether/gateway/server.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/backup.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/pdos/engine/reconciler.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/pdos/engine/leases.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/pdos/domain/records.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/pdos/domain/ids.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/pdos/domain/state.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/pdos/domain/refs.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/merged-worktree-cleanup.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/pdos/store/event-log.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/desktop-request.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/host/services.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/agent-profiles.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/audit-policy.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/profile-schedules.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/diagnostics.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/markup.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/watchers.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+        }
+      ]
+    },
+    "errors": [
+      "TypeError: ctx.connection.fetch.register is not a function"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 39,
+    "attributed": 39,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/client.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/tether/gateway/server.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/backup.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/pdos/engine/reconciler.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/pdos/engine/leases.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/pdos/domain/records.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/pdos/domain/ids.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/pdos/domain/state.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/pdos/domain/refs.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/merged-worktree-cleanup.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/pdos/store/event-log.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/desktop-request.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/host/services.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/agent-profiles.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/audit-policy.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/profile-schedules.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/diagnostics.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/markup.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/src/watchers.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at filesHash (file:///tmp/pkg/index.js:776:82)"
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": false,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 4,
+      "events": 1,
+      "tools": 0,
+      "errors": 1
+    },
+    "preload": {
+      "completed": true,
+      "actions": 39,
+      "attributed": 39,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 39,
+      "attributed": 39
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 286
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": false,
+      "reason": "TypeError: ctx.connection.fetch.register is not a function"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 39,
+      "attributed": 39
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "TypeError: ctx.connection.fetch.register is not a function"
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-composer-plus@1.55.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T07:01:45.254Z"
+  }
+}

@@ -20,13 +20,13 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 </head><body>
 <nav><a href="/dsh-observed/">dsh-observed</a> · <a href="/dsh-observed/leaderboard/">coverage index</a> · <a href="/dsh-observed/diff/">version diffs</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">trust model</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">reproduce a row</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/issues/new?template=evidence-dispute.yml">dispute a row</a></nav>
 <h1>@nz_in_dva/dsh-conch@0.4.3</h1>
-<p>Evidence generated 2026-12-26T02:36:34.660Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>01a9b6f3aa14356445d5525ca1d540ee875930787309f785dfd491400606452c</code></p>
-<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>29030e2753f85ee247b9e684ff4584ec103ea7f1</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T02:36:15.728Z</code></p>
+<p>Evidence generated 2026-12-26T08:18:13.536Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>01a9b6f3aa14356445d5525ca1d540ee875930787309f785dfd491400606452c</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>3464c5c8c50c45ab4e2106dc47fae034e8270dd0</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T08:17:56.817Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/agent-relay</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/agent-relay/agent-aliases.json</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/agent-relay/agent-aliases.json</code></td><td>3</td><td>plugin</td></tr>
-<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/agent-relay/agent-aliases.json.be05c91c-fe31-4851-b37a-98bf013b7dbe.tmp</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/agent-relay/agent-aliases.json.9d8f5d3b-b712-4dfe-a887-f04dea3f4b71.tmp</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/agent-relay/agent-relay.sqlite</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/agent-relay/agent-relay.sqlite</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/agent-relay/agent-relay.sqlite-journal</code></td><td>2</td><td>plugin</td></tr>
@@ -38,7 +38,7 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/agent-relay/runtime-lock.sqlite</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/agent-relay/runtime-lock.sqlite-journal</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/agent-relay/runtime-lock.sqlite-journal</code></td><td>1</td><td>plugin</td></tr></table>
-<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected; of those, opened by plugin code: 0.
 Network attempts observed: 0.</p>
 <p>Registered tools: <code>relay_create_session</code> <code>relay_list_sessions</code> <code>relay_inspect</code> <code>relay_subscribe</code> <code>relay_send</code> <code>relay_setup_check</code> <code>relay_setup_install</code> <code>relay_list</code> <code>relay_pause</code> <code>relay_resume</code> <code>relay_stop</code> <code>relay_check</code> <code>relay_batch</code> <code>relay_plan</code> <code>relay_decide</code> <code>relay_mute</code> <code>relay_ping</code> <code>relay_team_config</code> · events: none captured</p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
@@ -53,6 +53,6 @@ Network attempts observed: 0.</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td>TypeError: connection.fetch.register is not a function</td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan @nz_in_dva/dsh-conch@0.4.3 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/dsh-observed/data/2026-12-28/_nz_in_dva_dsh-conch_0.4.3.json"><code>_nz_in_dva_dsh-conch_0.4.3.json</code></a></p></section>
+<p>Raw evidence: <a href="/dsh-observed/data/2026-12-29/_nz_in_dva_dsh-conch_0.4.3.json"><code>_nz_in_dva_dsh-conch_0.4.3.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT. · <a href="https://github.com/NimRTC/dsh-observed">GitHub</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">Trust</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">Reproducibility</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">Disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/ERRATA.md">Errata</a></p></footer>
 </body></html>

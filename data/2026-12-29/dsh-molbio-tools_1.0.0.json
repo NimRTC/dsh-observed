@@ -1,0 +1,932 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T08:11:24.200Z",
+  "package": "dsh-molbio-tools",
+  "version": "1.0.0",
+  "spec": "dsh-molbio-tools@1.0.0",
+  "tarball_sha256": "f813a675874c870b7ff3fdcec0d3021b1ff6cc1c98403723700bd4991d72b479",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/dsh-client-ui-sidebar-right",
+      "@deepseek-ai/dsh-client-connection"
+    ],
+    "discovered": [
+      "the trace no longer holds\n *     the evidence",
+      "react",
+      "the panel is broken",
+      "a comma inside free text",
+      "lib.mjs",
+      "font-metrics.mjs",
+      "svgio.mjs",
+      "${specifier}",
+      "use",
+      "${dependency}",
+      "zone open",
+      "something merely passes through"
+    ],
+    "installed": true,
+    "exit": 1,
+    "reason": "npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-26T08_11_11_530Z-debug-0.log | recovered via per-spec fallback",
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-client-ui-sidebar-right",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include"
+    ],
+    "core_per_spec": {
+      "@deepseek-ai/dsh-client-ui-sidebar-right@*": true,
+      "@deepseek-ai/dsh-client-connection@*": false,
+      "@deepseek-ai/cordis@^4.0.2": true,
+      "@deepseek-ai/dsh-invariants@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-host-webserver@^0.0.1-rc.1": true,
+      "@deepseek-ai/cordis-plugin-loader@~1.2.1": true,
+      "@deepseek-ai/cordis-plugin-include@~1.2.1": true
+    },
+    "core_fallback": true,
+    "extra_results": {
+      "the trace no longer holds\n *     the evidence": false,
+      "react": true,
+      "the panel is broken": false,
+      "a comma inside free text": false,
+      "lib.mjs": false,
+      "font-metrics.mjs": false,
+      "svgio.mjs": false,
+      "${specifier}": false,
+      "use": true,
+      "${dependency}": false,
+      "zone open": false,
+      "something merely passes through": false
+    },
+    "extra_specs": [
+      "the trace no longer holds\n *     the evidence",
+      "react",
+      "the panel is broken",
+      "a comma inside free text",
+      "lib.mjs",
+      "font-metrics.mjs",
+      "svgio.mjs",
+      "${specifier}",
+      "use",
+      "${dependency}",
+      "zone open",
+      "something merely passes through"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [],
+    "tools": [
+      "molbio_reverse_complement",
+      "molbio_gc_content",
+      "molbio_translate",
+      "molbio_restriction_sites",
+      "molbio_enzyme_lookup",
+      "molbio_primer_tm",
+      "molbio_primer_check",
+      "molbio_duplex_thermo",
+      "molbio_qpcr_analysis",
+      "molbio_qpcr_curve",
+      "molbio_lab_math",
+      "molbio_design_primers",
+      "molbio_design_intron_primers",
+      "molbio_design_taqman",
+      "molbio_multiplex_check",
+      "molbio_methylation_check",
+      "molbio_double_digest",
+      "molbio_parse_genbank",
+      "molbio_plasmid_map",
+      "molbio_parse_snapgene",
+      "molbio_plasmid_map_file",
+      "molbio_unique_cutters",
+      "molbio_clone_simulate",
+      "molbio_golden_gate",
+      "molbio_clone_primers",
+      "molbio_mutagenesis_primers",
+      "molbio_silent_site_mutagenesis",
+      "molbio_verify_sanger",
+      "molbio_protein_props",
+      "molbio_protein_charge",
+      "molbio_peptide_digest",
+      "molbio_codon_optimize",
+      "molbio_helical_wheel",
+      "molbio_hydropathy_plot",
+      "molbio_qpcr_efficiency",
+      "molbio_plot",
+      "molbio_virtual_gel",
+      "molbio_align",
+      "molbio_msa_align",
+      "molbio_conservation",
+      "molbio_alignment_postprocess",
+      "molbio_sequence_logo",
+      "molbio_grna_design",
+      "molbio_fasta_fastq",
+      "molbio_batch_analyze",
+      "molbio_fastq_qc",
+      "molbio_contamination_screen",
+      "molbio_fastq_trim",
+      "molbio_codon_usage",
+      "molbio_phylogenetic_tree",
+      "molbio_pcr_simulate",
+      "molbio_gc_composition",
+      "molbio_dotplot",
+      "molbio_extract_region",
+      "molbio_pubmed_abstract",
+      "molbio_paper_export_bibtex",
+      "molbio_protocol_add",
+      "molbio_protocol_list",
+      "molbio_protocol_update",
+      "molbio_experiment_log",
+      "molbio_experiment_list",
+      "molbio_pubmed_search",
+      "molbio_paper_add",
+      "molbio_paper_list",
+      "molbio_paper_update",
+      "molbio_paper_remove",
+      "molbio_protein_features",
+      "molbio_signal_peptide",
+      "molbio_antigenicity",
+      "molbio_feature_export",
+      "molbio_sequence_edit",
+      "molbio_sanger_assemble",
+      "molbio_editing_outcome"
+    ],
+    "registrations": [
+      "tools.register:molbio_reverse_complement",
+      "tools.register:molbio_gc_content",
+      "tools.register:molbio_translate",
+      "tools.register:molbio_restriction_sites",
+      "tools.register:molbio_enzyme_lookup",
+      "tools.register:molbio_primer_tm",
+      "tools.register:molbio_primer_check",
+      "tools.register:molbio_duplex_thermo",
+      "tools.register:molbio_qpcr_analysis",
+      "tools.register:molbio_qpcr_curve",
+      "tools.register:molbio_lab_math",
+      "tools.register:molbio_design_primers",
+      "tools.register:molbio_design_intron_primers",
+      "tools.register:molbio_design_taqman",
+      "tools.register:molbio_multiplex_check",
+      "tools.register:molbio_methylation_check",
+      "tools.register:molbio_double_digest",
+      "tools.register:molbio_parse_genbank",
+      "tools.register:molbio_plasmid_map",
+      "tools.register:molbio_parse_snapgene",
+      "tools.register:molbio_plasmid_map_file",
+      "tools.register:molbio_unique_cutters",
+      "tools.register:molbio_clone_simulate",
+      "tools.register:molbio_golden_gate",
+      "tools.register:molbio_clone_primers",
+      "tools.register:molbio_mutagenesis_primers",
+      "tools.register:molbio_silent_site_mutagenesis",
+      "tools.register:molbio_verify_sanger",
+      "tools.register:molbio_protein_props",
+      "tools.register:molbio_protein_charge",
+      "tools.register:molbio_peptide_digest",
+      "tools.register:molbio_codon_optimize",
+      "tools.register:molbio_helical_wheel",
+      "tools.register:molbio_hydropathy_plot",
+      "tools.register:molbio_qpcr_efficiency",
+      "tools.register:molbio_plot",
+      "tools.register:molbio_virtual_gel",
+      "tools.register:molbio_align",
+      "tools.register:molbio_msa_align",
+      "tools.register:molbio_conservation",
+      "tools.register:molbio_alignment_postprocess",
+      "tools.register:molbio_sequence_logo",
+      "tools.register:molbio_grna_design",
+      "tools.register:molbio_fasta_fastq",
+      "tools.register:molbio_batch_analyze",
+      "tools.register:molbio_fastq_qc",
+      "tools.register:molbio_contamination_screen",
+      "tools.register:molbio_fastq_trim",
+      "tools.register:molbio_codon_usage",
+      "tools.register:molbio_phylogenetic_tree",
+      "tools.register:molbio_pcr_simulate",
+      "tools.register:molbio_gc_composition",
+      "tools.register:molbio_dotplot",
+      "tools.register:molbio_extract_region",
+      "tools.register:molbio_pubmed_abstract",
+      "tools.register:molbio_paper_export_bibtex",
+      "tools.register:molbio_protocol_add",
+      "tools.register:molbio_protocol_list",
+      "tools.register:molbio_protocol_update",
+      "tools.register:molbio_experiment_log",
+      "tools.register:molbio_experiment_list",
+      "tools.register:molbio_pubmed_search",
+      "tools.register:molbio_paper_add",
+      "tools.register:molbio_paper_list",
+      "tools.register:molbio_paper_update",
+      "tools.register:molbio_paper_remove",
+      "tools.register:molbio_protein_features",
+      "tools.register:molbio_signal_peptide",
+      "tools.register:molbio_antigenicity",
+      "tools.register:molbio_feature_export",
+      "tools.register:molbio_sequence_edit",
+      "tools.register:molbio_sanger_assemble",
+      "tools.register:molbio_editing_outcome"
+    ],
+    "service_calls": [
+      "ctx.systemPrompt()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "molbio_reverse_complement",
+      "molbio_gc_content",
+      "molbio_translate",
+      "molbio_restriction_sites",
+      "molbio_enzyme_lookup",
+      "molbio_primer_tm",
+      "molbio_primer_check",
+      "molbio_duplex_thermo",
+      "molbio_qpcr_analysis",
+      "molbio_qpcr_curve",
+      "molbio_lab_math",
+      "molbio_design_primers",
+      "molbio_design_intron_primers",
+      "molbio_design_taqman",
+      "molbio_multiplex_check",
+      "molbio_methylation_check",
+      "molbio_double_digest",
+      "molbio_parse_genbank",
+      "molbio_plasmid_map",
+      "molbio_parse_snapgene",
+      "molbio_plasmid_map_file",
+      "molbio_unique_cutters",
+      "molbio_clone_simulate",
+      "molbio_golden_gate",
+      "molbio_clone_primers",
+      "molbio_mutagenesis_primers",
+      "molbio_silent_site_mutagenesis",
+      "molbio_verify_sanger",
+      "molbio_protein_props",
+      "molbio_protein_charge",
+      "molbio_peptide_digest",
+      "molbio_codon_optimize",
+      "molbio_helical_wheel",
+      "molbio_hydropathy_plot",
+      "molbio_qpcr_efficiency",
+      "molbio_plot",
+      "molbio_virtual_gel",
+      "molbio_align",
+      "molbio_msa_align",
+      "molbio_conservation",
+      "molbio_alignment_postprocess",
+      "molbio_sequence_logo",
+      "molbio_grna_design",
+      "molbio_fasta_fastq",
+      "molbio_batch_analyze",
+      "molbio_fastq_qc",
+      "molbio_contamination_screen",
+      "molbio_fastq_trim",
+      "molbio_codon_usage",
+      "molbio_phylogenetic_tree",
+      "molbio_pcr_simulate",
+      "molbio_gc_composition",
+      "molbio_dotplot",
+      "molbio_extract_region",
+      "molbio_pubmed_abstract",
+      "molbio_paper_export_bibtex",
+      "molbio_protocol_add",
+      "molbio_protocol_list",
+      "molbio_protocol_update",
+      "molbio_experiment_log",
+      "molbio_experiment_list",
+      "molbio_pubmed_search",
+      "molbio_paper_add",
+      "molbio_paper_list",
+      "molbio_paper_update",
+      "molbio_paper_remove",
+      "molbio_protein_features",
+      "molbio_signal_peptide",
+      "molbio_antigenicity",
+      "molbio_feature_export",
+      "molbio_sequence_edit",
+      "molbio_sanger_assemble",
+      "molbio_editing_outcome"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 73,
+      "succeeded_tools": 1,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "molbio_reverse_complement",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_gc_content",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_translate",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_restriction_sites",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\"; missing required argument \"enzymes\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_enzyme_lookup",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_primer_tm",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_primer_check",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"primer1\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_duplex_thermo",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_qpcr_analysis",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"target_treated\"; missing required argument \"target_control\"; missing required argument \"reference_treated\"; missing required argument \"reference_control\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_qpcr_curve",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"mode\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_lab_math",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"operation\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_design_primers",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"template\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_design_intron_primers",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"exons\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_design_taqman",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_multiplex_check",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"targets\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_methylation_check",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_double_digest",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\"; missing required argument \"first\"; missing required argument \"second\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_parse_genbank",
+          "ok": false,
+          "error": "provide exactly one of genbank (the record text) or path (a .gb/.gbk file in the workspace)"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_plasmid_map",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_parse_snapgene",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_plasmid_map_file",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_unique_cutters",
+          "ok": false,
+          "error": "provide an inline sequence (vector/sequence/reference) or vector_path (a .dna/.gb/.fa file)"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_clone_simulate",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"insert\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_golden_gate",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"inserts\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_clone_primers",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"template\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_mutagenesis_primers",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"template\"; missing required argument \"mutations\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_silent_site_mutagenesis",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\"; missing required argument \"enzyme\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_verify_sanger",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"trace_path\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_protein_props",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_protein_charge",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_peptide_digest",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_codon_optimize",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_helical_wheel",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_hydropathy_plot",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_qpcr_efficiency",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"dilution_factors\"; missing required argument \"ct_values\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_plot",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"kind\"; missing required argument \"output_path\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_virtual_gel",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"lanes\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_align",
+          "ok": false,
+          "error": "provide exactly one of sequence1 (a sequence) or path1 (a workspace file)"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_msa_align",
+          "ok": false,
+          "error": "molbio_msa_align: provide exactly one of \"sequences\" (array) or \"fasta_path\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_conservation",
+          "ok": false,
+          "error": "molbio_conservation: provide exactly one of \"alignment\", \"sequences\", or \"fasta_path\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_alignment_postprocess",
+          "ok": false,
+          "error": "molbio_alignment_postprocess: provide exactly one of \"alignment\", \"sequences\", or \"fasta_path\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_sequence_logo",
+          "ok": false,
+          "error": "molbio_sequence_logo: provide exactly one of \"alignment\", \"sequences\", or \"fasta_path\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_grna_design",
+          "ok": false,
+          "error": "molbio_grna_design: provide exactly one of \"sequence\" (raw) or \"sequence_path\" (a .dna/.gb/FASTA/text file)"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_fasta_fastq",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_batch_analyze",
+          "ok": false,
+          "error": "The \"path\" argument must be of type string. Received function stub"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_fastq_qc",
+          "ok": false,
+          "error": "provide exactly one of path (a FASTQ file) or fastq (inline FASTQ text)"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_contamination_screen",
+          "ok": false,
+          "error": "provide exactly one of sequence or path"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_fastq_trim",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"path\"; missing required argument \"output_path\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_codon_usage",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_phylogenetic_tree",
+          "ok": false,
+          "error": "provide sequences, fasta or path"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_pcr_simulate",
+          "ok": false,
+          "error": "provide exactly one of template (a sequence) or path (a workspace file)"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_gc_composition",
+          "ok": false,
+          "error": "provide exactly one of sequence or path"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_dotplot",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_extract_region",
+          "ok": false,
+          "error": "provide an inline sequence (vector/sequence/reference) or source_path (a .dna/.gb/.fa file)"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_pubmed_abstract",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"pmids\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_paper_export_bibtex",
+          "ok": false,
+          "error": "The \"path\" argument must be of type string. Received function stub"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_protocol_add",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"name\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_protocol_list",
+          "ok": false,
+          "error": "The \"path\" argument must be of type string. Received function stub"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_protocol_update",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_experiment_log",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"title\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_experiment_list",
+          "ok": false,
+          "error": "The \"path\" argument must be of type string. Received function stub"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_pubmed_search",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"query\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_paper_add",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"papers\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_paper_list",
+          "ok": false,
+          "error": "The \"path\" argument must be of type string. Received function stub"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_paper_update",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_paper_remove",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_protein_features",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_signal_peptide",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_antigenicity",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"sequence\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_feature_export",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"format\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_sequence_edit",
+          "ok": false,
+          "error": "invalid arguments: missing required argument \"operation\""
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_sanger_assemble",
+          "ok": false,
+          "error": "provide paths (sequencing files) and/or an inline reads array"
+        },
+        {
+          "kind": "tool",
+          "name": "molbio_editing_outcome",
+          "ok": false,
+          "error": "provide an inline sequence (vector/sequence/reference) or reference_path (a .dna/.gb/.fa file)"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 73,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 170
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 73,
+      "tools_succeeded": 1,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-molbio-tools@1.0.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T08:11:07.869Z"
+  }
+}

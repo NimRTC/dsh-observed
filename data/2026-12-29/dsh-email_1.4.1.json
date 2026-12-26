@@ -1,0 +1,653 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T07:08:56.145Z",
+  "package": "dsh-email",
+  "version": "1.4.1",
+  "spec": "dsh-email@1.4.1",
+  "tarball_sha256": "87011b830cc1d781ec9ab7e9196c4a27da0aa79562f77bab1588683944d6b17c",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery",
+      "@stardustlc/dsh-updates",
+      "html-to-text",
+      "htmlparser2",
+      "imapflow",
+      "mailparser",
+      "node-pop3",
+      "nodemailer",
+      "pinyin-pro",
+      "proper-lockfile",
+      "schemastery",
+      "socks",
+      "yaml"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      " + sender + "
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true,
+      " + sender + ": false
+    },
+    "extra_specs": [
+      "react",
+      " + sender + "
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "profileContext",
+      "connection",
+      "pluginManager",
+      "agents",
+      "loader",
+      "skills",
+      "settings",
+      "connection",
+      "appReady",
+      "connection",
+      "connection",
+      "connection",
+      "sessionController",
+      "sessionQuery",
+      "appReady",
+      "profileContext",
+      "appReady"
+    ],
+    "events": [
+      "dispose",
+      "dispose",
+      "dispose",
+      "dispose",
+      "connection/request",
+      "dispose",
+      "dispose",
+      "tools/pre-execute",
+      "tools/pre-execute",
+      "tools/pre-execute"
+    ],
+    "tools": [
+      "email_schedule",
+      "email_draft",
+      "email_list",
+      "email_read",
+      "email_mark",
+      "email_search",
+      "email_send",
+      "email_reply",
+      "email_folders",
+      "email_health",
+      "email_attachment",
+      "email_watch",
+      "email_folder_create",
+      "email_folder_rename",
+      "email_folder_delete",
+      "email_folder_purge"
+    ],
+    "registrations": [
+      "settings.register:dsh-email",
+      "ctx.provide:emailTasks",
+      "tools.register:email_schedule",
+      "tools.register:email_draft",
+      "tools.register:email_list",
+      "tools.register:email_read",
+      "tools.register:email_mark",
+      "tools.register:email_search",
+      "tools.register:email_send",
+      "tools.register:email_reply",
+      "tools.register:email_folders",
+      "tools.register:email_health",
+      "tools.register:email_attachment",
+      "tools.register:email_watch",
+      "tools.register:email_folder_create",
+      "tools.register:email_folder_rename",
+      "tools.register:email_folder_delete",
+      "tools.register:email_folder_purge"
+    ],
+    "service_calls": [
+      "ctx.root()",
+      "skills.registerProvider",
+      "settings.configure",
+      "settings.describe",
+      "settings.describe()",
+      "appReady.onReady",
+      "appReady.onReady",
+      "appReady.onReady"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "email_schedule",
+      "email_draft",
+      "email_list",
+      "email_read",
+      "email_mark",
+      "email_search",
+      "email_send",
+      "email_reply",
+      "email_folders",
+      "email_health",
+      "email_attachment",
+      "email_watch",
+      "email_folder_create",
+      "email_folder_rename",
+      "email_folder_delete",
+      "email_folder_purge"
+    ],
+    "events_registered": [
+      "dispose",
+      "dispose",
+      "dispose",
+      "dispose",
+      "connection/request",
+      "dispose",
+      "dispose",
+      "tools/pre-execute",
+      "tools/pre-execute",
+      "tools/pre-execute"
+    ],
+    "invoke": {
+      "attempted_tools": 16,
+      "succeeded_tools": 2,
+      "attempted_events": 10,
+      "succeeded_events": 6,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "email_schedule",
+          "ok": false,
+          "error": "请选择 schedule、list 或 cancel"
+        },
+        {
+          "kind": "tool",
+          "name": "email_draft",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "email_list",
+          "ok": false,
+          "error": "邮件账号配置不完整：账号 \"default\" 的邮箱地址未填写；账号 \"default\" 的授权码 / 应用专用密码未填写；账号 \"default\" 的 imap.host 未填写（可填 provider 预设：126, 163, qq, exmail, sina, aliyun, gmail, outlook, icloud, agentmail, agentmail-eu）；账号 \"default\" 的 smtp.host 未填写（同上）。请在「设置 → 邮件」补全对应账号，再点击「测试连接」。修改会自动保存并立即生效。"
+        },
+        {
+          "kind": "tool",
+          "name": "email_read",
+          "ok": false,
+          "error": "uid 必须是正整数（IMAP）或 email_list 返回的字符串邮件标识（AgentMail）"
+        },
+        {
+          "kind": "tool",
+          "name": "email_mark",
+          "ok": false,
+          "error": "uid 必须是正整数（IMAP）或 email_list 返回的字符串邮件标识（AgentMail）"
+        },
+        {
+          "kind": "tool",
+          "name": "email_search",
+          "ok": false,
+          "error": "query 不能为空"
+        },
+        {
+          "kind": "tool",
+          "name": "email_send",
+          "ok": false,
+          "error": "to 不能为空"
+        },
+        {
+          "kind": "tool",
+          "name": "email_reply",
+          "ok": false,
+          "error": "uid 必须是正整数（IMAP）或 email_list 返回的字符串邮件标识（AgentMail）"
+        },
+        {
+          "kind": "tool",
+          "name": "email_folders",
+          "ok": false,
+          "error": "邮件账号配置不完整：账号 \"default\" 的邮箱地址未填写；账号 \"default\" 的授权码 / 应用专用密码未填写；账号 \"default\" 的 imap.host 未填写（可填 provider 预设：126, 163, qq, exmail, sina, aliyun, gmail, outlook, icloud, agentmail, agentmail-eu）；账号 \"default\" 的 smtp.host 未填写（同上）。请在「设置 → 邮件」补全对应账号，再点击「测试连接」。修改会自动保存并立即生效。"
+        },
+        {
+          "kind": "tool",
+          "name": "email_health",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "email_attachment",
+          "ok": false,
+          "error": "uid 必须是正整数（IMAP）或 email_list 返回的字符串邮件标识（AgentMail）"
+        },
+        {
+          "kind": "tool",
+          "name": "email_watch",
+          "ok": false,
+          "error": "邮件账号配置不完整：账号 \"default\" 的邮箱地址未填写；账号 \"default\" 的授权码 / 应用专用密码未填写；账号 \"default\" 的 imap.host 未填写（可填 provider 预设：126, 163, qq, exmail, sina, aliyun, gmail, outlook, icloud, agentmail, agentmail-eu）；账号 \"default\" 的 smtp.host 未填写（同上）。请在「设置 → 邮件」补全对应账号，再点击「测试连接」。修改会自动保存并立即生效。"
+        },
+        {
+          "kind": "tool",
+          "name": "email_folder_create",
+          "ok": false,
+          "error": "path 参数不能为空"
+        },
+        {
+          "kind": "tool",
+          "name": "email_folder_rename",
+          "ok": false,
+          "error": "path 参数不能为空"
+        },
+        {
+          "kind": "tool",
+          "name": "email_folder_delete",
+          "ok": false,
+          "error": "path 参数不能为空"
+        },
+        {
+          "kind": "tool",
+          "name": "email_folder_purge",
+          "ok": false,
+          "error": "path 参数不能为空"
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "connection/request",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 162,
+      "attributed": 161,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/compose/composer.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/directives.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/identity.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/visit.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/Document.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Alias.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/anchors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Node.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Collection.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/createNode.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Pair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/stringify/stringifyPair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/addPairToJSMap.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/Schema.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/map.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/seq.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/string.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/tags.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/stringify/stringifyDocument.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/errors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 17,
+      "events": 10,
+      "tools": 16,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 1220
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 16,
+      "tools_succeeded": 2,
+      "events_attempted": 10,
+      "events_succeeded": 6
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/data/dsh-email/.drafts-0864860e-df0d-4471-a70d-9fdfaa8ab2fb.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-email@1.4.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T07:08:44.640Z"
+  }
+}

@@ -1,0 +1,1285 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T07:48:40.570Z",
+  "package": "dsh-plugin-prompt-tool",
+  "version": "6.9.1",
+  "spec": "dsh-plugin-prompt-tool@6.9.1",
+  "tarball_sha256": "fa8c2ec7c5a18b982682c34cefbe12591ce5dbc359b97a0926b7f0e264a18b5c",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery",
+      "@zip.js/zip.js",
+      "yaml",
+      "zod"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-agent-preset-registry",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-sandbox-local",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tool-registry-native",
+      "@deepseek-ai/dsh-tool-registry-ptc",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "react",
+      "react-dom",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-tool-registry-native",
+      "@deepseek-ai/dsh-tool-registry-ptc",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-system-prompt"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-agent-preset-registry",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-sandbox-local",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tool-registry-native",
+      "@deepseek-ai/dsh-tool-registry-ptc",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "storageDomain",
+      "storageDomain",
+      "sessionData",
+      "promptToolSessionActivities",
+      "storageDomain",
+      "settings",
+      "webServer",
+      "agents",
+      "tools",
+      "webServer",
+      "webServer",
+      "settings"
+    ],
+    "events": [
+      "internal/get",
+      "agent/disposed",
+      "session/event",
+      "session/event",
+      "agent/pre-step",
+      "agent/inbox/inserted",
+      "session/event",
+      "agent/disposed",
+      "agent/disposed",
+      "agent/pre-step",
+      "session/event",
+      "llm/adapters-updated",
+      "internal/get",
+      "internal/get"
+    ],
+    "tools": [
+      "prompt-tool"
+    ],
+    "registrations": [
+      "ctx.provide:promptToolSessionActivities",
+      "ctx.provide:promptToolPreStep",
+      "ctx.provide:pt-retrieval",
+      "ctx.provide:promptToolSoulMaintenance",
+      "ctx.provide:promptToolSoulSelf",
+      "ctx.provide:pt-module-import-tools",
+      "ctx.provide:pt-module-rule-tools",
+      "ctx.provide:pt-module-file-tools",
+      "ctx.provide:pt-module-manifest-tools",
+      "ctx.provide:pt-module-variable-tools",
+      "ctx.provide:pt-soul-ledger",
+      "ctx.provide:promptToolRuleActivities",
+      "commands.register:prompt-tool",
+      "ctx.provide:promptToolDiscovery",
+      "ctx.provide:promptToolManifestCheck"
+    ],
+    "service_calls": [
+      "ctx.Symbol(cordis.root)()",
+      "ctx.Symbol(cordis.root)()",
+      "ctx.Symbol(cordis.root)()",
+      "storageDomain.open",
+      "storageDomain.open",
+      "sessionData.register",
+      "promptToolSessionActivities.registerProducer",
+      "promptToolSessionActivities.registerProducer",
+      "promptToolSessionActivities.registerProducer",
+      "agents.list",
+      "agents.list()",
+      "storageDomain.open",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "settings.configure"
+    ],
+    "preload_attribution": {
+      "actions": 55,
+      "attributed": 55,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/caveman/module.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDefinitionText (file:///tmp/pkg/lib/index.mjs:3279:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/git-bash/module.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDefinitionText (file:///tmp/pkg/lib/index.mjs:3279:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/ponytail/module.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDefinitionText (file:///tmp/pkg/lib/index.mjs:3279:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/ptc-mode/module.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDefinitionText (file:///tmp/pkg/lib/index.mjs:3279:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/skill-surface/module.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDefinitionText (file:///tmp/pkg/lib/index.mjs:3279:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/soul/module.yml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDefinitionText (file:///tmp/pkg/lib/index.mjs:3279:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/soul/assets/criteria.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at templateDependencyRevision (file:///tmp/pkg/lib/index.mjs:3026:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/soul/assets/core-hard.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at templateDependencyRevision (file:///tmp/pkg/lib/index.mjs:3026:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/soul/assets/layers.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at templateDependencyRevision (file:///tmp/pkg/lib/index.mjs:3026:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/soul/assets/echo.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at templateDependencyRevision (file:///tmp/pkg/lib/index.mjs:3026:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/soul/assets/vital.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at templateDependencyRevision (file:///tmp/pkg/lib/index.mjs:3026:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/soul/assets/ledger.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at templateDependencyRevision (file:///tmp/pkg/lib/index.mjs:3026:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/soul/assets/criteria.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at templateDependencyRevision (file:///tmp/pkg/lib/index.mjs:3026:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/soul/assets/core-hard.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at templateDependencyRevision (file:///tmp/pkg/lib/index.mjs:3026:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/soul/assets/layers.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at templateDependencyRevision (file:///tmp/pkg/lib/index.mjs:3026:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/soul/assets/echo.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at templateDependencyRevision (file:///tmp/pkg/lib/index.mjs:3026:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/soul/assets/vital.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at templateDependencyRevision (file:///tmp/pkg/lib/index.mjs:3026:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/soul/assets/ledger.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at templateDependencyRevision (file:///tmp/pkg/lib/index.mjs:3026:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/assets/criteria.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at templateDependencyRevision (file:///tmp/pkg/lib/index.mjs:3026:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/modules/soul/assets/criteria.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at templateDependencyRevision (file:///tmp/pkg/lib/index.mjs:3026:23)"
+        }
+      ]
+    },
+    "errors": [
+      "inject: registration.then is not a function",
+      "effect: undefined is not a function"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "prompt-tool"
+    ],
+    "events_registered": [
+      "internal/get",
+      "agent/disposed",
+      "session/event",
+      "session/event",
+      "agent/pre-step",
+      "agent/inbox/inserted",
+      "session/event",
+      "agent/disposed",
+      "agent/disposed",
+      "agent/pre-step",
+      "session/event",
+      "llm/adapters-updated",
+      "internal/get",
+      "internal/get"
+    ],
+    "invoke": {
+      "attempted_tools": 1,
+      "succeeded_tools": 0,
+      "attempted_events": 14,
+      "succeeded_events": 7,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "prompt-tool",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'trim')"
+        },
+        {
+          "kind": "event",
+          "name": "internal/get",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "internal/get",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "internal/get",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/inbox/inserted",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'source')"
+        },
+        {
+          "kind": "event",
+          "name": "llm/adapters-updated",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 34,
+      "attributed": 34,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/compose/composer.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/directives.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/identity.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/visit.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/Document.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Alias.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/anchors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Node.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Collection.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/createNode.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Pair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/stringify/stringifyPair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/addPairToJSMap.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/Schema.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/map.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/seq.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/string.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/tags.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/stringify/stringifyDocument.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "inject: registration.then is not a function",
+      "effect: undefined is not a function"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 12,
+      "events": 14,
+      "tools": 1,
+      "errors": 2
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 55,
+      "attributed": 55
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 127,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 621
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true,
+      "reason": "inject: registration.then is not a function"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 1,
+      "tools_succeeded": 0,
+      "events_attempted": 14,
+      "events_succeeded": 7,
+      "reason": "inject: registration.then is not a function"
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules",
+      "count": 8,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.caveman.install-JX0ciM/caveman/.module.yml.tmp-6f4f84ae-7675-45dc-a12b-73d194fd1e12",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.caveman.install-JX0ciM/caveman/rules/._settings.yml.tmp-3206b07a-baf1-4fe4-87c6-ecc9f1b8b825",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.caveman.install-JX0ciM/caveman/rules/.caveman-level-caveman.yml.tmp-34eed0d5-0c6d-4c00-b8e6-4fee71b53128",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.caveman.install-JX0ciM/caveman/rules/.caveman-level-megacave.yml.tmp-3093f6cb-a753-4aa3-a373-479eb84651b2",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.caveman.install-JX0ciM/caveman/rules/.caveman-level-ultracave.yml.tmp-7ea869c5-7690-4449-8ef9-435af4be9108",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.caveman.install-JX0ciM/caveman/rules/.variables.yml.tmp-714e6f3d-095a-4f4f-a3ea-b0487b22d7aa",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.caveman.locks",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.caveman.locks/5-055c848c-ac26-4457-b2ce-bf36995b04de.lock",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.git-bash.install-0VibIp/git-bash/.module.yml.tmp-ffb0aa80-dd21-465d-bd84-d2c0481bbbb1",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.git-bash.install-0VibIp/git-bash/rules/._settings.yml.tmp-01bc9498-a1e1-4811-adf3-9e65ae3149e7",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.git-bash.install-0VibIp/git-bash/rules/.variables.yml.tmp-71de66e1-6152-4f56-80b4-edf377279d3c",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.git-bash.locks",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.git-bash.locks/5-7fee2e81-6ac9-4c78-b600-360903e57efa.lock",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.ponytail.install-mQXSkE/ponytail/.module.yml.tmp-239d6cd8-ab00-4e08-a4a8-79373bd37506",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.ponytail.install-mQXSkE/ponytail/rules/._settings.yml.tmp-4fef156f-8fc0-42e6-ac51-72f45cc82d03",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.ponytail.install-mQXSkE/ponytail/rules/.ponytail-level-full.yml.tmp-ca89d36b-09da-44ed-afe8-8c9fbcf8dac7",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.ponytail.install-mQXSkE/ponytail/rules/.ponytail-level-lite.yml.tmp-886517db-3554-407b-9c3f-98690a6b9f3c",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.ponytail.install-mQXSkE/ponytail/rules/.ponytail-level-ultra.yml.tmp-96d77153-41d4-4fff-b50a-bce742b7c710",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.ponytail.install-mQXSkE/ponytail/rules/.ponytail-rules.yml.tmp-c6e6f5b7-25d3-4343-9405-f6fe9fa3d1e4",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.ponytail.install-mQXSkE/ponytail/rules/.ponytail-subagent.yml.tmp-50eae09f-766f-45f5-9b40-12b2819b10f4",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.ponytail.install-mQXSkE/ponytail/rules/.variables.yml.tmp-a3333de7-9ec0-4b77-b883-628444c9acbc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.ponytail.locks",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.ponytail.locks/5-fd0ddc03-7f1f-4805-863b-f9340e9fe392.lock",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.ptc-mode.install-MID1S8/ptc-mode/.module.yml.tmp-b2491bc0-aa9e-4c0c-914a-0bc37c4a58e8",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.ptc-mode.install-MID1S8/ptc-mode/rules/._settings.yml.tmp-c0dc9728-33ec-4ee3-bad9-0cbe6d345a4f",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.ptc-mode.install-MID1S8/ptc-mode/rules/.variables.yml.tmp-ec4f46a4-5ffa-41f0-bffc-4849c56ff0d6",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.ptc-mode.locks",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.ptc-mode.locks/5-9fbd5476-da1c-4aa7-925b-a4f5f89356f6.lock",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.skill-surface.install-TEF0oc/skill-surface/.module.yml.tmp-7f156879-f351-4995-883c-b0eb2402cb9b",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.skill-surface.install-TEF0oc/skill-surface/rules/._settings.yml.tmp-a676e35e-9ccf-47b2-819b-f1d36de8e60c",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.skill-surface.install-TEF0oc/skill-surface/rules/.skill-surface-narrowing.yml.tmp-022f4201-85d3-4b6b-87f3-19f4a61ea03e",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.skill-surface.install-TEF0oc/skill-surface/rules/.variables.yml.tmp-ce067e4d-efc8-40e8-82ce-57aacc573c80",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.skill-surface.locks",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.skill-surface.locks/5-2f536917-cc11-4c77-9fdd-9dd5bdcfd68a.lock",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/.module.yml.tmp-524d3f4d-f442-4b25-855d-d0625f8f2299",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/assets/core-hard.md",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/assets/criteria.md",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/assets/echo.md",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/assets/layers.md",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/assets/ledger.md",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/assets/vital.md",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/._settings.yml.tmp-6e3d9db9-5354-44c2-aec2-ec68684a2497",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-check.yml.tmp-6de80f22-3e9c-4813-8498-641f5b330876",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-core-sub.yml.tmp-a07328b8-9cc3-4602-b3fc-895f7beaa421",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-core.yml.tmp-7ca54f83-12c9-4a68-93c2-ba11426bc1f1",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-echo.yml.tmp-21ea72b2-0251-4532-949a-a8b674ecd747",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-layers.yml.tmp-db559ecb-1d7a-4963-8fc4-56c871c90692",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-ledger-open.yml.tmp-840d9db6-f725-49b3-a899-dc5e55089ba3",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-ledger.yml.tmp-0fde244c-e30d-4a2d-8d69-036b52759f7c",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-plan.yml.tmp-c9609bc9-39c7-479d-a076-8baf22c459e7",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-post-compaction.yml.tmp-2eee9f2a-8223-4f30-bc28-c5048188abea",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-scaffold.yml.tmp-9d51c9a5-c53c-4bfe-ae0a-2dc92c89e965",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-self.yml.tmp-0cff636b-6e14-4c8d-bbb7-aed080a6248a",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-tick.yml.tmp-3ce78f80-cf52-4a94-8e29-1197343a727b",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-tools-discovery.yml.tmp-4ba451a7-8670-4d92-bec5-d379521d4d0b",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-tools-unavailable.yml.tmp-9e0af1c7-6ef7-4ffc-8856-43f1125c3747",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-tools.yml.tmp-e532d19c-aacf-48dc-9355-dfe2491f868d",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.soul-vital.yml.tmp-8722fe07-ce7b-4977-a810-5927805e8cf6",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.install-CCJNDI/soul/rules/.variables.yml.tmp-8dcff767-d0a0-4e6b-9d6e-432bf82847ac",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.locks",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.soul.locks/5-f23b1eb3-8285-4115-925c-d0d0f3139bfc.lock",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.tool-surface.install-PTV6CW/tool-surface/.module.yml.tmp-9ec31a98-fcf2-4356-a506-2f41a0655b85",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.tool-surface.install-PTV6CW/tool-surface/rules/._settings.yml.tmp-9dfad98c-f5bd-487b-b52d-ef90bd75efb2",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.tool-surface.install-PTV6CW/tool-surface/rules/.tool-surface-resident.yml.tmp-8fd98116-7a9d-4af6-8129-3695d7fc7c67",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.tool-surface.install-PTV6CW/tool-surface/rules/.variables.yml.tmp-d7d8d379-b30e-4b76-bf61-9007bd98dc2a",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.tool-surface.locks",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.prompt-tool/modules/.tool-surface.locks/5-870791ef-dfb6-4697-b551-8866ba74ac28.lock",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/skills/dsh-module/reference.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/skills/dsh-module/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-plugin-prompt-tool@6.9.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T07:48:05.234Z"
+  }
+}

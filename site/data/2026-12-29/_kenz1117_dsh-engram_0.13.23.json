@@ -1,0 +1,793 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T08:00:39.227Z",
+  "package": "@kenz1117/dsh-engram",
+  "version": "0.13.23",
+  "spec": "@kenz1117/dsh-engram@0.13.23",
+  "tarball_sha256": "9e3577c6a1c9bb31b79ed3dd6ce5cd1f7c01a038841b7e93a6fd97c06bc7734a",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-client-ui-layout",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "module",
+      "worker_threads",
+      "fs",
+      "path",
+      "url",
+      "util",
+      "os",
+      "int32",
+      "Cast",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-tools",
+      "onnxruntime-web"
+    ],
+    "installed": true,
+    "exit": 1,
+    "reason": "npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-26T07_59_40_484Z-debug-0.log | recovered via per-spec fallback",
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-client-ui-layout",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-client-runtime",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-client-ui-theme",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-type-meta",
+      "@deepseek-ai/dsh-typert-registry",
+      "@deepseek-ai/dsh-api-gateway",
+      "@deepseek-ai/dsh-api-remotes",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-goal",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-agent-presets",
+      "@deepseek-ai/dsh-message-feedback",
+      "@deepseek-ai/dsh-cordis-host-runner",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-host-plugin-inventory",
+      "@deepseek-ai/dsh-client-schema-form",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/dsh-atomic-write",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-storage"
+    ],
+    "core_per_spec": {
+      "@deepseek-ai/cordis@*": true,
+      "@deepseek-ai/dsh-agent@*": true,
+      "@deepseek-ai/dsh-client-ui-layout@*": true,
+      "@deepseek-ai/dsh-llm@*": true,
+      "@deepseek-ai/dsh-tools@*": true,
+      "@deepseek-ai/schemastery@*": true,
+      "@deepseek-ai/cordis-plugin-loader@~1.2.1": true,
+      "@deepseek-ai/cordis-plugin-include@~1.2.1": true,
+      "@deepseek-ai/dsh-scope@^0.1.0-rc.6": true,
+      "@deepseek-ai/dsh-session@^0.1.0-rc.6": true,
+      "@deepseek-ai/dsh-invariants@^0.1.0-rc.6": true,
+      "@deepseek-ai/dsh-system-prompt@^0.1.0-rc.6": true,
+      "@deepseek-ai/dsh-typert-protocol@^0.1.0-rc.6": true,
+      "@deepseek-ai/dsh-client-runtime@^0.0.1-rc.1": false,
+      "@deepseek-ai/dsh-client-ui-slots@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-client-ui-theme@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-brand@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-timeout@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-attachment@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-code-runtime@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-user-approval@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-type-meta@^0.0.1-rc.2": false,
+      "@deepseek-ai/dsh-typert-registry@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-api-gateway@^0.0.1-rc.2": true,
+      "@deepseek-ai/dsh-api-remotes@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-client-locale@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-client-connection@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-client-ui-primitives@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-host-webserver@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-client-ui-settings@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-goal@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-commands@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-settings@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-credentials@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-agent-presets@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-message-feedback@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-cordis-host-runner@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-session-persistence@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-host-plugin-inventory@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-client-schema-form@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-session-projection@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-home-paths@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-atomic-write@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-storage-domain@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-storage@^0.0.1-rc.5": true
+    },
+    "core_fallback": true,
+    "extra_results": {
+      "module": true,
+      "worker_threads": false,
+      "fs": true,
+      "path": true,
+      "url": true,
+      "util": true,
+      "os": true,
+      "int32": true,
+      "Cast": false,
+      "onnxruntime-web": true
+    },
+    "extra_specs": [
+      "module",
+      "worker_threads",
+      "fs",
+      "path",
+      "url",
+      "util",
+      "os",
+      "int32",
+      "Cast",
+      "onnxruntime-web"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer"
+    ],
+    "events": [
+      "agent/pre-step",
+      "session/disposed"
+    ],
+    "tools": [
+      "engram_save",
+      "engram_search",
+      "engram_facts",
+      "engram_assess",
+      "engram_timeline",
+      "engram_episode_timeline",
+      "engram_update",
+      "engram_forget",
+      "engram_report",
+      "engram_review_queue",
+      "engram_review",
+      "engram_stats",
+      "engram_export",
+      "engram_import",
+      "engram_distill",
+      "engram_reflect",
+      "engram_examine",
+      "engram_neighbors",
+      "engram_tour",
+      "engram_audit_forgotten",
+      "engram_ingest_history",
+      "engram_profile_edit",
+      "engram_language_guide"
+    ],
+    "registrations": [
+      "tools.register:engram_save",
+      "tools.register:engram_search",
+      "tools.register:engram_facts",
+      "tools.register:engram_assess",
+      "tools.register:engram_timeline",
+      "tools.register:engram_episode_timeline",
+      "tools.register:engram_update",
+      "tools.register:engram_forget",
+      "tools.register:engram_report",
+      "tools.register:engram_review_queue",
+      "tools.register:engram_review",
+      "tools.register:engram_stats",
+      "tools.register:engram_export",
+      "tools.register:engram_import",
+      "tools.register:engram_distill",
+      "tools.register:engram_reflect",
+      "tools.register:engram_examine",
+      "tools.register:engram_neighbors",
+      "tools.register:engram_tour",
+      "tools.register:engram_audit_forgotten",
+      "tools.register:engram_ingest_history",
+      "tools.register:engram_profile_edit",
+      "tools.register:engram_language_guide"
+    ],
+    "service_calls": [
+      "settings.describe",
+      "settings.describe()",
+      "webServer.register",
+      "workspaceRegistry.list",
+      "workspaceRegistry.list()",
+      "sessionPersistence.list",
+      "sessionPersistence.list()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "engram_save",
+      "engram_search",
+      "engram_facts",
+      "engram_assess",
+      "engram_timeline",
+      "engram_episode_timeline",
+      "engram_update",
+      "engram_forget",
+      "engram_report",
+      "engram_review_queue",
+      "engram_review",
+      "engram_stats",
+      "engram_export",
+      "engram_import",
+      "engram_distill",
+      "engram_reflect",
+      "engram_examine",
+      "engram_neighbors",
+      "engram_tour",
+      "engram_audit_forgotten",
+      "engram_ingest_history",
+      "engram_profile_edit",
+      "engram_language_guide"
+    ],
+    "events_registered": [
+      "agent/pre-step",
+      "session/disposed"
+    ],
+    "invoke": {
+      "attempted_tools": 23,
+      "succeeded_tools": 7,
+      "attempted_events": 2,
+      "succeeded_events": 1,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "engram_save",
+          "ok": false,
+          "error": "engram_save: content/kind (single) or items (batch) is required"
+        },
+        {
+          "kind": "tool",
+          "name": "engram_search",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"query\""
+        },
+        {
+          "kind": "tool",
+          "name": "engram_facts",
+          "ok": false,
+          "error": "engram_facts: entityId/entity (query) or facts (write) is required"
+        },
+        {
+          "kind": "tool",
+          "name": "engram_assess",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"batchId\"; missing required property \"sufficient\""
+        },
+        {
+          "kind": "tool",
+          "name": "engram_timeline",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "engram_episode_timeline",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "engram_update",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\"; missing required property \"content\""
+        },
+        {
+          "kind": "tool",
+          "name": "engram_forget",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\"; missing required property \"reason\"; missing required property \"affects\"; missing required property \"stillUseful\""
+        },
+        {
+          "kind": "tool",
+          "name": "engram_report",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "engram_review_queue",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "engram_review",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "engram_stats",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "engram_export",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "engram_import",
+          "ok": false,
+          "error": "engram_import: path is required (path to a JSON file produced by engram_export)"
+        },
+        {
+          "kind": "tool",
+          "name": "engram_distill",
+          "ok": false,
+          "error": "exec.agent?.session?.snapshotEvents is not a function"
+        },
+        {
+          "kind": "tool",
+          "name": "engram_reflect",
+          "ok": false,
+          "error": "exec.agent?.session?.snapshotEvents is not a function"
+        },
+        {
+          "kind": "tool",
+          "name": "engram_examine",
+          "ok": false,
+          "error": "engram_examine: ids is required and must hold at least 1 id"
+        },
+        {
+          "kind": "tool",
+          "name": "engram_neighbors",
+          "ok": false,
+          "error": "engram_neighbors: id is required"
+        },
+        {
+          "kind": "tool",
+          "name": "engram_tour",
+          "ok": false,
+          "error": "engram_tour: thematic mode needs the query parameter (the tour theme)"
+        },
+        {
+          "kind": "tool",
+          "name": "engram_audit_forgotten",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "engram_ingest_history",
+          "ok": false,
+          "error": "headers is not iterable"
+        },
+        {
+          "kind": "tool",
+          "name": "engram_profile_edit",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "engram_language_guide",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/docs/agent-language-guide.ru.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at execute (file:///tmp/pkg/lib/index.js:20081:27)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 2,
+      "tools": 23,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 0,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 123
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 23,
+      "tools_succeeded": 7,
+      "events_attempted": 2,
+      "events_succeeded": 1
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/exports/engram-project-2026-12-26T08-00-39.203Z.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/exports/engram-shared-2026-12-26T08-00-39.204Z.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/exports/engram-user-2026-12-26T08-00-39.200Z.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/engram/i18n/en.txt",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/i18n/en.txt",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/engram/i18n/panel.en.txt",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/i18n/panel.en.txt",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/engram/project-2f746d702f706b67.db.migrated-to",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/project-2f746d702f706b67.db.migrated-to",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/project-48dda8c8bdbdc204abda9721.db",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/project-48dda8c8bdbdc204abda9721.db-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/project-48dda8c8bdbdc204abda9721.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/project-48dda8c8bdbdc204abda9721.db-wal",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/engram/registry/bindings.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/registry/bindings.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/engram/registry/languages.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/registry/languages.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/engram/registry/schema.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/registry/schema.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/shared.db",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/shared.db-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/shared.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/shared.db-wal",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/user.db",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/user.db-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/user.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/engram/user.db-wal",
+      "count": 2,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @kenz1117/dsh-engram@0.13.23 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T07:59:20.103Z"
+  }
+}

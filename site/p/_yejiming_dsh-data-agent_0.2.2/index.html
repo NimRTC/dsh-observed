@@ -20,17 +20,18 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 </head><body>
 <nav><a href="/dsh-observed/">dsh-observed</a> · <a href="/dsh-observed/leaderboard/">coverage index</a> · <a href="/dsh-observed/diff/">version diffs</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">trust model</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">reproduce a row</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/issues/new?template=evidence-dispute.yml">dispute a row</a></nav>
 <h1>@yejiming/dsh-data-agent@0.2.2</h1>
-<p>Evidence generated 2026-12-26T02:37:08.349Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>5d378cf9db55ba3d63b1b2b1e450dff55e8f3972fb12bb222284ad3b24646316</code></p>
-<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>29030e2753f85ee247b9e684ff4584ec103ea7f1</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T02:36:35.776Z</code></p>
+<p>Evidence generated 2026-12-26T08:18:52.084Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>5d378cf9db55ba3d63b1b2b1e450dff55e8f3972fb12bb222284ad3b24646316</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>3464c5c8c50c45ab4e2106dc47fae034e8270dd0</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T08:18:14.725Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><p>No plugin-attributed observations in the phases that ran.</p>
-<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected; of those, opened by plugin code: 0.
 Network attempts observed: 0.</p>
 <p>Registered tools: none captured · events: none captured</p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
 <li>No file reads, network attempts, or process spawns were observed in the phases that ran.</li>
 <li>Levels reached: none.</li></ul></section>
-<section><h2>Not covered</h2><ul><li>Unjudgeable (imports undeclared @deepseek-ai deps: @deepseek-ai/cordis-plugin-group): load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/cordis-plugin-group' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/cordis-plugin-group' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js.</li>
+<section><h2>Not covered</h2><ul><li>Unjudgeable (needs host-provided @deepseek-ai packages: @deepseek-ai/cordis-plugin-group): load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/cordis-plugin-group' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/cordis-plugin-group' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js.</li>
+<li>Host dependency declaration: 1× not declared anywhere (relies on host globals).</li>
 <li>Phase <code>install</code> did not run: no install lifecycle scripts declared.</li>
 <li>Judgeable here means at least L0 (the entry imported successfully); it does not imply L1 registration or L2 invocation was reached.</li>
 <li>Coverage below L1 is not reported as a rate anywhere on this site.</li>
@@ -41,6 +42,6 @@ Network attempts observed: 0.</p>
 <tr><td>preload</td><td>ran</td><td>1</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>1</td><td>Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/cordis-plugin-group' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-app-boot/lib/index.js</td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan @yejiming/dsh-data-agent@0.2.2 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/dsh-observed/data/2026-12-28/_yejiming_dsh-data-agent_0.2.2.json"><code>_yejiming_dsh-data-agent_0.2.2.json</code></a></p></section>
+<p>Raw evidence: <a href="/dsh-observed/data/2026-12-29/_yejiming_dsh-data-agent_0.2.2.json"><code>_yejiming_dsh-data-agent_0.2.2.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT. · <a href="https://github.com/NimRTC/dsh-observed">GitHub</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">Trust</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">Reproducibility</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">Disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/ERRATA.md">Errata</a></p></footer>
 </body></html>

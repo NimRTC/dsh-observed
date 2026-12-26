@@ -1,0 +1,799 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T07:15:10.742Z",
+  "package": "dsh-chrome-use",
+  "version": "0.32.0",
+  "spec": "dsh-chrome-use@0.32.0",
+  "tarball_sha256": "a468f45ac616342892d0e47dc393e8b4ab9b2095d02bb9d763562713e5c2924c",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "ws"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "typert",
+      "skills"
+    ],
+    "events": [],
+    "tools": [
+      "chrome_setup",
+      "chrome_status",
+      "chrome_performance",
+      "chrome_mock",
+      "chrome_doctor",
+      "chrome_pair",
+      "chrome_send_message",
+      "chrome_messages",
+      "chrome_report",
+      "chrome_tabs",
+      "chrome_open",
+      "chrome_claim",
+      "chrome_release",
+      "chrome_close",
+      "chrome_cleanup",
+      "chrome_keep_awake",
+      "chrome_navigate",
+      "chrome_activate",
+      "chrome_history",
+      "chrome_snapshot",
+      "chrome_find",
+      "chrome_content",
+      "chrome_feishu_read",
+      "chrome_feishu_export",
+      "chrome_scrape",
+      "chrome_click",
+      "chrome_hover",
+      "chrome_drag",
+      "chrome_select",
+      "chrome_upload",
+      "chrome_fill",
+      "chrome_paste",
+      "chrome_fill_many",
+      "chrome_key",
+      "chrome_wait",
+      "chrome_wait_response",
+      "chrome_assert",
+      "chrome_emulate",
+      "chrome_dialog",
+      "chrome_scroll_to",
+      "chrome_scroll",
+      "chrome_screenshot",
+      "chrome_pdf",
+      "chrome_evaluate",
+      "chrome_cdp",
+      "chrome_logs",
+      "chrome_network",
+      "chrome_storage",
+      "chrome_downloads",
+      "chrome_batch",
+      "chrome_handoff",
+      "chrome_protect"
+    ],
+    "registrations": [
+      "tools.register:chrome_setup",
+      "tools.register:chrome_status",
+      "tools.register:chrome_performance",
+      "tools.register:chrome_mock",
+      "tools.register:chrome_doctor",
+      "tools.register:chrome_pair",
+      "tools.register:chrome_send_message",
+      "tools.register:chrome_messages",
+      "tools.register:chrome_report",
+      "tools.register:chrome_tabs",
+      "tools.register:chrome_open",
+      "tools.register:chrome_claim",
+      "tools.register:chrome_release",
+      "tools.register:chrome_close",
+      "tools.register:chrome_cleanup",
+      "tools.register:chrome_keep_awake",
+      "tools.register:chrome_navigate",
+      "tools.register:chrome_activate",
+      "tools.register:chrome_history",
+      "tools.register:chrome_snapshot",
+      "tools.register:chrome_find",
+      "tools.register:chrome_content",
+      "tools.register:chrome_feishu_read",
+      "tools.register:chrome_feishu_export",
+      "tools.register:chrome_scrape",
+      "tools.register:chrome_click",
+      "tools.register:chrome_hover",
+      "tools.register:chrome_drag",
+      "tools.register:chrome_select",
+      "tools.register:chrome_upload",
+      "tools.register:chrome_fill",
+      "tools.register:chrome_paste",
+      "tools.register:chrome_fill_many",
+      "tools.register:chrome_key",
+      "tools.register:chrome_wait",
+      "tools.register:chrome_wait_response",
+      "tools.register:chrome_assert",
+      "tools.register:chrome_emulate",
+      "tools.register:chrome_dialog",
+      "tools.register:chrome_scroll_to",
+      "tools.register:chrome_scroll",
+      "tools.register:chrome_screenshot",
+      "tools.register:chrome_pdf",
+      "tools.register:chrome_evaluate",
+      "tools.register:chrome_cdp",
+      "tools.register:chrome_logs",
+      "tools.register:chrome_network",
+      "tools.register:chrome_storage",
+      "tools.register:chrome_downloads",
+      "tools.register:chrome_batch",
+      "tools.register:chrome_handoff",
+      "tools.register:chrome_protect"
+    ],
+    "service_calls": [
+      "ctx.reflect()",
+      "typert.register",
+      "skills.register",
+      "skills.register"
+    ],
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/index.js:21:53",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chrome-use/port.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readPreferredPort (file:///tmp/pkg/src/port-selector.js:20:36)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "chrome_setup",
+      "chrome_status",
+      "chrome_performance",
+      "chrome_mock",
+      "chrome_doctor",
+      "chrome_pair",
+      "chrome_send_message",
+      "chrome_messages",
+      "chrome_report",
+      "chrome_tabs",
+      "chrome_open",
+      "chrome_claim",
+      "chrome_release",
+      "chrome_close",
+      "chrome_cleanup",
+      "chrome_keep_awake",
+      "chrome_navigate",
+      "chrome_activate",
+      "chrome_history",
+      "chrome_snapshot",
+      "chrome_find",
+      "chrome_content",
+      "chrome_feishu_read",
+      "chrome_feishu_export",
+      "chrome_scrape",
+      "chrome_click",
+      "chrome_hover",
+      "chrome_drag",
+      "chrome_select",
+      "chrome_upload",
+      "chrome_fill",
+      "chrome_paste",
+      "chrome_fill_many",
+      "chrome_key",
+      "chrome_wait",
+      "chrome_wait_response",
+      "chrome_assert",
+      "chrome_emulate",
+      "chrome_dialog",
+      "chrome_scroll_to",
+      "chrome_scroll",
+      "chrome_screenshot",
+      "chrome_pdf",
+      "chrome_evaluate",
+      "chrome_cdp",
+      "chrome_logs",
+      "chrome_network",
+      "chrome_storage",
+      "chrome_downloads",
+      "chrome_batch",
+      "chrome_handoff",
+      "chrome_protect"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 52,
+      "succeeded_tools": 4,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "chrome_setup",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_performance",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_mock",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_doctor",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_pair",
+          "ok": false,
+          "error": "INVALID_PORT: undefined must be between 1024 and 65535"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_send_message",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: text"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_messages",
+          "ok": false,
+          "error": "BROWSER_NOT_CONNECTED: open the extension or use chrome_pair"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_report",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: error"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_tabs",
+          "ok": false,
+          "error": "BROWSER_NOT_CONNECTED: open the extension or use chrome_pair"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_open",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: url"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_claim",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_release",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_close",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_cleanup",
+          "ok": false,
+          "error": "BROWSER_NOT_CONNECTED: open the extension or use chrome_pair"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_keep_awake",
+          "ok": false,
+          "error": "KEEP_AWAKE_UNSUPPORTED: keeping the Mac awake with caffeinate is available on macOS only"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_navigate",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_activate",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_history",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_snapshot",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_find",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_content",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_feishu_read",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_feishu_export",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_scrape",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_click",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_hover",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_drag",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_select",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_upload",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_fill",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_paste",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_fill_many",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_key",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_wait",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_wait_response",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_assert",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_emulate",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_dialog",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_scroll_to",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_scroll",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_screenshot",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_pdf",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_evaluate",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_cdp",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_logs",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_network",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_storage",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_downloads",
+          "ok": false,
+          "error": "BROWSER_NOT_CONNECTED: open the extension or use chrome_pair"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_batch",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_handoff",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        },
+        {
+          "kind": "tool",
+          "name": "chrome_protect",
+          "ok": false,
+          "error": "MISSING_ARGUMENT: tabId"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 8,
+      "attributed": 8,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/buffer-util.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/limiter.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/validation.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/event-target.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/index.js:21:53",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chrome-use/port.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readPreferredPort (file:///tmp/pkg/src/port-selector.js:20:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chrome-use",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/index.js:219:80"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 1,
+    "attributed": 1,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/src/index.js:21:53",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 2,
+      "events": 0,
+      "tools": 52,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 1,
+      "attributed": 1,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 2,
+      "attributed": 2
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 211
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 1,
+      "attributed": 1
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 52,
+      "tools_succeeded": 4,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-chrome-use/port.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-chrome-use/port.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-chrome-use@0.32.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "3464c5c8c50c45ab4e2106dc47fae034e8270dd0",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T07:15:08.092Z"
+  }
+}
