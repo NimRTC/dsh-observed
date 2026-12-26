@@ -1,0 +1,502 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T18:56:43.516Z",
+  "package": "dsh-lovideo",
+  "version": "0.6.15",
+  "spec": "dsh-lovideo@0.6.15",
+  "tarball_sha256": "e0794c3b50f50601fa5dde8631a8eec25bcd6f1b640aaf81d0f3925b98d0a901",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@puppeteer/browsers",
+      "extract-zip",
+      "puppeteer-core",
+      "tar"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "react-dom"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true,
+      "react-dom": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "agent/pre-step"
+    ],
+    "tools": [
+      "lovideo_setup",
+      "lovideo_configure",
+      "lovideo_styles",
+      "lovideo_plan",
+      "lovideo_produce",
+      "lovideo_revise",
+      "lovideo_export",
+      "lovideo_works",
+      "lovideo_distill"
+    ],
+    "registrations": [
+      "tools.register:lovideo_setup",
+      "tools.register:lovideo_configure",
+      "tools.register:lovideo_styles",
+      "tools.register:lovideo_plan",
+      "tools.register:lovideo_produce",
+      "tools.register:lovideo_revise",
+      "tools.register:lovideo_export",
+      "tools.register:lovideo_works",
+      "tools.register:lovideo_distill"
+    ],
+    "service_calls": [
+      "ctx.skills()",
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "lovideo_setup",
+      "lovideo_configure",
+      "lovideo_styles",
+      "lovideo_plan",
+      "lovideo_produce",
+      "lovideo_revise",
+      "lovideo_export",
+      "lovideo_works",
+      "lovideo_distill"
+    ],
+    "events_registered": [
+      "agent/pre-step"
+    ],
+    "invoke": {
+      "attempted_tools": 9,
+      "succeeded_tools": 4,
+      "attempted_events": 1,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "lovideo_setup",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "lovideo_configure",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "lovideo_styles",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "lovideo_plan",
+          "ok": false,
+          "error": "【请改好后再调用】缺少 title；缺少 style；缺少 aspect；缺少 duration；缺少 direction；缺少 scenes；缺少 voice；缺少 music；缺少 subtitles"
+        },
+        {
+          "kind": "tool",
+          "name": "lovideo_produce",
+          "ok": false,
+          "error": "【请改好后再调用】缺少 work_id"
+        },
+        {
+          "kind": "tool",
+          "name": "lovideo_revise",
+          "ok": false,
+          "error": "【请改好后再调用】缺少 work_id；缺少 ops"
+        },
+        {
+          "kind": "tool",
+          "name": "lovideo_export",
+          "ok": false,
+          "error": "【请改好后再调用】缺少 work_id"
+        },
+        {
+          "kind": "tool",
+          "name": "lovideo_works",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "lovideo_distill",
+          "ok": false,
+          "error": "【请改好后再调用】缺少 action"
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 15,
+      "attributed": 15,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/debug/src/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/debug/src/node.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/debug/src/common.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ms/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/get-stream/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/pump/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/once/once.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/wrappy/wrappy.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/end-of-stream/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/get-stream/buffer-stream.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yauzl/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/fd-slicer/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/pend/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/buffer-crc32/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/lovideo/settings.json.5.404a3240.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeJson (file:///tmp/pkg/src/host/json-file.js:18:3)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 1,
+      "tools": 9,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 240
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 9,
+      "tools_succeeded": 4,
+      "events_attempted": 1,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lovideo/settings.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lovideo/settings.json.5.404a3240.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lovideo/settings.json.lock",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lovideo/styles/mine",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/lovideo/works",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lovideo/works",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "load",
+      "path": "127.0.0.53:53",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.53:53",
+      "count": 8,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [
+      "127.0.0.53:53"
+    ],
+    "execs": [],
+    "target_classes": {
+      "localhost": [
+        "127.0.0.53:53"
+      ]
+    }
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-lovideo@0.6.15 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "60572a2f87876372e7e6d54d1965a0099f62a3cc",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T18:56:34.870Z"
+  }
+}

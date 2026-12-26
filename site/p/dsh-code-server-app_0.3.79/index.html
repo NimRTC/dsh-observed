@@ -20,14 +20,14 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 </head><body>
 <nav><a href="/dsh-observed/">dsh-observed</a> · <a href="/dsh-observed/leaderboard/">coverage index</a> · <a href="/dsh-observed/diff/">version diffs</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">trust model</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">reproduce a row</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/issues/new?template=evidence-dispute.yml">dispute a row</a></nav>
 <h1>dsh-code-server-app@0.3.79</h1>
-<p>Evidence generated 2026-12-26T02:28:20.698Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>a69a60f12bd755434586f424938e8e615141fb625ab60f2acee01958ac01202e</code></p>
-<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>29030e2753f85ee247b9e684ff4584ec103ea7f1</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T02:27:37.839Z</code></p>
+<p>Evidence generated 2026-12-26T19:29:39.963Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>a69a60f12bd755434586f424938e8e615141fb625ab60f2acee01958ac01202e</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>60572a2f87876372e7e6d54d1965a0099f62a3cc</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T19:29:00.447Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/profiles</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/profiles</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.local/share/pnpm/global</code></td><td>3</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.local/share/pnpm/global</code></td><td>1</td><td>plugin</td></tr></table>
-<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected; of those, opened by plugin code: 0.
 Network attempts observed: 0.</p>
 <p>Registered tools: none captured · events: none captured</p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
@@ -44,6 +44,6 @@ Network attempts observed: 0.</p>
 <tr><td>preload</td><td>ran</td><td>1</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>1</td><td>Error: [code-server] schemastery not found (neither local nor DSH deployment); this plugin cannot build its settings schema. Check the DSH deployment.</td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-code-server-app@0.3.79 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/dsh-observed/data/2026-12-28/dsh-code-server-app_0.3.79.json"><code>dsh-code-server-app_0.3.79.json</code></a></p></section>
+<p>Raw evidence: <a href="/dsh-observed/data/2026-12-29/dsh-code-server-app_0.3.79.json"><code>dsh-code-server-app_0.3.79.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT. · <a href="https://github.com/NimRTC/dsh-observed">GitHub</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">Trust</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">Reproducibility</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">Disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/ERRATA.md">Errata</a></p></footer>
 </body></html>

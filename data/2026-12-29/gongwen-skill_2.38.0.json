@@ -1,0 +1,778 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T18:43:15.420Z",
+  "package": "gongwen-skill",
+  "version": "2.38.0",
+  "spec": "gongwen-skill@2.38.0",
+  "tarball_sha256": "7dbfd0248f6b3d19bf7abd50333d21726487da5fa3c4e7c3df5dc10290a9e985",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "systemPrompt",
+      "settings",
+      "agentPresets"
+    ],
+    "events": [
+      "settings/document-updated",
+      "loader/volatile-update"
+    ],
+    "tools": [
+      "gongwen"
+    ],
+    "registrations": [
+      "tools.register:gongwen"
+    ],
+    "service_calls": [
+      "systemPrompt.section",
+      "settings.configure",
+      "settings.describe"
+    ],
+    "preload_attribution": {
+      "actions": 34,
+      "attributed": 34,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-tools/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-tools/lib/shared-DzeEFgIh.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-tools/lib/shared-DzeEFgIh.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-scope/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-scope/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/cordis/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/cordis/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/cosmokit/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/cosmokit/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-llm/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-llm/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-typert-protocol/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-typert-protocol/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-error/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-error/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-util-values/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-util-values/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-util-crypto/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-util-crypto/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-llm/node_modules/@deepseek-ai/dsh-brand/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "gongwen"
+    ],
+    "events_registered": [
+      "settings/document-updated",
+      "loader/volatile-update"
+    ],
+    "invoke": {
+      "attempted_tools": 1,
+      "succeeded_tools": 0,
+      "attempted_events": 2,
+      "succeeded_events": 2,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "gongwen",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"command\""
+        },
+        {
+          "kind": "event",
+          "name": "settings/document-updated",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 34,
+      "attributed": 34,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-tools/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-tools/lib/shared-DzeEFgIh.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-tools/lib/shared-DzeEFgIh.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-scope/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-scope/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/cordis/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/cordis/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/cosmokit/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/cosmokit/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-llm/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-llm/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-typert-protocol/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-typert-protocol/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-error/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-error/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-util-values/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-util-values/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-util-crypto/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-util-crypto/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-llm/node_modules/@deepseek-ai/dsh-brand/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 34,
+    "attributed": 34,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-tools/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-tools/lib/shared-DzeEFgIh.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-tools/lib/shared-DzeEFgIh.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-scope/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-scope/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/cordis/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/cordis/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/cosmokit/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/cosmokit/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-llm/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-llm/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-typert-protocol/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-typert-protocol/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-error/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-error/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-util-values/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-util-values/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-util-crypto/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-util-crypto/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-llm/node_modules/@deepseek-ai/dsh-brand/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/dsh/index.js:34:17",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 3,
+      "events": 2,
+      "tools": 1,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 34,
+      "attributed": 34,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 34,
+      "attributed": 34
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 110
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 34,
+      "attributed": 34
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 1,
+      "tools_succeeded": 0,
+      "events_attempted": 2,
+      "events_succeeded": 2
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan gongwen-skill@2.38.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "60572a2f87876372e7e6d54d1965a0099f62a3cc",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T18:43:04.538Z"
+  }
+}

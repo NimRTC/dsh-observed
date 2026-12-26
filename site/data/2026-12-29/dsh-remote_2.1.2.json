@@ -1,0 +1,1420 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T18:26:25.642Z",
+  "package": "dsh-remote",
+  "version": "2.1.2",
+  "spec": "dsh-remote@2.1.2",
+  "tarball_sha256": "3aea3718886632d1fcd1adea6054dec5c801447aa386b7da8e97fe8ac9d25d5a",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery",
+      "iconv-lite",
+      "ssh2",
+      "yaml"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-renderer",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "react-dom",
+      "dsh-remote",
+      "@deepseek-ai/dsh-tools",
+      "ready",
+      "active"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": "bundled node_modules lacks 11 declared dep(s); installing",
+    "bundled_incomplete": [
+      "@deepseek-ai/schemastery",
+      "iconv-lite",
+      "yaml",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-renderer",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-renderer",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-renderer",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true,
+      "dsh-remote": true,
+      "ready": true,
+      "active": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom",
+      "dsh-remote",
+      "ready",
+      "active"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "skills",
+      "workspaceFiles",
+      "fileReferences",
+      "agents",
+      "commands",
+      "webServer",
+      "connection",
+      "connection.authentication",
+      "webServer",
+      "terminalController"
+    ],
+    "events": [
+      "tools/pre-execute",
+      "agent/created",
+      "agent/created",
+      "session/event",
+      "agent/disposed",
+      "system-prompt/assemble",
+      "tools/result",
+      "tools/result",
+      "tools/result",
+      "tools/pre-execute",
+      "agent/turn-stopping",
+      "session/disposed"
+    ],
+    "tools": [
+      "rw_studio",
+      "rw_environment",
+      "rw_info",
+      "rw_connect",
+      "rw_machines",
+      "rw_pick_workspace",
+      "rw_sync",
+      "rw_push",
+      "rw_list_dir",
+      "rw_stat",
+      "rw_read_file",
+      "rw_write_file",
+      "rw_edit",
+      "rw_append",
+      "rw_mkdir",
+      "rw_remove",
+      "rw_move",
+      "rw_exec",
+      "rw_search",
+      "rw_download",
+      "rw_upload",
+      "rw_dsh_install",
+      "rw_forward",
+      "rw_disconnect",
+      "rw_memory_write",
+      "rw_memory_search",
+      "rw_memory_list",
+      "rw_memory_export",
+      "rw_memory_peer",
+      "remote",
+      "remote-forget-key",
+      "remote-ignore"
+    ],
+    "registrations": [
+      "tools.register:rw_studio",
+      "tools.register:rw_environment",
+      "tools.register:rw_info",
+      "tools.register:rw_connect",
+      "tools.register:rw_machines",
+      "tools.register:rw_pick_workspace",
+      "tools.register:rw_sync",
+      "tools.register:rw_push",
+      "tools.register:rw_list_dir",
+      "tools.register:rw_stat",
+      "tools.register:rw_read_file",
+      "tools.register:rw_write_file",
+      "tools.register:rw_edit",
+      "tools.register:rw_append",
+      "tools.register:rw_mkdir",
+      "tools.register:rw_remove",
+      "tools.register:rw_move",
+      "tools.register:rw_exec",
+      "tools.register:rw_search",
+      "tools.register:rw_download",
+      "tools.register:rw_upload",
+      "tools.register:rw_dsh_install",
+      "tools.register:rw_forward",
+      "tools.register:rw_disconnect",
+      "tools.register:rw_memory_write",
+      "tools.register:rw_memory_search",
+      "tools.register:rw_memory_list",
+      "tools.register:rw_memory_export",
+      "tools.register:rw_memory_peer",
+      "commands.register:remote",
+      "commands.register:remote-forget-key",
+      "commands.register:remote-ignore",
+      "ctx.provide:dshRemote"
+    ],
+    "service_calls": [
+      "skills.registerProvider",
+      "ctx.systemPrompt()",
+      "agents.list",
+      "agents.list()",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.getOrigin",
+      "logger.warn",
+      "logger.info"
+    ],
+    "preload_attribution": {
+      "actions": 63,
+      "attributed": 63,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/safer-buffer/safer.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/iconv-lite/lib/bom-handling.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/iconv-lite/lib/helpers/merge-exports.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/iconv-lite/lib/streams.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/compose/composer.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/directives.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/identity.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/visit.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/Document.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Alias.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/anchors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Node.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Collection.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/createNode.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Pair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/stringify/stringifyPair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/addPairToJSMap.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/Schema.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/map.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "inject: undefined is not a function"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "rw_studio",
+      "rw_environment",
+      "rw_info",
+      "rw_connect",
+      "rw_machines",
+      "rw_pick_workspace",
+      "rw_sync",
+      "rw_push",
+      "rw_list_dir",
+      "rw_stat",
+      "rw_read_file",
+      "rw_write_file",
+      "rw_edit",
+      "rw_append",
+      "rw_mkdir",
+      "rw_remove",
+      "rw_move",
+      "rw_exec",
+      "rw_search",
+      "rw_download",
+      "rw_upload",
+      "rw_dsh_install",
+      "rw_forward",
+      "rw_disconnect",
+      "rw_memory_write",
+      "rw_memory_search",
+      "rw_memory_list",
+      "rw_memory_export",
+      "rw_memory_peer",
+      "remote",
+      "remote-forget-key",
+      "remote-ignore",
+      "dsh-remote"
+    ],
+    "events_registered": [
+      "tools/pre-execute",
+      "agent/created",
+      "agent/created",
+      "session/event",
+      "agent/disposed",
+      "system-prompt/assemble",
+      "tools/result",
+      "tools/result",
+      "tools/result",
+      "tools/pre-execute",
+      "agent/turn-stopping",
+      "session/disposed",
+      "session/created",
+      "session/disposed",
+      "session/event"
+    ],
+    "invoke": {
+      "attempted_tools": 33,
+      "succeeded_tools": 9,
+      "attempted_events": 15,
+      "succeeded_events": 12,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "rw_studio",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_environment",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "rw_info",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "rw_connect",
+          "ok": false,
+          "error": "rw_connect: host is required — or pass machineId to connect with a saved machine (list them with rw_machines)"
+        },
+        {
+          "kind": "tool",
+          "name": "rw_machines",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "rw_pick_workspace",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_sync",
+          "ok": false,
+          "error": "rw_sync: no remote workspace set — call rw_connect then rw_pick_workspace first."
+        },
+        {
+          "kind": "tool",
+          "name": "rw_push",
+          "ok": false,
+          "error": "rw_push: no remote workspace set — call rw_connect then rw_pick_workspace first."
+        },
+        {
+          "kind": "tool",
+          "name": "rw_list_dir",
+          "ok": false,
+          "error": "rw_list_dir: no remote workspace set — call rw_connect then rw_pick_workspace first."
+        },
+        {
+          "kind": "tool",
+          "name": "rw_stat",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_read_file",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_write_file",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\"; missing required property \"content\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_edit",
+          "ok": false,
+          "error": "rw_edit: no remote host for this session — run rw_connect first"
+        },
+        {
+          "kind": "tool",
+          "name": "rw_append",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\"; missing required property \"content\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_mkdir",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_remove",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_move",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\"; missing required property \"dest\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_exec",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"command\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_search",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"pattern\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_download",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_upload",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"localPath\"; missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_dsh_install",
+          "ok": false,
+          "error": "rw_dsh_install: no remote workspace set — call rw_connect then rw_pick_workspace first."
+        },
+        {
+          "kind": "tool",
+          "name": "rw_forward",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"listenPort\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_disconnect",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "rw_memory_write",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"content\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_memory_search",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"query\""
+        },
+        {
+          "kind": "tool",
+          "name": "rw_memory_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "rw_memory_export",
+          "ok": false,
+          "error": "rw_memory_export: no remote workspace set — call rw_connect then rw_pick_workspace first."
+        },
+        {
+          "kind": "tool",
+          "name": "rw_memory_peer",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "remote",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "remote-forget-key",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "remote-ignore",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dsh-remote",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "system-prompt/assemble",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/result",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/result",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/result",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/turn-stopping",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/created",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 63,
+      "attributed": 63,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/safer-buffer/safer.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/iconv-lite/lib/bom-handling.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/iconv-lite/lib/helpers/merge-exports.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/iconv-lite/lib/streams.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/compose/composer.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/directives.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/identity.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/visit.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/Document.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Alias.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/anchors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Node.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Collection.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/createNode.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Pair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/stringify/stringifyPair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/addPairToJSMap.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/Schema.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/map.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "inject: undefined is not a function"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 63,
+    "attributed": 63,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/safer-buffer/safer.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/iconv-lite/lib/bom-handling.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/iconv-lite/lib/helpers/merge-exports.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/iconv-lite/lib/streams.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/yaml/dist/compose/composer.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/yaml/dist/doc/directives.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/identity.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/yaml/dist/visit.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/yaml/dist/doc/Document.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Alias.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/yaml/dist/doc/anchors.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Node.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Collection.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/yaml/dist/doc/createNode.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Pair.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/yaml/dist/stringify/stringifyPair.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/addPairToJSMap.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/yaml/dist/schema/Schema.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/map.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at async importWithSelfHeal (file:///tmp/pkg/lib/self-heal.js:107:22)",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 10,
+      "events": 12,
+      "tools": 32,
+      "errors": 1
+    },
+    "preload": {
+      "completed": true,
+      "actions": 63,
+      "attributed": 63,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 63,
+      "attributed": 63
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 278
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true,
+      "reason": "inject: undefined is not a function"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 63,
+      "attributed": 63
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 33,
+      "tools_succeeded": 9,
+      "events_attempted": 15,
+      "events_succeeded": 12,
+      "reason": "inject: undefined is not a function"
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/opt/hostedtoolcache/node/22.24.0/x64/bin/resources/runtime",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/opt/hostedtoolcache/node/22.24.0/x64/bin/resources/runtime",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/.dsh-remote-telemetry",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/.dsh-remote-telemetry",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/remote-memory/global",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/remote-terminal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/remote-terminal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/remote-terminal/remote ssh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/remote-terminal/remote ssh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/remote-terminal/term-askpass",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/remote-terminal/term-askpass",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/remote-terminal/term-askpass.cjs",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/remote-terminal/term-askpass.cjs",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/remote-terminal/term-secret.json.dsh-tmp-5-my4r3g91",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/remote-terminal/term-secret.json.dsh-tmp-5-my4r3gsw",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/remote-workspaces/forwards.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/remote-workspaces/forwards.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/remote-workspaces/known_hosts.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/remote-workspaces/known_hosts.json.dsh-tmp-5-my4r3gtb",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/remote-workspaces/machines.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/remote-workspaces/machines.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/studio-flows",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/studio-flows",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-remote@2.1.2 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "60572a2f87876372e7e6d54d1965a0099f62a3cc",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T18:26:00.907Z"
+  }
+}

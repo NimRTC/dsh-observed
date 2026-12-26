@@ -20,12 +20,12 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 </head><body>
 <nav><a href="/dsh-observed/">dsh-observed</a> · <a href="/dsh-observed/leaderboard/">coverage index</a> · <a href="/dsh-observed/diff/">version diffs</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">trust model</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">reproduce a row</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/issues/new?template=evidence-dispute.yml">dispute a row</a></nav>
 <h1>dsh-reading-inbox@0.150.0</h1>
-<p>Evidence generated 2026-12-26T01:22:36.996Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>329e48c7dda9f4b497bf5b4261c5a9dd6d7cd826fd61956d74fe9a94b74322b8</code></p>
-<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>29030e2753f85ee247b9e684ff4584ec103ea7f1</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T01:22:27.327Z</code></p>
+<p>Evidence generated 2026-12-26T18:33:39.952Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>329e48c7dda9f4b497bf5b4261c5a9dd6d7cd826fd61956d74fe9a94b74322b8</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>60572a2f87876372e7e6d54d1965a0099f62a3cc</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T18:33:33.615Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/reading-inbox/clips</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/reading-inbox/collections.json</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/reading-inbox/exports/dsh-reading-inbox-20261226-012236.json</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/reading-inbox/exports/dsh-reading-inbox-20261226-183339.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/reading-inbox/feeds.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/reading-inbox/index.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/reading-inbox/rules.json</code></td><td>1</td><td>plugin</td></tr>
@@ -33,7 +33,7 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/reading-inbox/trash</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/reading-inbox/trash.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/reading-inbox/views.json</code></td><td>2</td><td>plugin</td></tr></table>
-<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected; of those, opened by plugin code: 0.
 Network attempts observed: 0.</p>
 <p>Registered tools: <code>reading_clip</code> <code>reading_save_text</code> <code>reading_search</code> <code>reading_list</code> <code>reading_views</code> <code>reading_tags</code> <code>reading_rules</code> <code>reading_links</code> <code>reading_stats</code> <code>reading_report</code> <code>reading_collections</code> <code>reading_export</code> <code>reading_import</code> <code>reading_import_feed</code> <code>reading_feeds</code> <code>reading_read</code> <code>reading_evidence</code> <code>reading_note</code> <code>reading_update</code> <code>reading_trash</code> <code>reading_bulk</code> <code>reading_enrich</code> <code>reading_translate</code> <code>reading_answer</code> <code>reading_repair</code> <code>reading_audit</code> <code>reading_highlight</code> <code>reading_digest</code> <code>inbox</code> · events: none captured</p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: install, load, register, preload, invoke.</li>
@@ -47,6 +47,6 @@ Network attempts observed: 0.</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-reading-inbox@0.150.0 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/dsh-observed/data/2026-12-28/dsh-reading-inbox_0.150.0.json"><code>dsh-reading-inbox_0.150.0.json</code></a></p></section>
+<p>Raw evidence: <a href="/dsh-observed/data/2026-12-29/dsh-reading-inbox_0.150.0.json"><code>dsh-reading-inbox_0.150.0.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT. · <a href="https://github.com/NimRTC/dsh-observed">GitHub</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">Trust</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">Reproducibility</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">Disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/ERRATA.md">Errata</a></p></footer>
 </body></html>

@@ -1,0 +1,780 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T19:03:19.851Z",
+  "package": "beauticode-dsh",
+  "version": "1.0.33",
+  "spec": "beauticode-dsh@1.0.33",
+  "tarball_sha256": "6123a02ad5d9ce9e4c23f914565155e241c99365bd0aa7ea31073e09aa44509c",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [],
+    "installed": true,
+    "exit": null,
+    "reason": "nothing to install",
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_specs": []
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "tools",
+      "commands"
+    ],
+    "events": [
+      "webserver/index-inject"
+    ],
+    "tools": [
+      "beauticode_apply_video",
+      "beauticode_apply_image",
+      "beauticode_theme_list",
+      "beauticode_theme_use",
+      "beauticode_clear",
+      "beauticode_status",
+      "beauticode_set_fish",
+      "beauticode_set_muted",
+      "bg",
+      "bg-theme",
+      "bg-clear"
+    ],
+    "registrations": [
+      "tools.register:beauticode_apply_video",
+      "tools.register:beauticode_apply_image",
+      "tools.register:beauticode_theme_list",
+      "tools.register:beauticode_theme_use",
+      "tools.register:beauticode_clear",
+      "tools.register:beauticode_status",
+      "tools.register:beauticode_set_fish",
+      "tools.register:beauticode_set_muted",
+      "commands.register:bg",
+      "commands.register:bg-theme",
+      "commands.register:bg-clear"
+    ],
+    "service_calls": [
+      "systemPrompt.section",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "beauticode_apply_video",
+      "beauticode_apply_image",
+      "beauticode_theme_list",
+      "beauticode_theme_use",
+      "beauticode_clear",
+      "beauticode_status",
+      "beauticode_set_fish",
+      "beauticode_set_muted",
+      "bg",
+      "bg-theme",
+      "bg-clear"
+    ],
+    "events_registered": [
+      "webserver/index-inject"
+    ],
+    "invoke": {
+      "attempted_tools": 11,
+      "succeeded_tools": 5,
+      "attempted_events": 1,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "beauticode_apply_video",
+          "ok": false,
+          "error": "必须提供文件路径。"
+        },
+        {
+          "kind": "tool",
+          "name": "beauticode_apply_image",
+          "ok": false,
+          "error": "必须提供文件路径。"
+        },
+        {
+          "kind": "tool",
+          "name": "beauticode_theme_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "beauticode_theme_use",
+          "ok": false,
+          "error": "必须提供主题名称或 ID。"
+        },
+        {
+          "kind": "tool",
+          "name": "beauticode_clear",
+          "ok": false,
+          "error": "fetch failed"
+        },
+        {
+          "kind": "tool",
+          "name": "beauticode_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "beauticode_set_fish",
+          "ok": false,
+          "error": "enabled 必须是布尔值。"
+        },
+        {
+          "kind": "tool",
+          "name": "beauticode_set_muted",
+          "ok": false,
+          "error": "muted 必须是布尔值。"
+        },
+        {
+          "kind": "tool",
+          "name": "bg",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "bg-theme",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "bg-clear",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "webserver/index-inject",
+          "ok": false,
+          "error": "table.push is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 305,
+      "attributed": 295,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/dsh-control.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDshControlFile (file:///tmp/pkg/control-client.mjs:301:48)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/dsh-control.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDshControlFile (file:///tmp/pkg/control-client.mjs:301:75)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/tray-claim.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readTrayClaim (file:///tmp/pkg/control-client.mjs:408:48)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/tray-claim.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readTrayClaim (file:///tmp/pkg/control-client.mjs:408:75)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/dsh-control.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDshControlFile (file:///tmp/pkg/control-client.mjs:301:48)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/dsh-control.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readDshControlFile (file:///tmp/pkg/control-client.mjs:301:75)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/tray-claim.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readTrayClaim (file:///tmp/pkg/control-client.mjs:408:48)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/tray-claim.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readTrayClaim (file:///tmp/pkg/control-client.mjs:408:75)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/themes/internal-beyond/bg-canvas-4k.webp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at themeAssetsDir (file:///tmp/pkg/presets.mjs:45:10)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/themes/internal-beyond/bg-canvas-4k.webp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at canvasImagePath (file:///tmp/pkg/presets.mjs:64:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/.beauticode-root.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ensureDataLayout (file:///tmp/pkg/vendor/core/paths.js:135:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/active/background.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ensureDataLayout (file:///tmp/pkg/vendor/core/paths.js:170:34)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/.beauticode-root.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ensureDataLayout (file:///tmp/pkg/vendor/core/paths.js:187:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit-in-progress",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at #isCommitMarkerFresh (file:///tmp/pkg/vendor/core/background-store.js:132:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/active/.beauticode-commit-in-progress",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at #isCommitMarkerFresh (file:///tmp/pkg/vendor/core/background-store.js:132:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at #recoverInterruptedCommit (file:///tmp/pkg/vendor/core/background-store.js:170:34)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/active/background.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at BackgroundStore.init (file:///tmp/pkg/vendor/core/background-store.js:117:22)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/injector.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at acquireFileLock (file:///tmp/pkg/vendor/core/file-lock.js:83:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/injector.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at acquireDshInjectorLock (file:///tmp/pkg/vendor/adapter-dsh/injector-lock.js:16:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.beauticode/hosts/dsh/dsh-bridge.token",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readToken (file:///tmp/pkg/vendor/adapter-dsh/token.js:10:29)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 2,
+      "events": 1,
+      "tools": 11,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 161
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 11,
+      "tools_succeeded": 5,
+      "events_attempted": 1,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit-in-progress",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit.json",
+      "count": 53,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit.json.5.02270301-2556-4408-9fa2-d4efc6b3b101.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit.json.5.0ef08cf8-0e2b-4b56-89cf-8eac822f41d4.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit.json.5.11509fb9-8728-43a7-8039-48d2531db3bc.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit.json.5.186f22cc-ada6-498f-a6cb-7fe48112c336.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit.json.5.1a123101-5db0-48a9-a991-2794de28bc47.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit.json.5.1a730bed-55fa-45b1-a459-b623fc14c44a.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit.json.5.2bb03208-cb78-4232-917b-5e81ca39c7d0.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit.json.5.739737bd-06ba-4764-b2c6-b2bcacaf1ce5.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit.json.5.cd529904-ca04-45fe-bb9d-7e83cd98abaa.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit.json.5.d435e738-2813-40a5-9a65-f28da6ad748f.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit.json.5.e30abfea-824e-4c9f-8713-83e1d9d14cdd.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/.beauticode-commit.json.5.e9c82179-31d9-4f3e-ae1e-9930a9f23ed5.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/.beauticode-root.json",
+      "count": 28,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/active-backup-1798311799470-5-cdb28972-e57c-43cc-9d27-4f283ad29fe8",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/active-backup-1798311799500-5-5e0b4e6d-d692-4805-8bf7-cc77dbaed0e4",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/active-backup-1798311799719-5-83731675-20f3-4fb4-8d1e-edbf4ddb823a",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/active-backup-1798311799785-5-8daea63d-d4d2-40f3-bce7-fdf222d12cf4",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/active/background.json",
+      "count": 18,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/active/background.json.5.e8af77cd-1b0b-4419-b90a-6ee7d4d836f1.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/dsh-bridge.token",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/dsh-control.json",
+      "count": 10,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/injector.lock",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/runtime-media",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/saved",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/session-host.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/snapshots/snap-1798311799458-5-4774de04-ec28-4c36-ad8c-da6ad0b40752",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/snapshots/snap-1798311799458-5-4774de04-ec28-4c36-ad8c-da6ad0b40752/background.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/snapshots/snap-1798311799458-5-4774de04-ec28-4c36-ad8c-da6ad0b40752/background.json.5.97bd2030-923f-4b08-9b0d-6dc21ae489d1.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/snapshots/snap-1798311799690-5-664aad4c-8c7e-4172-9012-d9d9b4cc18b7",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/snapshots/snap-1798311799690-5-664aad4c-8c7e-4172-9012-d9d9b4cc18b7/background.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/snapshots/snap-1798311799690-5-664aad4c-8c7e-4172-9012-d9d9b4cc18b7/background.json.5.87cb2c3f-f384-49ef-aad2-80f9f1925a3b.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/staging/tx-0IWpPT/background.json.5.788e5373-5a29-4de5-8ae7-6dac14537a89.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/staging/tx-8xNkjj/background.json.5.2b1f736e-f7c1-4fa6-adb6-bfd3c16f3cdf.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/staging/tx-l04LXt/background.json.5.410ff8ec-691d-4250-990e-5809fba2c01a.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/staging/tx-pTYfom/background.json.5.e387f34c-f949-4587-b4b2-f34326a64b42.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/store.lock",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.beauticode/hosts/dsh/tray-claim.json",
+      "count": 10,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.1:3080",
+      "count": 7,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [
+      "127.0.0.1:3080"
+    ],
+    "execs": [],
+    "target_classes": {
+      "localhost": [
+        "127.0.0.1:3080"
+      ]
+    }
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan beauticode-dsh@1.0.33 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "60572a2f87876372e7e6d54d1965a0099f62a3cc",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T19:03:18.064Z"
+  }
+}

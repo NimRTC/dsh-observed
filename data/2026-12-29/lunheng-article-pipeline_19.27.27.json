@@ -1,0 +1,595 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T18:46:50.605Z",
+  "package": "lunheng-article-pipeline",
+  "version": "19.27.27",
+  "spec": "lunheng-article-pipeline@19.27.27",
+  "tarball_sha256": "5071194042078034b8515185787b5c81d32443a762965a4a06473e3e4bdb17e3",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/dsh",
+      "@deepseek-ai/dsh-tool-subagent",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/dsh",
+      "@deepseek-ai/dsh-tool-subagent",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh",
+      "@deepseek-ai/dsh-tool-subagent",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-jobs",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-subagent",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-util-time",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-agent-presets",
+      "@deepseek-ai/dsh-session-query",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-session-projection-cache",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/dsh-atomic-write",
+      "@deepseek-ai/dsh-tool-todo",
+      "@deepseek-ai/dsh-session-title",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-storage"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [
+      "webServer.register",
+      "workspaceRegistry.list",
+      "logger.info",
+      "logger.info",
+      "ctx.skills()",
+      "ctx.skills()",
+      "logger.info"
+    ],
+    "preload_attribution": {
+      "actions": 5,
+      "attributed": 5,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skills/lunheng-article-pipeline/scripts/_lib/figure-reconcile.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/panel.mjs:54:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/skills/lunheng-article-pipeline/scripts/_lib/svg.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/panel.mjs:54:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/skills/lunheng-article-pipeline/scripts/_lib/svg.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/panel.mjs:54:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/skills/lunheng-article-pipeline/scripts/_lib/sections.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/panel.mjs:54:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/skills/lunheng-article-pipeline/scripts/_lib/sections.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/panel.mjs:54:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 5,
+      "attributed": 5,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skills/lunheng-article-pipeline/scripts/_lib/figure-reconcile.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/panel.mjs:54:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/skills/lunheng-article-pipeline/scripts/_lib/svg.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/panel.mjs:54:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/skills/lunheng-article-pipeline/scripts/_lib/svg.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/panel.mjs:54:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/skills/lunheng-article-pipeline/scripts/_lib/sections.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/panel.mjs:54:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/skills/lunheng-article-pipeline/scripts/_lib/sections.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/panel.mjs:54:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 5,
+    "attributed": 5,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/skills/lunheng-article-pipeline/scripts/_lib/figure-reconcile.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/panel.mjs:54:15",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/skills/lunheng-article-pipeline/scripts/_lib/svg.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/panel.mjs:54:15",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/skills/lunheng-article-pipeline/scripts/_lib/svg.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/panel.mjs:54:15",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/skills/lunheng-article-pipeline/scripts/_lib/sections.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/panel.mjs:54:15",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/skills/lunheng-article-pipeline/scripts/_lib/sections.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/panel.mjs:54:15",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 5,
+      "attributed": 5,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 5,
+      "attributed": 5
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 88
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 5,
+      "attributed": 5
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/lunheng-panel/status.json",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lunheng-panel/status.json",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lunheng-panel/status.json.5.14cda9bc-2d53-4d0a-91b5-82b094501402.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lunheng-panel/status.json.5.2523ee5a-4ce8-406d-bb13-7c1dc0dbc3c1.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lunheng-panel/status.json.5.2ed287f9-a173-4b44-b88d-d312abceaa8a.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/lunheng-panel/status.json.5.3136ec85-618a-42e5-bb68-f5d76effd359.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lunheng-panel/status.json.5.43d5d24c-78e7-4708-a2bc-138cd10fd37c.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lunheng-panel/status.json.5.998f79a7-85d5-4ae4-bcd7-eb0d298da96a.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/lunheng-panel/status.json.5.9fa8f27b-5c38-4bda-8f76-f550302d5211.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/lunheng-panel/status.json.5.b62993e1-03e6-4311-8715-f8a121e9a780.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/lunheng-panel/status.json.5.c2a76305-f37f-42bf-9519-ad6de0b396d1.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/lunheng-panel/status.json.5.cafefb25-3250-4974-866d-06f086de7138.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/lunheng-panel/status.json.5.dda7658a-eb3f-47bf-b786-dac919926cba.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/lunheng-panel/status.json.5.fa09b80d-be23-4145-9b77-55ab60f63690.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/lunheng-panel-status.json",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/lunheng-panel-status.json",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/lunheng-panel-status.json.5.023ad3fa-dc76-40d2-9e66-9354a40ab19b.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/lunheng-panel-status.json.5.7e840f08-8975-48d1-962e-dced9601fd9a.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/lunheng-panel-status.json.5.8165c6d1-0c1b-409b-adbf-05ca21dc975a.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/lunheng-panel-status.json.5.94a389b9-d538-4734-b1b5-d4f6945ed8ab.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/lunheng-panel-status.json.5.a0656d65-b8a9-435b-a8c2-ec284c313144.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/lunheng-panel-status.json.5.ab188269-5709-405b-b17a-38f7b20f4f6a.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/lunheng-panel-status.json.5.ce2ea1e1-86ab-4858-9e31-1084758f0ecf.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/lunheng-panel-status.json.5.cfd2e14a-a7b2-4131-9970-6f70d3e097ef.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/lunheng-panel-status.json.5.e926069f-fee4-4348-ae44-1a9a36dd3695.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/lunheng-panel-status.json.5.f24f920d-cb2a-4d79-bc53-dc002817a9c8.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/lunheng-panel-status.json.5.f262c378-88ad-4cde-9b7a-6c22c71bb6bb.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/lunheng-panel-status.json.5.f4c72ff0-becc-4bce-93f7-9e8acaa39732.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan lunheng-article-pipeline@19.27.27 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "60572a2f87876372e7e6d54d1965a0099f62a3cc",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T18:46:23.330Z"
+  }
+}

@@ -1,0 +1,657 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T19:37:30.101Z",
+  "package": "dsh-living-memory",
+  "version": "0.2.10",
+  "spec": "dsh-living-memory@0.2.10",
+  "tarball_sha256": "7a69dd0162644b36aaf66e7f02b458ca2d2eb0dc8a643984fb5cb49b4693373e",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@node-rs/jieba"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "fs"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true,
+      "fs": true
+    },
+    "extra_specs": [
+      "react",
+      "fs"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "session/event",
+      "agent/inbox/claimed",
+      "system-prompt/assemble"
+    ],
+    "tools": [
+      "memory",
+      "memory_extract"
+    ],
+    "registrations": [
+      "tools.register:memory",
+      "tools.register:memory_extract"
+    ],
+    "service_calls": [
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "ctx.systemPrompt()"
+    ],
+    "preload_attribution": {
+      "actions": 11,
+      "attributed": 11,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-living-memory/guard-rules.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadGuardRules (/tmp/pkg/index.cjs:238:34)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/guard-rules.default.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadGuardRules (/tmp/pkg/index.cjs:238:34)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-living-memory/criteria-rules.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCriteriaRules (/tmp/pkg/index.cjs:411:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/criteria-rules.default.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCriteriaRules (/tmp/pkg/index.cjs:411:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/dict-custom.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDictData (/tmp/pkg/index.cjs:487:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-living-memory/dict-extra.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDictData (/tmp/pkg/index.cjs:487:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/known-fixes.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at /tmp/pkg/index.cjs:513:8"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@node-rs/jieba/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/index.cjs:1156:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/usr/bin/ldd",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/index.cjs:1156:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@node-rs/jieba-linux-x64-gnu/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/index.cjs:1156:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-living-memory/modules",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at buildSpacesAndMap (/tmp/pkg/index.cjs:2547:26)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "memory",
+      "memory_extract"
+    ],
+    "events_registered": [
+      "session/event",
+      "agent/inbox/claimed",
+      "system-prompt/assemble"
+    ],
+    "invoke": {
+      "attempted_tools": 2,
+      "succeeded_tools": 2,
+      "attempted_events": 3,
+      "succeeded_events": 2,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "memory",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_extract",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/inbox/claimed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "system-prompt/assemble",
+          "ok": false,
+          "error": "next is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 12,
+      "attributed": 12,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-living-memory/guard-rules.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadGuardRules (/tmp/pkg/index.cjs:238:34)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/guard-rules.default.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadGuardRules (/tmp/pkg/index.cjs:238:34)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-living-memory/criteria-rules.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCriteriaRules (/tmp/pkg/index.cjs:411:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/criteria-rules.default.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCriteriaRules (/tmp/pkg/index.cjs:411:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/dict-custom.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDictData (/tmp/pkg/index.cjs:487:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-living-memory/dict-extra.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDictData (/tmp/pkg/index.cjs:487:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/known-fixes.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at /tmp/pkg/index.cjs:513:8"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@node-rs/jieba/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/index.cjs:1156:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/usr/bin/ldd",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/index.cjs:1156:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@node-rs/jieba-linux-x64-gnu/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/index.cjs:1156:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-living-memory/modules",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at buildSpacesAndMap (/tmp/pkg/index.cjs:2547:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-living-memory/surgery.flag",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at runExtract (/tmp/pkg/index.cjs:6246:13)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 11,
+    "attributed": 11,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/home/.dsh/dsh-living-memory/guard-rules.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadGuardRules (/tmp/pkg/index.cjs:238:34)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/guard-rules.default.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadGuardRules (/tmp/pkg/index.cjs:238:34)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/home/.dsh/dsh-living-memory/criteria-rules.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadCriteriaRules (/tmp/pkg/index.cjs:411:29)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/criteria-rules.default.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadCriteriaRules (/tmp/pkg/index.cjs:411:29)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/dict-custom.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadDictData (/tmp/pkg/index.cjs:487:29)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/home/.dsh/dsh-living-memory/dict-extra.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadDictData (/tmp/pkg/index.cjs:487:29)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/known-fixes.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at /tmp/pkg/index.cjs:513:8"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@node-rs/jieba/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/index.cjs:1156:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/usr/bin/ldd",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/index.cjs:1156:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@node-rs/jieba-linux-x64-gnu/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/index.cjs:1156:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/home/.dsh/dsh-living-memory/modules",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at buildSpacesAndMap (/tmp/pkg/index.cjs:2547:26)"
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 3,
+      "tools": 2,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 11,
+      "attributed": 11,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 11,
+      "attributed": 11
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 119
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 11,
+      "attributed": 11
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 2,
+      "tools_succeeded": 2,
+      "events_attempted": 3,
+      "events_succeeded": 2
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-living-memory",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-living-memory",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-living-memory/criteria-rules.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-living-memory/criteria-rules.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-living-memory/dict-extra.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-living-memory/dict-extra.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-living-memory/guard-rules.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-living-memory/guard-rules.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-living-memory/memory.sqlite3",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-living-memory/memory.sqlite3",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-living-memory/memory.sqlite3-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-living-memory/memory.sqlite3-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-living-memory/memory.sqlite3-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-living-memory/memory.sqlite3-wal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-living-memory/memory.sqlite3-wal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-living-memory/modules",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-living-memory/modules",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/bin/ldd",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/bin/ldd",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-living-memory@0.2.10 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "60572a2f87876372e7e6d54d1965a0099f62a3cc",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T19:37:25.707Z"
+  }
+}

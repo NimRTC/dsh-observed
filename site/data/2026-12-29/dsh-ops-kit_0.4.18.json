@@ -1,0 +1,763 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T18:57:14.755Z",
+  "package": "dsh-ops-kit",
+  "version": "0.4.18",
+  "spec": "dsh-ops-kit@0.4.18",
+  "tarball_sha256": "cebe156983ebb02750584fdf0ea0ff5f5e9a8c89f02b7e0063accb9a4f3dd982",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "ssh2"
+    ],
+    "host_packages_expanded": [],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer"
+    ],
+    "events": [],
+    "tools": [
+      "ops_hosts",
+      "ops_status",
+      "ops_check_all",
+      "ops_alerts",
+      "ops_config",
+      "ops_metrics",
+      "ops_inventory",
+      "ops_backup",
+      "ops_health",
+      "ops_cert",
+      "ops_cron",
+      "ops_file_history",
+      "ops_audit",
+      "ops_channels",
+      "ops_deploy",
+      "ops_maintenance",
+      "ops_ack",
+      "ops_services",
+      "ops_templates",
+      "ops_monitors",
+      "ops_ai_models",
+      "ops_ask",
+      "ops_ai_command",
+      "ops_diagnose",
+      "ops_files",
+      "ops_disk",
+      "ops_ps",
+      "ops_kill",
+      "ops_logs",
+      "ops_ssl",
+      "ops_config_file",
+      "ops_save_config",
+      "ops_ssh_test",
+      "ops_ssh_install_key",
+      "ops_cleanup",
+      "ops_batch",
+      "ops_run",
+      "ops_service",
+      "ops_docker"
+    ],
+    "registrations": [
+      "tools.register:ops_hosts",
+      "tools.register:ops_status",
+      "tools.register:ops_check_all",
+      "tools.register:ops_alerts",
+      "tools.register:ops_config",
+      "tools.register:ops_metrics",
+      "tools.register:ops_inventory",
+      "tools.register:ops_backup",
+      "tools.register:ops_health",
+      "tools.register:ops_cert",
+      "tools.register:ops_cron",
+      "tools.register:ops_file_history",
+      "tools.register:ops_audit",
+      "tools.register:ops_channels",
+      "tools.register:ops_deploy",
+      "tools.register:ops_maintenance",
+      "tools.register:ops_ack",
+      "tools.register:ops_services",
+      "tools.register:ops_templates",
+      "tools.register:ops_monitors",
+      "tools.register:ops_ai_models",
+      "tools.register:ops_ask",
+      "tools.register:ops_ai_command",
+      "tools.register:ops_diagnose",
+      "tools.register:ops_files",
+      "tools.register:ops_disk",
+      "tools.register:ops_ps",
+      "tools.register:ops_kill",
+      "tools.register:ops_logs",
+      "tools.register:ops_ssl",
+      "tools.register:ops_config_file",
+      "tools.register:ops_save_config",
+      "tools.register:ops_ssh_test",
+      "tools.register:ops_ssh_install_key",
+      "tools.register:ops_cleanup",
+      "tools.register:ops_batch",
+      "tools.register:ops_run",
+      "tools.register:ops_service",
+      "tools.register:ops_docker"
+    ],
+    "service_calls": [
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "ops_hosts",
+      "ops_status",
+      "ops_check_all",
+      "ops_alerts",
+      "ops_config",
+      "ops_metrics",
+      "ops_inventory",
+      "ops_backup",
+      "ops_health",
+      "ops_cert",
+      "ops_cron",
+      "ops_file_history",
+      "ops_audit",
+      "ops_channels",
+      "ops_deploy",
+      "ops_maintenance",
+      "ops_ack",
+      "ops_services",
+      "ops_templates",
+      "ops_monitors",
+      "ops_ai_models",
+      "ops_ask",
+      "ops_ai_command",
+      "ops_diagnose",
+      "ops_files",
+      "ops_disk",
+      "ops_ps",
+      "ops_kill",
+      "ops_logs",
+      "ops_ssl",
+      "ops_config_file",
+      "ops_save_config",
+      "ops_ssh_test",
+      "ops_ssh_install_key",
+      "ops_cleanup",
+      "ops_batch",
+      "ops_run",
+      "ops_service",
+      "ops_docker"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 39,
+      "succeeded_tools": 7,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "ops_hosts",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "ops_status",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_check_all",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "ops_alerts",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "ops_config",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "ops_metrics",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_inventory",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_backup",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_health",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_cert",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_cron",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_file_history",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_audit",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "ops_channels",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "ops_deploy",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_maintenance",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_ack",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_services",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_templates",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "ops_monitors",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_ai_models",
+          "ok": false,
+          "error": "undefined is not a function"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_ask",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_ai_command",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_diagnose",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_files",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_disk",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_ps",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_kill",
+          "ok": false,
+          "error": "killing a process needs confirm=true"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_logs",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_ssl",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_config_file",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_save_config",
+          "ok": false,
+          "error": "writing a config needs confirm=true"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_ssh_test",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_ssh_install_key",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_cleanup",
+          "ok": false,
+          "error": "cleanup deletes log data; rerun with confirm=true"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_batch",
+          "ok": false,
+          "error": "command is required"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_run",
+          "ok": false,
+          "error": "command is required"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_service",
+          "ok": false,
+          "error": "service is required"
+        },
+        {
+          "kind": "tool",
+          "name": "ops_docker",
+          "ok": false,
+          "error": "no hosts configured: call ops_hosts with action=\"add\" first"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 34,
+      "attributed": 34,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/hosts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadHosts (file:///tmp/pkg/index.js:173:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/hosts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadHosts (file:///tmp/pkg/index.js:173:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/.status-pass.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at acquireLock (file:///tmp/pkg/index.js:4234:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/alerts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadAlerts (file:///tmp/pkg/index.js:1537:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/index.js:1499:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadState (file:///tmp/pkg/index.js:1516:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/hosts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadHosts (file:///tmp/pkg/index.js:173:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/hosts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadHosts (file:///tmp/pkg/index.js:173:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/hosts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadHosts (file:///tmp/pkg/index.js:173:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/hosts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadHosts (file:///tmp/pkg/index.js:173:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/hosts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadHosts (file:///tmp/pkg/index.js:173:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/hosts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadHosts (file:///tmp/pkg/index.js:173:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/hosts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadHosts (file:///tmp/pkg/index.js:173:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/audit.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadJsonFile (file:///tmp/pkg/index.js:3736:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/channels.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadJsonFile (file:///tmp/pkg/index.js:3736:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/hosts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadHosts (file:///tmp/pkg/index.js:173:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/hosts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadHosts (file:///tmp/pkg/index.js:173:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/hosts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadHosts (file:///tmp/pkg/index.js:173:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/hosts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadHosts (file:///tmp/pkg/index.js:173:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/ops-kit/templates.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadJsonFile (file:///tmp/pkg/index.js:3736:35)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 0,
+      "tools": 39,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 47
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 39,
+      "tools_succeeded": 7,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/ops-kit/alerts.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/ops-kit/audit.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/ops-kit/channels.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/ops-kit/config.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/ops-kit/hosts.json",
+      "count": 26,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/ops-kit/state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/ops-kit/templates.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-ops-kit@0.4.18 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "60572a2f87876372e7e6d54d1965a0099f62a3cc",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T18:57:13.075Z"
+  }
+}

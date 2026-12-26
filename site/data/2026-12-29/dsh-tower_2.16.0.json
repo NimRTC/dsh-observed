@@ -1,0 +1,512 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T18:52:38.590Z",
+  "package": "dsh-tower",
+  "version": "2.16.0",
+  "spec": "dsh-tower@2.16.0",
+  "tarball_sha256": "c21c5ab366c1ce47d93086239a02563e6a9ae1f36db08348e562417fec29ffc3",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery",
+      "@sinclair/typebox"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "dshGo",
+      "commands",
+      "commands"
+    ],
+    "events": [
+      "agent/created",
+      "agent/disposed",
+      "agent/pre-step",
+      "workflow/start",
+      "workflow/end",
+      "session/event",
+      "agent/disposed",
+      "agent/pre-step"
+    ],
+    "tools": [
+      "tower_init",
+      "tower_plan",
+      "tower_mission",
+      "tower_inspect",
+      "tower_spawn",
+      "tower_interrupt",
+      "tower_send",
+      "tower_inbox",
+      "tower_complete",
+      "tower_finding",
+      "tower_review",
+      "tower_merge",
+      "tower_rebase",
+      "tower_teardown",
+      "tower_recover",
+      "tower_wait",
+      "tower_verify",
+      "tower_mode",
+      "tower",
+      "tasks"
+    ],
+    "registrations": [
+      "ctx.provide:tower",
+      "ctx.provide:towerUi",
+      "tools.register:tower_init",
+      "tools.register:tower_plan",
+      "tools.register:tower_mission",
+      "tools.register:tower_inspect",
+      "tools.register:tower_spawn",
+      "tools.register:tower_interrupt",
+      "tools.register:tower_send",
+      "tools.register:tower_inbox",
+      "tools.register:tower_complete",
+      "tools.register:tower_finding",
+      "tools.register:tower_review",
+      "tools.register:tower_merge",
+      "tools.register:tower_rebase",
+      "tools.register:tower_teardown",
+      "tools.register:tower_recover",
+      "tools.register:tower_wait",
+      "tools.register:tower_verify",
+      "tools.register:tower_mode",
+      "commands.register:tower",
+      "commands.register:tasks"
+    ],
+    "service_calls": [
+      "dshGo.panel",
+      "dshGo.strip",
+      "tools.guard",
+      "tools.guard",
+      "ctx.systemPrompt()",
+      "commands.list"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/tower-mode/modes.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJsonSync (file:///tmp/pkg/adapters/persistence.js:125:31)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "tower_init",
+      "tower_plan",
+      "tower_mission",
+      "tower_inspect",
+      "tower_spawn",
+      "tower_interrupt",
+      "tower_send",
+      "tower_inbox",
+      "tower_complete",
+      "tower_finding",
+      "tower_review",
+      "tower_merge",
+      "tower_rebase",
+      "tower_teardown",
+      "tower_recover",
+      "tower_wait",
+      "tower_verify",
+      "tower_mode",
+      "tower",
+      "tasks"
+    ],
+    "events_registered": [
+      "agent/created",
+      "agent/disposed",
+      "agent/pre-step",
+      "workflow/start",
+      "workflow/end",
+      "session/event",
+      "agent/disposed",
+      "agent/pre-step"
+    ],
+    "invoke": {
+      "attempted_tools": 20,
+      "succeeded_tools": 3,
+      "attempted_events": 8,
+      "succeeded_events": 7,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "tower_init",
+          "ok": false,
+          "error": "[tower:repo-invalid] repoRoot is required — next: bind a Tower workspace, call from inside a Git repository, or pass an absolute `repoRoot`"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_plan",
+          "ok": false,
+          "error": "[tower:repo-invalid] tower_plan could not resolve a repository: bind a Tower workspace, call it from inside a Git repository, or pass repoRoot explicitly — next: bind a Tower workspace, call from inside a Git repository, or pass an absolute `repoRoot`"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_mission",
+          "ok": false,
+          "error": "[tower:repo-invalid] tower_mission could not resolve a repository: bind a Tower workspace, call it from inside a Git repository, or pass repoRoot explicitly — next: bind a Tower workspace, call from inside a Git repository, or pass an absolute `repoRoot`"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_inspect",
+          "ok": false,
+          "error": "[tower:invalid-argument] tower_inspect view must be one of status, roster, diff, preflight, findings, doctor"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_spawn",
+          "ok": false,
+          "error": "[tower:invalid-argument] tower_spawn requires missionId (alias: id)"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_interrupt",
+          "ok": false,
+          "error": "[tower:repo-invalid] tower_interrupt could not resolve a repository: bind a Tower workspace, call it from inside a Git repository, or pass repoRoot explicitly — next: bind a Tower workspace, call from inside a Git repository, or pass an absolute `repoRoot`"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_send",
+          "ok": false,
+          "error": "[tower:repo-invalid] tower_send could not resolve a repository: bind a Tower workspace, call it from inside a Git repository, or pass repoRoot explicitly — next: bind a Tower workspace, call from inside a Git repository, or pass an absolute `repoRoot`"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_inbox",
+          "ok": false,
+          "error": "[tower:repo-invalid] tower_inbox could not resolve a repository: bind a Tower workspace, call it from inside a Git repository, or pass repoRoot explicitly — next: bind a Tower workspace, call from inside a Git repository, or pass an absolute `repoRoot`"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_complete",
+          "ok": false,
+          "error": "[tower:invalid-argument] tower_complete requires missionId (alias: id)"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_finding",
+          "ok": false,
+          "error": "[tower:repo-invalid] tower_finding could not resolve a repository: bind a Tower workspace, call it from inside a Git repository, or pass repoRoot explicitly — next: bind a Tower workspace, call from inside a Git repository, or pass an absolute `repoRoot`"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_review",
+          "ok": false,
+          "error": "[tower:invalid-argument] tower_review requires missionId (alias: id)"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_merge",
+          "ok": false,
+          "error": "[tower:invalid-argument] tower_merge requires missionId (alias: id)"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_rebase",
+          "ok": false,
+          "error": "[tower:invalid-argument] tower_rebase requires missionId (alias: id)"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_teardown",
+          "ok": false,
+          "error": "[tower:repo-invalid] tower_teardown could not resolve a repository: bind a Tower workspace, call it from inside a Git repository, or pass repoRoot explicitly — next: bind a Tower workspace, call from inside a Git repository, or pass an absolute `repoRoot`"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_recover",
+          "ok": false,
+          "error": "[tower:repo-invalid] tower_recover could not resolve a repository: bind a Tower workspace, call it from inside a Git repository, or pass repoRoot explicitly — next: bind a Tower workspace, call from inside a Git repository, or pass an absolute `repoRoot`"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_wait",
+          "ok": false,
+          "error": "[tower:invalid-argument] tower_wait takes exactly one of missionId or agent (pass a mission id, or a roster name/agent id)"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_verify",
+          "ok": false,
+          "error": "[tower:invalid-argument] tower_verify requires missionId (alias: id)"
+        },
+        {
+          "kind": "tool",
+          "name": "tower_mode",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "tower",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "tasks",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "workflow/start",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "workflow/end",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/tower-mode/modes.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJsonSync (file:///tmp/pkg/adapters/persistence.js:125:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readPluginVersion (file:///tmp/pkg/index.js:80:31)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 3,
+      "events": 8,
+      "tools": 20,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 496
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 20,
+      "tools_succeeded": 3,
+      "events_attempted": 8,
+      "events_succeeded": 7
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/tower-mode/modes.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/tower-mode/modes.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-tower@2.16.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "60572a2f87876372e7e6d54d1965a0099f62a3cc",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T18:52:34.284Z"
+  }
+}

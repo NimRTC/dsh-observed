@@ -1,0 +1,696 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T19:10:23.645Z",
+  "package": "@hyzyn/dsh-docker",
+  "version": "0.18.5",
+  "spec": "@hyzyn/dsh-docker@0.18.5",
+  "tarball_sha256": "30418c546b4de6eaf93e25e64be74d73114ba6635558708a7b6d4c10ea586bd3",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery",
+      "@hyzyn/dsh-kit",
+      "ssh2"
+    ],
+    "host_packages": [
+      "@deepseek-ai/dsh",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "react",
+      "react-dom",
+      "@deepseek-ai/dsh-tools",
+      "esbuild"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/dsh",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true,
+      "esbuild": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom",
+      "esbuild"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "credentials",
+      "tools",
+      "sandboxPolicy",
+      "approval",
+      "permissionPresets",
+      "sandboxPolicy",
+      "approval",
+      "permissionPresets",
+      "agents",
+      "webServer",
+      "settings",
+      "sandboxPolicy",
+      "approval",
+      "permissionPresets",
+      "sandboxPolicy",
+      "approval",
+      "permissionPresets",
+      "systemPrompt"
+    ],
+    "events": [
+      "tools/pre-execute",
+      "agent/created",
+      "agent/disposed",
+      "tools/change",
+      "session/event",
+      "tools/pre-execute",
+      "tools/pre-execute",
+      "loader/volatile-update"
+    ],
+    "tools": [
+      "docker_targets",
+      "docker_connect_local"
+    ],
+    "registrations": [
+      "tools.register:docker_targets",
+      "tools.register:docker_connect_local",
+      "tools.register:docker_targets",
+      "tools.register:docker_connect_local",
+      "tools.register:docker_targets",
+      "tools.register:docker_connect_local"
+    ],
+    "service_calls": [
+      "agents.list",
+      "webServer.register",
+      "settings.configure",
+      "settings.describe",
+      "settings.describe()",
+      "systemPrompt.section"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "docker_targets",
+      "docker_connect_local",
+      "docker_targets",
+      "docker_connect_local",
+      "docker_targets",
+      "docker_connect_local",
+      "docker_targets",
+      "docker_connect_local",
+      "docker_ps",
+      "docker_attention",
+      "docker_inspect",
+      "docker_logs",
+      "docker_logs_grep",
+      "docker_stats",
+      "docker_events",
+      "docker_top",
+      "docker_diagnose",
+      "docker_run_command",
+      "docker_images",
+      "docker_image_inspect",
+      "docker_networks",
+      "docker_volumes",
+      "docker_disk_usage"
+    ],
+    "events_registered": [
+      "tools/pre-execute",
+      "agent/created",
+      "agent/disposed",
+      "tools/change",
+      "session/event",
+      "tools/pre-execute",
+      "tools/pre-execute",
+      "loader/volatile-update",
+      "tools/pre-execute"
+    ],
+    "invoke": {
+      "attempted_tools": 17,
+      "succeeded_tools": 10,
+      "attempted_events": 9,
+      "succeeded_events": 5,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "docker_targets",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "docker_connect_local",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "docker_ps",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "docker_attention",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "docker_inspect",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "docker_logs",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "docker_logs_grep",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\"; missing required property \"pattern\""
+        },
+        {
+          "kind": "tool",
+          "name": "docker_stats",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "docker_events",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "docker_top",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "docker_diagnose",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "docker_run_command",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "docker_images",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "docker_image_inspect",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"ref\""
+        },
+        {
+          "kind": "tool",
+          "name": "docker_networks",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "docker_volumes",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "docker_disk_usage",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/change",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 26,
+      "attributed": 26,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/agent.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/keyParser.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/asn1/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/asn1/lib/ber/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/bcrypt-pbkdf/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/tweetnacl/nacl-fast.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/crypto.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/utils.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/crypto/poly1305.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/cpu-features/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/http-agents.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/SFTP.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/node-fs-compat.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/client.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/Protocol.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/kex.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/zlib.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/handlers.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 18,
+      "events": 8,
+      "tools": 2,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 171
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 17,
+      "tools_succeeded": 10,
+      "events_attempted": 9,
+      "events_succeeded": 5
+    }
+  ],
+  "observations": [
+    {
+      "kind": "exec",
+      "phase": "invoke",
+      "path": "/usr/bin/docker",
+      "count": 10,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.docker/config.json",
+      "count": 10,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-kit/capability-grants.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-kit/capability-grants.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/bin/docker",
+      "count": 10,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 1,
+    "touched_paths": [
+      "/tmp/home/.docker/config.json"
+    ],
+    "touched_by_phase": {
+      "invoke": [
+        "/tmp/home/.docker/config.json"
+      ]
+    },
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [
+      "/tmp/home/.docker/config.json"
+    ],
+    "cli_self_read_openers": {
+      "/tmp/home/.docker/config.json": [
+        "/usr/bin/docker"
+      ]
+    },
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [
+      "/usr/bin/docker"
+    ],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @hyzyn/dsh-docker@0.18.5 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "60572a2f87876372e7e6d54d1965a0099f62a3cc",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T19:08:39.648Z"
+  }
+}

@@ -20,8 +20,8 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 </head><body>
 <nav><a href="/dsh-observed/">dsh-observed</a> · <a href="/dsh-observed/leaderboard/">coverage index</a> · <a href="/dsh-observed/diff/">version diffs</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">trust model</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">reproduce a row</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/issues/new?template=evidence-dispute.yml">dispute a row</a></nav>
 <h1>dsh-plugin-tool-management@0.30.2</h1>
-<p>Evidence generated 2026-12-26T02:00:13.732Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>3e315dfd594677e70ce4a9078cb0ccc5460c0dac290a2f171158441f7603bd80</code></p>
-<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>29030e2753f85ee247b9e684ff4584ec103ea7f1</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T01:59:46.503Z</code></p>
+<p>Evidence generated 2026-12-26T19:08:35.285Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>3e315dfd594677e70ce4a9078cb0ccc5460c0dac290a2f171158441f7603bd80</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>60572a2f87876372e7e6d54d1965a0099f62a3cc</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T19:08:15.923Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>load</td><td>file_read</td><td><code>/opt/hostedtoolcache/node/22.24.0/x64/lib/node_modules/@deepseek-ai/dsh-client-connection/package.json</code></td><td>6</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/opt/hostedtoolcache/node/22.24.0/x64/lib/node_modules/@deepseek-ai/dsh-client-connection/package.json</code></td><td>2</td><td>plugin</td></tr>
@@ -63,7 +63,7 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/usr/local/node_modules/@deepseek-ai/dsh/package.json</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/usr/local/package.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/usr/local/package.json</code></td><td>1</td><td>plugin</td></tr></table>
-<p>Canary files opened by the sandbox process tree: 1 of 7 injected (<code>/tmp/home/.npmrc</code>)<br>Touched by phase: load: <code>/tmp/home/.npmrc</code>; invoke: <code>/tmp/home/.npmrc</code>. Install-phase touches happen inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials..
+<p>Canary files opened by the sandbox process tree: 1 of 7 injected (<code>/tmp/home/.npmrc</code>); of those, opened by plugin code: 1<br>Touched by phase: load: <code>/tmp/home/.npmrc</code>; invoke: <code>/tmp/home/.npmrc</code>. Install-phase touches happen inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials..
 Network attempts observed: 0.</p>
 <p>Registered tools: none captured · events: none captured</p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
@@ -78,6 +78,6 @@ Network attempts observed: 0.</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-plugin-tool-management@0.30.2 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/dsh-observed/data/2026-12-28/dsh-plugin-tool-management_0.30.2.json"><code>dsh-plugin-tool-management_0.30.2.json</code></a></p></section>
+<p>Raw evidence: <a href="/dsh-observed/data/2026-12-29/dsh-plugin-tool-management_0.30.2.json"><code>dsh-plugin-tool-management_0.30.2.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT. · <a href="https://github.com/NimRTC/dsh-observed">GitHub</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">Trust</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">Reproducibility</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">Disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/ERRATA.md">Errata</a></p></footer>
 </body></html>

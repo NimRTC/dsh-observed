@@ -1,0 +1,458 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T19:13:20.882Z",
+  "package": "@goodandready/dsh-lanmode",
+  "version": "0.8.68",
+  "spec": "@goodandready/dsh-lanmode@0.8.68",
+  "tarball_sha256": "26c9e4780ff81b2f5bb4fe08ec28ff6f1133e8f52d814fc8ade9e9e378fc4f56",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-host-webserver"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/schemastery"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-host-webserver"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "tools",
+      "commands",
+      "tuiSettingsSections",
+      "settings"
+    ],
+    "events": [
+      "turn/start",
+      "turn/progress",
+      "step/start",
+      "turn/abort",
+      "turn/end",
+      "approval/asked",
+      "loader/volatile-update",
+      "settings/document-updated",
+      "config"
+    ],
+    "tools": [
+      "mobileqr",
+      "lan"
+    ],
+    "registrations": [
+      "tools.register:mobileqr",
+      "commands.register:lan"
+    ],
+    "service_calls": [
+      "credentials.readRecord",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "tuiSettingsSections.register",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "settings.describe",
+      "settings.get",
+      "settings.get",
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 7,
+      "attributed": 7,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-lanmode-devices.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at DeviceRegistry.load (file:///tmp/pkg/lib/devices.js:98:51)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-lanmode-devices.json.bak",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at DeviceRegistry.load (file:///tmp/pkg/lib/devices.js:144:52)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-lanmode-bans.json.bak",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBanFile (file:///tmp/pkg/lib/bans.js:70:33)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-lanmode-bans.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBanFile (file:///tmp/pkg/lib/bans.js:78:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-lanmode-bans.json.bak",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBanFile (file:///tmp/pkg/lib/bans.js:104:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/proc/version",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isWsl (file:///tmp/pkg/lib/tls.js:30:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/proc/version",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isWsl (file:///tmp/pkg/lib/tls.js:30:20)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "mobileqr",
+      "lan"
+    ],
+    "events_registered": [
+      "turn/start",
+      "turn/progress",
+      "step/start",
+      "turn/abort",
+      "turn/end",
+      "approval/asked",
+      "loader/volatile-update",
+      "settings/document-updated",
+      "config"
+    ],
+    "invoke": {
+      "attempted_tools": 2,
+      "succeeded_tools": 2,
+      "attempted_events": 9,
+      "succeeded_events": 9,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "mobileqr",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "lan",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "turn/start",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "turn/progress",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "step/start",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "turn/abort",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "turn/end",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "approval/asked",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "settings/document-updated",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "config",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 7,
+      "attributed": 7,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-lanmode-devices.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at DeviceRegistry.load (file:///tmp/pkg/lib/devices.js:98:51)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-lanmode-devices.json.bak",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at DeviceRegistry.load (file:///tmp/pkg/lib/devices.js:144:52)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-lanmode-bans.json.bak",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBanFile (file:///tmp/pkg/lib/bans.js:70:33)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-lanmode-bans.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBanFile (file:///tmp/pkg/lib/bans.js:78:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-lanmode-bans.json.bak",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBanFile (file:///tmp/pkg/lib/bans.js:104:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/proc/version",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isWsl (file:///tmp/pkg/lib/tls.js:30:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/proc/version",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isWsl (file:///tmp/pkg/lib/tls.js:30:20)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 4,
+      "events": 9,
+      "tools": 2,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 7,
+      "attributed": 7
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 157
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 2,
+      "tools_succeeded": 2,
+      "events_attempted": 9,
+      "events_succeeded": 9
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @goodandready/dsh-lanmode@0.8.68 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "60572a2f87876372e7e6d54d1965a0099f62a3cc",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T19:13:17.295Z"
+  }
+}

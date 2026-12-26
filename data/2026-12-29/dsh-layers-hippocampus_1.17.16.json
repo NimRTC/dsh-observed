@@ -1,0 +1,1013 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T18:53:01.841Z",
+  "package": "dsh-layers-hippocampus",
+  "version": "1.17.16",
+  "spec": "dsh-layers-hippocampus@1.17.16",
+  "tarball_sha256": "27e548cdf2e4d770f68b99446355ed32eb7664e418dfd4d281258ce0a29b0956",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "index.js",
+      "empty",
+      "react"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_results": {
+      "index.js": true,
+      "empty": true,
+      "react": true
+    },
+    "extra_specs": [
+      "index.js",
+      "empty",
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer"
+    ],
+    "events": [
+      "agent/created",
+      "session/created",
+      "agent-preset/selected",
+      "agent/disposed",
+      "agent/inbox/claimed",
+      "session/event",
+      "agent/request",
+      "agent/pre-step"
+    ],
+    "tools": [
+      "memory_remember",
+      "memory_checkpoint",
+      "memory_recall",
+      "memory_work",
+      "memory_expand",
+      "memory_decompress",
+      "memory_capture",
+      "memory_bulk_ingest",
+      "memory_reinforce",
+      "memory_forget",
+      "memory_store_transfer",
+      "memory_transfer_to_global",
+      "memory_admin",
+      "memory"
+    ],
+    "registrations": [
+      "tools.register:memory_remember",
+      "tools.register:memory_checkpoint",
+      "tools.register:memory_recall",
+      "tools.register:memory_work",
+      "tools.register:memory_expand",
+      "tools.register:memory_decompress",
+      "tools.register:memory_capture",
+      "tools.register:memory_bulk_ingest",
+      "tools.register:memory_reinforce",
+      "tools.register:memory_forget",
+      "tools.register:memory_store_transfer",
+      "tools.register:memory_transfer_to_global",
+      "tools.register:memory_admin",
+      "ctx.provide:hippocampus",
+      "commands.register:memory"
+    ],
+    "service_calls": [
+      "orchestrator.createSpaceAdapter",
+      "configEditor.entries",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "tools.guard"
+    ],
+    "preload_attribution": {
+      "actions": 5,
+      "attributed": 5,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/index/CURRENT",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/state/context.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/state/maintenance.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/state/migration.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MigrationRunner.read (file:///tmp/pkg/src/migrationRunner.js:116:22)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/state/hint-feedback.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "memory_remember",
+      "memory_checkpoint",
+      "memory_recall",
+      "memory_work",
+      "memory_expand",
+      "memory_decompress",
+      "memory_capture",
+      "memory_bulk_ingest",
+      "memory_reinforce",
+      "memory_forget",
+      "memory_store_transfer",
+      "memory_transfer_to_global",
+      "memory_admin",
+      "memory"
+    ],
+    "events_registered": [
+      "agent/created",
+      "session/created",
+      "agent-preset/selected",
+      "agent/disposed",
+      "agent/inbox/claimed",
+      "session/event",
+      "agent/request",
+      "agent/pre-step"
+    ],
+    "invoke": {
+      "attempted_tools": 14,
+      "succeeded_tools": 14,
+      "attempted_events": 8,
+      "succeeded_events": 6,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "memory_remember",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_checkpoint",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_recall",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_work",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_expand",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_decompress",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_capture",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_bulk_ingest",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_reinforce",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_forget",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_store_transfer",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_transfer_to_global",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_admin",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent-preset/selected",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/inbox/claimed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/request",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 100,
+      "attributed": 100,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/index/CURRENT",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/state/context.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/state/maintenance.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/state/migration.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MigrationRunner.read (file:///tmp/pkg/src/migrationRunner.js:116:22)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/state/hint-feedback.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/log/CURRENT",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/log/gen-000001/seg-000001.jsonl.tmp-5-d7954dc3",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeFileAtomic (file:///tmp/pkg/src/util.js:135:17)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/log/gen-000001/manifest.json.tmp-5-0d093424",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeFileAtomic (file:///tmp/pkg/src/util.js:135:17)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/log/CURRENT.tmp-5-acec85f0",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeFileAtomic (file:///tmp/pkg/src/util.js:135:17)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at fsyncDir (file:///tmp/pkg/src/util.js:206:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/log/CURRENT",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/log/gen-000001/seg-000001.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at LogStore.snapshot (file:///tmp/pkg/src/log/logStore.js:335:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/identity/ledger.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/identity/ledger.json.tmp-5-21e14027",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeFileAtomic (file:///tmp/pkg/src/util.js:135:17)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/log/tombstones.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/log/dlq.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/semantic/temp.log.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/index/CURRENT",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/log/CURRENT",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readText (file:///tmp/pkg/src/util.js:114:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory/log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at listGenerations (file:///tmp/pkg/src/util.js:180:18)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 8,
+      "tools": 14,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 5,
+      "attributed": 5
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 147
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 14,
+      "tools_succeeded": 14,
+      "events_attempted": 8,
+      "events_succeeded": 6
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/identity/ledger.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/identity/ledger.json.tmp-5-21e14027",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index",
+      "count": 9,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000001-my4s1oel/active-set.json.tmp-5-385bd3b6",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000001-my4s1oel/aliases.json.tmp-5-897ce788",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000001-my4s1oel/diary.json.tmp-5-cdcb58fb",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000001-my4s1oel/events.json.tmp-5-a5dc66f5",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000001-my4s1oel/manifest.json.tmp-5-6ac15755",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000001-my4s1oel/tags.json.tmp-5-a9f21962",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000001-my4s1oel/templates.json.tmp-5-f3f9920f",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000001-my4s1oel/tombstones.json.tmp-5-8dc29719",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000002-my4s1of6/active-set.json.tmp-5-e0986614",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000002-my4s1of6/aliases.json.tmp-5-3540fece",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000002-my4s1of6/diary.json.tmp-5-0baed017",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000002-my4s1of6/events.json.tmp-5-64cde6aa",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000002-my4s1of6/manifest.json.tmp-5-748722f2",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000002-my4s1of6/tags.json.tmp-5-d955aa03",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000002-my4s1of6/templates.json.tmp-5-9ce0df84",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/.tmp-gen-000002-my4s1of6/tombstones.json.tmp-5-6d622632",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory/index/CURRENT",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/CURRENT",
+      "count": 7,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/CURRENT.tmp-5-f40d8a23",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/index/CURRENT.tmp-5-f83b48c6",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/journal",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/log",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/log/CURRENT",
+      "count": 9,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/log/CURRENT.tmp-5-acec85f0",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/log/dlq.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/log/gen-000001/manifest.json.tmp-5-0d093424",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/log/gen-000001/seg-000001.jsonl",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/log/gen-000001/seg-000001.jsonl.tmp-5-d7954dc3",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/log/tombstones.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/raw",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/semantic/sem.log.jsonl",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/semantic/sem.snapshot.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/semantic/temp.log.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/active-task.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory/state/context.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/context.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/dream-queue.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/entity_alias.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/graph.json.tmp-5-6c96dfa6",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/handoff.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory/state/hint-feedback.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/hint-feedback.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/l2-merge.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/l2-merge.json.tmp-5-e536eeb8",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory/state/maintenance.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/maintenance.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/maintenance.json.tmp-5-784a3c52",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory/state/migration.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/migration.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/pending-deletes.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/raw-access.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/raw-archive.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/reviews.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/tag-tree.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/state/tag-tree.json.tmp-5-adbb4fa8",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-layers-hippocampus@1.17.16 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "60572a2f87876372e7e6d54d1965a0099f62a3cc",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T18:52:58.534Z"
+  }
+}

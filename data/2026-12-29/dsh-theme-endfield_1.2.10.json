@@ -1,0 +1,426 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T19:18:24.067Z",
+  "package": "dsh-theme-endfield",
+  "version": "1.2.10",
+  "spec": "dsh-theme-endfield@1.2.10",
+  "tarball_sha256": "648ade193c147deba727e2b50b8cfaf3afab7bc6e1a1851e40903722f6b64c5d",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis"
+    ],
+    "discovered": [
+      "loading",
+      "schemastery",
+      "fs",
+      "path",
+      "os",
+      "url"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "loading": true,
+      "schemastery": true,
+      "fs": true,
+      "path": true,
+      "os": true,
+      "url": true
+    },
+    "extra_specs": [
+      "loading",
+      "schemastery",
+      "fs",
+      "path",
+      "os",
+      "url"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "settings"
+    ],
+    "events": [
+      "agent/inbox/claimed",
+      "session/event",
+      "approval/request",
+      "user-questions/request",
+      "agent/turn-stopping"
+    ],
+    "tools": [],
+    "registrations": [
+      "settings.register:dsh-theme-endfield"
+    ],
+    "service_calls": [
+      "webServer.register",
+      "settings.configure",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 6,
+      "attributed": 6,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/lib/audio.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/index.js:68:67)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/lib/tone.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/lib/audio.js:24:38)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/lib/slots.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/lib/audio.js:25:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/schemastery/lib/index.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at attempts (/tmp/pkg/index.js:469:36)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/cosmokit/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at attempts (/tmp/pkg/index.js:469:36)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/theme-endfield-diagnostic.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at clearStaleDiagnostic (/tmp/pkg/index.js:776:12)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [],
+    "events_registered": [
+      "agent/inbox/claimed",
+      "session/event",
+      "approval/request",
+      "user-questions/request",
+      "agent/turn-stopping"
+    ],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 5,
+      "succeeded_events": 5,
+      "details": [
+        {
+          "kind": "event",
+          "name": "agent/inbox/claimed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "approval/request",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "user-questions/request",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/turn-stopping",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 6,
+      "attributed": 6,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/lib/audio.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/index.js:68:67)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/lib/tone.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/lib/audio.js:24:38)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/lib/slots.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/lib/audio.js:25:22)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/schemastery/lib/index.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at attempts (/tmp/pkg/index.js:469:36)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/cosmokit/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at attempts (/tmp/pkg/index.js:469:36)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/theme-endfield-diagnostic.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at clearStaleDiagnostic (/tmp/pkg/index.js:776:12)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 5,
+    "attributed": 5,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/lib/audio.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/index.js:68:67)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/lib/tone.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/lib/audio.js:24:38)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/lib/slots.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/lib/audio.js:25:22)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/schemastery/lib/index.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at attempts (/tmp/pkg/index.js:469:36)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/cosmokit/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at attempts (/tmp/pkg/index.js:469:36)",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 5,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 5,
+      "attributed": 5,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 6,
+      "attributed": 6
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 90
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 5,
+      "attributed": 5
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 5,
+      "events_succeeded": 5
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-theme-endfield@1.2.10 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "60572a2f87876372e7e6d54d1965a0099f62a3cc",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T19:18:19.170Z"
+  }
+}
