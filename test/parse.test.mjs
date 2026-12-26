@@ -42,22 +42,26 @@ test('classifyPath: canary HOME and other absolute paths are plugin', () => {
   assert.equal(classifyPath('/tmp/work/secret', ctx), 'plugin');
 });
 
-test('parseStrace: openat/connect/execve/getaddrinfo', () => {
+test('parseStrace: openat/connect/execve, and getaddrinfo is not a syscall', () => {
   const trace = [
     '123 10:00:00.000 openat(AT_FDCWD, "/tmp/home/.npmrc", O_RDONLY) = 3',
     '123 10:00:00.001 openat(AT_FDCWD, "/tmp/home/.npmrc", O_RDONLY) = 3',
     '123 10:00:00.002 openat(AT_FDCWD, "/usr/lib/node/index.js", O_RDONLY) = 3',
     '123 10:00:00.003 connect(5, {sa_family=AF_INET, sin_port=htons(80), sin_addr=inet_addr("93.184.216.34")}, 16) = -1 EINPROGRESS',
     '123 10:00:00.004 execve("/bin/sh", ["sh", "-c", "echo pwned"], 0x1) = 0',
-    '123 10:00:00.005 getaddrinfo("example.com", "80", NULL, 0x2) = 0',
+    // A lookup leaves no syscall of its own; strace can only show the send to port 53.
+    '123 10:00:00.005 connect(5, {sa_family=AF_INET, sin_port=htons(53), sin_addr=inet_addr("127.0.0.53")}, 16) = -1 EINPROGRESS',
   ].join('\n');
   const parsed = parseStrace(trace, ctx);
   assert.equal(parsed.fileReads.get('/tmp/home/.npmrc'), 2);
   assert.equal(parsed.network.get('93.184.216.34:80'), 1);
+  assert.equal(parsed.network.get('127.0.0.53:53'), 1);
   assert.equal(parsed.execs.get('/bin/sh'), 1);
-  assert.equal(parsed.dns.get('example.com'), 1);
+  // No `dns` map: names are not observable, so nothing may invent them.
+  assert.equal(parsed.dns, undefined);
+  assert.equal(summarize(parsed, ctx).dns_lookups, undefined);
   const obs = toObservations(parsed, 'load', ctx);
-  assert.deepEqual(obs.map((o) => o.kind), ['exec', 'file_read', 'network_attempt']);
+  assert.deepEqual(obs.map((o) => o.kind), ['exec', 'file_read', 'network_attempt', 'network_attempt']);
   assert.ok(obs.every((o) => o.verdict === 'plugin'));
 });
 
