@@ -1,0 +1,320 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:48:55.016Z",
+  "package": "dsh-opencode-bridge",
+  "version": "1.4.4",
+  "spec": "dsh-opencode-bridge@1.4.4",
+  "tarball_sha256": "ff2874e4f77d59176fff854896447c0a3176cff7072d28351ec2242d08c5c4ce",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "socks",
+      "undici",
+      "zod"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-tool-executor-ptc",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-llm",
+      "wreq-js",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-tool-executor-ptc",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/schemastery"
+    ],
+    "installed": true,
+    "exit": 1,
+    "reason": "npm error notarget In most cases you or one of your dependencies are requesting | npm error notarget a package version that doesn't exist. | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-26T01_48_29_139Z-debug-0.log | recovered via per-spec fallback",
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-tool-executor-ptc",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "core_per_spec": {
+      "socks@^2.8.10": true,
+      "undici@^7.30.1": true,
+      "zod@4.6.6": true,
+      "@deepseek-ai/cordis@*": true,
+      "@deepseek-ai/dsh-agent@>=0.2.1-rc.2": true,
+      "@deepseek-ai/dsh-attachment@>=0.2.1-rc.2": true,
+      "@deepseek-ai/dsh-llm@>=0.2.1-rc.2": true,
+      "@deepseek-ai/dsh-session@>=0.2.1-rc.2": true,
+      "@deepseek-ai/dsh-session-projection@>=0.2.1-rc.2": true,
+      "@deepseek-ai/dsh-settings@>=0.2.1-rc.2": true,
+      "@deepseek-ai/dsh-tools@>=0.2.1-rc.2": true,
+      "@deepseek-ai/dsh-tool-executor-ptc@>=0.2.1-rc.2": false,
+      "@deepseek-ai/dsh-ptc-runtime@>=0.2.1-rc.2": true,
+      "@deepseek-ai/dsh-system-prompt@>=0.2.1-rc.2": true,
+      "@deepseek-ai/dsh-scope@>=0.2.1-rc.2": true,
+      "@deepseek-ai/schemastery@*": true,
+      "@deepseek-ai/cordis-plugin-loader@~1.2.1": true,
+      "@deepseek-ai/cordis-plugin-include@~1.2.1": true,
+      "@deepseek-ai/dsh-workspace@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-util-values@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-typert-protocol@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-brand@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-sandbox@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-user-approval@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-sandbox-policy@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-working-directory@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-storage@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-storage-domain@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-session-persistence@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-fs@0.2.1-rc.5": true,
+      "@deepseek-ai/dsh-timeout@0.2.1-rc.5": true
+    },
+    "core_fallback": true,
+    "extra_results": {
+      "react": true,
+      "wreq-js": true
+    },
+    "extra_specs": [
+      "react",
+      "wreq-js"
+    ]
+  },
+  "l1": {
+    "import_ok": false,
+    "apply_found": false,
+    "completed": false,
+    "injects": [],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "file:///tmp/pkg/lib/scoped-code-mode.js:3"
+    ]
+  },
+  "l2": {
+    "import_ok": false,
+    "apply_found": false,
+    "completed": false,
+    "tools_registered": [],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-tools/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/node_modules/@deepseek-ai/dsh-tools/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "file:///tmp/pkg/lib/scoped-code-mode.js:3"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 1,
+    "completed": false,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": false,
+      "import_ok": false,
+      "apply_found": false,
+      "injects": 0,
+      "events": 0,
+      "tools": 0,
+      "errors": 1
+    },
+    "preload": {
+      "completed": false,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 1,
+      "duration_ms": 254,
+      "reason": "SyntaxError: The requested module '@deepseek-ai/dsh-tools' does not provide an export named 'ToolContextUnavailableError'"
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 1,
+      "level": "L1",
+      "apply_found": false,
+      "completed": false,
+      "reason": "file:///tmp/pkg/lib/scoped-code-mode.js:3"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 1,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 1,
+      "level": "L2",
+      "apply_found": false,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "file:///tmp/pkg/lib/scoped-code-mode.js:3"
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": false,
+    "levels_reached": [],
+    "unjudgeable_reason": "load phase ran but entry import failed (exit 1): SyntaxError: The requested module '@deepseek-ai/dsh-tools' does not provide an export named 'ToolContextUnavailableError'; L1: file:///tmp/pkg/lib/scoped-code-mode.js:3",
+    "not_covered_cause": "entry_import_failed",
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-opencode-bridge@1.4.4 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:48:16.767Z"
+  }
+}

@@ -1,0 +1,636 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T02:23:35.596Z",
+  "package": "dsh-chief",
+  "version": "4.0.1",
+  "spec": "dsh-chief@4.0.1",
+  "tarball_sha256": "d745ae86a27bb17ed8f2ec5c9b4929de1dc802694f40dd6c9026102c0597b5aa",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-attachment"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "jobs",
+      "llm",
+      "systemPrompt",
+      "webServer",
+      "tools",
+      "subagents",
+      "subprocess"
+    ],
+    "events": [
+      "llm/adapters-updated",
+      "settings/document-updated",
+      "workflow/review-completed",
+      "workflow/settled",
+      "review/verdict",
+      "agent/pre-step",
+      "tools/result",
+      "agent/created",
+      "session/event",
+      "agent/turn-stopping",
+      "tools/pre-execute",
+      "subagent/provider-added",
+      "subagent/provider-removed",
+      "subagent/end"
+    ],
+    "tools": [
+      "chief_board",
+      "chief_boundaries",
+      "chief_handoff",
+      "chief_memory",
+      "chief_router",
+      "chief_advisor"
+    ],
+    "registrations": [
+      "ctx.provide:chiefMemoryHost",
+      "ctx.provide:dshChief",
+      "tools.register:chief_board",
+      "tools.register:chief_boundaries",
+      "tools.register:chief_handoff",
+      "tools.register:chief_memory",
+      "tools.register:chief_router",
+      "tools.register:chief_advisor"
+    ],
+    "service_calls": [
+      "systemPrompt.section",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 4,
+      "attributed": 4,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/.split-done",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at migrateSharedBoard (file:///tmp/pkg/src/server/core/runtime-hooks-engines.js:133:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/board.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at migrateSharedBoard (file:///tmp/pkg/src/server/core/runtime-hooks-engines.js:135:25)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/board.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at bootstrapArchivesFromSharedBoard (file:///tmp/pkg/src/server/memory/archive-cabinets.js:575:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/chief-state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadChiefState (file:///tmp/pkg/src/server/core/chief-state.js:938:23)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "chief_board",
+      "chief_boundaries",
+      "chief_handoff",
+      "chief_memory",
+      "chief_router",
+      "chief_advisor"
+    ],
+    "events_registered": [
+      "llm/adapters-updated",
+      "settings/document-updated",
+      "workflow/review-completed",
+      "workflow/settled",
+      "review/verdict",
+      "agent/pre-step",
+      "tools/result",
+      "agent/created",
+      "session/event",
+      "agent/turn-stopping",
+      "tools/pre-execute",
+      "subagent/provider-added",
+      "subagent/provider-removed",
+      "subagent/end"
+    ],
+    "invoke": {
+      "attempted_tools": 6,
+      "succeeded_tools": 6,
+      "attempted_events": 14,
+      "succeeded_events": 13,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "chief_board",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "chief_boundaries",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "chief_handoff",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "chief_memory",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "chief_router",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "chief_advisor",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "llm/adapters-updated",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "settings/document-updated",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "workflow/review-completed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "workflow/settled",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "review/verdict",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/result",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/turn-stopping",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "subagent/provider-added",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "subagent/provider-removed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "subagent/end",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 54,
+      "attributed": 54,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/.split-done",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at migrateSharedBoard (file:///tmp/pkg/src/server/core/runtime-hooks-engines.js:133:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/board.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at migrateSharedBoard (file:///tmp/pkg/src/server/core/runtime-hooks-engines.js:135:25)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/board.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at bootstrapArchivesFromSharedBoard (file:///tmp/pkg/src/server/memory/archive-cabinets.js:575:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/chief-state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadChiefState (file:///tmp/pkg/src/server/core/chief-state.js:938:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/mission-bindings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadMissionStore (file:///tmp/pkg/src/server/board/mission-store-storage.js:160:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/boards/functionstubreturnfn.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.loadBoard (file:///tmp/pkg/src/server/board/board-store.js:177:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/mission-bindings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadMissionStore (file:///tmp/pkg/src/server/board/mission-store-storage.js:160:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/boards/functionstubreturnfn.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadBoard (file:///tmp/pkg/src/server/board/board-store.js:177:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/board.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadBoard (file:///tmp/pkg/src/server/board/board-store.js:177:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/chief-state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadChiefState (file:///tmp/pkg/src/server/core/chief-state.js:938:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/mission-bindings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadMissionStore (file:///tmp/pkg/src/server/board/mission-store-storage.js:160:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/chief-state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadChiefState (file:///tmp/pkg/src/server/core/chief-state.js:938:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/mission-bindings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadMissionStore (file:///tmp/pkg/src/server/board/mission-store-storage.js:160:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/chief-state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadChiefState (file:///tmp/pkg/src/server/core/chief-state.js:938:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/board.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/server/board/board-handoff.js:172:34"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/pending-transfer.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.readPending (file:///tmp/pkg/src/server/board/board-store.js:32:33)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/mission-bindings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadMissionStore (file:///tmp/pkg/src/server/board/mission-store-storage.js:160:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/boards/functionstubreturnfn.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadBoard (file:///tmp/pkg/src/server/board/board-store.js:177:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/board.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadBoard (file:///tmp/pkg/src/server/board/board-store.js:177:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/chief/mission-bindings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadMissionStore (file:///tmp/pkg/src/server/board/mission-store-storage.js:160:23)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 7,
+      "events": 14,
+      "tools": 6,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 4,
+      "attributed": 4
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 554
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 6,
+      "tools_succeeded": 6,
+      "events_attempted": 14,
+      "events_succeeded": 13
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/chief/cabinets/cab-main.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/chief/cabinets/cab-s-3805441fb0.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/chief/cabinets/cab-s-3805441fb0.json.5.0.my3sp94t-gdmd.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/chief/cabinets/registry.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/chief/cabinets/registry.json.5.0.my3sp94t-0kq9.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/chief/cabinets/registry.json.lock",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/chief/pending-transfer.json",
+      "count": 2,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-chief@4.0.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T02:23:30.870Z"
+  }
+}

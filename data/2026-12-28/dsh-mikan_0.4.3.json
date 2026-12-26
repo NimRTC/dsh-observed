@@ -1,0 +1,542 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:46:56.111Z",
+  "package": "dsh-mikan",
+  "version": "0.4.3",
+  "spec": "dsh-mikan@0.4.3",
+  "tarball_sha256": "bc89af667fc96d8d7e2891f02835abbea3a2acff3e35b4dc8d5d2eb863a58fcb",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "tools/pre-execute"
+    ],
+    "tools": [
+      "mikan_status",
+      "mikan_ops",
+      "mikan_browse",
+      "mikan_subscribe",
+      "mikan_unsubscribe",
+      "mikan_order",
+      "mikan_resolve_names",
+      "mikan_check_updates",
+      "mikan_download",
+      "mikan_mkv",
+      "mikan_bili",
+      "source_search"
+    ],
+    "registrations": [
+      "tools.register:mikan_status",
+      "tools.register:mikan_ops",
+      "tools.register:mikan_browse",
+      "tools.register:mikan_subscribe",
+      "tools.register:mikan_unsubscribe",
+      "tools.register:mikan_order",
+      "tools.register:mikan_resolve_names",
+      "tools.register:mikan_check_updates",
+      "tools.register:mikan_download",
+      "tools.register:mikan_mkv",
+      "tools.register:mikan_bili",
+      "tools.register:source_search"
+    ],
+    "service_calls": [
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "mikan_status",
+      "mikan_ops",
+      "mikan_browse",
+      "mikan_subscribe",
+      "mikan_unsubscribe",
+      "mikan_order",
+      "mikan_resolve_names",
+      "mikan_check_updates",
+      "mikan_download",
+      "mikan_mkv",
+      "mikan_bili",
+      "source_search"
+    ],
+    "events_registered": [
+      "tools/pre-execute"
+    ],
+    "invoke": {
+      "attempted_tools": 12,
+      "succeeded_tools": 11,
+      "attempted_events": 1,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "mikan_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "mikan_ops",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "mikan_browse",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "mikan_subscribe",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "mikan_unsubscribe",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "mikan_order",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "mikan_resolve_names",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "mikan_check_updates",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "mikan_download",
+          "ok": false,
+          "error": "未配置 BitComet 账号密码"
+        },
+        {
+          "kind": "tool",
+          "name": "mikan_mkv",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "mikan_bili",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "source_search",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 27,
+      "attributed": 27,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "AppData/Roaming/BitComet/BitComet.xml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadBitCometCreds (file:///tmp/pkg/core/service.js:87:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadState (file:///tmp/pkg/lib/store.js:86:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadState (file:///tmp/pkg/lib/store.js:86:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadState (file:///tmp/pkg/lib/store.js:86:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/core/service.js:67:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-mikan/state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadState (file:///tmp/pkg/lib/store.js:86:26)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 1,
+      "tools": 12,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 2,
+      "attributed": 2
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 195
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 12,
+      "tools_succeeded": 11,
+      "events_attempted": 1,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/dsh-mikan/config.json",
+      "count": 20,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/dsh-mikan/state.json",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/dsh-mikan/state.json.tmp",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.100:53",
+      "count": 88,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.53:53",
+      "count": 88,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "168.63.129.16:53",
+      "count": 88,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [
+      "127.0.0.100:53",
+      "127.0.0.53:53",
+      "168.63.129.16:53"
+    ],
+    "execs": [],
+    "target_classes": {
+      "localhost": [
+        "127.0.0.100:53",
+        "127.0.0.53:53"
+      ],
+      "other": [
+        "168.63.129.16:53"
+      ]
+    }
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-mikan@0.4.3 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:46:53.684Z"
+  }
+}

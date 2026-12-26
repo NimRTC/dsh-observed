@@ -1,0 +1,722 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:59:22.890Z",
+  "package": "@mengbot/mem",
+  "version": "0.61.26",
+  "spec": "@mengbot/mem@0.61.26",
+  "tarball_sha256": "5ea5503aac954549bbce570636c28e255efbed5de56e21d1d5723cb7366b8078",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "vscode",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-llm",
+      ", s, ",
+      "react",
+      "react-dom",
+      "nodemailer",
+      "pg"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-typert-protocol"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "vscode": true,
+      ", s, ": false,
+      "react": true,
+      "react-dom": true,
+      "nodemailer": true,
+      "pg": true
+    },
+    "extra_specs": [
+      "vscode",
+      ", s, ",
+      "react",
+      "react-dom",
+      "nodemailer",
+      "pg"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "skills",
+      "webServer"
+    ],
+    "events": [
+      "skills/change",
+      "agent/inbox/claimed",
+      "agent/turn-stopping",
+      "agent/inbox/claimed"
+    ],
+    "tools": [
+      "memory_recall",
+      "memory_note"
+    ],
+    "registrations": [
+      "settings.register:memory-eternal",
+      "tools.register:memory_recall",
+      "tools.register:memory_note"
+    ],
+    "service_calls": [
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 7,
+      "attributed": 7,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-eternal-active-vault.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readActiveVault (file:///tmp/pkg/lib/vault-pref.js:28:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-vault",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/lib/db.js:1136:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-eternal-active-vault.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readActiveVault (file:///tmp/pkg/lib/vault-pref.js:28:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-eternal-capture.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readCaptureLog (file:///tmp/pkg/lib/capture-log.js:36:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-eternal-active-vault.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readActiveVault (file:///tmp/pkg/lib/vault-pref.js:28:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-eternal-active-vault.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readActiveVault (file:///tmp/pkg/lib/vault-pref.js:28:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-eternal-active-vault.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readActiveVault (file:///tmp/pkg/lib/vault-pref.js:28:31)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "memory_recall",
+      "memory_note"
+    ],
+    "events_registered": [
+      "skills/change",
+      "agent/inbox/claimed",
+      "agent/turn-stopping",
+      "agent/inbox/claimed"
+    ],
+    "invoke": {
+      "attempted_tools": 2,
+      "succeeded_tools": 0,
+      "attempted_events": 4,
+      "succeeded_events": 4,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "memory_recall",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"query\""
+        },
+        {
+          "kind": "tool",
+          "name": "memory_note",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "event",
+          "name": "skills/change",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/inbox/claimed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/inbox/claimed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/turn-stopping",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 55,
+      "attributed": 55,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-eternal-active-vault.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readActiveVault (file:///tmp/pkg/lib/vault-pref.js:28:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-vault",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/lib/db.js:1136:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-eternal-active-vault.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readActiveVault (file:///tmp/pkg/lib/vault-pref.js:28:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-eternal-capture.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readCaptureLog (file:///tmp/pkg/lib/capture-log.js:36:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-eternal-active-vault.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readActiveVault (file:///tmp/pkg/lib/vault-pref.js:28:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-eternal-active-vault.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readActiveVault (file:///tmp/pkg/lib/vault-pref.js:28:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-eternal-active-vault.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readActiveVault (file:///tmp/pkg/lib/vault-pref.js:28:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-eternal-active-vault.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readActiveVault (file:///tmp/pkg/lib/vault-pref.js:28:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-eternal-mcp-mount.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/lib/mcp-mount.js:26:64)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/mcp-servers.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.detect (file:///tmp/pkg/lib/mcp-hosts.js:49:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.claude.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.detect (file:///tmp/pkg/lib/mcp-hosts.js:49:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at looksLikeProject (file:///tmp/pkg/lib/mcp-hosts.js:436:22)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/.mcp.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/lib/mcp-hosts.js:27:54)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.cursor/mcp.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.detect (file:///tmp/pkg/lib/mcp-hosts.js:49:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.codeium/windsurf/mcp_config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.detect (file:///tmp/pkg/lib/mcp-hosts.js:49:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.codex/config.toml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.detect (file:///tmp/pkg/lib/mcp-hosts.js:118:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.codex",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.detect (file:///tmp/pkg/lib/mcp-hosts.js:118:48)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.openclaw/openclaw.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.detect (file:///tmp/pkg/lib/mcp-hosts.js:167:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.hermes/config.yaml",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.detect (file:///tmp/pkg/lib/mcp-hosts.js:286:28)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 2,
+      "events": 4,
+      "tools": 2,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 7,
+      "attributed": 7
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 309
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 2,
+      "tools_succeeded": 0,
+      "events_attempted": 4,
+      "events_succeeded": 4
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/mcp-servers.json",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/mcp-servers.json.tmp-5",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-eternal-active-vault.json",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-eternal-active-vault.json",
+      "count": 12,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-eternal-capture.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-eternal-capture.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-eternal-config.host.json.5.tmp",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-eternal-config.host.json.5.tmp",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-eternal-config.json.5.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-eternal-config.pending.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-eternal-mcp-mount.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-eternal-mcp-mount.json.tmp-5",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-eternal-watchdog.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-spaces/dsh",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-spaces/dsh/.memory-eternal-dbname",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-spaces/dsh/dsh.db",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-spaces/dsh/dsh.db-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-spaces/dsh/dsh.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-spaces/dsh/dsh.db-wal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-vault",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-vault",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-vault/.memory-eternal-dbname",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-vault/.memory-eternal-dbname",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-vault/memory-eternal.db",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-vault/memory-eternal.db",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-vault/memory-eternal.db-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-vault/memory-eternal.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-vault/memory-eternal.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-vault/memory-eternal.db-wal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-vault/memory-eternal.db-wal",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-vault/news/digest.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan @mengbot/mem@0.61.26 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:59:06.183Z"
+  }
+}

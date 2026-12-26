@@ -1,0 +1,1782 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T02:08:06.952Z",
+  "package": "dsh-reflex",
+  "version": "0.12.0",
+  "spec": "dsh-reflex@0.12.0",
+  "tarball_sha256": "635b5ee4b8533bf6b2b7b2ddca62c40b744c3621cf3978d99bbfcb843dbe320b",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "sessionController",
+      "connection"
+    ],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 98,
+      "attributed": 98,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.agents/skills/reflex-datasource/SKILL.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/reflex-datasource/SKILL.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:53)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.agents/skills/reflex-tuning/SKILL.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/reflex-tuning/SKILL.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:53)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.agents/skills/reflex-tuning/references/tuning-loop.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/reflex-tuning/references/tuning-loop.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:53)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.agents/skills/reflex-tuning/scripts/README.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/reflex-tuning/scripts/README.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:53)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.agents/skills/reflex-tuning/scripts/audit-by-template.py",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/reflex-tuning/scripts/audit-by-template.py",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:53)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.agents/skills/reflex-tuning/scripts/autolabel.py",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/reflex-tuning/scripts/autolabel.py",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:53)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.agents/skills/reflex-tuning/scripts/calibration.py",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/reflex-tuning/scripts/calibration.py",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:53)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.agents/skills/reflex-tuning/scripts/jev-key-env.sh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/reflex-tuning/scripts/jev-key-env.sh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:53)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.agents/skills/reflex-tuning/scripts/jl.py",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/reflex-tuning/scripts/jl.py",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:53)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.agents/skills/reflex-tuning/scripts/label_attribution.py",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/reflex-tuning/scripts/label_attribution.py",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at deploySkillDir (file:///tmp/pkg/index.js:229:53)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 2,
+      "events": 0,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 92
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "exec",
+      "phase": "load",
+      "path": "/usr/bin/df",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "exec",
+      "phase": "invoke",
+      "path": "/usr/bin/df",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-datasource/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-datasource/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/references/tuning-loop.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/references/tuning-loop.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/audit-by-template.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/audit-by-template.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/autolabel.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/autolabel.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/calibration.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/calibration.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/jev-key-env.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/jev-key-env.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/jl.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/jl.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/label_attribution.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/label_attribution.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/labels_any.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/labels_any.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/labels-join-key.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/labels-join-key.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/pc_inject.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/pc_inject.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/README.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/README.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/reflex_e2e_probe.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/reflex_e2e_probe.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/replay_wake_eval.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/replay_wake_eval.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/resolve-scorer.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/resolve-scorer.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/risk_certificate.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/risk_certificate.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/scorer-resilient.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/scorer-resilient.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/shadow_ab.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/shadow_ab.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/shadow_record.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/shadow_record.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/shadow_replay.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/shadow_replay.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/shadow_targets_io.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/shadow_targets_io.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/shadow-semif.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/shadow-semif.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/stamp-targets.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/stamp-targets.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/test_item_label_join.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/test_item_label_join.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/test_label_dims.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/test_label_dims.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/test_wake_policy.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/test_wake_policy.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/threshold_fit.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/threshold_fit.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/wake_ledger.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/wake_ledger.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/wake_policy_sim.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/wake_policy_sim.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/wake_policy.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/scripts/wake_policy.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/reflex-tuning/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/AGENTS.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/build_every.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/build_perturbations.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/build_typesafe.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/build_wanli.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/data/authored144.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/data/perturbations108-manifest.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/data/perturbations108.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/data/shape777-manifest.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/data/shape777.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/decision_vs_generation.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/evaluate_external.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/evaluate_perturbations.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/evaluate.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/fetch_sources.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/manifests/evaluation-matrix.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/manifests/metric-contract.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/manifests/source-selection.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/mlx_benchmark.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/mlx_evidence.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/mlx_precision_probe.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/README.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/shape777_reranker.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/shape777.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/verify_mlx.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/benchmarks/verify_published.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/docs/media/openjev-mlx-results.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/docs/media/openjev-mlx.cast",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/docs/media/openjev-mlx.png",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/docs/media/README.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/docs/media/SHA256SUMS",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/docs/METHOD.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/docs/MLX.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/docs/REPRODUCE.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/docs/RESULTS.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/examples/decisions.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/LICENSE",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/manifests/mlx-validation.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/manifests/models.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/pyproject.toml",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/README.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/requirements.txt",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/src/semif_phase1/__init__.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/src/semif_phase1/cli.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/src/semif_phase1/core.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/src/semif_phase1/direct.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/src/semif_phase1/mlx_backend.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/src/semif_phase1/reranker.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/src/semif_phase1/serial.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/src/semif_phase1/shared.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/tests/test_cli.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/tests/test_core.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/tests/test_mlx_evidence.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/tests/test_mlx.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/tests/test_reranker.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/tests/test_serial.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/tests/test_shared.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/assets/semif/THIRD_PARTY.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/evals/evals.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/references/benchmark-discipline.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/scripts/check_env.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/scripts/pin_revision.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/scripts/run_score.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/scripts/setup_env.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/scripts/validate_results.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/semif-decide/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.agents/skills/typesafe-ai/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/collectors",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/collectors",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/collectors/reflex-health.env.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/collectors/reflex-health.env.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/collectors/reflex-health.schema.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/collectors/reflex-health.schema.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/collectors/reflex-health.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/collectors/reflex-health.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/dsh-reflex.log",
+      "count": 13,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/dsh-reflex.log",
+      "count": 8,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/facts",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/facts",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/facts/manifest.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/facts/manifest.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/runtime/semif-resident/call.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/runtime/semif-resident/call.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/runtime/semif-resident/README.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/runtime/semif-resident/README.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/runtime/semif-resident/request.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/runtime/semif-resident/request.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/runtime/semif-resident/serve.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/runtime/semif-resident/serve.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/runtime/semif-resident/serve.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/runtime/semif-resident/serve.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/targets",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/targets",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/targets/reflex-health.env.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/targets/reflex-health.env.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/targets/reflex-health.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/targets/reflex-health.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/jl.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/jl.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/judge-sync.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/judge-sync.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/new-source.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/new-source.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/semif-env.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/semif-env.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/tune-ab.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/tune-ab.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/tune-preflight.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/tune-preflight.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/wake_label",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/wake_label",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/wake_label_stats.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-reflex/tools/wake_label_stats.py",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/share/locale-langpack/C.UTF-8/LC_MESSAGES/coreutils.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/share/locale-langpack/C.UTF-8/LC_MESSAGES/coreutils.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/share/locale-langpack/C.UTF-8/LC_MESSAGES/libc.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/share/locale-langpack/C.UTF-8/LC_MESSAGES/libc.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/share/locale-langpack/C.utf8/LC_MESSAGES/coreutils.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/share/locale-langpack/C.utf8/LC_MESSAGES/coreutils.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/share/locale-langpack/C.utf8/LC_MESSAGES/libc.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/share/locale-langpack/C.utf8/LC_MESSAGES/libc.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/share/locale-langpack/C/LC_MESSAGES/coreutils.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/share/locale-langpack/C/LC_MESSAGES/coreutils.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/share/locale-langpack/C/LC_MESSAGES/libc.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/share/locale-langpack/C/LC_MESSAGES/libc.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/share/locale/C.UTF-8/LC_MESSAGES/coreutils.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/share/locale/C.UTF-8/LC_MESSAGES/coreutils.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/share/locale/C.UTF-8/LC_MESSAGES/libc.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/share/locale/C.UTF-8/LC_MESSAGES/libc.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/share/locale/C.utf8/LC_MESSAGES/coreutils.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/share/locale/C.utf8/LC_MESSAGES/coreutils.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/share/locale/C.utf8/LC_MESSAGES/libc.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/share/locale/C.utf8/LC_MESSAGES/libc.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/share/locale/C/LC_MESSAGES/coreutils.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/share/locale/C/LC_MESSAGES/coreutils.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/share/locale/C/LC_MESSAGES/libc.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/share/locale/C/LC_MESSAGES/libc.mo",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/usr/share/locale/locale.alias",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/usr/share/locale/locale.alias",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [
+      "/usr/bin/df"
+    ],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-reflex@0.12.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T02:08:04.212Z"
+  }
+}

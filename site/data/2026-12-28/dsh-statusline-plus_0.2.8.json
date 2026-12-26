@@ -1,0 +1,644 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T02:29:18.444Z",
+  "package": "dsh-statusline-plus",
+  "version": "0.2.8",
+  "spec": "dsh-statusline-plus@0.2.8",
+  "tarball_sha256": "52a8cfea44e63bdabb6890453314b0a26a73bbf7ab5f410abe0ed6c0a862d94a",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "undici",
+      "zod"
+    ],
+    "host_packages": [
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "react-dom",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-home-paths"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "sshRemoteHostBridge"
+    ],
+    "events": [
+      "deepseek-account/signed-out",
+      "internal/config",
+      "settings/document-updated",
+      "agent/assistant-stream",
+      "session/event"
+    ],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [
+      "ctx.sessionProjections()",
+      "ctx.sessionProjections()",
+      "ctx.sessionProjections()",
+      "loader.await",
+      "sshRemoteHostBridge.negotiate",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 104,
+      "attributed": 104,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/client.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/util.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/symbols.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/util/timers.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/errors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/tree.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/util/stats.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/diagnostics.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/request.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/dispatcher-base.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/dispatcher.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/handler/wrap-handler.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/handler/unwrap-handler.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/connect.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/client-h1.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/llhttp/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/llhttp/utils.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/client-h2.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [],
+    "events_registered": [
+      "deepseek-account/signed-out",
+      "internal/config",
+      "settings/document-updated",
+      "agent/assistant-stream",
+      "session/event"
+    ],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 5,
+      "succeeded_events": 4,
+      "details": [
+        {
+          "kind": "event",
+          "name": "deepseek-account/signed-out",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "internal/config",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "settings/document-updated",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/assistant-stream",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 104,
+      "attributed": 104,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/client.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/util.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/symbols.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/util/timers.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/errors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/tree.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/util/stats.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/diagnostics.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/request.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/dispatcher-base.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/dispatcher.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/handler/wrap-handler.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/handler/unwrap-handler.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/core/connect.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/client-h1.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/llhttp/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/llhttp/utils.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/undici/lib/dispatcher/client-h2.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at createQuotaDispatcher (file:///tmp/pkg/lib/quota-transport.js:8:21)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 5,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 104,
+      "attributed": 104
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 231
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 5,
+      "events_succeeded": 4
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/statusline-peak-cache.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/statusline-peak-cache.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/statusline-reset-cache.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/statusline-reset-cache.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-statusline-plus@0.2.8 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T02:29:10.588Z"
+  }
+}

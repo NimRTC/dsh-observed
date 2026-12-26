@@ -1,0 +1,471 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T02:00:17.152Z",
+  "package": "@evomap/dsh-evolver",
+  "version": "1.0.25",
+  "spec": "@evomap/dsh-evolver@1.0.25",
+  "tarball_sha256": "c139d2187c322d82a199380e111eb425e7630f63719917c44d7503f3d4ea649f",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [],
+    "installed": true,
+    "exit": null,
+    "reason": "nothing to install",
+    "host_packages_expanded": [],
+    "extra_specs": []
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "llm",
+      "commands"
+    ],
+    "events": [
+      "agent/created",
+      "agent/session-start",
+      "agent/pre-step",
+      "tools/execute",
+      "session/event",
+      "session/disposed"
+    ],
+    "tools": [
+      "evolver-status",
+      "evolver-login",
+      "evolver-search",
+      "evolver-distill",
+      "evolver-drafts",
+      "evolver-evolve",
+      "evolver-sync",
+      "evolver-review",
+      "evolver-run",
+      "evolver-solidify"
+    ],
+    "registrations": [
+      "commands.register:evolver-status",
+      "commands.register:evolver-login",
+      "commands.register:evolver-search",
+      "commands.register:evolver-distill",
+      "commands.register:evolver-drafts",
+      "commands.register:evolver-evolve",
+      "commands.register:evolver-sync",
+      "commands.register:evolver-review",
+      "commands.register:evolver-run",
+      "commands.register:evolver-solidify"
+    ],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 10,
+      "attributed": 10,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.evolver/state/dsh-legacy-adopted.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at adoptLegacyIn (file:///tmp/pkg/lib/runtime/store/legacy.js:151:39)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.evolver/state/dsh-legacy-adopted.json.lock.admission.owner-5-09de9c7ee876fa381b166179-1798250416288.claim/owner-5-09de9c7ee876fa381b166179-1798250416288",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at enterAdmission (file:///tmp/pkg/lib/runtime/store/admission.js:67:8)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.evolver/state/dsh-legacy-adopted.json.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at create (file:///tmp/pkg/lib/runtime/store/file-lock.js:102:12)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.evolver/state/dsh-legacy-adopted.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readState (file:///tmp/pkg/lib/runtime/store/file-lock.js:21:34)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.evolver/state",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at namesIn (file:///tmp/pkg/lib/runtime/store/legacy.js:25:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.evolver/state",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at namesIn (file:///tmp/pkg/lib/runtime/store/legacy.js:25:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.evolver/state/retention-pending.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.retention (file:///tmp/pkg/lib/runtime/store/legacy.js:126:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.evolver/state/dsh-legacy-adopted.json.5.5ec49495bfc0.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeState (file:///tmp/pkg/lib/runtime/store/file-lock.js:38:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.evolver/state/dsh-legacy-adopted.json.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/runtime/store/file-lock.js:69:37"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/opt/hostedtoolcache/node/22.24.0/x64/lib/node_modules/npm/bin/npm-cli.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/runtime/engine/install.js:55:44"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "evolver-status",
+      "evolver-login",
+      "evolver-search",
+      "evolver-distill",
+      "evolver-drafts",
+      "evolver-evolve",
+      "evolver-sync",
+      "evolver-review",
+      "evolver-run",
+      "evolver-solidify"
+    ],
+    "events_registered": [
+      "agent/created",
+      "agent/session-start",
+      "agent/pre-step",
+      "tools/execute",
+      "session/event",
+      "session/disposed"
+    ],
+    "invoke": {
+      "attempted_tools": 10,
+      "succeeded_tools": 0,
+      "attempted_events": 6,
+      "succeeded_events": 2,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "evolver-status",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "tool",
+          "name": "evolver-login",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "tool",
+          "name": "evolver-search",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "tool",
+          "name": "evolver-distill",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "tool",
+          "name": "evolver-drafts",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "tool",
+          "name": "evolver-evolve",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "tool",
+          "name": "evolver-sync",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "tool",
+          "name": "evolver-review",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "tool",
+          "name": "evolver-run",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "tool",
+          "name": "evolver-solidify",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "event",
+          "name": "agent/session-start",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.evolver/state/dsh-legacy-adopted.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at adoptLegacyIn (file:///tmp/pkg/lib/runtime/store/legacy.js:151:39)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/opt/hostedtoolcache/node/22.24.0/x64/lib/node_modules/npm/bin/npm-cli.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/runtime/engine/install.js:55:44"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 2,
+      "events": 6,
+      "tools": 10,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 10,
+      "attributed": 10
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 250
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 10,
+      "tools_succeeded": 0,
+      "events_attempted": 6,
+      "events_succeeded": 2
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.evolver/state",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.evolver/state/dsh-legacy-adopted.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.evolver/state/dsh-legacy-adopted.json.5.5ec49495bfc0.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.evolver/state/dsh-legacy-adopted.json.lock",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.evolver/state/dsh-legacy-adopted.json.lock.admission.owner-5-09de9c7ee876fa381b166179-1798250416288.claim/owner-5-09de9c7ee876fa381b166179-1798250416288",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan @evomap/dsh-evolver@1.0.25 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T02:00:14.997Z"
+  }
+}

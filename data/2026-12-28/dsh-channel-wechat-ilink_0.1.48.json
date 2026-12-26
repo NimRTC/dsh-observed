@@ -1,0 +1,358 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:47:08.485Z",
+  "package": "dsh-channel-wechat-ilink",
+  "version": "0.1.48",
+  "spec": "dsh-channel-wechat-ilink@0.1.48",
+  "tarball_sha256": "0a5e358f73f09d1de5529a62c12280ba8a093c087f7df0e4e665865164e523f1",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery",
+      "@larksuiteoapi/node-sdk"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "streaming",
+      "qrcode"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "streaming": true,
+      "qrcode": true
+    },
+    "extra_specs": [
+      "streaming",
+      "qrcode"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [],
+    "tools": [
+      "feishu_send_message",
+      "feishu_send_file",
+      "feishu_channel_status"
+    ],
+    "registrations": [
+      "tools.register:feishu_send_message",
+      "tools.register:feishu_send_file",
+      "tools.register:feishu_channel_status"
+    ],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "feishu_send_message",
+      "feishu_send_file",
+      "feishu_channel_status"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 3,
+      "succeeded_tools": 1,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "feishu_send_message",
+          "ok": false,
+          "error": "channel not ready: missing appId/appSecret (row config, FEISHU_APP_ID / FEISHU_APP_SECRET, or /tmp/home/.dsh/feishu-channel.json); No destination: pass receiveId in the tool call, set defaultChatId in the row config, or add defaultChatId to the credentials file."
+        },
+        {
+          "kind": "tool",
+          "name": "feishu_send_file",
+          "ok": false,
+          "error": "channel not ready: missing appId/appSecret (row config, FEISHU_APP_ID / FEISHU_APP_SECRET, or /tmp/home/.dsh/feishu-channel.json); No destination: pass receiveId in the tool call, set defaultChatId in the row config, or add defaultChatId to the credentials file."
+        },
+        {
+          "kind": "tool",
+          "name": "feishu_channel_status",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 3,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 96
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 3,
+      "tools_succeeded": 1,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/feishu-accounts.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/feishu-channel-runtime.json",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/feishu-channel-runtime.json",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/feishu-channel-state.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/feishu-channel.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/feishu-channel.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/feishu-update.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/feishu-update.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "load",
+      "path": "127.0.0.100:53",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.100:53",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "load",
+      "path": "127.0.0.53:53",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.53:53",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "load",
+      "path": "168.63.129.16:53",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "168.63.129.16:53",
+      "count": 4,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [
+      "127.0.0.100:53",
+      "127.0.0.53:53",
+      "168.63.129.16:53"
+    ],
+    "execs": [],
+    "target_classes": {
+      "localhost": [
+        "127.0.0.100:53",
+        "127.0.0.53:53"
+      ],
+      "other": [
+        "168.63.129.16:53"
+      ]
+    }
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-channel-wechat-ilink@0.1.48 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:47:03.866Z"
+  }
+}

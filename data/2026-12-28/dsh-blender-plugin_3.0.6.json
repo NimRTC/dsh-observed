@@ -1,0 +1,596 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T02:15:14.430Z",
+  "package": "dsh-blender-plugin",
+  "version": "3.0.6",
+  "spec": "dsh-blender-plugin@3.0.6",
+  "tarball_sha256": "d592366cc3183fd805319139d17bca786c9046c879efedc2cfc4066211c5e005",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-tools",
+      " + JSON.stringify(pathToFileURL(ENGINE_SOURCE_PATH).href) + ",
+      " +\n            text(j.recoveredFrom || ",
+      " +\n        JSON.stringify(spec.from) +\n        "
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-typert-protocol"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      " + JSON.stringify(pathToFileURL(ENGINE_SOURCE_PATH).href) + ": false,
+      " +\n            text(j.recoveredFrom || ": true,
+      " +\n        JSON.stringify(spec.from) +\n        ": false
+    },
+    "extra_specs": [
+      "react",
+      " + JSON.stringify(pathToFileURL(ENGINE_SOURCE_PATH).href) + ",
+      " +\n            text(j.recoveredFrom || ",
+      " +\n        JSON.stringify(spec.from) +\n        "
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "skills",
+      "tuiToast",
+      "tuiContextChips",
+      "tuiStatus",
+      "tuiMentions",
+      "commands",
+      "tuiCommandTrees"
+    ],
+    "events": [],
+    "tools": [
+      "blender",
+      "blender_rt_see",
+      "blender_rt_do",
+      "blender_rt_watch",
+      "blender_rt_cmd",
+      "blender_rt_commands",
+      "blender_rt_loop",
+      "blender_rt_perf",
+      "blender_rt_opt",
+      "blender_rt_headless",
+      "blender_rt_plan",
+      "blender_rt_worker",
+      "blender_rt_txn",
+      "blender_rt_preset",
+      "blender_rt_job",
+      "blender_viewport"
+    ],
+    "registrations": [
+      "commands.register:blender",
+      "tools.register:blender_rt_see",
+      "tools.register:blender_rt_do",
+      "tools.register:blender_rt_watch",
+      "tools.register:blender_rt_cmd",
+      "tools.register:blender_rt_commands",
+      "tools.register:blender_rt_loop",
+      "tools.register:blender_rt_perf",
+      "tools.register:blender_rt_opt",
+      "tools.register:blender_rt_headless",
+      "tools.register:blender_rt_plan",
+      "tools.register:blender_rt_worker",
+      "tools.register:blender_rt_txn",
+      "tools.register:blender_rt_preset",
+      "tools.register:blender_rt_job",
+      "tools.register:blender_viewport"
+    ],
+    "service_calls": [
+      "skills.registerProvider",
+      "tuiMentions.register",
+      "tuiCommandTrees.register"
+    ],
+    "preload_attribution": {
+      "actions": 3,
+      "attributed": 3,
+      "sample": [
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getJson (file:///tmp/pkg/lib/tui/http.js:12:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getJson (file:///tmp/pkg/lib/tui/http.js:12:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at probe (file:///tmp/pkg/lib/host/backend/index.js:49:25)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "blender",
+      "blender_rt_see",
+      "blender_rt_do",
+      "blender_rt_watch",
+      "blender_rt_cmd",
+      "blender_rt_commands",
+      "blender_rt_loop",
+      "blender_rt_perf",
+      "blender_rt_opt",
+      "blender_rt_headless",
+      "blender_rt_plan",
+      "blender_rt_worker",
+      "blender_rt_txn",
+      "blender_rt_preset",
+      "blender_rt_job",
+      "blender_viewport"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 16,
+      "succeeded_tools": 1,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "blender",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "blender_rt_see",
+          "ok": false,
+          "error": "invoke-timeout"
+        },
+        {
+          "kind": "tool",
+          "name": "blender_rt_do",
+          "ok": false,
+          "error": "invoke-timeout"
+        },
+        {
+          "kind": "tool",
+          "name": "blender_rt_watch",
+          "ok": false,
+          "error": "invoke-timeout"
+        },
+        {
+          "kind": "tool",
+          "name": "blender_rt_cmd",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"name\""
+        },
+        {
+          "kind": "tool",
+          "name": "blender_rt_commands",
+          "ok": false,
+          "error": "invoke-timeout"
+        },
+        {
+          "kind": "tool",
+          "name": "blender_rt_loop",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"op\""
+        },
+        {
+          "kind": "tool",
+          "name": "blender_rt_perf",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"op\""
+        },
+        {
+          "kind": "tool",
+          "name": "blender_rt_opt",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"op\""
+        },
+        {
+          "kind": "tool",
+          "name": "blender_rt_headless",
+          "ok": false,
+          "error": "invoke-timeout"
+        },
+        {
+          "kind": "tool",
+          "name": "blender_rt_plan",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"op\""
+        },
+        {
+          "kind": "tool",
+          "name": "blender_rt_worker",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"op\""
+        },
+        {
+          "kind": "tool",
+          "name": "blender_rt_txn",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"op\""
+        },
+        {
+          "kind": "tool",
+          "name": "blender_rt_preset",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"op\""
+        },
+        {
+          "kind": "tool",
+          "name": "blender_rt_job",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"op\""
+        },
+        {
+          "kind": "tool",
+          "name": "blender_viewport",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"op\""
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 302,
+      "attributed": 302,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getJson (file:///tmp/pkg/lib/tui/http.js:12:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getJson (file:///tmp/pkg/lib/tui/http.js:12:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at probe (file:///tmp/pkg/lib/host/backend/index.js:49:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getJson (file:///tmp/pkg/lib/tui/http.js:12:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at probeHttp (file:///tmp/pkg/lib/runtime/backend_probe.js:43:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at probe (file:///tmp/pkg/lib/host/backend/index.js:49:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at probe (file:///tmp/pkg/lib/host/backend/index.js:49:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at probeHttp (file:///tmp/pkg/lib/runtime/backend_probe.js:43:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at probe (file:///tmp/pkg/lib/host/backend/index.js:49:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getJson (file:///tmp/pkg/lib/tui/http.js:12:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getJson (file:///tmp/pkg/lib/tui/http.js:12:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getJson (file:///tmp/pkg/lib/tui/http.js:12:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at probe (file:///tmp/pkg/lib/host/backend/index.js:49:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at probe (file:///tmp/pkg/lib/host/backend/index.js:49:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getJson (file:///tmp/pkg/lib/tui/http.js:12:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getJson (file:///tmp/pkg/lib/tui/http.js:12:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getJson (file:///tmp/pkg/lib/tui/http.js:12:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at probe (file:///tmp/pkg/lib/host/backend/index.js:49:25)"
+        },
+        {
+          "kind": "network_attempt",
+          "detail": "127.0.0.1:9877",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at probe (file:///tmp/pkg/lib/host/backend/index.js:49:25)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 7,
+      "events": 0,
+      "tools": 16,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 3,
+      "attributed": 3
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 246
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 16,
+      "tools_succeeded": 1,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-blender.config.json",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-blender.config.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.1:9877",
+      "count": 301,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [
+      "127.0.0.1:9877"
+    ],
+    "execs": [],
+    "target_classes": {
+      "localhost": [
+        "127.0.0.1:9877"
+      ]
+    }
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-blender-plugin@3.0.6 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T02:14:45.987Z"
+  }
+}

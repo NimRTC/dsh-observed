@@ -1,0 +1,730 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:29:35.779Z",
+  "package": "dsh-chat-import",
+  "version": "0.26.10",
+  "spec": "dsh-chat-import@0.26.10",
+  "tarball_sha256": "9984daeac9ef0b35ed30f03c93105eeafab8f4cff5ec83de270faa28d4c27dc1",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "fzstd"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      " + label\n    + ",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-api-remotes",
+      "@deepseek-ai/dsh-client-runtime",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-goal",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-api-gateway",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-agent-presets",
+      "@deepseek-ai/dsh-file-reference",
+      "@deepseek-ai/dsh-typert-registry",
+      "@deepseek-ai/dsh-message-feedback",
+      "@deepseek-ai/dsh-session-reference",
+      "@deepseek-ai/dsh-cordis-host-runner",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-host-plugin-inventory",
+      "@deepseek-ai/dsh-llm-retry",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-host-apiproxy",
+      "@deepseek-ai/dsh-session-title",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/dsh-atomic-write",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-compaction",
+      "@deepseek-ai/dsh-session-query",
+      "@deepseek-ai/dsh-output-retention",
+      "@deepseek-ai/dsh-storage"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      " + label\n    + ": false
+    },
+    "extra_specs": [
+      "react",
+      " + label\n    + "
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer",
+      "skills",
+      "commands",
+      "workspaceRegistry",
+      "commands",
+      "settings"
+    ],
+    "events": [
+      "domain/changed",
+      "agent/session-start",
+      "agent/session-start",
+      "loader/volatile-update",
+      "settings/document-updated"
+    ],
+    "tools": [
+      "import_chat",
+      "import_agents",
+      "doctor",
+      "import_mcp",
+      "import_settings",
+      "export_chat",
+      "export_bundle",
+      "restore_bundle",
+      "verify_session",
+      "list_imported_sessions",
+      "retract_import",
+      "scan_discover",
+      "import",
+      "import-all",
+      "import-doctor",
+      "import-ignore"
+    ],
+    "registrations": [
+      "tools.register:import_chat",
+      "tools.register:import_agents",
+      "tools.register:doctor",
+      "tools.register:import_mcp",
+      "tools.register:import_settings",
+      "tools.register:export_chat",
+      "tools.register:export_bundle",
+      "tools.register:restore_bundle",
+      "tools.register:verify_session",
+      "tools.register:list_imported_sessions",
+      "tools.register:retract_import",
+      "tools.register:scan_discover",
+      "ctx.provide:chatImport",
+      "commands.register:import",
+      "commands.register:import-all",
+      "commands.register:import-doctor",
+      "commands.register:import-ignore",
+      "tools.register:import_chat"
+    ],
+    "service_calls": [
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "skills.register",
+      "skills.register",
+      "settings.describe",
+      "settings.describe()",
+      "settings.configure",
+      "settings.describe",
+      "settings.describe()"
+    ],
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/schemastery/lib/index.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadSchemastery (file:///tmp/pkg/lib/import-prefs.mjs:54:40)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/cosmokit/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadSchemastery (file:///tmp/pkg/lib/import-prefs.mjs:54:40)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "import_chat",
+      "import_agents",
+      "doctor",
+      "import_mcp",
+      "import_settings",
+      "export_chat",
+      "export_bundle",
+      "restore_bundle",
+      "verify_session",
+      "list_imported_sessions",
+      "retract_import",
+      "scan_discover",
+      "import",
+      "import-all",
+      "import-doctor",
+      "import-ignore",
+      "import_chat",
+      "import_chat"
+    ],
+    "events_registered": [
+      "domain/changed",
+      "agent/session-start",
+      "agent/session-start",
+      "loader/volatile-update",
+      "settings/document-updated"
+    ],
+    "invoke": {
+      "attempted_tools": 16,
+      "succeeded_tools": 9,
+      "attempted_events": 5,
+      "succeeded_events": 5,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "import_chat",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"format\"; missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "import_agents",
+          "ok": false,
+          "error": "entries is not iterable"
+        },
+        {
+          "kind": "tool",
+          "name": "doctor",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "import_mcp",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "import_settings",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "export_chat",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"format\"; missing required property \"sessionId\""
+        },
+        {
+          "kind": "tool",
+          "name": "export_bundle",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"sessionId\""
+        },
+        {
+          "kind": "tool",
+          "name": "restore_bundle",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "verify_session",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"sessionId\""
+        },
+        {
+          "kind": "tool",
+          "name": "list_imported_sessions",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "retract_import",
+          "ok": false,
+          "error": "retract_import 需要 sessionId 或 sourcePath（二选一）"
+        },
+        {
+          "kind": "tool",
+          "name": "scan_discover",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "import",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "import-all",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "import-doctor",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "import-ignore",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "domain/changed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/session-start",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/session-start",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "settings/document-updated",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 23,
+      "attributed": 23,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/schemastery/lib/index.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadSchemastery (file:///tmp/pkg/lib/import-prefs.mjs:54:40)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/cosmokit/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadSchemastery (file:///tmp/pkg/lib/import-prefs.mjs:54:40)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chat-import/imports.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readRegistry (file:///tmp/pkg/lib/imports.mjs:70:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chat-import/ignores.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readIgnores (file:///tmp/pkg/lib/ignore.mjs:63:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chat-import/imports.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readRegistry (file:///tmp/pkg/lib/imports.mjs:70:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chat-import/ignores.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readIgnores (file:///tmp/pkg/lib/ignore.mjs:63:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/sessions",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at listArtifactIds (file:///tmp/pkg/lib/doctor.mjs:24:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chat-import/imports.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readRegistry (file:///tmp/pkg/lib/imports.mjs:70:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chat-import/ignores.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readIgnores (file:///tmp/pkg/lib/ignore.mjs:63:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chat-import/imports.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readRegistry (file:///tmp/pkg/lib/imports.mjs:70:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chat-import/ignores.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readIgnores (file:///tmp/pkg/lib/ignore.mjs:63:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chat-import/scan-cache.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readScanCache (file:///tmp/pkg/lib/discovery/scan-cache.mjs:60:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/profiles",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDshWorkspaceJsonPaths (file:///tmp/pkg/lib/cwd-map.mjs:232:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chat-import/imports.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readRegistry (file:///tmp/pkg/lib/imports.mjs:70:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chat-import/ignores.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readIgnores (file:///tmp/pkg/lib/ignore.mjs:63:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chat-import/scan-cache.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readScanCache (file:///tmp/pkg/lib/discovery/scan-cache.mjs:60:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chat-import/imports.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readRegistry (file:///tmp/pkg/lib/imports.mjs:70:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chat-import/ignores.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readIgnores (file:///tmp/pkg/lib/ignore.mjs:63:37)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-chat-import/imports.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readRegistry (file:///tmp/pkg/lib/imports.mjs:70:37)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 2,
+    "attributed": 2,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/schemastery/lib/index.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadSchemastery (file:///tmp/pkg/lib/import-prefs.mjs:54:40)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/cosmokit/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadSchemastery (file:///tmp/pkg/lib/import-prefs.mjs:54:40)",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 6,
+      "events": 5,
+      "tools": 16,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 2,
+      "attributed": 2,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 2,
+      "attributed": 2
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 298
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 2,
+      "attributed": 2
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 16,
+      "tools_succeeded": 9,
+      "events_attempted": 5,
+      "events_succeeded": 5
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-chat-import/ignores.json",
+      "count": 8,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-chat-import/imports.json",
+      "count": 7,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-chat-import/scan-cache.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/profiles",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/sessions",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/share/kilo/kilo.db",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/share/mimocode/mimocode.db",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/share/opencode/opencode.db",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.zcode/cli/db/db.sqlite",
+      "count": 2,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-chat-import@0.26.10 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:28:44.056Z"
+  }
+}

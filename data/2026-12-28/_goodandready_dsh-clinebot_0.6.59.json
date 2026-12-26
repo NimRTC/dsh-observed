@@ -1,0 +1,589 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:52:57.867Z",
+  "package": "@goodandready/dsh-clinebot",
+  "version": "0.6.59",
+  "spec": "@goodandready/dsh-clinebot@0.6.59",
+  "tarball_sha256": "e93d3f4ce386f54aa0c8601ca29163095f6716d6c9e655683b5483369341c37c",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-web",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "@deepseek-ai/dsh-llm",
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-credentials"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-web",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-launch-environment",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "llm",
+      "tuiSettingsSections",
+      "settings",
+      "webServer",
+      "commands",
+      "web"
+    ],
+    "events": [
+      "loader/volatile-update"
+    ],
+    "tools": [
+      "cline"
+    ],
+    "registrations": [
+      "commands.register:cline"
+    ],
+    "service_calls": [
+      "llm.registerAdapter",
+      "llm.registerConfigurableProviders",
+      "llm.registerAdapter()",
+      "settings.describe",
+      "settings.describe()",
+      "tuiSettingsSections.register",
+      "settings.describe",
+      "settings.describe()",
+      "llm.registerAdapter()",
+      "webServer.register",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "web.registerSearchProvider"
+    ],
+    "preload_attribution": {
+      "actions": 16,
+      "attributed": 16,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/transport/cline-transport.js:15:20",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/clinebot-stats.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/clinebot-prices.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/clinebot-events.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "cline"
+    ],
+    "events_registered": [
+      "loader/volatile-update"
+    ],
+    "invoke": {
+      "attempted_tools": 1,
+      "succeeded_tools": 1,
+      "attempted_events": 1,
+      "succeeded_events": 1,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "cline",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 32,
+      "attributed": 32,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/transport/cline-transport.js:15:20",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/clinebot-stats.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/clinebot-prices.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/clinebot-events.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/clinebot-prices.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at realPath (file:///tmp/pkg/lib/path-safety.js:66:14)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 1,
+    "attributed": 1,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/transport/cline-transport.js:15:20",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 6,
+      "events": 1,
+      "tools": 1,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 1,
+      "attributed": 1,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 16,
+      "attributed": 16
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 170
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 1,
+      "attributed": 1
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 1,
+      "tools_succeeded": 1,
+      "events_attempted": 1,
+      "events_succeeded": 1
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan @goodandready/dsh-clinebot@0.6.59 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:52:41.757Z"
+  }
+}

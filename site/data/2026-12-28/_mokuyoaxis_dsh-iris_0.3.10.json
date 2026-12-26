@@ -1,0 +1,829 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T02:28:01.157Z",
+  "package": "@mokuyoaxis/dsh-iris",
+  "version": "0.3.10",
+  "spec": "@mokuyoaxis/dsh-iris@0.3.10",
+  "tarball_sha256": "8b7b52112aecd4c8f9e2d7a4689dac832ef2759e96da363cdbb2cba5c36071ec",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@modelcontextprotocol/server",
+      "sharp",
+      "undici",
+      "zod"
+    ],
+    "host_packages": [
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-conversation",
+      "@deepseek-ai/dsh-client-ui-renderer",
+      "@deepseek-ai/dsh-client-ui-session",
+      "@deepseek-ai/dsh-client-ui-settings"
+    ],
+    "discovered": [
+      "react",
+      "@mokuyoaxis/dsh-iris"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-conversation",
+      "@deepseek-ai/dsh-client-ui-renderer",
+      "@deepseek-ai/dsh-client-ui-session",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "@mokuyoaxis/dsh-iris": true
+    },
+    "extra_specs": [
+      "react",
+      "@mokuyoaxis/dsh-iris"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer",
+      "httpServer",
+      "skills"
+    ],
+    "events": [],
+    "tools": [
+      "iris_import_image",
+      "iris_draw_image",
+      "iris_edit_image",
+      "iris_generate_video",
+      "iris_generate_music",
+      "iris_speak_text",
+      "iris_transcribe_audio",
+      "iris_video_frames",
+      "iris_media_summarize",
+      "iris_look_at_image",
+      "iris_relook_attachment",
+      "iris_task_status",
+      "iris_crop",
+      "iris_pixel_diff",
+      "iris_locate",
+      "iris_html_screenshot",
+      "iris_long_ocr"
+    ],
+    "registrations": [
+      "ctx.provide:irisRuntime",
+      "tools.register:iris_import_image",
+      "tools.register:iris_draw_image",
+      "tools.register:iris_edit_image",
+      "tools.register:iris_generate_video",
+      "tools.register:iris_generate_music",
+      "tools.register:iris_speak_text",
+      "tools.register:iris_transcribe_audio",
+      "tools.register:iris_video_frames",
+      "tools.register:iris_media_summarize",
+      "tools.register:iris_look_at_image",
+      "tools.register:iris_relook_attachment",
+      "tools.register:iris_task_status",
+      "tools.register:iris_crop",
+      "tools.register:iris_pixel_diff",
+      "tools.register:iris_locate",
+      "tools.register:iris_html_screenshot",
+      "tools.register:iris_long_ocr"
+    ],
+    "service_calls": [
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "skills.register",
+      "skills.register",
+      "skills.register"
+    ],
+    "preload_attribution": {
+      "actions": 27,
+      "attributed": 26,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:42:30"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/iris/v1",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ensurePrivateDir (file:///tmp/pkg/lib/private-storage.js:20:22)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/iris/v1",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/lib/private-storage.js:79:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/iris/v1/uploads",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at purgeStaleUploads (file:///tmp/pkg/lib/api.js:672:11)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/iris/v1/tasks.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at load (file:///tmp/pkg/lib/tasks.js:76:11)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/iris/v1",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ensurePrivateDir (file:///tmp/pkg/lib/private-storage.js:20:22)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/iris/v1/tasks.json.tmp-5-26a6f2082f0d",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at atomicWritePrivate (file:///tmp/pkg/lib/private-storage.js:46:8)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/iris/v1/core-v0",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at resumeProviderTaskWatchesForDsh (file:///tmp/pkg/lib/dsh-core-adapter.js:512:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectDshVersion (file:///tmp/pkg/lib/dsh-host-adapter.js:18:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectDshVersion (file:///tmp/pkg/lib/dsh-host-adapter.js:18:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectDshVersion (file:///tmp/pkg/lib/dsh-host-adapter.js:18:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectDshVersion (file:///tmp/pkg/lib/dsh-host-adapter.js:18:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectDshVersion (file:///tmp/pkg/lib/dsh-host-adapter.js:18:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectDshVersion (file:///tmp/pkg/lib/dsh-host-adapter.js:18:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectDshVersion (file:///tmp/pkg/lib/dsh-host-adapter.js:18:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectDshVersion (file:///tmp/pkg/lib/dsh-host-adapter.js:18:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectDshVersion (file:///tmp/pkg/lib/dsh-host-adapter.js:18:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectDshVersion (file:///tmp/pkg/lib/dsh-host-adapter.js:18:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectDshVersion (file:///tmp/pkg/lib/dsh-host-adapter.js:18:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at detectDshVersion (file:///tmp/pkg/lib/dsh-host-adapter.js:18:38)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "iris_import_image",
+      "iris_draw_image",
+      "iris_edit_image",
+      "iris_generate_video",
+      "iris_generate_music",
+      "iris_speak_text",
+      "iris_transcribe_audio",
+      "iris_video_frames",
+      "iris_media_summarize",
+      "iris_look_at_image",
+      "iris_relook_attachment",
+      "iris_task_status",
+      "iris_crop",
+      "iris_pixel_diff",
+      "iris_locate",
+      "iris_html_screenshot",
+      "iris_long_ocr"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 17,
+      "succeeded_tools": 1,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "iris_import_image",
+          "ok": false,
+          "error": "图片导入须选择image_path或attachment_id之一"
+        },
+        {
+          "kind": "tool",
+          "name": "iris_draw_image",
+          "ok": false,
+          "error": "prompt 必须为 1–20000 字符"
+        },
+        {
+          "kind": "tool",
+          "name": "iris_edit_image",
+          "ok": false,
+          "error": "iris: 改图必须提供 source_artifact_id"
+        },
+        {
+          "kind": "tool",
+          "name": "iris_generate_video",
+          "ok": false,
+          "error": "iris: 没有可用视频模型：此功能已停用，请在功能池中选择调用方式"
+        },
+        {
+          "kind": "tool",
+          "name": "iris_generate_music",
+          "ok": false,
+          "error": "prompt 必须为 1–20000 字符"
+        },
+        {
+          "kind": "tool",
+          "name": "iris_speak_text",
+          "ok": false,
+          "error": "text 必须为 1–20000 字符"
+        },
+        {
+          "kind": "tool",
+          "name": "iris_transcribe_audio",
+          "ok": false,
+          "error": "转写必须且只能提供 audio_url（公网/oss://）或 audio_path（本地绝对路径）之一"
+        },
+        {
+          "kind": "tool",
+          "name": "iris_video_frames",
+          "ok": false,
+          "error": "media.frames 必须且只能提供 video_path 或 artifact_id 之一"
+        },
+        {
+          "kind": "tool",
+          "name": "iris_media_summarize",
+          "ok": false,
+          "error": "摘要必须且只能提供 video_path 或 frame_artifact_ids 之一"
+        },
+        {
+          "kind": "tool",
+          "name": "iris_look_at_image",
+          "ok": false,
+          "error": "必须且只能提供 image_path、artifact_id 之一"
+        },
+        {
+          "kind": "tool",
+          "name": "iris_relook_attachment",
+          "ok": false,
+          "error": "iris: attachment_id 不能为空"
+        },
+        {
+          "kind": "tool",
+          "name": "iris_task_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "iris_crop",
+          "ok": false,
+          "error": "iris: 需要 image_path 或 attachment_id"
+        },
+        {
+          "kind": "tool",
+          "name": "iris_pixel_diff",
+          "ok": false,
+          "error": "iris: 需要 image_a_path 或 attachment_a_id"
+        },
+        {
+          "kind": "tool",
+          "name": "iris_locate",
+          "ok": false,
+          "error": "模型请求或预算不合法"
+        },
+        {
+          "kind": "tool",
+          "name": "iris_html_screenshot",
+          "ok": false,
+          "error": "html 必须是非空字符串，最多 1 MiB"
+        },
+        {
+          "kind": "tool",
+          "name": "iris_long_ocr",
+          "ok": false,
+          "error": "模型能力不可用"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 173,
+      "attributed": 173,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/detect-libc/lib/process.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/detect-libc/lib/filesystem.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/detect-libc/lib/elf.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/re.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/debug.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/classes/semver.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/parse-options.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/identifiers.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/parse.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/valid.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/clean.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/inc.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/diff.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/major.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/minor.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/patch.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/prerelease.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/compare.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/rcompare.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 2,
+    "attributed": 1,
+    "attribution_rate": 0.5,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/proc/self/exe",
+        "attributed": false,
+        "attributed_to": "dependency",
+        "frame": "at readFileSync (/tmp/pkg/node_modules/detect-libc/lib/filesystem.js:19:17)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:42:30"
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 3,
+      "events": 0,
+      "tools": 17,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 2,
+      "attributed": 1,
+      "attribution_rate": 0.5
+    },
+    "preload_during_apply": {
+      "actions": 27,
+      "attributed": 26
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 430
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 2,
+      "attributed": 1
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 17,
+      "tools_succeeded": 1,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/package.json",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/package.json",
+      "count": 27,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/iris/v1",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/iris/v1",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/iris/v1/core-attention.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/iris/v1/core-v0/.iris-runtime-writer-v0",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/iris/v1/core-v0/.iris-runtime-writer-v0.owner.json",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/iris/v1/core-v0/.iris-runtime-writer-v0.owner.json.prepare-5-21ff86157c18",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/iris/v1/core-v0/.iris-runtime-writer-v0.owner.json.prepare-5-5b6a9a7cecdf",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/iris/v1/core-v0/.iris-runtime-writer-v0/owner.json",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/iris/v1/providers.json.tmp-5-c4002c59ce2b",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/iris/v1/tasks.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/iris/v1/tasks.json.tmp-5-26a6f2082f0d",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/package.json",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/package.json",
+      "count": 27,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan @mokuyoaxis/dsh-iris@0.3.10 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T02:27:48.080Z"
+  }
+}

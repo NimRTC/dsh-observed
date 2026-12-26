@@ -1,0 +1,359 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:59:19.012Z",
+  "package": "@xiangyixie/teamlead",
+  "version": "1.0.2",
+  "spec": "@xiangyixie/teamlead@1.0.2",
+  "tarball_sha256": "ce705e88c15eb680290bfe798cdf37cc42717cca215c62ac88c7c668c8a41ec5",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "no report so far",
+      "unknown model"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true,
+      "no report so far": false,
+      "unknown model": false
+    },
+    "extra_specs": [
+      "react",
+      "no report so far",
+      "unknown model"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "directoryPicker",
+      "webServer"
+    ],
+    "events": [
+      "dispose",
+      "agent/pre-step",
+      "dispose",
+      "internal/service",
+      "dispose",
+      "dispose",
+      "dispose",
+      "dispose",
+      "dispose",
+      "dispose"
+    ],
+    "tools": [
+      "browser_open",
+      "browser_elements",
+      "browser_click",
+      "browser_type",
+      "browser_screenshot",
+      "browser_script",
+      "browser_wait",
+      "browser_await_human",
+      "browser_close",
+      "desktop_screenshot",
+      "desktop_windows",
+      "desktop_click",
+      "desktop_type",
+      "desktop_keys",
+      "runtime_status",
+      "superagent_start",
+      "superagent_goal",
+      "superagent_status",
+      "superagent_list",
+      "superagent_help",
+      "superagent_repo_wiki",
+      "superagent_cancel",
+      "superagent_resume",
+      "superagent_followup",
+      "superagent_inject",
+      "superagent_answer",
+      "superagent_memory",
+      "superagent_template",
+      "superagent_schedule",
+      "superagent_audit"
+    ],
+    "registrations": [
+      "tools.register:browser_open",
+      "tools.register:browser_elements",
+      "tools.register:browser_click",
+      "tools.register:browser_type",
+      "tools.register:browser_screenshot",
+      "tools.register:browser_script",
+      "tools.register:browser_wait",
+      "tools.register:browser_await_human",
+      "tools.register:browser_close",
+      "tools.register:desktop_screenshot",
+      "tools.register:desktop_windows",
+      "tools.register:desktop_click",
+      "tools.register:desktop_type",
+      "tools.register:desktop_keys",
+      "tools.register:runtime_status",
+      "tools.register:superagent_start",
+      "tools.register:superagent_goal",
+      "tools.register:superagent_status",
+      "tools.register:superagent_list",
+      "tools.register:superagent_help",
+      "tools.register:superagent_repo_wiki",
+      "tools.register:superagent_cancel",
+      "tools.register:superagent_resume",
+      "tools.register:superagent_followup",
+      "tools.register:superagent_inject",
+      "tools.register:superagent_answer",
+      "tools.register:superagent_memory",
+      "tools.register:superagent_template",
+      "tools.register:superagent_schedule",
+      "tools.register:superagent_audit"
+    ],
+    "service_calls": [
+      "tools.guard",
+      "directoryPicker.capability",
+      "skills.registerProvider",
+      "ctx.Symbol(cordis.root)()",
+      "webServer.register",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": null,
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 2,
+      "events": 10,
+      "tools": 30,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 334
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 1,
+      "level": "L2",
+      "apply_found": false,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/dsh-runtime-profile-FHGOL5/DevToolsActivePort",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/state/superagent/audit/audit.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/state/superagent/audit/audit.jsonl.lock",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/state/superagent/console-notices.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/state/superagent/console-notices.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/state/superagent/runs",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/state/superagent/schedules.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/state/superagent/schedules.json.lock",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/state/superagent/schedules.json.lock.5.903f414b-e04f-409e-afee-1ce7c4519f53.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/state/superagent/schedules.json.lock.break.5.d88bedc5-938d-4b32-99d8-5b4f9206e91d.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/state/superagent/templates/.gitignore",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan @xiangyixie/teamlead@1.0.2 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:59:15.160Z"
+  }
+}

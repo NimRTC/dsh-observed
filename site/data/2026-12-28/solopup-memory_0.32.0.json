@@ -1,0 +1,668 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:52:38.167Z",
+  "package": "solopup-memory",
+  "version": "0.32.0",
+  "spec": "solopup-memory@0.32.0",
+  "tarball_sha256": "6e522bc6cf92c783d5705a854ed98824db72483a13070fde10fcf2d76d77cc1e",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [],
+    "installed": true,
+    "exit": null,
+    "reason": "nothing to install",
+    "host_packages_expanded": [],
+    "extra_specs": []
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "dshGo",
+      "llm",
+      "sessionQuery",
+      "llm",
+      "solopupDreamSuperAgent",
+      "solopupDreamIsolation",
+      "sessionQuery",
+      "sessions",
+      "sessionPersistence"
+    ],
+    "events": [
+      "agent/pre-step",
+      "agent/request",
+      "session/disposed",
+      "llm/stream",
+      "agent/pre-step",
+      "agent/turn-stopping",
+      "agent/pre-step",
+      "session/event",
+      "session/disposed",
+      "agent/pre-step",
+      "session/event",
+      "llm/stream",
+      "session/disposed",
+      "session/event",
+      "session/created",
+      "session/disposed",
+      "session/event",
+      "session/disposed"
+    ],
+    "tools": [
+      "memory-turn",
+      "memory_continue",
+      "memory_write",
+      "memory_forget",
+      "memory_links",
+      "memory_search",
+      "memory_prune",
+      "memory_status",
+      "memory_working_state",
+      "memory_document",
+      "memory_check_delivery",
+      "memory_source",
+      "memory_receipt",
+      "memory_turn",
+      "memory_dream_report"
+    ],
+    "registrations": [
+      "commands.register:memory-turn",
+      "tools.register:memory_continue",
+      "tools.register:memory_write",
+      "tools.register:memory_forget",
+      "tools.register:memory_links",
+      "tools.register:memory_search",
+      "tools.register:memory_prune",
+      "tools.register:memory_status",
+      "tools.register:memory_working_state",
+      "tools.register:memory_document",
+      "tools.register:memory_check_delivery",
+      "tools.register:memory_source",
+      "tools.register:memory_receipt",
+      "tools.register:memory_turn",
+      "tools.register:memory_dream_report"
+    ],
+    "service_calls": [
+      "sessionProjections.register",
+      "dshGo.panel",
+      "ctx.systemPrompt()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "memory-turn",
+      "memory_continue",
+      "memory_write",
+      "memory_forget",
+      "memory_links",
+      "memory_search",
+      "memory_prune",
+      "memory_status",
+      "memory_working_state",
+      "memory_document",
+      "memory_check_delivery",
+      "memory_source",
+      "memory_receipt",
+      "memory_turn",
+      "memory_dream_report"
+    ],
+    "events_registered": [
+      "agent/pre-step",
+      "agent/request",
+      "session/disposed",
+      "llm/stream",
+      "agent/pre-step",
+      "agent/turn-stopping",
+      "agent/pre-step",
+      "session/event",
+      "session/disposed",
+      "agent/pre-step",
+      "session/event",
+      "llm/stream",
+      "session/disposed",
+      "session/event",
+      "session/created",
+      "session/disposed",
+      "session/event",
+      "session/disposed"
+    ],
+    "invoke": {
+      "attempted_tools": 15,
+      "succeeded_tools": 7,
+      "attempted_events": 18,
+      "succeeded_events": 11,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "memory-turn",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_continue",
+          "ok": false,
+          "error": "memory-continuation-invalid-query"
+        },
+        {
+          "kind": "tool",
+          "name": "memory_write",
+          "ok": false,
+          "error": "memory_write: type 必须是 user/feedback/project/reference 之一"
+        },
+        {
+          "kind": "tool",
+          "name": "memory_forget",
+          "ok": false,
+          "error": "memory_forget: match 不能为空（或用 expired:true 批量删过期）"
+        },
+        {
+          "kind": "tool",
+          "name": "memory_links",
+          "ok": false,
+          "error": "The \"paths[0]\" argument must be of type string. Received function stub"
+        },
+        {
+          "kind": "tool",
+          "name": "memory_search",
+          "ok": false,
+          "error": "The \"paths[0]\" argument must be of type string. Received function stub"
+        },
+        {
+          "kind": "tool",
+          "name": "memory_prune",
+          "ok": false,
+          "error": "The \"paths[0]\" argument must be of type string. Received function stub"
+        },
+        {
+          "kind": "tool",
+          "name": "memory_status",
+          "ok": false,
+          "error": "The \"paths[0]\" argument must be of type string. Received function stub"
+        },
+        {
+          "kind": "tool",
+          "name": "memory_working_state",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_document",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_check_delivery",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_source",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_receipt",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_turn",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_dream_report",
+          "ok": false,
+          "error": "dream-report-session-unavailable"
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "memory-context-session-unavailable"
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/request",
+          "ok": false,
+          "error": "memory-context-session-unavailable"
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "llm/stream",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "llm/stream",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/turn-stopping",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/created",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 9,
+      "events": 18,
+      "tools": 15,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 211
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 15,
+      "tools_succeeded": 7,
+      "events_attempted": 18,
+      "events_succeeded": 11
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory.control",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory.control-binding.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory.control-binding.json",
+      "count": 17,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory.control-binding.json.tmp-5-547b609c-9daa-48ed-9e56-a2a7e14982df",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory.control/state.sqlite",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory.control/state.sqlite",
+      "count": 18,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory.control/state.sqlite-journal",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory.control/state.sqlite-shm",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory.control/state.sqlite-shm",
+      "count": 18,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory.control/state.sqlite-wal",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory.control/state.sqlite-wal",
+      "count": 18,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory.dream",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory.dream/state.sqlite",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory.dream/state.sqlite",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory.dream/state.sqlite-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory/.loaded.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/.loaded.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory/.loaded.json.tmp-5-1b7dad2f-670e-4bb9-be04-241619363b3b",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory/.loaded.json.tmp-5-690b5836-3df8-4e5a-bd85-26514a9a4769",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/.loaded.json.tmp-5-8034d702-a156-4a67-a2b5-79a7980dcb3d",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/.loaded.json.tmp-5-f9933cd8-b0a4-488b-b9e4-69387f099d12",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory/.managed-policy.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/.managed-policy.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory/.managed-policy.json.tmp-5-d1caa33f-af6c-491f-8f82-a94b5126e2f0",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory/.write.lock",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory/.write.lock",
+      "count": 2,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan solopup-memory@0.32.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:52:35.883Z"
+  }
+}

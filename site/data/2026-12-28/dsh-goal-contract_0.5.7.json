@@ -1,0 +1,654 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T02:27:41.218Z",
+  "package": "dsh-goal-contract",
+  "version": "0.5.7",
+  "spec": "dsh-goal-contract@0.5.7",
+  "tarball_sha256": "e5fbb029fc8292a8df0bc9d2b63fc93455d9dbb8677ebff9c2a3c3a2ee6f4287",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/schemastery",
+      "zod",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-user-questions"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/schemastery"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "zod": true
+    },
+    "extra_specs": [
+      "react",
+      "zod"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "sessionProjections",
+      "tools",
+      "tools",
+      "webServer"
+    ],
+    "events": [
+      "workspace/session-activity",
+      "agent/pre-step",
+      "tools/pre-execute",
+      "tools/result",
+      "tools/post-execute",
+      "agent/inbox/claimed",
+      "agent/assistant-stream",
+      "llm/stream",
+      "session/event",
+      "agent/turn-stopping"
+    ],
+    "tools": [
+      "goal_lifecycle",
+      "goal_milestone",
+      "goal_note",
+      "goal_ask"
+    ],
+    "registrations": [
+      "ctx.provide:goalContract",
+      "tools.register:goal_lifecycle",
+      "tools.register:goal_milestone",
+      "tools.register:goal_note",
+      "tools.register:goal_ask"
+    ],
+    "service_calls": [
+      "sessionProjections.register",
+      "ctx.reflect()",
+      "tools.guard",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 15,
+      "attributed": 15,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/mode.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at gcOff (file:///tmp/pkg/src/index.js:14525:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isExistingDir (file:///tmp/pkg/src/index.js:3231:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-board",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isExistingDir (file:///tmp/pkg/src/index.js:3231:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isExistingDir (file:///tmp/pkg/src/index.js:3231:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-board",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isExistingDir (file:///tmp/pkg/src/index.js:3231:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/ledger",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isDirectoryPath (file:///tmp/pkg/src/ledger.js:3339:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/ledger.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainLedgerPort (file:///tmp/pkg/src/ledger.js:3671:12)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/ledger",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ledgerShardRetentionPlan (file:///tmp/pkg/src/ledger.js:3175:22)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/sentinel/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at migrateDetectConfig (file:///tmp/pkg/src/detect-runtime.js:161:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/critic-config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readCriticOverride (file:///tmp/pkg/src/index.js:2556:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/stuck-config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readStuckOverride (file:///tmp/pkg/src/index.js:3008:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/native-sync.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readNativeSyncStore (file:///tmp/pkg/src/state-route.js:509:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/ledger",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.snapshotSync (file:///tmp/pkg/src/ledger.js:3091:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/mode.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at gcOff (file:///tmp/pkg/src/index.js:14525:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/mode.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at gcOff (file:///tmp/pkg/src/index.js:14525:16)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "goal_lifecycle",
+      "goal_milestone",
+      "goal_note",
+      "goal_ask"
+    ],
+    "events_registered": [
+      "workspace/session-activity",
+      "agent/pre-step",
+      "tools/pre-execute",
+      "tools/result",
+      "tools/post-execute",
+      "agent/inbox/claimed",
+      "agent/assistant-stream",
+      "llm/stream",
+      "session/event",
+      "agent/turn-stopping"
+    ],
+    "invoke": {
+      "attempted_tools": 4,
+      "succeeded_tools": 4,
+      "attempted_events": 10,
+      "succeeded_events": 9,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "goal_lifecycle",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "goal_milestone",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "goal_note",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "goal_ask",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "workspace/session-activity",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/result",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/post-execute",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/inbox/claimed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/assistant-stream",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "llm/stream",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/turn-stopping",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 19,
+      "attributed": 19,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/mode.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at gcOff (file:///tmp/pkg/src/index.js:14525:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isExistingDir (file:///tmp/pkg/src/index.js:3231:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-board",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isExistingDir (file:///tmp/pkg/src/index.js:3231:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isExistingDir (file:///tmp/pkg/src/index.js:3231:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-board",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isExistingDir (file:///tmp/pkg/src/index.js:3231:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/ledger",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at isDirectoryPath (file:///tmp/pkg/src/ledger.js:3339:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/ledger.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainLedgerPort (file:///tmp/pkg/src/ledger.js:3671:12)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/ledger",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ledgerShardRetentionPlan (file:///tmp/pkg/src/ledger.js:3175:22)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/sentinel/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at migrateDetectConfig (file:///tmp/pkg/src/detect-runtime.js:161:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/critic-config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readCriticOverride (file:///tmp/pkg/src/index.js:2556:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/stuck-config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readStuckOverride (file:///tmp/pkg/src/index.js:3008:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/native-sync.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readNativeSyncStore (file:///tmp/pkg/src/state-route.js:509:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/ledger",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.snapshotSync (file:///tmp/pkg/src/ledger.js:3091:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/mode.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at gcOff (file:///tmp/pkg/src/index.js:14525:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/mode.txt",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at gcOff (file:///tmp/pkg/src/index.js:14525:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/ledger/default.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/ledger.js:2992:38"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/ledger/default.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/ledger.js:2992:38"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/ledger/default.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/ledger.js:2992:38"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/dsh-goal-contract/ledger/default.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/src/ledger.js:2992:38"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 4,
+      "events": 10,
+      "tools": 4,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 15,
+      "attributed": 15
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 260
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 4,
+      "tools_succeeded": 4,
+      "events_attempted": 10,
+      "events_succeeded": 9
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/dsh-goal-contract/critic-config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/dsh-goal-contract/critic-config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/dsh-goal-contract/ledger",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/dsh-goal-contract/ledger",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/dsh-goal-contract/native-sync.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/dsh-goal-contract/native-sync.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/dsh-goal-contract/sentinel/config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/dsh-goal-contract/sentinel/config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/dsh-goal-contract/stuck-config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/dsh-goal-contract/stuck-config.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-goal-contract@0.5.7 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T02:27:37.166Z"
+  }
+}
