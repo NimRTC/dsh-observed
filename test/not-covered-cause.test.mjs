@@ -3,7 +3,7 @@
 // packages it never declared, which is why nothing loaded. Runs on any platform.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { classifyHostDepDeclaration, classifyNotCovered, NOT_COVERED_CAUSES } from '../lib/scan.mjs';
+import { bareSpecifier, classifyHostDepDeclaration, classifyNotCovered, NOT_COVERED_CAUSES } from '../lib/scan.mjs';
 
 const hostErr = {
   reason: "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/index.js",
@@ -92,4 +92,16 @@ test('host dep declaration: peer / dev / dependency / none are told apart', () =
 test('host dep declaration tolerates a missing manifest and empty list', () => {
   assert.deepEqual(classifyHostDepDeclaration([], {}), {});
   assert.deepEqual(classifyHostDepDeclaration(['@deepseek-ai/x'], undefined), { '@deepseek-ai/x': 'none' });
+});
+
+// Minified bundles make the import regex match English prose; those must never
+// become `npm install <phrase>` attempts.
+test('bareSpecifier rejects prose and keeps real package names', () => {
+  for (const junk of ['wrong credentials', 'no caller\n      ', 'the socket is up as\n   * we speak', '<the real entry>', ' + quoteFileNameIfNeeded(((_c = patch.oldFileName)']) {
+    assert.equal(bareSpecifier(junk), null, junk);
+  }
+  assert.equal(bareSpecifier('zod'), 'zod');
+  assert.equal(bareSpecifier('@deepseek-ai/schemastery/lib/index.js'), '@deepseek-ai/schemastery');
+  assert.equal(bareSpecifier('./local'), null);
+  assert.equal(bareSpecifier('node:fs'), null);
 });
