@@ -58,6 +58,7 @@ Every row, without exception:
 | `judgeable` | `true` / `false`; `false` rows stay visible, greyed, with reason |
 | `not_covered_cause` | only for `judgeable: false`: a short label (`imports undeclared @deepseek-ai deps`, `missing package`, `entry import failed`, `load phase did not run`) so Not covered rows can be grouped without reading npm error text. Sits beside the raw `unjudgeable_reason`, never replaces it, and is not a state of its own |
 | `canary_touched` | count + `touched_paths` on the row page |
+| `canary_plugin_code_touched` / `canary_cli_self_read_paths` | opener split of the line above (datasets 2026-12-29+): plugin code read the file vs only a spawned external CLI did (`docker ps` loading `~/.docker/config.json`). Show both numbers, never merge them, and never render a CLI self-read as "plugin reads credentials". Datasets that predate the split render "not recorded for this dataset" |
 | `network_attempts` | count; label it "attempts", never "connections" or "exfiltration" |
 | `observations` | count, with `plugin`-attributed count separated from noise |
 | `evidence` | link to the raw JSON |

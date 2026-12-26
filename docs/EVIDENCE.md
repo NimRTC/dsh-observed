@@ -18,7 +18,7 @@ which provenance fields are still missing before a row is fully self-describing.
 | `route_compare` | object | agreement between syscall route and preload route |
 | `phases[]` | array | install / load / register / invoke, each with its own outcome |
 | `observations[]` | array | syscall-level facts: `kind`, `path`, `phase`, `verdict`, `count` (only `plugin`-attributed rows are kept; see below) |
-| `canary` | object | `injected`, `touched`, `touched_paths[]`, `touched_by_phase`, `toolchain_touched_paths[]` (toolchain self-reads, excluded from `touched`) |
+| `canary` | object | `injected`, `touched`, `touched_paths[]`, `touched_by_phase`, `toolchain_touched_paths[]` (toolchain self-reads, excluded from `touched`); since 2026-12-29 also `plugin_code_touched`, `plugin_code_touched_paths[]`, `cli_self_read_paths[]`, `cli_self_read_openers{}` (opener split, see below) |
 | `network` | object | `attempts[]` (connect/sendto), `execs[]` (spawned binaries), `target_classes` (`localhost`/`sandbox_dns`/`other`) |
 | `coverage` | object | `judgeable`, `levels_reached[]`, `unjudgeable_reason`, `not_covered_cause`, `missing_packages[]` |
 | `reproduce` | string | command that produced this file |
@@ -76,12 +76,21 @@ Two shapes, both config loading:
 
 1. **Delegated CLI read.** The plugin shells out to a CLI that reads its own config. This is the
    same class as npm opening `~/.npmrc`, which is already recorded separately under
-   `canary.toolchain_touched_paths` — except `docker` is not in `TOOLCHAIN_CLI_BINS`
-   (`lib/parse.mjs`), so today it is counted as a plugin touch. The exec and the read are both
-   in `observations[]` with the same `count`, which is how you can tell.
+   `canary.toolchain_touched_paths` — except `docker` is not a toolchain binary, so since
+   2026-12-29 the scanner records this shape under `canary.cli_self_read_paths` (with the opener
+   in `cli_self_read_openers`), apart from plugin-code reads. `plugin_code_touched_paths` holds
+   only the reads that node running the package did itself. The exec and the read are both in
+   `observations[]` with the same `count`, which is how you can tell.
 2. **Config parse where the file also holds tokens.** The whole `.npmrc` is read into memory
    (so a real `_authToken` line is in that buffer), but only `prefix=` / `cache=` are matched and
    nothing is written or sent.
+
+Rules that keep the split honest: `touched` counts every canary path the tree opened (unchanged
+meaning, comparable across datasets); `plugin_code_touched_paths` is the subset node itself
+opened; `cli_self_read_paths` is the subset whose **every** open came from an external CLI child
+(`lib/parse.mjs: isExternalCliImage` — bin directories only, excluding node/npm/pnpm/sh).
+A mixed read (plugin code in one phase, CLI in another) stays plugin code: mixed resolves toward
+the plugin. `toolchain_touched_paths` (npm/pnpm self-reads) is unchanged and stays out of both.
 
 Neither is a credential use and neither is evidence of intent. Both stay published as `touched`,
 because the path *was* opened — the explanation lives here, not in a verdict.

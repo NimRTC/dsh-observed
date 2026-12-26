@@ -29,7 +29,7 @@
     }
   },
   "scripts": {
-    "test": "node --test test/parse.test.mjs test/controls.test.mjs test/dataset-diff.test.mjs test/allowlist.test.mjs test/leaderboard.test.mjs test/publishing-gate.test.mjs test/select.test.mjs test/lifecycle.test.mjs test/repro.test.mjs test/bundle.test.mjs"
+    "test": "node --test test/parse.test.mjs test/canary-opener.test.mjs test/not-covered-cause.test.mjs test/controls.test.mjs test/dataset-diff.test.mjs test/allowlist.test.mjs test/leaderboard.test.mjs test/publishing-gate.test.mjs test/select.test.mjs test/lifecycle.test.mjs test/repro.test.mjs test/bundle.test.mjs"
   },
   "description": "dsh plugin + public runtime-evidence dataset for DeepSeek Harness plugins: ask any package for Observed / Not observed / Not covered (never a safety verdict). Repo also ships the bwrap+strace scanner, the CC0 dataset and the coverage index.",
   "license": "MIT",
