@@ -61,6 +61,31 @@ published observations (toolchain canary self-reads are instead recorded explici
 - `toolchain` — compiler/linker/package-manager machinery;
 - `harness_noise` — system libraries, `/proc`, `/sys`, the loader, the trace wrapper itself.
 
+### Three shapes of a canary touch (both `2026-12-28` rows checked at source level)
+
+A canary touch means *the traced process tree opened that path*. It does not say **who** opened
+it or **why**. The two touched rows in `2026-12-28` were each checked against the exact tarball
+the dataset records (`tarball_sha256` re-hashed after download — both matched):
+
+| Row | Who opened the file | Why | Sent anywhere? |
+|---|---|---|---|
+| `@hyzyn/dsh-docker@0.18.5` | `/usr/bin/docker`, a child process — 10 execs of `docker ps`, 10 reads of `.docker/config.json`, same count | the docker CLI loads `~/.docker/config.json` on every invocation (registry auths / credential helpers); the plugin's own JS never opens that path | no — `network.attempts` empty |
+| `dsh-plugin-tool-management@0.30.2` | the plugin's own JS: `readFileSync(join(home, '.npmrc'))` in `lib/compat/host-roots.js:200` and `:324` | resolve `prefix=` and `cache=` so `npm install -g` lands on the right host root | no — `network.execs` empty, `network.attempts` empty |
+
+Two shapes, both config loading:
+
+1. **Delegated CLI read.** The plugin shells out to a CLI that reads its own config. This is the
+   same class as npm opening `~/.npmrc`, which is already recorded separately under
+   `canary.toolchain_touched_paths` — except `docker` is not in `TOOLCHAIN_CLI_BINS`
+   (`lib/parse.mjs`), so today it is counted as a plugin touch. The exec and the read are both
+   in `observations[]` with the same `count`, which is how you can tell.
+2. **Config parse where the file also holds tokens.** The whole `.npmrc` is read into memory
+   (so a real `_authToken` line is in that buffer), but only `prefix=` / `cache=` are matched and
+   nothing is written or sent.
+
+Neither is a credential use and neither is evidence of intent. Both stay published as `touched`,
+because the path *was* opened — the explanation lives here, not in a verdict.
+
 ## `coverage`
 
 `judgeable: false` means: do not draw conclusions from this file, and it must not enter any

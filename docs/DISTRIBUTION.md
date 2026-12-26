@@ -86,9 +86,16 @@ separately · network attempts **57 specs** (localhost 116 attempts, other 46, s
 not covered **100** (44 imported undeclared host deps, 39 entry import failed, 12 load phase
 did not run, 5 missing package).
 
-- `I ran 1000 DSH plugins in a sandbox with planted fake credentials. Two touched a fake credential path — I'm not calling that "malicious".`
+How to phrase the 2 canary rows — verified at source level 2026-12-26 (see
+`docs/EVIDENCE.md` "Three shapes of a canary touch"). Never ship the bare number "2":
+
+> Two rows opened a canary file. Both were config loads, not credential use: one by the `docker`
+> CLI itself reading `~/.docker/config.json` while the plugin ran `docker ps`, one by a plugin
+> parsing `~/.npmrc` for `prefix=`/`cache=`. Neither sent anything out; neither row shows intent.
+
+- `I ran 1000 DSH plugins in a sandbox with planted fake credentials. Two opened a canary file — both were config loads, neither sent anything out.`
 - `What a sandbox can and cannot prove about a dsh plugin`
-- `1000 个 DSH 插件沙箱实测：2 个碰到了假凭据路径，这不等于恶意——但这确实值得看一眼`
+- `1000 个 DSH 插件沙箱实测：2 个打开了假凭据文件——一个是 docker CLI 在读自己的配置，一个是插件在找 npm 的 prefix`
 - `我把 1000 个热门 DSH 插件在隔离环境里跑了一遍，公开每行的原始证据（无结论）`
 - `100 行“没跑到”的原因分布：44 个插件导入了自己没声明的宿主依赖`
 - `读假 .npmrc 的到底是谁？一次差点误判的归因修正复盘`
@@ -163,12 +170,12 @@ everywhere on the same day (§4.4). Numbers below are the only ones cleared for 
 
 标题（任选其一）：
 
-- `1000 个 DSH 插件沙箱实测：2 个碰到了假凭据路径，这不等于恶意——但这确实值得看一眼`
+- `1000 个 DSH 插件沙箱实测：2 个打开了假凭据文件——一个是 docker CLI 在读自己的配置，一个是插件在找 npm 的 prefix`
 - `我把 1000 个热门 DSH 插件在隔离环境里跑了一遍，公开每行的原始证据`
 
 > DSH 插件有近 1.7 万个（目录里能锁定具体版本的 9140 个），目录和静态声明只能告诉你“作者声称什么”。我做了一个持续维护的运行时证据数据集：把插件放进 bubblewrap + strace 沙箱，分 install / load / register / invoke 四个阶段运行，埋入假凭据（canary），记录实际观察到的文件读取、网络尝试和注册的 tool/event。
 >
-> 当前数据集（2026-12-28，`1000-two-stratum` = 700 热门 + 300 声明了凭据与网络访问，扫描器 `29030e2`）：1000 个运行，900 个可判定（90.0%，Wilson 95% 88.0–91.7%；热门层 632/700，凭据+网络层 268/300），693 个到达 L1 注册阶段，685 个到达 L2 调用阶段。插件归因的假凭据路径读取 2 个（`.docker/config.json` 在 invoke 阶段、`.npmrc` 在 load 与 invoke 阶段——只说明路径被读过，不判定原因）；另有 46 行记录的是 npm 工具链自身的 `.npmrc` 读取，已单独标注、不计入插件。沙箱内网络尝试 57 个（localhost 116 次、其他 46 次、sandbox_dns 0 次）。
+> 当前数据集（2026-12-28，`1000-two-stratum` = 700 热门 + 300 声明了凭据与网络访问，扫描器 `29030e2`）：1000 个运行，900 个可判定（90.0%，Wilson 95% 88.0–91.7%；热门层 632/700，凭据+网络层 268/300），693 个到达 L1 注册阶段，685 个到达 L2 调用阶段。插件归因的假凭据路径读取 2 个（`.docker/config.json` 在 invoke 阶段、`.npmrc` 在 load 与 invoke 阶段）。这两条我逐行核过源码：一条是插件调 `docker ps` 时 docker CLI 自己在读 `~/.docker/config.json`，一条是插件解析 `~/.npmrc` 里的 `prefix=`/`cache=` 来找全局安装根；两条都没有对外发送，`network.attempts` 为空——路径被读过，但不构成凭据使用。另有 46 行记录的是 npm 工具链自身的 `.npmrc` 读取，已单独标注、不计入插件。沙箱内网络尝试 57 个（localhost 116 次、其他 46 次、sandbox_dns 0 次）。
 >
 > 1000 行里有 100 行是 Not covered，原因已经机器可读地分类：44 行导入了自己没声明的宿主依赖（`@deepseek-ai/*`）、39 行入口导入失败、12 行装载阶段没跑到、5 行缺包。这些行不计入任何比率，但连同原因一起发布——“没跑到”不等于“有问题”。
 >
@@ -195,7 +202,9 @@ Title: `A continuously maintained runtime-evidence dataset for dsh plugins (1000
 > 1000 runs over 1000 packages, 900 judgeable (90.0%, Wilson 95% 88.0–91.7%; popular
 > stratum 632/700, redline stratum 268/300), 693 reached L1, 685 reached L2.
 > Plugin-attributed canary touches: 2 specs (`.docker/config.json` at invoke; `.npmrc` at
-> load + invoke) — the path was read, the cause is not determined. 46 further rows
+> load + invoke). Both verified at source level as config loads — the `docker` CLI reading its
+> own config while the plugin ran `docker ps`, and a plugin parsing `.npmrc` for `prefix=` /
+> `cache=` — with no network attempts from either row. 46 further rows
 > separately record npm toolchain self-reads of `.npmrc`. Network attempts in the closed
 > sandbox: 57 specs (localhost 116 attempts, other 46, sandbox_dns 0).
 > This excludes the 100 unjudgeable/not-covered runs from every rate — they stay
@@ -223,8 +232,9 @@ Title: `A continuously maintained runtime-evidence dataset for dsh plugins (1000
 > I sandboxed 1000 dsh plugins (700 most-downloaded + 300 that declare both credential and
 > network access) with planted fake credentials.
 > Recent result (2026-12-28, scanner 29030e2): 900/1000 judgeable, 2 plugin-attributed
-> canary path reads (.docker/config.json at invoke; .npmrc at load+invoke — read recorded,
-> cause not determined), 57 specs with network attempts; 100 rows not covered, each with a
+> canary path reads (.docker/config.json while the plugin ran `docker ps` — the docker CLI read
+> its own config; .npmrc parsed for prefix/cache by the plugin itself), both config loads, no
+> network from either row, 57 specs with network attempts; 100 rows not covered, each with a
 > machine-readable cause. Every row: Observed / Not observed / Not covered + a reproduce
 > command. No scores, no verdicts.
 > https://nimrtc.github.io/dsh-observed/leaderboard/
