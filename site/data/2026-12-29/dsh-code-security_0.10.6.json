@@ -1,0 +1,578 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T21:01:58.921Z",
+  "package": "dsh-code-security",
+  "version": "0.10.6",
+  "spec": "dsh-code-security@0.10.6",
+  "tarball_sha256": "be6f22a48f5e9c4ecf832c7373ec29fc4ef82f18b91e52dbf3e02fe73c757feb",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@babel/parser",
+      "@babel/traverse",
+      "@babel/types",
+      "proper-lockfile",
+      "smol-toml",
+      "@stardustlc/dsh-updates"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "profileContext",
+      "connection",
+      "pluginManager",
+      "agents",
+      "loader",
+      "connection",
+      "sessions",
+      "systemPrompt"
+    ],
+    "events": [
+      "session/event",
+      "dispose",
+      "tools/pre-execute",
+      "dispose"
+    ],
+    "tools": [
+      "secure_scan",
+      "secure_diff",
+      "secure_fix_verify",
+      "secure_report",
+      "secure_export",
+      "secure_baseline",
+      "secure_deps",
+      "secure_policy_show",
+      "secure_policy_set",
+      "secure_health"
+    ],
+    "registrations": [
+      "tools.register:secure_scan",
+      "tools.register:secure_diff",
+      "tools.register:secure_fix_verify",
+      "tools.register:secure_report",
+      "tools.register:secure_export",
+      "tools.register:secure_baseline",
+      "tools.register:secure_deps",
+      "tools.register:secure_policy_show",
+      "tools.register:secure_policy_set",
+      "tools.register:secure_health"
+    ],
+    "service_calls": [
+      "ctx.root()",
+      "systemPrompt.context",
+      "sessions.list",
+      "sessions.list()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "effect: host.connection.fetch.register is not a function",
+      "inject: undefined is not a function"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "secure_scan",
+      "secure_diff",
+      "secure_fix_verify",
+      "secure_report",
+      "secure_export",
+      "secure_baseline",
+      "secure_deps",
+      "secure_policy_show",
+      "secure_policy_set",
+      "secure_health"
+    ],
+    "events_registered": [
+      "session/event",
+      "dispose",
+      "tools/pre-execute",
+      "dispose"
+    ],
+    "invoke": {
+      "attempted_tools": 10,
+      "succeeded_tools": 5,
+      "attempted_events": 4,
+      "succeeded_events": 3,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "secure_scan",
+          "ok": false,
+          "error": "The \"options.signal\" property must be an instance of AbortSignal. Received function function stub() { return fn; }"
+        },
+        {
+          "kind": "tool",
+          "name": "secure_diff",
+          "ok": false,
+          "error": "The \"signals[0]\" argument must be an instance of AbortSignal. Received function function stub() { return fn; }"
+        },
+        {
+          "kind": "tool",
+          "name": "secure_fix_verify",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "secure_report",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "secure_export",
+          "ok": false,
+          "error": "尚无扫描结果，请先执行 secure_scan 或 secure_diff。"
+        },
+        {
+          "kind": "tool",
+          "name": "secure_baseline",
+          "ok": false,
+          "error": "接受原因（参数 reason）为必填，请提供非空字符串。"
+        },
+        {
+          "kind": "tool",
+          "name": "secure_deps",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "secure_policy_show",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "secure_policy_set",
+          "ok": false,
+          "error": "策略 JSON（参数 policy）为必填，请提供非空字符串。"
+        },
+        {
+          "kind": "tool",
+          "name": "secure_health",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 437,
+      "attributed": 431,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/re.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/debug.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/classes/semver.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/parse-options.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/identifiers.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/parse.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/valid.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/clean.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/inc.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/diff.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/major.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/minor.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/patch.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/prerelease.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/compare.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/rcompare.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/compare-loose.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/compare-build.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/sort.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "effect: host.connection.fetch.register is not a function",
+      "inject: undefined is not a function"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 8,
+      "events": 4,
+      "tools": 10,
+      "errors": 2
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 802
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true,
+      "reason": "effect: host.connection.fetch.register is not a function"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 10,
+      "tools_succeeded": 5,
+      "events_attempted": 4,
+      "events_succeeded": 3,
+      "reason": "effect: host.connection.fetch.register is not a function"
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.cache/osv-scalibr",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json",
+      "count": 11,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json.tmp-1dbc23c3-6042-4d0d-a845-50268a146000",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json.tmp-47364f0c-2794-4d89-acc1-bc58992aade4",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json.tmp-9c7002d2-6529-4d13-8220-af03f289e029",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json.tmp-bdd1bb28-e708-4143-bf2c-9437153738c6",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/plugins/dsh-code-security/workspaces.json.tmp-dcd486fb-eed7-4f2d-8430-a77222396f1f",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-code-security@0.10.6 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T21:01:51.614Z"
+  }
+}

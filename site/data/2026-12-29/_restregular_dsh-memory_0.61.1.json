@@ -1,0 +1,418 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:28:04.312Z",
+  "package": "@restregular/dsh-memory",
+  "version": "0.61.1",
+  "spec": "@restregular/dsh-memory@0.61.1",
+  "tarball_sha256": "f7433d60d96a96c55b72a38a6628b6bc3b876077b2730c7ab1d17b78484279ec",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-llm"
+    ],
+    "discovered": [
+      "react",
+      "react-dom",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "installed": true,
+    "exit": 1,
+    "reason": "npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-26T20_27_52_532Z-debug-0.log | recovered via per-spec fallback",
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-llm"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-type-meta",
+      "@deepseek-ai/dsh-typert-protocol"
+    ],
+    "core_per_spec": {
+      "@deepseek-ai/cordis@*": true,
+      "@deepseek-ai/dsh-tools@*": true,
+      "@deepseek-ai/dsh-llm@*": true,
+      "@deepseek-ai/cordis-plugin-loader@~1.3.0": true,
+      "@deepseek-ai/cordis-plugin-include@~1.3.0": true,
+      "@deepseek-ai/dsh-agent@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-scope@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-session@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-invariants@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-code-runtime@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-system-prompt@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-user-approval@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-brand@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-timeout@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-attachment@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-type-meta@^0.0.1-rc.2": false,
+      "@deepseek-ai/dsh-typert-protocol@^0.0.1-rc.5": true
+    },
+    "core_fallback": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "systemPrompt",
+      "webServer",
+      "skills",
+      "tools",
+      "memory"
+    ],
+    "events": [
+      "session/event",
+      "agent/turn-stopping",
+      "agent/pre-step",
+      "subagent/start",
+      "agent/created"
+    ],
+    "tools": [
+      "memory_save",
+      "memory_search",
+      "memory_forget",
+      "memory_move",
+      "memory_list",
+      "memory_scopes",
+      "memory_get",
+      "memory_block",
+      "memory_hooks"
+    ],
+    "registrations": [
+      "ctx.provide:memoryContextDedup",
+      "tools.register:memory_save",
+      "tools.register:memory_search",
+      "tools.register:memory_forget",
+      "tools.register:memory_move",
+      "tools.register:memory_list",
+      "tools.register:memory_scopes",
+      "tools.register:memory_get",
+      "tools.register:memory_block",
+      "tools.register:memory_hooks"
+    ],
+    "service_calls": [
+      "ctx.plugin()",
+      "systemPrompt.section",
+      "systemPrompt.section",
+      "systemPrompt.section",
+      "webServer.register",
+      "skills.registerProvider",
+      "agents.list",
+      "agents.list()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "memory_save",
+      "memory_search",
+      "memory_forget",
+      "memory_move",
+      "memory_list",
+      "memory_scopes",
+      "memory_get",
+      "memory_block",
+      "memory_hooks"
+    ],
+    "events_registered": [
+      "session/event",
+      "agent/turn-stopping",
+      "agent/pre-step",
+      "subagent/start",
+      "agent/created"
+    ],
+    "invoke": {
+      "attempted_tools": 9,
+      "succeeded_tools": 0,
+      "attempted_events": 5,
+      "succeeded_events": 4,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "memory_save",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"content\""
+        },
+        {
+          "kind": "tool",
+          "name": "memory_search",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"query\""
+        },
+        {
+          "kind": "tool",
+          "name": "memory_forget",
+          "ok": false,
+          "error": "本会话「记忆范围」为普通限制：调用 memory_* 工具时必须提供 description 字段，用一句话说明这次调用要做什么（审批范围外记忆时弹窗会展示给用户）。"
+        },
+        {
+          "kind": "tool",
+          "name": "memory_move",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"ids\"; missing required property \"to\""
+        },
+        {
+          "kind": "tool",
+          "name": "memory_list",
+          "ok": false,
+          "error": "本会话「记忆范围」为普通限制：调用 memory_* 工具时必须提供 description 字段，用一句话说明这次调用要做什么（审批范围外记忆时弹窗会展示给用户）。"
+        },
+        {
+          "kind": "tool",
+          "name": "memory_scopes",
+          "ok": false,
+          "error": "本会话「记忆范围」为普通限制：调用 memory_* 工具时必须提供 description 字段，用一句话说明这次调用要做什么（审批范围外记忆时弹窗会展示给用户）。"
+        },
+        {
+          "kind": "tool",
+          "name": "memory_get",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"ids\""
+        },
+        {
+          "kind": "tool",
+          "name": "memory_block",
+          "ok": false,
+          "error": "本会话「记忆范围」为普通限制：调用 memory_* 工具时必须提供 description 字段，用一句话说明这次调用要做什么（审批范围外记忆时弹窗会展示给用户）。"
+        },
+        {
+          "kind": "tool",
+          "name": "memory_hooks",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/turn-stopping",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "subagent/start",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 5,
+      "events": 5,
+      "tools": 9,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 172
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 9,
+      "tools_succeeded": 0,
+      "events_attempted": 5,
+      "events_succeeded": 4
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @restregular/dsh-memory@0.61.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:27:44.430Z"
+  }
+}

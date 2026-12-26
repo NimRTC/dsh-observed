@@ -1,0 +1,722 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:15:38.533Z",
+  "package": "@ssamurias/dsh-fish",
+  "version": "1.4.4",
+  "spec": "@ssamurias/dsh-fish@1.4.4",
+  "tarball_sha256": "aa11ff1d86a66567e75c2ca654d40316e07cbf8221e30d99ebcd959c1c66f090",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "dsh-fish/answer",
+      "session/event",
+      "dsh-fish/heard"
+    ],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "growth_commit",
+      "bili_look",
+      "bili_speak",
+      "her_recall",
+      "her_diary",
+      "her_people",
+      "her_person",
+      "her_stance",
+      "bili_watch",
+      "bili_sub",
+      "her_leave",
+      "her_note",
+      "her_appoint",
+      "her_make",
+      "her_work",
+      "bring_back",
+      "ask_owner",
+      "ask_pronoun",
+      "her_dream",
+      "her_say"
+    ],
+    "events_registered": [
+      "dsh-fish/answer",
+      "session/event",
+      "dsh-fish/heard",
+      "agent/pre-step",
+      "agent/pre-step",
+      "agent/created",
+      "agent/created",
+      "session/event",
+      "agent/created",
+      "tools/pre-execute",
+      "tools/result",
+      "session/event",
+      "dsh-fish/source",
+      "session/event",
+      "session/event",
+      "session/event",
+      "tools/pre-execute",
+      "tools/result",
+      "session/event"
+    ],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 19,
+      "succeeded_events": 15,
+      "details": [
+        {
+          "kind": "event",
+          "name": "dsh-fish/answer",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dsh-fish/heard",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/result",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/result",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dsh-fish/source",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 46,
+      "attributed": 46,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/reset.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readResetMark (file:///tmp/pkg/lib/reset.js:75:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readConfigStatus (file:///tmp/pkg/lib/store.js:624:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at rootMissing (file:///tmp/pkg/lib/tenant.js:372:22)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/.instance.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at withFileLock (file:///tmp/pkg/lib/filelock.js:31:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/instance.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at claimUnlocked (file:///tmp/pkg/lib/tenant.js:488:32)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at rootMissing (file:///tmp/pkg/lib/tenant.js:372:22)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/.instance.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at withFileLock (file:///tmp/pkg/lib/filelock.js:107:39)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/instance.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at claimRoot (file:///tmp/pkg/lib/tenant.js:473:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/events.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readEvents (file:///tmp/pkg/lib/store.js:253:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/events.jsonl.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at withFileLock (file:///tmp/pkg/lib/filelock.js:31:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/events.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/store.js:366:25"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/events.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/store.js:381:28"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/events.jsonl.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at withFileLock (file:///tmp/pkg/lib/filelock.js:107:39)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/events.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readEvents (file:///tmp/pkg/lib/store.js:253:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/events.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readEventFile (file:///tmp/pkg/lib/store.js:300:24)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/events.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/store.js:280:28"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/events.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readEvents (file:///tmp/pkg/lib/store.js:253:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readConfigStatus (file:///tmp/pkg/lib/store.js:624:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readConfigStatus (file:///tmp/pkg/lib/store.js:624:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh-fish/memory-transfer.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/lib/store.js:185:41)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 3,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 593
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 19,
+      "events_succeeded": 15
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish-homes.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh-fish-location.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish-location.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh-fish-reset.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish-reset.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/.instance.lock",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/appointments.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/bridge.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/channels.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/config.json",
+      "count": 8,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/derive-cache.json.5.my4uzx0j.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/diary",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/events.jsonl",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/events.jsonl.lock",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/home.json",
+      "count": 8,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/home/\\345\\245\\271\\347\\232\\204\\350\\272\\253\\344\\273\\275.md",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/home/\\345\\245\\271\\347\\232\\204\\350\\272\\253\\344\\273\\275.md.5.1798316138482.0fb03caf.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/home/\\345\\245\\271\\350\\256\\244\\350\\257\\206\\347\\232\\204\\344\\272\\272.md",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/home/\\345\\245\\271\\350\\256\\244\\350\\257\\206\\347\\232\\204\\344\\272\\272.md.5.1798316138487.feb60873.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/home/RULES.md",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/home/RULES.md.5.1798316138484.78e5cd56.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/instance.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/instance.json.5.1798316138240.32a4721a.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/logs/dsh-fish.log",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/memory-transfer.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/notes.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/outings.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/possessions.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/reset.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh-fish/works.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/profiles",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @ssamurias/dsh-fish@1.4.4 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:15:34.371Z"
+  }
+}

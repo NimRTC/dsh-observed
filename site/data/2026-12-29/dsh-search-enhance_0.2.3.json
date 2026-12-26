@@ -1,0 +1,371 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T21:21:54.715Z",
+  "package": "dsh-search-enhance",
+  "version": "0.2.3",
+  "spec": "dsh-search-enhance@0.2.3",
+  "tarball_sha256": "77f77e3838a38c469e389b7c7b97952afc8016d057da37c84709cd2a0064bfc9",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/cordis-plugin-group",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-anonymous-user-id",
+      "@deepseek-ai/dsh-app-boot",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-atomic-write",
+      "@deepseek-ai/dsh-deepseek-account",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-fs-local",
+      "@deepseek-ai/dsh-launch-environment",
+      "@deepseek-ai/dsh-llm-deepseek",
+      "@deepseek-ai/dsh-llm-retry",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-sdk-client",
+      "@deepseek-ai/dsh-sdk-protocol",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-subagent",
+      "@deepseek-ai/dsh-subagent-dsh-sdk",
+      "@deepseek-ai/dsh-subprocess",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-working-directory",
+      "defuddle",
+      "js-yaml",
+      "linkedom",
+      "wreq-js",
+      "yaml",
+      "zod"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-renderer",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-settings-plugins",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-config-editor",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-session"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-renderer",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-settings-plugins",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-config-editor",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "react"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-renderer",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-settings-plugins",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-config-editor",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-hmr",
+      "@deepseek-ai/dsh-app-boot",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-cmdline",
+      "@deepseek-ai/cordis-plugin-timer",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/cordis-plugin-group",
+      "@deepseek-ai/dsh-launch-environment",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": false,
+    "apply_found": false,
+    "completed": false,
+    "injects": [],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-util-time' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-subagent/lib/index.js"
+    ]
+  },
+  "l2": {
+    "import_ok": false,
+    "apply_found": false,
+    "completed": false,
+    "tools_registered": [],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-util-time' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-subagent/lib/index.js"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 1,
+    "completed": false,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": false,
+      "import_ok": false,
+      "apply_found": false,
+      "injects": 0,
+      "events": 0,
+      "tools": 0,
+      "errors": 1
+    },
+    "preload": {
+      "completed": false,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 1,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 1,
+      "duration_ms": 584,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-util-time' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-subagent/lib/index.js"
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 1,
+      "level": "L1",
+      "apply_found": false,
+      "completed": false,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-util-time' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-subagent/lib/index.js"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 1,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 1,
+      "level": "L2",
+      "apply_found": false,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-util-time' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-subagent/lib/index.js"
+    }
+  ],
+  "observations": [
+    {
+      "kind": "exec",
+      "phase": "install",
+      "path": "/usr/local/bin/tsc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "exec",
+      "phase": "install",
+      "path": "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/share/locale/locale.alias",
+      "count": 3,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [
+      "/tmp/home/.npmrc"
+    ],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [
+      "/usr/local/bin/tsc",
+      "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc"
+    ],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": false,
+    "levels_reached": [],
+    "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-util-time' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-subagent/lib/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-util-time' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-subagent/lib/index.js",
+    "not_covered_cause": "undeclared_host_dep",
+    "missing_packages": [
+      "@deepseek-ai/dsh-util-time"
+    ],
+    "host_dep_declaration": {
+      "@deepseek-ai/dsh-util-time": "none"
+    }
+  },
+  "reproduce": "dsh-observed scan dsh-search-enhance@0.2.3 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T21:21:03.300Z"
+  }
+}

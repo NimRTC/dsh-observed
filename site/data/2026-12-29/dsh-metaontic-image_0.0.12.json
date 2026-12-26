@@ -1,0 +1,401 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:34:47.154Z",
+  "package": "dsh-metaontic-image",
+  "version": "0.0.12",
+  "spec": "dsh-metaontic-image@0.0.12",
+  "tarball_sha256": "6fa49089b000f0e5d7bda00d1eb37b92ee9c29dcaeb34eab73a3868d9b550670",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/schemastery"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/schemastery",
+      "react",
+      "react-dom"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include"
+    ],
+    "host_installed": true,
+    "extra_results": {},
+    "extra_specs": []
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "settings",
+      "connection",
+      "webServer",
+      "systemPrompt",
+      "credentials",
+      "webServer"
+    ],
+    "events": [
+      "credentials/reference-updated",
+      "credentials/record-updated"
+    ],
+    "tools": [
+      "canvas_state",
+      "view_canvas",
+      "generate_image",
+      "generate_images",
+      "edit_image",
+      "decompose_image_layers",
+      "find_inspiration"
+    ],
+    "registrations": [
+      "tools.register:canvas_state",
+      "tools.register:view_canvas",
+      "tools.register:generate_image",
+      "tools.register:generate_images",
+      "tools.register:edit_image",
+      "tools.register:decompose_image_layers",
+      "tools.register:find_inspiration"
+    ],
+    "service_calls": [
+      "settings.installSection",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "credentials.resolve",
+      "credentials.resolve",
+      "systemPrompt.context",
+      "systemPrompt.context",
+      "webServer.register",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:2132:51",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "canvas_state",
+      "view_canvas",
+      "generate_image",
+      "generate_images",
+      "edit_image",
+      "decompose_image_layers",
+      "find_inspiration"
+    ],
+    "events_registered": [
+      "credentials/reference-updated",
+      "credentials/record-updated"
+    ],
+    "invoke": {
+      "attempted_tools": 7,
+      "succeeded_tools": 3,
+      "attempted_events": 2,
+      "succeeded_events": 2,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "canvas_state",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "view_canvas",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "generate_image",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"prompt\""
+        },
+        {
+          "kind": "tool",
+          "name": "generate_images",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"prompts\""
+        },
+        {
+          "kind": "tool",
+          "name": "edit_image",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"prompt\""
+        },
+        {
+          "kind": "tool",
+          "name": "decompose_image_layers",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'cwd')"
+        },
+        {
+          "kind": "tool",
+          "name": "find_inspiration",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "credentials/reference-updated",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "credentials/record-updated",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:2132:51",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 1,
+    "attributed": 1,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/index.js:2132:51",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 6,
+      "events": 2,
+      "tools": 7,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 1,
+      "attributed": 1,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 1,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 217
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 1,
+      "attributed": 1
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 7,
+      "tools_succeeded": 3,
+      "events_attempted": 2,
+      "events_succeeded": 2
+    }
+  ],
+  "observations": [
+    {
+      "kind": "exec",
+      "phase": "install",
+      "path": "/usr/local/bin/tsc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "exec",
+      "phase": "install",
+      "path": "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/share/locale/locale.alias",
+      "count": 2,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [
+      "/tmp/home/.npmrc"
+    ],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [
+      "/usr/local/bin/tsc",
+      "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc"
+    ],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-metaontic-image@0.0.12 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:34:42.701Z"
+  }
+}

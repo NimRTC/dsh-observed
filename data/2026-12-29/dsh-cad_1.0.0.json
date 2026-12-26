@@ -1,0 +1,770 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:37:42.028Z",
+  "package": "dsh-cad",
+  "version": "1.0.0",
+  "spec": "dsh-cad@1.0.0",
+  "tarball_sha256": "6c80bcf3ae5a60915ac95c787fff8cac991d3321bdcc8286a53425da50c89574",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "ansatz-wasm",
+      "cadorange",
+      "dxf-parser",
+      "occt-import-js",
+      "occt.ts",
+      "three"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools",
+      "react"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-typert-protocol"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [],
+    "tools": [
+      "cad_view",
+      "cad_info",
+      "cad_create_prim",
+      "cad_sketch_new",
+      "cad_sketch_edit",
+      "cad_sketch_list",
+      "cad_sketch_delete",
+      "cad_extrude_profile",
+      "cad_revolve",
+      "cad_chamfer",
+      "cad_shell",
+      "cad_draft",
+      "cad_pattern",
+      "cad_loft",
+      "cad_sweep",
+      "cad_boolean",
+      "cad_fillet",
+      "cad_transform",
+      "cad_export",
+      "cad_delete",
+      "cad_volume",
+      "cad_drawing",
+      "cad_assembly_insert",
+      "cad_assembly_move",
+      "cad_assembly_remove",
+      "cad_assembly_joint",
+      "cad_assembly_connect",
+      "cad_assembly_drive",
+      "cad_assembly_solve",
+      "cad_assembly_explode",
+      "cad_assembly_info",
+      "cad_step_import",
+      "cad_docs",
+      "cad_doc_new",
+      "cad_doc_open",
+      "cad_doc_rename",
+      "cad_doc_delete",
+      "cad_constraint",
+      "cad_solve",
+      "cad_motion",
+      "cad_ansatz_list",
+      "cad_ansatz_import",
+      "cad_ansatz_drive",
+      "cad_freecad",
+      "cad_fusion",
+      "cad_onshape",
+      "cad_image_profile",
+      "cad_script"
+    ],
+    "registrations": [
+      "tools.register:cad_view",
+      "tools.register:cad_info",
+      "tools.register:cad_create_prim",
+      "tools.register:cad_sketch_new",
+      "tools.register:cad_sketch_edit",
+      "tools.register:cad_sketch_list",
+      "tools.register:cad_sketch_delete",
+      "tools.register:cad_extrude_profile",
+      "tools.register:cad_revolve",
+      "tools.register:cad_chamfer",
+      "tools.register:cad_shell",
+      "tools.register:cad_draft",
+      "tools.register:cad_pattern",
+      "tools.register:cad_loft",
+      "tools.register:cad_sweep",
+      "tools.register:cad_boolean",
+      "tools.register:cad_fillet",
+      "tools.register:cad_transform",
+      "tools.register:cad_export",
+      "tools.register:cad_delete",
+      "tools.register:cad_volume",
+      "tools.register:cad_drawing",
+      "tools.register:cad_assembly_insert",
+      "tools.register:cad_assembly_move",
+      "tools.register:cad_assembly_remove",
+      "tools.register:cad_assembly_joint",
+      "tools.register:cad_assembly_connect",
+      "tools.register:cad_assembly_drive",
+      "tools.register:cad_assembly_solve",
+      "tools.register:cad_assembly_explode",
+      "tools.register:cad_assembly_info",
+      "tools.register:cad_step_import",
+      "tools.register:cad_docs",
+      "tools.register:cad_doc_new",
+      "tools.register:cad_doc_open",
+      "tools.register:cad_doc_rename",
+      "tools.register:cad_doc_delete",
+      "tools.register:cad_constraint",
+      "tools.register:cad_solve",
+      "tools.register:cad_motion",
+      "tools.register:cad_ansatz_list",
+      "tools.register:cad_ansatz_import",
+      "tools.register:cad_ansatz_drive",
+      "tools.register:cad_freecad",
+      "tools.register:cad_fusion",
+      "tools.register:cad_onshape",
+      "tools.register:cad_image_profile",
+      "tools.register:cad_script"
+    ],
+    "service_calls": [
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/dxf-parser/dist/dxf-parser.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/convert/dxf.js:10:19",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "cad_view",
+      "cad_info",
+      "cad_create_prim",
+      "cad_sketch_new",
+      "cad_sketch_edit",
+      "cad_sketch_list",
+      "cad_sketch_delete",
+      "cad_extrude_profile",
+      "cad_revolve",
+      "cad_chamfer",
+      "cad_shell",
+      "cad_draft",
+      "cad_pattern",
+      "cad_loft",
+      "cad_sweep",
+      "cad_boolean",
+      "cad_fillet",
+      "cad_transform",
+      "cad_export",
+      "cad_delete",
+      "cad_volume",
+      "cad_drawing",
+      "cad_assembly_insert",
+      "cad_assembly_move",
+      "cad_assembly_remove",
+      "cad_assembly_joint",
+      "cad_assembly_connect",
+      "cad_assembly_drive",
+      "cad_assembly_solve",
+      "cad_assembly_explode",
+      "cad_assembly_info",
+      "cad_step_import",
+      "cad_docs",
+      "cad_doc_new",
+      "cad_doc_open",
+      "cad_doc_rename",
+      "cad_doc_delete",
+      "cad_constraint",
+      "cad_solve",
+      "cad_motion",
+      "cad_ansatz_list",
+      "cad_ansatz_import",
+      "cad_ansatz_drive",
+      "cad_freecad",
+      "cad_fusion",
+      "cad_onshape",
+      "cad_image_profile",
+      "cad_script"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 48,
+      "succeeded_tools": 5,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "cad_view",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_info",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_create_prim",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"kind\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_sketch_new",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"profile\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_sketch_edit",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"name\"; missing required property \"profile\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_sketch_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cad_sketch_delete",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"name\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_extrude_profile",
+          "ok": false,
+          "error": "provide a curve-segment `profile` object, a flat points array of ≥3 [x,y] pairs, or a named `sketch`"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_revolve",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"profile\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_chamfer",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"target\"; missing required property \"distance\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_shell",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"target\"; missing required property \"thickness\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_draft",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"target\"; missing required property \"angle\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_pattern",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"target\"; missing required property \"mode\"; missing required property \"count\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_loft",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"sections\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_sweep",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"profile\"; missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_boolean",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"op\"; missing required property \"target\"; missing required property \"tools\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_fillet",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"target\"; missing required property \"radius\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_transform",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"target\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_export",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_delete",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"target\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_volume",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"target\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_drawing",
+          "ok": false,
+          "error": "nothing to draw — create a body first"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_assembly_insert",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"bodyId\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_assembly_move",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"instanceId\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_assembly_remove",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"instanceId\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_assembly_joint",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"instanceId\"; missing required property \"label\"; missing required property \"joint\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_assembly_connect",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"instanceId\"; missing required property \"parent\"; missing required property \"parentLabel\"; missing required property \"childLabel\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_assembly_drive",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"instanceId\"; missing required property \"label\"; missing required property \"value\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_assembly_solve",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cad_assembly_explode",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"factor\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_assembly_info",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cad_step_import",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"file\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_docs",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cad_doc_new",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cad_doc_open",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"doc\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_doc_rename",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"doc\"; missing required property \"name\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_doc_delete",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"doc\"; missing required property \"confirm\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_constraint",
+          "ok": false,
+          "error": "entities must list at least one entity (or pass clear: true)"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_solve",
+          "ok": false,
+          "error": "no constraint model yet — declare one with cad_constraint first"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_motion",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"constraintId\"; missing required property \"from\"; missing required property \"to\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_ansatz_list",
+          "ok": false,
+          "error": "ModelScope index.json 下载失败（网络连接失败 EAI_AGAIN，请检查网络或代理后重试）"
+        },
+        {
+          "kind": "tool",
+          "name": "cad_ansatz_import",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_ansatz_drive",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"drive\"; missing required property \"target\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_freecad",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"steps\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_fusion",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"steps\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_onshape",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"steps\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_image_profile",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"path\""
+        },
+        {
+          "kind": "tool",
+          "name": "cad_script",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"language\"; missing required property \"code\""
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 6,
+      "attributed": 6,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/dxf-parser/dist/dxf-parser.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/convert/dxf.js:10:19",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/.dsh-cad/index.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at DocumentRegistry.ensureLoaded (file:///tmp/pkg/lib/modeling/registry.js:119:32)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/.dsh-cad/model.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at DocumentRegistry.migrateLegacy (file:///tmp/pkg/lib/modeling/registry.js:149:32)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/.dsh-cad/docs/872f5e3f-cb1d-4ac6-9447-dc7bcd2eb301.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ModelDocument.restore (file:///tmp/pkg/lib/modeling/document.js:37:32)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/.dsh-cad/docs/55333e16-4ec4-4607-baf1-c71b23ff7397.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ModelDocument.restore (file:///tmp/pkg/lib/modeling/document.js:37:32)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 1,
+    "attributed": 1,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/dxf-parser/dist/dxf-parser.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/convert/dxf.js:10:19",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 48,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 1,
+      "attributed": 1,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 153
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 1,
+      "attributed": 1
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 48,
+      "tools_succeeded": 5,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.53:53",
+      "count": 12,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [
+      "127.0.0.53:53"
+    ],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {
+      "dns_resolver": [
+        "127.0.0.53:53"
+      ]
+    }
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-cad@1.0.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:37:27.949Z"
+  }
+}

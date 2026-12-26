@@ -20,8 +20,8 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 </head><body>
 <nav><a href="/dsh-observed/">dsh-observed</a> · <a href="/dsh-observed/leaderboard/">coverage index</a> · <a href="/dsh-observed/diff/">version diffs</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">trust model</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">reproduce a row</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/issues/new?template=evidence-dispute.yml">dispute a row</a></nav>
 <h1>dsh-cad-studio@0.50.1</h1>
-<p>Evidence generated 2026-12-26T01:26:06.831Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>f9e80f20309c9e0d826c174a5b3b872d0d065c38921cef096cde7432339b1b3d</code></p>
-<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>29030e2753f85ee247b9e684ff4584ec103ea7f1</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T01:26:04.761Z</code></p>
+<p>Evidence generated 2026-12-26T20:17:30.068Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>f9e80f20309c9e0d826c174a5b3b872d0d065c38921cef096cde7432339b1b3d</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>55e8fa6cae27b0ff4006950501890ed9b972d89a</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-26T20:17:28.530Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>invoke</td><td>file_read</td><td><code>/app/.dsh-cad/index.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.cache/ms-playwright</code></td><td>1</td><td>plugin</td></tr>
@@ -32,7 +32,7 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/cad-studio/state.json</code></td><td>4</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/workspace/cad-models</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/workspace/cad-models/.folders.json</code></td><td>1</td><td>plugin</td></tr></table>
-<p>Canary files opened by the sandbox process tree: 0 of 7 injected.
+<p>Canary files opened by the sandbox process tree: 0 of 7 injected; of those, opened by plugin code: 0.
 Network attempts observed: 0.</p>
 <p>Registered tools: <code>cad_studio_env</code> <code>cad_studio_selftest</code> <code>cad_studio_legacy</code> <code>cad_studio_undo</code> <code>cad_studio_redo</code> <code>cad_studio_scene</code> <code>cad_studio_doctor</code> <code>cad_studio_setup</code> <code>cad_studio_run</code> <code>cad_studio_open</code> <code>cad_studio_export</code> <code>cad_studio_sheet</code> <code>cad_studio_measure</code> <code>cad_studio_check</code> <code>cad_studio_unfold</code> <code>cad_studio_mesh</code> <code>cad_studio_preview</code> <code>cad_studio_render</code> <code>cad_studio_animate</code> <code>cad_studio_section</code> <code>cad_studio_build</code> <code>cad_studio_changes</code> <code>cad_studio_assembly</code> <code>cad_studio_deps</code> <code>cad_studio_joint</code> <code>cad_studio_drive</code> <code>cad_studio_mate</code> <code>cad_studio_explode</code> <code>cad_studio_doc</code> <code>cad_studio_folder</code> <code>cad_studio_edit</code> · events: none captured</p></section>
 <section><h2>Not observed</h2><ul><li>Phases that ran: load, register, preload, invoke.</li>
@@ -47,6 +47,6 @@ Network attempts observed: 0.</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-cad-studio@0.50.1 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/dsh-observed/data/2026-12-28/dsh-cad-studio_0.50.1.json"><code>dsh-cad-studio_0.50.1.json</code></a></p></section>
+<p>Raw evidence: <a href="/dsh-observed/data/2026-12-29/dsh-cad-studio_0.50.1.json"><code>dsh-cad-studio_0.50.1.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT. · <a href="https://github.com/NimRTC/dsh-observed">GitHub</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">Trust</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">Reproducibility</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">Disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/ERRATA.md">Errata</a></p></footer>
 </body></html>

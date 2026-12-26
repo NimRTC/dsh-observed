@@ -1,0 +1,307 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:12:34.856Z",
+  "package": "dsh-workflow-canvas",
+  "version": "1.8.0",
+  "spec": "dsh-workflow-canvas@1.8.0",
+  "tarball_sha256": "a00aa92588fd1156e9b29c0401d42558d29855bb9d9041f6021c435351fc7b40",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "sessions",
+      "systemPrompt",
+      "skills",
+      "commands",
+      "tools",
+      "subagents",
+      "sessions",
+      "tools",
+      "subagents",
+      "sessions",
+      "tools",
+      "tools",
+      "sessions",
+      "tools",
+      "subagents",
+      "sessions"
+    ],
+    "events": [
+      "agent/status"
+    ],
+    "tools": [
+      "canvas-sync",
+      "canvas-stop",
+      "canvas_generate",
+      "canvas_patch",
+      "canvas_inspect",
+      "canvas_preset",
+      "canvas_workflow"
+    ],
+    "registrations": [
+      "commands.register:canvas-sync",
+      "commands.register:canvas-stop",
+      "tools.register:canvas_generate",
+      "tools.register:canvas_patch",
+      "tools.register:canvas_inspect",
+      "tools.register:canvas_preset",
+      "tools.register:canvas_workflow"
+    ],
+    "service_calls": [
+      "systemPrompt.context",
+      "skills.registerProvider"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "canvas-sync",
+      "canvas-stop",
+      "canvas_generate",
+      "canvas_patch",
+      "canvas_inspect",
+      "canvas_preset",
+      "canvas_workflow"
+    ],
+    "events_registered": [
+      "agent/status"
+    ],
+    "invoke": {
+      "attempted_tools": 7,
+      "succeeded_tools": 7,
+      "attempted_events": 1,
+      "succeeded_events": 1,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "canvas-sync",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas-stop",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_generate",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_patch",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_inspect",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_preset",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_workflow",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/status",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 16,
+      "events": 1,
+      "tools": 7,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 80
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 7,
+      "tools_succeeded": 7,
+      "events_attempted": 1,
+      "events_succeeded": 1
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-workflow-canvas@1.8.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:12:33.459Z"
+  }
+}

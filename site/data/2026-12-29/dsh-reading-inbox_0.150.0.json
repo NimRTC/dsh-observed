@@ -1,0 +1,729 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:12:01.615Z",
+  "package": "dsh-reading-inbox",
+  "version": "0.150.0",
+  "spec": "dsh-reading-inbox@0.150.0",
+  "tarball_sha256": "329e48c7dda9f4b497bf5b4261c5a9dd6d7cd826fd61956d74fe9a94b74322b8",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@mozilla/readability",
+      "iconv-lite",
+      "js-yaml",
+      "jszip",
+      "linkedom",
+      "marked",
+      "minisearch",
+      "playwright-core",
+      "sanitize-html",
+      "turndown",
+      "turndown-plugin-gfm",
+      "undici",
+      "unpdf"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "connection",
+      "connection.authentication"
+    ],
+    "events": [],
+    "tools": [
+      "reading_clip",
+      "reading_save_text",
+      "reading_search",
+      "reading_list",
+      "reading_views",
+      "reading_tags",
+      "reading_rules",
+      "reading_links",
+      "reading_stats",
+      "reading_report",
+      "reading_collections",
+      "reading_export",
+      "reading_import",
+      "reading_import_feed",
+      "reading_feeds",
+      "reading_read",
+      "reading_evidence",
+      "reading_note",
+      "reading_update",
+      "reading_trash",
+      "reading_bulk",
+      "reading_enrich",
+      "reading_translate",
+      "reading_answer",
+      "reading_repair",
+      "reading_audit",
+      "reading_highlight",
+      "reading_digest",
+      "inbox"
+    ],
+    "registrations": [
+      "tools.register:reading_clip",
+      "tools.register:reading_save_text",
+      "tools.register:reading_search",
+      "tools.register:reading_list",
+      "tools.register:reading_views",
+      "tools.register:reading_tags",
+      "tools.register:reading_rules",
+      "tools.register:reading_links",
+      "tools.register:reading_stats",
+      "tools.register:reading_report",
+      "tools.register:reading_collections",
+      "tools.register:reading_export",
+      "tools.register:reading_import",
+      "tools.register:reading_import_feed",
+      "tools.register:reading_feeds",
+      "tools.register:reading_read",
+      "tools.register:reading_evidence",
+      "tools.register:reading_note",
+      "tools.register:reading_update",
+      "tools.register:reading_trash",
+      "tools.register:reading_bulk",
+      "tools.register:reading_enrich",
+      "tools.register:reading_translate",
+      "tools.register:reading_answer",
+      "tools.register:reading_repair",
+      "tools.register:reading_audit",
+      "tools.register:reading_highlight",
+      "tools.register:reading_digest",
+      "commands.register:inbox"
+    ],
+    "service_calls": [
+      "agentDefaultModel.currentSelection",
+      "ctx.webServer()",
+      "ctx.systemPrompt()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "reading_clip",
+      "reading_save_text",
+      "reading_search",
+      "reading_list",
+      "reading_views",
+      "reading_tags",
+      "reading_rules",
+      "reading_links",
+      "reading_stats",
+      "reading_report",
+      "reading_collections",
+      "reading_export",
+      "reading_import",
+      "reading_import_feed",
+      "reading_feeds",
+      "reading_read",
+      "reading_evidence",
+      "reading_note",
+      "reading_update",
+      "reading_trash",
+      "reading_bulk",
+      "reading_enrich",
+      "reading_translate",
+      "reading_answer",
+      "reading_repair",
+      "reading_audit",
+      "reading_highlight",
+      "reading_digest",
+      "inbox"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 29,
+      "succeeded_tools": 9,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "reading_clip",
+          "ok": false,
+          "error": "reading_clip requires a non-empty `url`"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_save_text",
+          "ok": false,
+          "error": "需要 text、markdown 或 html"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_search",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "reading_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "reading_views",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "reading_tags",
+          "ok": false,
+          "error": "未知 action：undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_rules",
+          "ok": false,
+          "error": "未知 action：undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_links",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "reading_stats",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "reading_report",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "reading_collections",
+          "ok": false,
+          "error": "未知 action：undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_export",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "reading_import",
+          "ok": false,
+          "error": "reading_import requires `path`"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_import_feed",
+          "ok": false,
+          "error": "reading_import_feed requires `url`"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_feeds",
+          "ok": false,
+          "error": "未知 action：undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_read",
+          "ok": false,
+          "error": "reading_read requires `id`"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_evidence",
+          "ok": false,
+          "error": "reading_evidence requires a non-empty `query`"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_note",
+          "ok": false,
+          "error": "reading_note requires `id`"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_update",
+          "ok": false,
+          "error": "reading_update requires `id`"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_trash",
+          "ok": false,
+          "error": "未知 action：undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_bulk",
+          "ok": false,
+          "error": "reading_bulk requires non-empty `ids`"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_enrich",
+          "ok": false,
+          "error": "reading_enrich requires `id`"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_translate",
+          "ok": false,
+          "error": "reading_translate requires `id`"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_answer",
+          "ok": false,
+          "error": "reading_answer requires `question`"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_repair",
+          "ok": false,
+          "error": "reading_repair requires `id`"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_audit",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "reading_highlight",
+          "ok": false,
+          "error": "reading_highlight requires `id`"
+        },
+        {
+          "kind": "tool",
+          "name": "reading_digest",
+          "ok": false,
+          "error": "没有可生成简报的文章"
+        },
+        {
+          "kind": "tool",
+          "name": "inbox",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 222,
+      "attributed": 222,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/object.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/utf8.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/utils.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/support.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/base64.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/nodejsUtils.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/external.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/setimmediate/setImmediate.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/stream/GenericWorker.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/stream/StreamHelper.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/stream/ConvertWorker.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/nodejs/NodejsStreamOutputAdapter.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/defaults.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/compressedObject.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/stream/DataWorker.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/stream/Crc32Probe.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/crc32.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/stream/DataLengthProbe.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/zipObject.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/jszip/lib/generate/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 2,
+      "events": 0,
+      "tools": 29,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 1,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 781
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 29,
+      "tools_succeeded": 9,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/reading-inbox/clips",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/reading-inbox/collections.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/reading-inbox/exports/dsh-reading-inbox-20261226-201201.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/reading-inbox/feeds.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/reading-inbox/index.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/reading-inbox/rules.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/reading-inbox/search-index.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/reading-inbox/trash",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/reading-inbox/trash.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/reading-inbox/views.json",
+      "count": 2,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-reading-inbox@0.150.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:11:52.992Z"
+  }
+}

@@ -1,0 +1,594 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:20:41.152Z",
+  "package": "@elvisw/dsh-magic-context",
+  "version": "0.18.17",
+  "spec": "@elvisw/dsh-magic-context@0.18.17",
+  "tarball_sha256": "54ffbb13a5c6d9767b52ed97df2b80aa9b02c8d1ca5ea1c1c4609aae7ec7a68a",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@huggingface/tokenizers",
+      "onnxruntime-common"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-compaction",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "react-dom",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-compaction",
+      "module",
+      "worker_threads",
+      "fs",
+      "path",
+      "url",
+      "util",
+      "os"
+    ],
+    "installed": true,
+    "exit": 1,
+    "reason": "npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-26T20_20_18_057Z-debug-0.log | recovered via per-spec fallback",
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-compaction",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-compaction",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-type-meta",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-user-approval"
+    ],
+    "core_per_spec": {
+      "@huggingface/tokenizers@0.2.0": true,
+      "onnxruntime-common@1.31.0-dev.20260911-2a43ec07e": true,
+      "@deepseek-ai/cordis@*": true,
+      "@deepseek-ai/dsh-agent@*": true,
+      "@deepseek-ai/dsh-compaction@*": true,
+      "@deepseek-ai/dsh-llm@*": true,
+      "@deepseek-ai/dsh-session@*": true,
+      "@deepseek-ai/dsh-tools@*": true,
+      "@deepseek-ai/schemastery@*": true,
+      "@deepseek-ai/cordis-plugin-loader@~1.3.0": true,
+      "@deepseek-ai/cordis-plugin-include@~1.3.0": true,
+      "@deepseek-ai/dsh-scope@^0.1.0-rc.6": true,
+      "@deepseek-ai/dsh-invariants@^0.1.0-rc.6": true,
+      "@deepseek-ai/dsh-system-prompt@^0.1.0-rc.6": true,
+      "@deepseek-ai/dsh-typert-protocol@^0.1.0-rc.6": true,
+      "@deepseek-ai/dsh-brand@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-commands@^0.0.1-rc.5": true,
+      "@deepseek-ai/dsh-timeout@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-attachment@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-type-meta@^0.0.1-rc.1": false,
+      "@deepseek-ai/dsh-code-runtime@^0.0.1-rc.1": true,
+      "@deepseek-ai/dsh-user-approval@^0.0.1-rc.1": true
+    },
+    "core_fallback": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true,
+      "module": true,
+      "worker_threads": false,
+      "fs": true,
+      "path": true,
+      "url": true,
+      "util": true,
+      "os": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom",
+      "module",
+      "worker_threads",
+      "fs",
+      "path",
+      "url",
+      "util",
+      "os"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "credentials",
+      "systemPrompt",
+      "userQuestions",
+      "agents",
+      "sessions",
+      "webServer",
+      "dshGo",
+      "sessionProjections"
+    ],
+    "events": [
+      "loader/volatile-update",
+      "agent/pre-step",
+      "tools/post-execute",
+      "session/event",
+      "agent/request-error"
+    ],
+    "tools": [
+      "ctx_reduce",
+      "ctx_expand",
+      "ctx_memory",
+      "ctx-status",
+      "ctx-flush",
+      "ctx-wrapup",
+      "ctx-recomp",
+      "ctx-profile",
+      "ctx-global"
+    ],
+    "registrations": [
+      "tools.register:ctx_reduce",
+      "tools.register:ctx_expand",
+      "tools.register:ctx_memory",
+      "commands.register:ctx-status",
+      "commands.register:ctx-flush",
+      "commands.register:ctx-wrapup",
+      "commands.register:ctx-recomp",
+      "commands.register:ctx-profile",
+      "commands.register:ctx-global"
+    ],
+    "service_calls": [
+      "systemPrompt.section",
+      "systemPrompt.context",
+      "webServer.register",
+      "webServer.register",
+      "dshGo.strip",
+      "dshGo.panel",
+      "dshGo.on",
+      "dshGo.panel",
+      "sessionProjections.onChanged"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async apply (file:///tmp/pkg/lib/index.js:531:27)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "ctx_reduce",
+      "ctx_expand",
+      "ctx_memory",
+      "ctx-status",
+      "ctx-flush",
+      "ctx-wrapup",
+      "ctx-recomp",
+      "ctx-profile",
+      "ctx-global"
+    ],
+    "events_registered": [
+      "loader/volatile-update",
+      "agent/pre-step",
+      "tools/post-execute",
+      "session/event",
+      "agent/request-error"
+    ],
+    "invoke": {
+      "attempted_tools": 9,
+      "succeeded_tools": 6,
+      "attempted_events": 5,
+      "succeeded_events": 2,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "ctx_reduce",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"drop\""
+        },
+        {
+          "kind": "tool",
+          "name": "ctx_expand",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "ctx_memory",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "ctx-status",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "tool",
+          "name": "ctx-flush",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "ctx-wrapup",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "ctx-recomp",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'session')"
+        },
+        {
+          "kind": "tool",
+          "name": "ctx-profile",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "ctx-global",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/post-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/request-error",
+          "ok": false,
+          "error": "next is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async apply (file:///tmp/pkg/lib/index.js:531:27)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 8,
+      "events": 5,
+      "tools": 9,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 179
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 9,
+      "tools_succeeded": 6,
+      "events_attempted": 5,
+      "events_succeeded": 2
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/activity.log",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/activity.log",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/dsh-magic-context.db",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/dsh-magic-context.db",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/dsh-magic-context.db-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/dsh-magic-context.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/dsh-magic-context.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/dsh-magic-context.db-wal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/dsh-magic-context.db-wal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/memories.db",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/memories.db",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/memories.db-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/memories.db-shm",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/memories.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/memories.db-wal",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.local/share/cortexkit/magic-context-dsh-poc/memories.db-wal",
+      "count": 4,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @elvisw/dsh-magic-context@0.18.17 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:20:09.581Z"
+  }
+}

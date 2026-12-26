@@ -1,0 +1,696 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:43:08.446Z",
+  "package": "@ninkch/dsh-infinite-canvas",
+  "version": "0.21.8",
+  "spec": "@ninkch/dsh-infinite-canvas@0.21.8",
+  "tarball_sha256": "64dc3a9ea93bd55edba33d47232fea822c2050c0de2fe36ae94ca3c5a9ad8b76",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@ninkch/dsh-artcraft"
+    ],
+    "host_packages_expanded": [],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [],
+    "tools": [
+      "canvas_list_projects",
+      "canvas_create_project",
+      "canvas_write_node",
+      "canvas_run_node",
+      "canvas_node_status",
+      "canvas_update_node",
+      "canvas_generate_node",
+      "canvas_delete_node",
+      "canvas_relayout",
+      "canvas_layout_get",
+      "canvas_layout_node",
+      "canvas_director_stage",
+      "canvas_director_doc_read",
+      "canvas_director_doc_edit",
+      "canvas_list_presets",
+      "canvas_apply_preset",
+      "canvas_delete_project",
+      "canvas_get_bible",
+      "canvas_update_bible",
+      "canvas_read_memory",
+      "canvas_write_memory",
+      "canvas_my_canvas",
+      "canvas_production_status",
+      "canvas_production_advance",
+      "canvas_actor_render",
+      "canvas_actor_draft",
+      "canvas_actor_save",
+      "canvas_actor_list",
+      "canvas_actor_style",
+      "canvas_production_set_price",
+      "canvas_auto_status",
+      "canvas_auto_start",
+      "canvas_auto_budget",
+      "canvas_auto_generate",
+      "canvas_auto_abort",
+      "canvas_create_node",
+      "canvas_import_asset",
+      "canvas_list_assets",
+      "canvas_connect",
+      "canvas_open",
+      "canvas_list_skills",
+      "canvas_skill_pack",
+      "canvas_provider_guide",
+      "canvas_provider_list",
+      "canvas_provider_validate",
+      "canvas_provider_save",
+      "canvas_provider_get",
+      "canvas_provider_delete"
+    ],
+    "registrations": [
+      "tools.register:canvas_list_projects",
+      "tools.register:canvas_create_project",
+      "tools.register:canvas_write_node",
+      "tools.register:canvas_run_node",
+      "tools.register:canvas_node_status",
+      "tools.register:canvas_update_node",
+      "tools.register:canvas_generate_node",
+      "tools.register:canvas_delete_node",
+      "tools.register:canvas_relayout",
+      "tools.register:canvas_layout_get",
+      "tools.register:canvas_layout_node",
+      "tools.register:canvas_director_stage",
+      "tools.register:canvas_director_doc_read",
+      "tools.register:canvas_director_doc_edit",
+      "tools.register:canvas_list_presets",
+      "tools.register:canvas_apply_preset",
+      "tools.register:canvas_delete_project",
+      "tools.register:canvas_get_bible",
+      "tools.register:canvas_update_bible",
+      "tools.register:canvas_read_memory",
+      "tools.register:canvas_write_memory",
+      "tools.register:canvas_my_canvas",
+      "tools.register:canvas_production_status",
+      "tools.register:canvas_production_advance",
+      "tools.register:canvas_actor_render",
+      "tools.register:canvas_actor_draft",
+      "tools.register:canvas_actor_save",
+      "tools.register:canvas_actor_list",
+      "tools.register:canvas_actor_style",
+      "tools.register:canvas_production_set_price",
+      "tools.register:canvas_auto_status",
+      "tools.register:canvas_auto_start",
+      "tools.register:canvas_auto_budget",
+      "tools.register:canvas_auto_generate",
+      "tools.register:canvas_auto_abort",
+      "tools.register:canvas_create_node",
+      "tools.register:canvas_import_asset",
+      "tools.register:canvas_list_assets",
+      "tools.register:canvas_connect",
+      "tools.register:canvas_open",
+      "tools.register:canvas_list_skills",
+      "tools.register:canvas_skill_pack",
+      "tools.register:canvas_provider_guide",
+      "tools.register:canvas_provider_list",
+      "tools.register:canvas_provider_validate",
+      "tools.register:canvas_provider_save",
+      "tools.register:canvas_provider_get",
+      "tools.register:canvas_provider_delete"
+    ],
+    "service_calls": [
+      "workspaceRegistry.list",
+      "skills.registerProvider",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "canvas_list_projects",
+      "canvas_create_project",
+      "canvas_write_node",
+      "canvas_run_node",
+      "canvas_node_status",
+      "canvas_update_node",
+      "canvas_generate_node",
+      "canvas_delete_node",
+      "canvas_relayout",
+      "canvas_layout_get",
+      "canvas_layout_node",
+      "canvas_director_stage",
+      "canvas_director_doc_read",
+      "canvas_director_doc_edit",
+      "canvas_list_presets",
+      "canvas_apply_preset",
+      "canvas_delete_project",
+      "canvas_get_bible",
+      "canvas_update_bible",
+      "canvas_read_memory",
+      "canvas_write_memory",
+      "canvas_my_canvas",
+      "canvas_production_status",
+      "canvas_production_advance",
+      "canvas_actor_render",
+      "canvas_actor_draft",
+      "canvas_actor_save",
+      "canvas_actor_list",
+      "canvas_actor_style",
+      "canvas_production_set_price",
+      "canvas_auto_status",
+      "canvas_auto_start",
+      "canvas_auto_budget",
+      "canvas_auto_generate",
+      "canvas_auto_abort",
+      "canvas_create_node",
+      "canvas_import_asset",
+      "canvas_list_assets",
+      "canvas_connect",
+      "canvas_open",
+      "canvas_list_skills",
+      "canvas_skill_pack",
+      "canvas_provider_guide",
+      "canvas_provider_list",
+      "canvas_provider_validate",
+      "canvas_provider_save",
+      "canvas_provider_get",
+      "canvas_provider_delete"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 48,
+      "succeeded_tools": 30,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "canvas_list_projects",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_create_project",
+          "ok": false,
+          "error": "需要项目名称"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_write_node",
+          "ok": false,
+          "error": "项目不存在：（先用 canvas_list_projects 查看可用项目 id）"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_run_node",
+          "ok": false,
+          "error": "项目不存在：（先用 canvas_list_projects 查看可用项目 id）"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_node_status",
+          "ok": false,
+          "error": "项目不存在：（先用 canvas_list_projects 查看可用项目 id）"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_update_node",
+          "ok": false,
+          "error": "项目不存在：（先用 canvas_list_projects 查看可用项目 id）"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_generate_node",
+          "ok": false,
+          "error": "项目不存在：（先用 canvas_list_projects 查看可用项目 id）"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_delete_node",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_relayout",
+          "ok": false,
+          "error": "项目不存在：（先用 canvas_list_projects 查看可用项目 id）"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_layout_get",
+          "ok": false,
+          "error": "项目不存在：（先用 canvas_list_projects 查看可用项目 id）"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_layout_node",
+          "ok": false,
+          "error": "项目不存在：（先用 canvas_list_projects 查看可用项目 id）"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_director_stage",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_director_doc_read",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_director_doc_edit",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_list_presets",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_apply_preset",
+          "ok": false,
+          "error": "需要 presetId"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_delete_project",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_get_bible",
+          "ok": false,
+          "error": "非法项目 id"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_update_bible",
+          "ok": false,
+          "error": "非法项目 id"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_read_memory",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_write_memory",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_my_canvas",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_production_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_production_advance",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_actor_render",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_actor_draft",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_actor_save",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_actor_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_actor_style",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_production_set_price",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_auto_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_auto_start",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_auto_budget",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_auto_generate",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_auto_abort",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_create_node",
+          "ok": false,
+          "error": "项目不存在：（先用 canvas_list_projects 查看可用项目 id）"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_import_asset",
+          "ok": false,
+          "error": "需要 projectId"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_list_assets",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_connect",
+          "ok": false,
+          "error": "项目不存在：（先用 canvas_list_projects 查看可用项目 id）"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_open",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_list_skills",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_skill_pack",
+          "ok": false,
+          "error": "需要 projectId"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_provider_guide",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_provider_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_provider_validate",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_provider_save",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_provider_get",
+          "ok": false,
+          "error": "供应商 id 无效"
+        },
+        {
+          "kind": "tool",
+          "name": "canvas_provider_delete",
+          "ok": false,
+          "error": "删除确认文本必须包含供应商 id"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 48,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 155
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 48,
+      "tools_succeeded": 30,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/package.json",
+      "count": 15,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/package.json",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/infinite-canvas/config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/infinite-canvas/config.json",
+      "count": 30,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/infinite-canvas/projects",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/infinite-canvas/providers",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/package.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/package.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @ninkch/dsh-infinite-canvas@0.21.8 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:43:03.629Z"
+  }
+}

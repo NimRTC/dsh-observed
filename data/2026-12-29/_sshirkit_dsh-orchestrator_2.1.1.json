@@ -1,0 +1,430 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:38:09.831Z",
+  "package": "@sshirkit/dsh-orchestrator",
+  "version": "2.1.1",
+  "spec": "@sshirkit/dsh-orchestrator@2.1.1",
+  "tarball_sha256": "394e6a0908aea1d32d29a4fdc50c0693d420d29943c6d66c852b85e0b6336c2e",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-llm"
+    ],
+    "discovered": [
+      "react",
+      "react-dom",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-llm"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-llm"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "tools/post-execute",
+      "tools/result",
+      "tools/pre-execute",
+      "tools/execute",
+      "tools/change",
+      "subagent/start",
+      "subagent/end",
+      "agent/request-finish",
+      "agent/created",
+      "agent/disposed",
+      "loader/volatile-update",
+      "agent/inbox/claimed",
+      "session/event",
+      "agent/turn-stopping",
+      "agent/pre-step"
+    ],
+    "tools": [
+      "delegate",
+      "orchestrate",
+      "delegate_status",
+      "worktree_manage"
+    ],
+    "registrations": [
+      "ctx.provide:orchestratorSession",
+      "tools.register:delegate",
+      "tools.register:orchestrate",
+      "tools.register:delegate_status",
+      "ctx.provide:orchestratorDigestSource",
+      "tools.register:worktree_manage"
+    ],
+    "service_calls": [
+      "typert.register",
+      "ctx.agents()",
+      "ctx.registry()",
+      "systemPrompt.getSectionOrder",
+      "systemPrompt.getContextOrder",
+      "systemPrompt.section",
+      "systemPrompt.context",
+      "systemPrompt.getContextOrder",
+      "systemPrompt.context",
+      "systemPrompt.getContextOrder",
+      "systemPrompt.context"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "delegate",
+      "orchestrate",
+      "delegate_status",
+      "worktree_manage"
+    ],
+    "events_registered": [
+      "tools/post-execute",
+      "tools/result",
+      "tools/pre-execute",
+      "tools/execute",
+      "tools/change",
+      "subagent/start",
+      "subagent/end",
+      "agent/request-finish",
+      "agent/created",
+      "agent/disposed",
+      "loader/volatile-update",
+      "agent/inbox/claimed",
+      "session/event",
+      "agent/turn-stopping",
+      "agent/pre-step"
+    ],
+    "invoke": {
+      "attempted_tools": 4,
+      "succeeded_tools": 0,
+      "attempted_events": 15,
+      "succeeded_events": 10,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "delegate",
+          "ok": false,
+          "error": "orchestrator: 持久状态未验证；已拒绝操作（存储域无法完整读取；原始数据已保留）"
+        },
+        {
+          "kind": "tool",
+          "name": "orchestrate",
+          "ok": false,
+          "error": "orchestrator: 持久状态未验证；已拒绝操作（存储域无法完整读取；原始数据已保留）"
+        },
+        {
+          "kind": "tool",
+          "name": "delegate_status",
+          "ok": false,
+          "error": "delegate_status 无法识别调用代理的会话 ID，拒绝操作。"
+        },
+        {
+          "kind": "tool",
+          "name": "worktree_manage",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "event",
+          "name": "tools/post-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/result",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/change",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "subagent/start",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "subagent/end",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/request-finish",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/inbox/claimed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/turn-stopping",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'id')"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 15,
+      "tools": 4,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 177
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 4,
+      "tools_succeeded": 0,
+      "events_attempted": 15,
+      "events_succeeded": 10
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @sshirkit/dsh-orchestrator@2.1.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:37:56.390Z"
+  }
+}

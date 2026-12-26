@@ -1,0 +1,1214 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:49:42.392Z",
+  "package": "dsh-chrome-bridge",
+  "version": "2.2.4",
+  "spec": "dsh-chrome-bridge@2.2.4",
+  "tarball_sha256": "fe45b4dcdb6cc29c5f0781bec28ad6dd26c4c561230803a9e226b74099cc5093",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [],
+    "installed": true,
+    "exit": null,
+    "reason": "nothing to install",
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_specs": []
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer",
+      "sessionProjections"
+    ],
+    "events": [
+      "agent/request-error",
+      "agent/request-finish"
+    ],
+    "tools": [
+      "browser_tabs",
+      "browser_read",
+      "browser_click",
+      "browser_input",
+      "browser_fill",
+      "browser_nav",
+      "browser_screenshot",
+      "browser_eval",
+      "browser_wait",
+      "browser_dialog",
+      "browser_drag",
+      "browser_download",
+      "browser_handoff",
+      "browser_devtools",
+      "browser_record",
+      "browser_batch"
+    ],
+    "registrations": [
+      "tools.register:browser_tabs",
+      "tools.register:browser_read",
+      "tools.register:browser_click",
+      "tools.register:browser_input",
+      "tools.register:browser_fill",
+      "tools.register:browser_nav",
+      "tools.register:browser_screenshot",
+      "tools.register:browser_eval",
+      "tools.register:browser_wait",
+      "tools.register:browser_dialog",
+      "tools.register:browser_drag",
+      "tools.register:browser_download",
+      "tools.register:browser_handoff",
+      "tools.register:browser_devtools",
+      "tools.register:browser_record",
+      "tools.register:browser_batch"
+    ],
+    "service_calls": [
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 239,
+      "attributed": 239,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/panel.js:21:30"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/dsh-bridge-1001/plugin.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at trace (file:///tmp/pkg/core/transport.js:108:10)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/dsh-bridge-1001/plugin.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at trace (file:///tmp/pkg/core/transport.js:108:10)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/manifest.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ensureInstalled (file:///tmp/pkg/setup.js:669:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/host/host.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ensureInstalled (file:///tmp/pkg/setup.js:669:65)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/manifest.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at extensionId (file:///tmp/pkg/setup.js:113:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:146:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/cb",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:149:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/cb",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:151:71)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/cb",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:151:71)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:149:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:146:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:149:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:146:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales/en",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:149:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales/en",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:146:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales/en/messages.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:149:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales/en/messages.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:151:71)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales/en/messages.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:151:71)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales/ru",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:149:21)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "browser_tabs",
+      "browser_read",
+      "browser_click",
+      "browser_input",
+      "browser_fill",
+      "browser_nav",
+      "browser_screenshot",
+      "browser_eval",
+      "browser_wait",
+      "browser_dialog",
+      "browser_drag",
+      "browser_download",
+      "browser_handoff",
+      "browser_devtools",
+      "browser_record",
+      "browser_batch"
+    ],
+    "events_registered": [
+      "agent/request-error",
+      "agent/request-finish"
+    ],
+    "invoke": {
+      "attempted_tools": 16,
+      "succeeded_tools": 0,
+      "attempted_events": 2,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "browser_tabs",
+          "ok": false,
+          "error": "不认识的 action: undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_read",
+          "ok": false,
+          "error": "没指定标签页（tab）。先用 browser_tabs 打开（open）或找到（list / find）要操作的页面，再把 id 传给 tab；要操作用户正在看的那一页就明确传 tab=\"active\"。不传 tab 时只会接着用你自己打开或点名操作过的标签页，不会去动用户正在看的页面"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_click",
+          "ok": false,
+          "error": "要给出 ref、selector、text 或 x+y 之一"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_input",
+          "ok": false,
+          "error": "没指定标签页（tab）。先用 browser_tabs 打开（open）或找到（list / find）要操作的页面，再把 id 传给 tab；要操作用户正在看的那一页就明确传 tab=\"active\"。不传 tab 时只会接着用你自己打开或点名操作过的标签页，不会去动用户正在看的页面"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_fill",
+          "ok": false,
+          "error": "fields 必须包含 1–30 个字段。"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_nav",
+          "ok": false,
+          "error": "action=go 需要 url"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_screenshot",
+          "ok": false,
+          "error": "没指定标签页（tab）。先用 browser_tabs 打开（open）或找到（list / find）要操作的页面，再把 id 传给 tab；要操作用户正在看的那一页就明确传 tab=\"active\"。不传 tab 时只会接着用你自己打开或点名操作过的标签页，不会去动用户正在看的页面"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_eval",
+          "ok": false,
+          "error": "没指定标签页（tab）。先用 browser_tabs 打开（open）或找到（list / find）要操作的页面，再把 id 传给 tab；要操作用户正在看的那一页就明确传 tab=\"active\"。不传 tab 时只会接着用你自己打开或点名操作过的标签页，不会去动用户正在看的页面"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_wait",
+          "ok": false,
+          "error": "没指定标签页（tab）。先用 browser_tabs 打开（open）或找到（list / find）要操作的页面，再把 id 传给 tab；要操作用户正在看的那一页就明确传 tab=\"active\"。不传 tab 时只会接着用你自己打开或点名操作过的标签页，不会去动用户正在看的页面"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_dialog",
+          "ok": false,
+          "error": "没指定标签页（tab）。先用 browser_tabs 打开（open）或找到（list / find）要操作的页面，再把 id 传给 tab；要操作用户正在看的那一页就明确传 tab=\"active\"。不传 tab 时只会接着用你自己打开或点名操作过的标签页，不会去动用户正在看的页面"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_drag",
+          "ok": false,
+          "error": "没指定标签页（tab）。先用 browser_tabs 打开（open）或找到（list / find）要操作的页面，再把 id 传给 tab；要操作用户正在看的那一页就明确传 tab=\"active\"。不传 tab 时只会接着用你自己打开或点名操作过的标签页，不会去动用户正在看的页面"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_download",
+          "ok": false,
+          "error": "没指定标签页（tab）。先用 browser_tabs 打开（open）或找到（list / find）要操作的页面，再把 id 传给 tab；要操作用户正在看的那一页就明确传 tab=\"active\"。不传 tab 时只会接着用你自己打开或点名操作过的标签页，不会去动用户正在看的页面"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_handoff",
+          "ok": false,
+          "error": "请填写需要用户完成的操作。"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_devtools",
+          "ok": false,
+          "error": "没指定标签页（tab）。先用 browser_tabs 打开（open）或找到（list / find）要操作的页面，再把 id 传给 tab；要操作用户正在看的那一页就明确传 tab=\"active\"。不传 tab 时只会接着用你自己打开或点名操作过的标签页，不会去动用户正在看的页面"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_record",
+          "ok": false,
+          "error": "不认识的 action: "
+        },
+        {
+          "kind": "tool",
+          "name": "browser_batch",
+          "ok": false,
+          "error": "批量操作需要 1 到 12 个步骤。"
+        },
+        {
+          "kind": "event",
+          "name": "agent/request-error",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/request-finish",
+          "ok": false,
+          "error": "next is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 357,
+      "attributed": 357,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/panel.js:21:30"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/dsh-bridge-1001/plugin.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at trace (file:///tmp/pkg/core/transport.js:108:10)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/dsh-bridge-1001/plugin.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at trace (file:///tmp/pkg/core/transport.js:108:10)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/manifest.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ensureInstalled (file:///tmp/pkg/setup.js:669:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/host/host.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ensureInstalled (file:///tmp/pkg/setup.js:669:65)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/manifest.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at extensionId (file:///tmp/pkg/setup.js:113:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:146:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/cb",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:149:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/cb",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:151:71)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/cb",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:151:71)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:149:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:146:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:149:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:146:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales/en",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:149:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales/en",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:146:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales/en/messages.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:149:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales/en/messages.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:151:71)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales/en/messages.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:151:71)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/vendor/extension/_locales/ru",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at walk (file:///tmp/pkg/setup.js:149:21)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 2,
+    "attributed": 2,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/panel.js:21:30"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/dsh-bridge-1001/plugin.log",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at trace (file:///tmp/pkg/core/transport.js:108:10)"
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 2,
+      "events": 2,
+      "tools": 16,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 2,
+      "attributed": 2,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 239,
+      "attributed": 239
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 331
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 2,
+      "attributed": 2
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 16,
+      "tools_succeeded": 0,
+      "events_attempted": 2,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/dsh-bridge-1001/dsh-bridge.token",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/dsh-bridge-1001/dsh-bridge.token",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/dsh-bridge-1001/plugin.log",
+      "count": 7,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/dsh-bridge-1001/plugin.log",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.config/google-chrome/NativeMessagingHosts/com.dsh.bridge.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.config/google-chrome/NativeMessagingHosts/com.dsh.bridge.json.tmp.5",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bin/cb",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/bin/cb",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/bin/cb.tmp.5",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/chrome-bridge/.vendor-stamp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/chrome-bridge/.vendor-stamp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/chrome-bridge/.vendor-stamp.tmp.5",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/chrome-bridge/host/host.js.tmp.5",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/chrome-bridge/host/package.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/chrome-bridge/host/package.json.tmp.5",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/chrome-bridge/host/run.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/chrome-bridge/host/run.sh",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/chrome-bridge/host/run.sh.tmp.5",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/chrome-cursor/in-page-cursor.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/chrome-cursor/in-page-cursor.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/chrome-cursor/in-page-cursor.js.tmp.5",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/_locales/en/messages.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/_locales/ru/messages.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/_locales/zh_CN/messages.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/_locales/zh_TW/messages.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/background.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/confirm.css",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/confirm.html",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/confirm.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/icons/cursor128.png",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/icons/cursor16.png",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/icons/cursor32.png",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/icons/cursor48.png",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/icons/icon128.png",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/icons/icon16.png",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/icons/icon32.png",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/icons/icon48.png",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/in-page-cursor.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/manifest.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/popup.css",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/popup.html",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/popup.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/actions.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/boot.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/cdp.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/chooser.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/closed-shadow.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/conditions.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/confirm.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/cursor.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/dispatch.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/download.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/fetch-hub.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/frames.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/imaging.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/lifecycle.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/native.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/net-tools.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/ops.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/page-access.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/popup-api.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/profile.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/recent-secrets.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/record.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/ref-space.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/snapshot.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/state.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/tabui.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/util.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/welcome.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/sw/windows.js",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/welcome.css",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/welcome.html",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/dsh-bridge-extension/welcome.js",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-chrome-bridge@2.2.4 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:49:40.441Z"
+  }
+}

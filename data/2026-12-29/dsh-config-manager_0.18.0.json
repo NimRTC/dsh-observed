@@ -1,0 +1,1207 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T21:07:35.430Z",
+  "package": "dsh-config-manager",
+  "version": "0.18.0",
+  "spec": "dsh-config-manager@0.18.0",
+  "tarball_sha256": "eafbac02386994613a191860d23646ad9642332081c3b78d3600ce1c6c362905",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "js-yaml"
+    ],
+    "host_packages": [
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-renderer",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/dsh-host-plugin-inventory",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-util-values"
+    ],
+    "discovered": [
+      "react",
+      "react-dom",
+      "@deepseek-ai/dsh-tools",
+      "electron",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/dsh-credentials",
+      "dsh-config-manager",
+      "lucide-react",
+      "@deepseek-ai/dsh-session-format-catalog"
+    ],
+    "installed": true,
+    "exit": 1,
+    "reason": "npm error notarget In most cases you or one of your dependencies are requesting | npm error notarget a package version that doesn't exist. | npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-26T21_06_35_729Z-debug-0.log | recovered via per-spec fallback",
+    "peer_packages": [
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-renderer",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/dsh-host-plugin-inventory",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools",
+      "react",
+      "react-dom",
+      "@deepseek-ai/dsh-util-values"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-renderer",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/dsh-host-plugin-inventory",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-host-apiproxy",
+      "@deepseek-ai/dsh-api-remotes",
+      "@deepseek-ai/dsh-client-runtime",
+      "@deepseek-ai/dsh-client-schema-form",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-agent-presets",
+      "@deepseek-ai/dsh-cordis-host-runner",
+      "@deepseek-ai/dsh-goal",
+      "@deepseek-ai/dsh-api-gateway",
+      "@deepseek-ai/dsh-file-reference",
+      "@deepseek-ai/dsh-typert-registry",
+      "@deepseek-ai/dsh-message-feedback",
+      "@deepseek-ai/dsh-session-reference",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-llm-retry",
+      "@deepseek-ai/dsh-session-title",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-atomic-write",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-compaction",
+      "@deepseek-ai/dsh-session-query",
+      "@deepseek-ai/dsh-output-retention",
+      "@deepseek-ai/dsh-storage"
+    ],
+    "core_per_spec": {
+      "js-yaml@^5.4.1": true,
+      "@deepseek-ai/dsh-client-connection@>=0.1.0-rc.6 <0.5.0-0": true,
+      "@deepseek-ai/dsh-client-locale@>=0.1.0-rc.6 <0.5.0-0": true,
+      "@deepseek-ai/dsh-client-ui-primitives@>=0.1.0-rc.6 <0.5.0-0": true,
+      "@deepseek-ai/dsh-client-ui-renderer@>=0.1.0-rc.6 <0.5.0-0": true,
+      "@deepseek-ai/dsh-client-ui-settings@>=0.1.0-rc.6 <0.5.0-0": true,
+      "@deepseek-ai/dsh-client-ui-slots@>=0.1.0-rc.6 <0.5.0-0": true,
+      "@deepseek-ai/dsh-commands@>=0.1.0-rc.6 <0.5.0-0": true,
+      "@deepseek-ai/dsh-credentials@>=0.1.0-rc.6 <0.5.0-0": true,
+      "@deepseek-ai/dsh-home-paths@>=0.1.0-rc.6 <0.5.0-0": true,
+      "@deepseek-ai/dsh-host-plugin-inventory@>=0.1.0-rc.6 <0.5.0-0": true,
+      "@deepseek-ai/dsh-host-webserver@>=0.1.0-rc.6 <0.5.0-0": true,
+      "@deepseek-ai/dsh-llm@>=0.1.0-rc.6 <0.5.0-0": true,
+      "@deepseek-ai/dsh-settings@>=0.1.0-rc.6 <0.5.0-0": true,
+      "@deepseek-ai/dsh-system-prompt@>=0.1.0-rc.6 <0.5.0-0": true,
+      "@deepseek-ai/dsh-tools@>=0.1.0-rc.6 <0.5.0-0": true,
+      "react@^18.2.0": true,
+      "react-dom@^18.2.0": true,
+      "@deepseek-ai/dsh-util-values@>=0.1.0-rc.6 <0.5.0-0": false,
+      "@deepseek-ai/cordis@^4.0.1": true,
+      "@deepseek-ai/dsh-invariants@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-session@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-attachment@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-host-apiproxy@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-api-remotes@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-client-runtime@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-client-schema-form@^0.1.0-rc.7": true,
+      "@deepseek-ai/dsh-agent@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-brand@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-scope@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-typert-protocol@^0.1.0-rc.8": true,
+      "@deepseek-ai/cordis-plugin-loader@^1.0.2": true,
+      "@deepseek-ai/dsh-timeout@^0.1.0-rc.8": true,
+      "@deepseek-ai/schemastery@^3.18.1": true,
+      "@deepseek-ai/dsh-code-runtime@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-user-approval@^0.1.0-rc.8": true,
+      "@deepseek-ai/cordis-plugin-include@~1.3.0": true,
+      "@deepseek-ai/dsh-agent-presets@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-cordis-host-runner@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-goal@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-api-gateway@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-file-reference@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-typert-registry@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-message-feedback@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-session-reference@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-session-persistence@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-llm-retry@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-session-title@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-session-projection@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-atomic-write@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-storage-domain@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-compaction@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-session-query@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-output-retention@^0.1.0-rc.8": true,
+      "@deepseek-ai/dsh-storage@^0.1.0-rc.8": true
+    },
+    "core_fallback": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true,
+      "electron": true,
+      "dsh-config-manager": true,
+      "lucide-react": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom",
+      "electron",
+      "dsh-config-manager",
+      "lucide-react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [],
+    "tools": [
+      "config_backup",
+      "config_list_snapshots",
+      "config_restore",
+      "config_sync_push",
+      "config_sync_pull",
+      "config_sync_preview",
+      "config_sync_apply",
+      "config_import_plan",
+      "config_import_apply",
+      "rollback",
+      "rw"
+    ],
+    "registrations": [
+      "tools.register:config_backup",
+      "tools.register:config_list_snapshots",
+      "tools.register:config_restore",
+      "tools.register:config_sync_push",
+      "tools.register:config_sync_pull",
+      "tools.register:config_sync_preview",
+      "tools.register:config_sync_apply",
+      "tools.register:config_import_plan",
+      "tools.register:config_import_apply",
+      "commands.register:rollback",
+      "commands.register:rw"
+    ],
+    "service_calls": [
+      "settings.describe",
+      "settings.describe()",
+      "settings.describe",
+      "settings.describe()",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 12,
+      "attributed": 12,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/sync/ui-prefs.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readRollbackEnabledSync (file:///tmp/pkg/lib/sync/ui-prefs.js:110:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/transactions/safe-mode",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at syncSafeModeMarkerFacts (file:///tmp/pkg/lib/core/journal.js:687:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/transactions",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at classifyAncestor (file:///tmp/pkg/lib/core/journal.js:654:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at classifyAncestor (file:///tmp/pkg/lib/core/journal.js:654:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at cleanupCaches (file:///tmp/pkg/lib/core/cache-cleaner.js:143:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/sync/ui-prefs.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readUiPrefs (file:///tmp/pkg/lib/sync/ui-prefs.js:41:24)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.de1fe19f911cea1f.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.open (file:///tmp/pkg/lib/utils/atomic-write.js:81:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/running",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at fsyncDirSyncSafe (file:///tmp/pkg/lib/utils/atomic-write.js:128:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/rollback-points/attribution.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at RollbackWriteAttribution.read (file:///tmp/pkg/lib/core/rollback-attribution.js:128:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/rollback-points/activity.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at RollbackSessionActivity.read (file:///tmp/pkg/lib/core/rollback-activity.js:165:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.0f62cca1bc0b83dc.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.open (file:///tmp/pkg/lib/utils/atomic-write.js:81:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/running",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at fsyncDirSyncSafe (file:///tmp/pkg/lib/utils/atomic-write.js:128:21)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "config_backup",
+      "config_list_snapshots",
+      "config_restore",
+      "config_sync_push",
+      "config_sync_pull",
+      "config_sync_preview",
+      "config_sync_apply",
+      "config_import_plan",
+      "config_import_apply",
+      "rollback",
+      "rw"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 11,
+      "succeeded_tools": 4,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "config_backup",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "config_list_snapshots",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "config_restore",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"snapshotId\""
+        },
+        {
+          "kind": "tool",
+          "name": "config_sync_push",
+          "ok": false,
+          "error": "同步通道 git 尚未配置（sync-config.json 缺失或损坏）"
+        },
+        {
+          "kind": "tool",
+          "name": "config_sync_pull",
+          "ok": false,
+          "error": "同步通道 git 尚未配置（sync-config.json 缺失或损坏）"
+        },
+        {
+          "kind": "tool",
+          "name": "config_sync_preview",
+          "ok": false,
+          "error": "同步通道 git 尚未配置（sync-config.json 缺失或损坏）"
+        },
+        {
+          "kind": "tool",
+          "name": "config_sync_apply",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"planId\"; missing required property \"resolutions\""
+        },
+        {
+          "kind": "tool",
+          "name": "config_import_plan",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"zipPath\""
+        },
+        {
+          "kind": "tool",
+          "name": "config_import_apply",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"planId\""
+        },
+        {
+          "kind": "tool",
+          "name": "rollback",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "rw",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 109,
+      "attributed": 109,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/sync/ui-prefs.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readRollbackEnabledSync (file:///tmp/pkg/lib/sync/ui-prefs.js:110:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/transactions/safe-mode",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at syncSafeModeMarkerFacts (file:///tmp/pkg/lib/core/journal.js:687:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/transactions",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at classifyAncestor (file:///tmp/pkg/lib/core/journal.js:654:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at classifyAncestor (file:///tmp/pkg/lib/core/journal.js:654:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at cleanupCaches (file:///tmp/pkg/lib/core/cache-cleaner.js:143:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/sync/ui-prefs.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readUiPrefs (file:///tmp/pkg/lib/sync/ui-prefs.js:41:24)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.685e1ec57290c84d.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.open (file:///tmp/pkg/lib/utils/atomic-write.js:81:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/running",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at fsyncDirSyncSafe (file:///tmp/pkg/lib/utils/atomic-write.js:128:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/rollback-points/attribution.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at RollbackWriteAttribution.read (file:///tmp/pkg/lib/core/rollback-attribution.js:128:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/rollback-points/activity.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at RollbackSessionActivity.read (file:///tmp/pkg/lib/core/rollback-activity.js:165:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.e44b3a2f629f0434.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.open (file:///tmp/pkg/lib/utils/atomic-write.js:81:35)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/running",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at fsyncDirSyncSafe (file:///tmp/pkg/lib/utils/atomic-write.js:128:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/proc/5/stat",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.probe (file:///tmp/pkg/lib/utils/env-lock.js:320:69)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/boot-state/boot-state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBootState (file:///tmp/pkg/lib/core/crash-report.js:135:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/exports",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at cleanupCaches (file:///tmp/pkg/lib/core/cache-cleaner.js:167:38)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/migration-history",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.readdirNames (file:///tmp/pkg/lib/core/migration-history.js:145:29)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/config-snapshots/boot-state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readBootState (file:///tmp/pkg/lib/core/crash-report.js:135:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/locks/environment.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.open (file:///tmp/pkg/lib/utils/env-lock.js:153:47)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-config-manager/market/cache",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at cleanupCaches (file:///tmp/pkg/lib/core/cache-cleaner.js:189:37)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 11,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 12,
+      "attributed": 12
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 1,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 1111
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 11,
+      "tools_succeeded": 4,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "exec",
+      "phase": "install",
+      "path": "/usr/local/bin/tsc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "exec",
+      "phase": "install",
+      "path": "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/.agent-presets",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/cordis.patch.yml",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/.dshcm.environment-fingerprint.token.5.37ea3f505ff2091a.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/boot-state",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/boot-state/.dshcm.boot-state.json.5.0a4200e02d6a7b5b.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/boot-state/.dshcm.boot-state.json.5.2195824f59f4dd14.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/boot-state/.dshcm.boot-state.json.5.abb38e7f48d7fe70.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/boot-state/boot-state.json",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/config-snapshots/boot-state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-config-manager/custom-data.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/custom-data.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/exports",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/exports/dsh-config-20261226-210735-06620b.zip.tmp-5-5ce9d5dc86d3",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/locks",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/locks/.dshcm.environment.heartbeat.2b285e05d1b117216305a3c6ccb7d705.5.1f8f95c9bad7ff11.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/locks/environment.heartbeat.2b285e05d1b117216305a3c6ccb7d705",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/locks/environment.lock",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/market/cache",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/market/work",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/migration-history",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-config-manager/rollback-points/activity.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/rollback-points/activity.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-config-manager/rollback-points/attribution.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/rollback-points/attribution.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-config-manager/running",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/running",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.0f62cca1bc0b83dc.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.685e1ec57290c84d.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.de1fe19f911cea1f.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/running/.dshcm.web-4b5e57f6eb2f.json.5.e44b3a2f629f0434.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/snapshots",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/sync/backup-schedule.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/sync/sync-autosync.json",
+      "count": 12,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/sync/sync-cloud-config.json",
+      "count": 12,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/sync/sync-config.json",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-config-manager/sync/sync-selection.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/sync/sync-selection.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-config-manager/sync/ui-prefs.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/sync/ui-prefs.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-config-manager/tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/transactions/active",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-config-manager/vault",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/plugin-data/dsh-config-manager/declarations.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/profiles/node_modules/@deepseek-ai/dsh/package.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/profiles/node_modules/@deepseek-ai/dsh/package.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/profiles/web/cordis.patch.yml",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/profiles/web/node_modules/@deepseek-ai/dsh/package.json",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/profiles/web/node_modules/@deepseek-ai/dsh/package.json",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/profiles/web/package.json",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/share/locale/locale.alias",
+      "count": 2,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [
+      "/tmp/home/.npmrc"
+    ],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [
+      "/usr/local/bin/tsc",
+      "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc"
+    ],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-config-manager@0.18.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T21:06:14.212Z"
+  }
+}

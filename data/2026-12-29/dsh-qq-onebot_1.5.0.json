@@ -1,0 +1,565 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T20:44:39.141Z",
+  "package": "dsh-qq-onebot",
+  "version": "1.5.0",
+  "spec": "dsh-qq-onebot@1.5.0",
+  "tarball_sha256": "4321507ccef01e05c3cabb1b587b560014c5edf49723be5726c816f37dd8bc0d",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "ws"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-llm"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/schemastery"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "attachments",
+      "webServer"
+    ],
+    "events": [
+      "dispose",
+      "approval/request",
+      "user-questions/request",
+      "dispose",
+      "session/event",
+      "session/event",
+      "dispose"
+    ],
+    "tools": [
+      "qq_facts",
+      "qq_glossary",
+      "qq_meme",
+      "qq_pin",
+      "qq_poke",
+      "qq_react",
+      "qq_images",
+      "qq_like",
+      "qq_send_voice",
+      "qq_voice",
+      "qq_send_image",
+      "qq_face",
+      "qq_send_file",
+      "qq_recall",
+      "qq_reply",
+      "qq_send",
+      "qq_keep_face",
+      "qq_faces",
+      "qq_mface",
+      "qq_group_history"
+    ],
+    "registrations": [
+      "tools.register:qq_facts",
+      "tools.register:qq_glossary",
+      "tools.register:qq_meme",
+      "tools.register:qq_pin",
+      "tools.register:qq_poke",
+      "tools.register:qq_react",
+      "tools.register:qq_images",
+      "tools.register:qq_like",
+      "tools.register:qq_send_voice",
+      "tools.register:qq_voice",
+      "tools.register:qq_send_image",
+      "tools.register:qq_face",
+      "tools.register:qq_send_file",
+      "tools.register:qq_recall",
+      "tools.register:qq_reply",
+      "tools.register:qq_send",
+      "tools.register:qq_keep_face",
+      "tools.register:qq_faces",
+      "tools.register:qq_mface",
+      "tools.register:qq_group_history"
+    ],
+    "service_calls": [
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "qq_facts",
+      "qq_glossary",
+      "qq_meme",
+      "qq_pin",
+      "qq_poke",
+      "qq_react",
+      "qq_images",
+      "qq_like",
+      "qq_send_voice",
+      "qq_voice",
+      "qq_send_image",
+      "qq_face",
+      "qq_send_file",
+      "qq_recall",
+      "qq_reply",
+      "qq_send",
+      "qq_keep_face",
+      "qq_faces",
+      "qq_mface",
+      "qq_group_history"
+    ],
+    "events_registered": [
+      "dispose",
+      "approval/request",
+      "user-questions/request",
+      "dispose",
+      "session/event",
+      "session/event",
+      "dispose"
+    ],
+    "invoke": {
+      "attempted_tools": 20,
+      "succeeded_tools": 5,
+      "attempted_events": 7,
+      "succeeded_events": 5,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "qq_facts",
+          "ok": false,
+          "error": "这个工具只能在 QQ 会话里用（找不到对应的 QQ 会话记录）"
+        },
+        {
+          "kind": "tool",
+          "name": "qq_glossary",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "qq_meme",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "qq_pin",
+          "ok": false,
+          "error": "这个工具只能在 QQ 会话里用（找不到对应的 QQ 会话记录）"
+        },
+        {
+          "kind": "tool",
+          "name": "qq_poke",
+          "ok": false,
+          "error": "这个工具只能在 QQ 会话里用（找不到对应的 QQ 会话记录）"
+        },
+        {
+          "kind": "tool",
+          "name": "qq_react",
+          "ok": false,
+          "error": "这个工具只能在 QQ 会话里用（找不到对应的 QQ 会话记录）"
+        },
+        {
+          "kind": "tool",
+          "name": "qq_images",
+          "ok": false,
+          "error": "这个工具只能在 QQ 会话里用（找不到对应的 QQ 会话记录）"
+        },
+        {
+          "kind": "tool",
+          "name": "qq_like",
+          "ok": false,
+          "error": "这个工具只能在 QQ 会话里用（找不到对应的 QQ 会话记录）"
+        },
+        {
+          "kind": "tool",
+          "name": "qq_send_voice",
+          "ok": false,
+          "error": "这个工具只能在 QQ 会话里用（找不到对应的 QQ 会话记录）"
+        },
+        {
+          "kind": "tool",
+          "name": "qq_voice",
+          "ok": false,
+          "error": "这个工具只能在 QQ 会话里用（找不到对应的 QQ 会话记录）"
+        },
+        {
+          "kind": "tool",
+          "name": "qq_send_image",
+          "ok": false,
+          "error": "这个工具只能在 QQ 会话里用（找不到对应的 QQ 会话记录）"
+        },
+        {
+          "kind": "tool",
+          "name": "qq_face",
+          "ok": false,
+          "error": "这个工具只能在 QQ 会话里用（找不到对应的 QQ 会话记录）"
+        },
+        {
+          "kind": "tool",
+          "name": "qq_send_file",
+          "ok": false,
+          "error": "这个工具只能在 QQ 会话里用（找不到对应的 QQ 会话记录）"
+        },
+        {
+          "kind": "tool",
+          "name": "qq_recall",
+          "ok": false,
+          "error": "这个工具只能在 QQ 会话里用（找不到对应的 QQ 会话记录）"
+        },
+        {
+          "kind": "tool",
+          "name": "qq_reply",
+          "ok": false,
+          "error": "这个工具只能在 QQ 会话里用（找不到对应的 QQ 会话记录）"
+        },
+        {
+          "kind": "tool",
+          "name": "qq_send",
+          "ok": false,
+          "error": "这个工具只能在 QQ 会话里用（找不到对应的 QQ 会话记录）"
+        },
+        {
+          "kind": "tool",
+          "name": "qq_keep_face",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "qq_faces",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "qq_mface",
+          "ok": false,
+          "error": "这个工具只能在 QQ 会话里用（找不到对应的 QQ 会话记录）"
+        },
+        {
+          "kind": "tool",
+          "name": "qq_group_history",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "approval/request",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "user-questions/request",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 6,
+      "attributed": 6,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/buffer-util.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/limiter.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/validation.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ws/lib/event-target.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 2,
+      "events": 7,
+      "tools": 20,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 229
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 20,
+      "tools_succeeded": 5,
+      "events_attempted": 7,
+      "events_succeeded": 5
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-qq/api-state.txt",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-qq/api-state.txt",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-qq/settings.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-qq/settings.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-qq-onebot@1.5.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "55e8fa6cae27b0ff4006950501890ed9b972d89a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T20:44:31.481Z"
+  }
+}
