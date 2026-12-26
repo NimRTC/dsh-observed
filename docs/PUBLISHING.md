@@ -48,15 +48,19 @@ Announcement is a separate, gated step: nothing is posted until every item above
 sequence, channels and copy are fixed in `docs/DISTRIBUTION.md`. Distribution before the gate is
 how a dataset loses credibility on day one.
 
-**Stage 2 — reproducible release (current, dataset `2026-12-27`)**
+**Stage 2 — reproducible release (current dataset `2026-12-28`; label stays Stage 2)**
 Per-row provenance (scanner commit, Node/npm, OS/kernel, `bwrap`/`strace`,
 concurrency, timeouts) embedded in every row, plus a manifest with per-file hashes
 (`evidence-manifest.txt`, `manifest_sha256` in `index.json`).
 Then a stranger can re-run and compare hashes instead of trusting prose.
-Dataset `2026-12-27` (200 rows, subset `top200-two-stratum`, scanner `5e6d277`)
-meets this bar; see `docs/ERRATA.md` 2026-12-27 entry. The earlier Stage-2 dataset
-`2026-12-26` (132 rows, scanner `16a8fe2`, tagged `dataset-2026-12-26-v1`) remains
-published for provenance.
+Dataset `2026-12-28` (1000 rows over 1000 packages, subset `1000-two-stratum`,
+scanner `29030e2`, 900 judgeable) is the current board and meets this bar.
+The earlier Stage-2 datasets `2026-12-27` (200 rows, scanner `5e6d277`) and
+`2026-12-26` (132 rows, scanner `16a8fe2`, tagged `dataset-2026-12-26-v1`) remain
+published for provenance; the 127 rows those two dates share with `2026-12-28` are
+marked superseded, not deleted.
+The label is still Stage 2 because the weekly cadence has not been announced — one
+merged weekly PR is not a cadence.
 
 **Stage 3 — continuously maintained (machinery in place)**
 Scheduled re-scans, version diffs per package, errata review cadence, dispute SLA met,

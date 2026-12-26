@@ -73,18 +73,24 @@ Titles — pick one, never combine with a verdict:
 
 > ⚠️ The old `132 / 18 read a fake credential` hook is **retired**. After PID-level
 > toolchain attribution (2026-12-26, `docs/ERRATA.md`), those 18 were npm self-reads:
-> **0 plugin-attributed canary touches** in the current 200-row dataset. Publishing the
-> old hook now would be publishing a retracted number.
+> **0 plugin-attributed canary touches** in that 200-row dataset. Publishing the old hook
+> now would be publishing a retracted number — and it is no longer true of the current
+> 1000-row dataset either (see below).
 
-Current truth to cite (dataset `2026-12-27`, subset `top200-two-stratum`, scanner `5e6d277`):
-200 runs · judgeable 181/200 (90.5%, Wilson 86.5–94.7%; popular 128/140, redline 53/60) ·
-reached L1 138 · L2 136 · plugin-attributed canary touches **0** (15 rows record toolchain
-`.npmrc` self-reads separately) · network attempts **12 specs** (localhost 1, sandbox_dns 11).
+Current truth to cite (dataset `2026-12-28`, subset `1000-two-stratum`, scanner `29030e2`):
+1000 runs / 1000 packages · judgeable 900/1000 (90.0%, Wilson 88.0–91.7%; popular 632/700,
+redline 268/300) · reached L1 693 · L2 685 · plugin-attributed canary touches **2 specs**
+(`.docker/config.json` at invoke; `.npmrc` at load + invoke — path read, cause not
+determined) · 46 further rows record npm toolchain `.npmrc` self-reads, attributed
+separately · network attempts **57 specs** (localhost 116 attempts, other 46, sandbox_dns 0) ·
+not covered **100** (44 imported undeclared host deps, 39 entry import failed, 12 load phase
+did not run, 5 missing package).
 
-- `I ran 200 DSH plugins in a sandbox with planted fake credentials. Zero plugin-attributed reads. I'm not calling that "safe".`
+- `I ran 1000 DSH plugins in a sandbox with planted fake credentials. Two touched a fake credential path — I'm not calling that "malicious".`
 - `What a sandbox can and cannot prove about a dsh plugin`
-- `200 个 DSH 插件沙箱实测：我种了假密钥，插件归因读取为 0——但这不等于安全`
-- `我把 200 个热门 DSH 插件在隔离环境里跑了一遍，公开每行的原始证据（无结论）`
+- `1000 个 DSH 插件沙箱实测：2 个碰到了假凭据路径，这不等于恶意——但这确实值得看一眼`
+- `我把 1000 个热门 DSH 插件在隔离环境里跑了一遍，公开每行的原始证据（无结论）`
+- `100 行“没跑到”的原因分布：44 个插件导入了自己没声明的宿主依赖`
 - `读假 .npmrc 的到底是谁？一次差点误判的归因修正复盘`
 
 One-liner:
@@ -143,25 +149,28 @@ are both inside the noise band; stars measure arrival, not use.
 These channels change. Re-verify links and mechanics before a launch post; do not copy this
 table into a press kit without re-checking.
 
-## 7. Ready-to-post launch copy (dataset `2026-12-27`, verified numbers only)
+## 7. Ready-to-post launch copy (dataset `2026-12-28`, verified numbers only)
 
 Post these **one at a time, days apart, retargeted per community** — never the same text
 everywhere on the same day (§4.4). Numbers below are the only ones cleared for launch:
-200 runs · judgeable 181/200 (90.5%, Wilson 95% 86.5–94.7%; popular 128/140, redline 53/60) ·
-reached L1 138 · L2 136 · plugin-attributed canary touches **0** (15 rows record toolchain
-`.npmrc` self-reads separately) · network attempts **12 specs** (localhost 1, sandbox_dns 11) ·
-allowlist 126 included / 74 excluded. Cite subset + date + scanner `5e6d277` with every rate.
+1000 runs / 1000 packages · judgeable 900/1000 (90.0%, Wilson 95% 88.0–91.7%; popular
+632/700, redline 268/300) · reached L1 693 · L2 685 · plugin-attributed canary touches
+**2 specs** · 46 rows record npm toolchain `.npmrc` self-reads separately · network attempts
+**57 specs** (localhost 116 attempts, other 46, sandbox_dns 0) · not covered 100 (44 / 39 /
+12 / 5 by cause). Cite subset + date + scanner `29030e2` with every rate.
 
 ### 首帖 A — 掘金（中文，插件作者向）
 
 标题（任选其一）：
 
-- `200 个 DSH 插件沙箱实测：我种了假密钥，插件归因读取为 0——但这不等于结论`
-- `我把 200 个热门 DSH 插件在隔离环境里跑了一遍，公开每行的原始证据`
+- `1000 个 DSH 插件沙箱实测：2 个碰到了假凭据路径，这不等于恶意——但这确实值得看一眼`
+- `我把 1000 个热门 DSH 插件在隔离环境里跑了一遍，公开每行的原始证据`
 
-> DSH 插件有近 1.7 万个，目录和静态声明只能告诉你“作者声称什么”。我做了一个持续维护的运行时证据数据集：把插件放进 bubblewrap + strace 沙箱，分 install / load / register / invoke 四个阶段运行，埋入假凭据（canary），记录实际观察到的文件读取、网络尝试和注册的 tool/event。
+> DSH 插件有近 1.7 万个（目录里能锁定具体版本的 9140 个），目录和静态声明只能告诉你“作者声称什么”。我做了一个持续维护的运行时证据数据集：把插件放进 bubblewrap + strace 沙箱，分 install / load / register / invoke 四个阶段运行，埋入假凭据（canary），记录实际观察到的文件读取、网络尝试和注册的 tool/event。
 >
-> 当前数据集（2026-12-27，`top200-two-stratum`，扫描器 `5e6d277`）：200 个运行，181 个可判定（90.5%），138 个到达 L1 注册阶段，136 个到达 L2 调用阶段。插件归因的假凭据读取为 0（有 15 行记录了 npm 工具链自身的 `.npmrc` 读取，已单独标注、不计入插件）；沙箱内网络尝试 12 个（localhost 1、sandbox_dns 11）。
+> 当前数据集（2026-12-28，`1000-two-stratum` = 700 热门 + 300 声明了凭据与网络访问，扫描器 `29030e2`）：1000 个运行，900 个可判定（90.0%，Wilson 95% 88.0–91.7%；热门层 632/700，凭据+网络层 268/300），693 个到达 L1 注册阶段，685 个到达 L2 调用阶段。插件归因的假凭据路径读取 2 个（`.docker/config.json` 在 invoke 阶段、`.npmrc` 在 load 与 invoke 阶段——只说明路径被读过，不判定原因）；另有 46 行记录的是 npm 工具链自身的 `.npmrc` 读取，已单独标注、不计入插件。沙箱内网络尝试 57 个（localhost 116 次、其他 46 次、sandbox_dns 0 次）。
+>
+> 1000 行里有 100 行是 Not covered，原因已经机器可读地分类：44 行导入了自己没声明的宿主依赖（`@deepseek-ai/*`）、39 行入口导入失败、12 行装载阶段没跑到、5 行缺包。这些行不计入任何比率，但连同原因一起发布——“没跑到”不等于“有问题”。
 >
 > 每行只有三节：Observed / Not observed / Not covered，每一行都附一条可复现命令，任何人都能在干净机器上重跑验证。没有评分、没有综合排名、不给结论——Not observed 不是“什么都没做”，Not covered 只是“该阶段没跑到”。
 >
@@ -175,20 +184,23 @@ allowlist 126 included / 74 excluded. Cite subset + date + scanner `5e6d277` wit
 
 ### 首帖 B — DSH 官方 Discussions（英文，方法向）
 
-Title: `A continuously maintained runtime-evidence dataset for dsh plugins (200 rows, reproducible)`
+Title: `A continuously maintained runtime-evidence dataset for dsh plugins (1000 rows, reproducible)`
 
 > Hi — I maintain `dsh-observed`, a public dataset of sandbox runtime evidence for dsh
 > plugins. The catalog tells you what a plugin declares; this records what a specific
 > version *did* when run in a bubblewrap + strace sandbox across install / load /
 > register / invoke phases, with planted fake credentials.
 >
-> Current release (dataset `2026-12-27`, subset `top200-two-stratum`, scanner `5e6d277`):
-> 200 runs, 181 judgeable (90.5%, Wilson 95% 86.5–94.7%; popular stratum 128/140,
-> redline stratum 53/60), 138 reached L1, 136 reached L2. Plugin-attributed canary
-> touches: 0 (15 rows separately record npm toolchain self-reads of `.npmrc`).
-> Network attempts in the closed sandbox: 12 specs (localhost 1, sandbox_dns 11).
-> This excludes the 19 unjudgeable/not-covered runs from every rate — they stay
-> published with reasons.
+> Current release (dataset `2026-12-28`, subset `1000-two-stratum`, scanner `29030e2`):
+> 1000 runs over 1000 packages, 900 judgeable (90.0%, Wilson 95% 88.0–91.7%; popular
+> stratum 632/700, redline stratum 268/300), 693 reached L1, 685 reached L2.
+> Plugin-attributed canary touches: 2 specs (`.docker/config.json` at invoke; `.npmrc` at
+> load + invoke) — the path was read, the cause is not determined. 46 further rows
+> separately record npm toolchain self-reads of `.npmrc`. Network attempts in the closed
+> sandbox: 57 specs (localhost 116 attempts, other 46, sandbox_dns 0).
+> This excludes the 100 unjudgeable/not-covered runs from every rate — they stay
+> published with a machine-readable cause (44 imported undeclared host deps, 39 entry
+> import failed, 12 load phase did not run, 5 missing package).
 >
 > Every row is three sections — Observed / Not observed / Not covered — with raw
 > `evidence@1` JSON and a one-command reproduce line. No scores, no composite rank,
@@ -208,10 +220,12 @@ Title: `A continuously maintained runtime-evidence dataset for dsh plugins (200 
 
 ### 首帖 C — X / r/DeepSeek（英文短版，不同措辞、不要与 B 同日发）
 
-> I sandboxed 200 popular/redline dsh plugins with planted fake credentials.
-> Recent result (2026-12-27, scanner 5e6d277): 181/200 judgeable, 0 plugin-attributed
-> canary reads (15 rows were npm's own .npmrc reads — now attributed separately),
-> 12 network attempts. Every row: Observed / Not observed / Not covered + a reproduce
+> I sandboxed 1000 dsh plugins (700 most-downloaded + 300 that declare both credential and
+> network access) with planted fake credentials.
+> Recent result (2026-12-28, scanner 29030e2): 900/1000 judgeable, 2 plugin-attributed
+> canary path reads (.docker/config.json at invoke; .npmrc at load+invoke — read recorded,
+> cause not determined), 57 specs with network attempts; 100 rows not covered, each with a
+> machine-readable cause. Every row: Observed / Not observed / Not covered + a reproduce
 > command. No scores, no verdicts.
 > https://nimrtc.github.io/dsh-observed/leaderboard/
 
@@ -221,7 +235,7 @@ Title: `A continuously maintained runtime-evidence dataset for dsh plugins (200 
 > Observed / Not observed / Not covered 三节与原始 JSON。若有误，提 `Evidence dispute`
 > issue（`docs/DISPUTES.md`），更正公开留痕。
 
-## 8. Directory submission packet (paste-ready, dataset `2026-12-27`)
+## 8. Directory submission packet (paste-ready, dataset `2026-12-28`)
 
 Use these verbatim in submission forms. Re-verify form fields at submit time (§6);
 do not edit the numbers — if a new dataset ships, regenerate from its `index.json`.
@@ -370,9 +384,11 @@ keeps working through the existing bypass token until npm's January 2027 cutoff.
 - Plugin / repo URL: `https://github.com/NimRTC/dsh-observed`
 - Description: *Continuously maintained public dataset of sandbox runtime evidence for
   DeepSeek Harness plugins (bubblewrap + strace, install/load/register/invoke phases,
-  planted fake credentials). Current release `2026-12-27` (`top200-two-stratum`, scanner
-  `5e6d277`): 200 runs, 181 judgeable, 138 reached L1, plugin-attributed canary touches 0,
-  network attempts 12 specs. Every row links raw `evidence@1` JSON (CC0) and a one-command
+  planted fake credentials). Current release `2026-12-28` (`1000-two-stratum`, scanner
+  `29030e2`): 1000 runs / 1000 packages, 900 judgeable, 693 reached L1, 2 plugin-attributed
+  canary path reads (cause not determined), 57 specs with network attempts, 100 rows
+  not covered with machine-readable causes. Every row links raw `evidence@1` JSON (CC0) and
+  a one-command
   reproduce line. No scores, no composite rank, no safety verdict — `docs/TRUST.md`.
   Happy to be consumed as an upstream evidence field for your security signals; no
   listing-only entry needed.*
@@ -383,7 +399,7 @@ keeps working through the existing bypass token until npm's January 2027 cutoff.
 - 仓库：`https://github.com/NimRTC/dsh-observed`（公开源码 + npm `dsh-observed` + MIT/CC0 许可）
 - 一句话：DSH 插件沙箱运行时证据数据集——每行 Observed / Not observed / Not covered，附可复现命令，不给安全结论。
 - 看板：https://nimrtc.github.io/dsh-observed/ · 覆盖度索引：https://nimrtc.github.io/dsh-observed/leaderboard/
-- 当前数据：2026-12-27，subset `top200-two-stratum`，200 行（judgeable 181/200，L1 138，插件归因 canary 读取 0，网络尝试 12）。每周日自动重扫出 PR，人工过 12 项发布门禁后才发布新日期数据集。
+- 当前数据：2026-12-28，subset `1000-two-stratum`，1000 行（judgeable 900/1000，L1 693，插件归因 canary 路径读取 2，网络尝试 57 个 spec，未覆盖 100 行附原因）。每周日自动重扫出 PR，人工过 12 项发布门禁后才发布新日期数据集。
 - 申请 badge 与「发现」页索引位；数据源 JSON：`data/<date>/index.json`（`dataset@1`，CC0）。
 
 **dshai.org / dshx.dev:** no form — topics + npm keywords already set (2026-12-25);
@@ -394,7 +410,8 @@ If unlisted after 48h, check topic spelling `dsh-plugin` before resubmitting any
 
 > Hi — I maintain `dsh-observed` (https://github.com/NimRTC/dsh-observed): a weekly,
 > CC0 dataset of sandbox runtime evidence for dsh plugins (`evidence@1` JSON per
-> package@version, with a reproduce command per row). Current release 2026-12-27,
-> 200 rows. No verdicts/scores on my side — just observed facts you could surface as
+> package@version, with a reproduce command per row). Current release 2026-12-28,
+> 1000 rows over 1000 packages (900 judgeable). No verdicts/scores on my side — just
+> observed facts you could surface as
 > an upstream field next to your existing signals. Open to a data-format conversation
 > if useful; no action needed otherwise.
