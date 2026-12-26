@@ -50,6 +50,11 @@ Each unit answers a different reader. A board answers none of them on its own.
 
 **T+0 — one post, one place, at a time** (never the same text everywhere on the same day)
 
+> **Owner decision, 2026-12-27: the first round is submission only.** No post of any kind goes
+> out — not T+0, not T+3, not "just the Discussions thread" — until the owner confirms, after
+> looking at the published dataset himself. Submission (T0 table above) is a directory entry that
+> points at the repo; a post is a claim about other people's code. The second kind waits.
+
 1. DSH official GitHub Discussions — post as *method + preview dataset*, never as a ranking.
 2. dshx.dev community entry — Chinese, links the chart and the method page.
 3. One Chinese technical post (掘金 first: plugin authors live there, feedback is fast).
