@@ -62,7 +62,7 @@ test('an import failure that is not a missing package is entry_import_failed', (
 });
 
 test('the cause list is closed', () => {
-  assert.deepEqual(NOT_COVERED_CAUSES, ['load_not_run', 'undeclared_host_dep', 'missing_package', 'entry_import_failed']);
+  assert.deepEqual(NOT_COVERED_CAUSES, ['load_not_run', 'patch_only_bundle', 'undeclared_host_dep', 'missing_package', 'host_contract_mismatch', 'entry_import_failed']);
 });
 
 // The same cause covers three very different declaration stories, plus one scan gap.
@@ -104,4 +104,27 @@ test('bareSpecifier rejects prose and keeps real package names', () => {
   assert.equal(bareSpecifier('@deepseek-ai/schemastery/lib/index.js'), '@deepseek-ai/schemastery');
   assert.equal(bareSpecifier('./local'), null);
   assert.equal(bareSpecifier('node:fs'), null);
+});
+
+// 2026-12-26 sweep of the 105 Not covered rows: two causes were ours, not theirs.
+test('a bundle with only a patch file is not a failed load', () => {
+  assert.equal(classifyNotCovered({ loadRan: false, loadPhase: null, regPhase: null, hasEntry: false, hasBundlePatch: true }).cause, 'patch_only_bundle');
+  assert.equal(classifyNotCovered({ loadRan: false, loadPhase: null, regPhase: null, hasEntry: false, hasBundlePatch: false }).cause, 'load_not_run');
+});
+
+test('host API shape mismatch is told apart from a real entry failure', () => {
+  const named = classifyNotCovered({
+    loadRan: true,
+    loadPhase: { reason: "SyntaxError: The requested module '@deepseek-ai/dsh-tools' does not provide an export named 'x'" },
+    regPhase: null,
+  });
+  assert.equal(named.cause, 'host_contract_mismatch');
+  const subpath = classifyNotCovered({
+    loadRan: true,
+    loadPhase: { reason: 'Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath \'./pipeline\' is not defined by "exports" in @deepseek-ai/dsh-tools/package.json' },
+    regPhase: null,
+  });
+  assert.equal(subpath.cause, 'host_contract_mismatch');
+  const real = classifyNotCovered({ loadRan: true, loadPhase: { reason: 'SyntaxError: Unexpected identifier' }, regPhase: null });
+  assert.equal(real.cause, 'entry_import_failed');
 });

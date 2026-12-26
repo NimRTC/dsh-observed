@@ -106,7 +106,9 @@ fourth state, and a cause is never a verdict. One of:
 
 | Cause | Meaning |
 |---|---|
-| `load_not_run` | the load phase never ran (no entry point, or the sandbox was unavailable) |
+| `load_not_run` | the load phase never ran for a reason we cannot attribute more precisely |
+| `patch_only_bundle` | the package carries `dsh.bundle.patch` and no entry point at all (`@hui-xu-ai/dsh-wensu`, `@mackwan84/dsh-ui-mockup-bundle`, `@stardustlc/dsh-suite`). Nothing to import, so there is no behavior to observe — a shape, not a failure |
+| `host_contract_mismatch` | the import failed on the host's *shape*, not on a missing file: a named export (`does not provide an export named`) or a subpath (`is not defined by "exports"`) the installed `@deepseek-ai` version does not have. The plugin was built against a different host API; this says nothing about its behavior |
 | `undeclared_host_dep` | the entry imports `@deepseek-ai/*` host packages that did not resolve in the scan copy, so nothing loads. The cause name is historical: `host_dep_declaration` (below) says whether the plugin actually declared them |
 | `missing_package` | an import failed on a package outside `@deepseek-ai/*` |
 | `entry_import_failed` | the entry import failed for another reason (syntax, throw at module scope, …) |
