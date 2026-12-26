@@ -26,7 +26,9 @@ while [ $# -gt 0 ]; do
 done
 
 # The date may have advanced past published directories; record what this run used so the
-# workflow's later steps (gate, branch name) talk about the same dataset.
+# workflow's later steps (gate, branch name) talk about the same dataset. Written again
+# after the advance loop below — writing it only here meant it always held the *nominal*
+# date, so the PR came out labelled 2026-12-26 while its rows sat in data/2026-12-29/.
 printf '%s\n' "$DATE" > .weekly-date
 
 run() {
@@ -52,6 +54,10 @@ while [ -f "data/${DATE}/index.json" ]; do
     exit 4
   fi
 done
+
+# Re-record after any advance so the workflow's gate step, branch name and PR title all
+# quote the same date the rows were written under (bug: PR said 2026-12-26, data 2026-12-29).
+printf '%s\n' "$DATE" > .weekly-date
 
 # Snapshot tag comes from the catalog, so re-running the same catalog cannot look like a new selection.
 SNAPSHOT="$(node -e 'const c=require(process.argv[1]);process.stdout.write(String(c.updated||c.generated_at||"").slice(0,10))' "$CATALOG")"
