@@ -1,0 +1,308 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T02:39:40.313Z",
+  "package": "dsh-github-router",
+  "version": "0.4.3",
+  "spec": "dsh-github-router@0.4.3",
+  "tarball_sha256": "54da228f9a3882310cf970f35b1fcf1ae417034057214437efde068d8c79cecf",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-store",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-launch-environment",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "settings"
+    ],
+    "events": [],
+    "tools": [
+      "github_probe",
+      "github_pr",
+      "github_issue",
+      "github_file",
+      "github_api"
+    ],
+    "registrations": [
+      "tools.register:github_probe",
+      "tools.register:github_pr",
+      "tools.register:github_issue",
+      "tools.register:github_file",
+      "tools.register:github_api"
+    ],
+    "service_calls": [
+      "settings.configure",
+      "ctx.skills()",
+      "ctx.systemPrompt()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "github_probe",
+      "github_pr",
+      "github_issue",
+      "github_file",
+      "github_api"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 5,
+      "succeeded_tools": 5,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "github_probe",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "github_pr",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "github_issue",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "github_file",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "github_api",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 0,
+      "tools": 5,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 208
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 5,
+      "tools_succeeded": 5,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-github-router@0.4.3 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T02:39:25.361Z"
+  }
+}

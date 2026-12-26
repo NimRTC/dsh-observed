@@ -1,0 +1,830 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:30:05.941Z",
+  "package": "feiyu-brain",
+  "version": "3.4.3",
+  "spec": "feiyu-brain@3.4.3",
+  "tarball_sha256": "5439bb7126502530d1733cddb2564ed9ed6efc609a0d759868804d33c04174a5",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "feiyu-brain"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "feiyu-brain": true
+    },
+    "extra_specs": [
+      "feiyu-brain"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "agent/inbox/inserted",
+      "agent/assistant-stream",
+      "agent/turn-stopping"
+    ],
+    "tools": [
+      "feiyu_init",
+      "feiyu_status",
+      "feiyu_wake",
+      "feiyu_observe",
+      "feiyu_tick",
+      "feiyu_feel",
+      "feiyu_virtue",
+      "feiyu_fantasy",
+      "feiyu_calendar",
+      "feiyu_capability",
+      "feiyu_intent",
+      "feiyu_plan",
+      "feiyu_emotion",
+      "feiyu_act",
+      "feiyu_pulse",
+      "feiyu_mind",
+      "feiyu_coldstart",
+      "feiyu_think",
+      "feiyu_learn",
+      "feiyu_migrate",
+      "feiyu_starmap",
+      "feiyu_lint",
+      "feiyu_snapshot",
+      "feiyu_diary"
+    ],
+    "registrations": [
+      "tools.register:feiyu_init",
+      "tools.register:feiyu_status",
+      "tools.register:feiyu_wake",
+      "tools.register:feiyu_observe",
+      "tools.register:feiyu_tick",
+      "tools.register:feiyu_feel",
+      "tools.register:feiyu_virtue",
+      "tools.register:feiyu_fantasy",
+      "tools.register:feiyu_calendar",
+      "tools.register:feiyu_capability",
+      "tools.register:feiyu_intent",
+      "tools.register:feiyu_plan",
+      "tools.register:feiyu_emotion",
+      "tools.register:feiyu_act",
+      "tools.register:feiyu_pulse",
+      "tools.register:feiyu_mind",
+      "tools.register:feiyu_coldstart",
+      "tools.register:feiyu_think",
+      "tools.register:feiyu_learn",
+      "tools.register:feiyu_migrate",
+      "tools.register:feiyu_starmap",
+      "tools.register:feiyu_lint",
+      "tools.register:feiyu_snapshot",
+      "tools.register:feiyu_diary"
+    ],
+    "service_calls": [
+      "ctx.systemPrompt()"
+    ],
+    "preload_attribution": {
+      "actions": 8,
+      "attributed": 8,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/state/brains",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at defaultDataRoot (file:///tmp/pkg/store.js:39:12)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/capabilities-default.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCaps (file:///tmp/pkg/lib/capabilities.mjs:24:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/capabilities.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCaps (file:///tmp/pkg/lib/capabilities.mjs:24:43)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/capabilities-default.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCaps (file:///tmp/pkg/lib/capabilities.mjs:32:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/update-notice.mjs:15:33"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/index.js:119:20"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/brains/default/brain.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Module.hasBrain (file:///tmp/pkg/index.js:5150:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/brains/default/brain.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Module.hasBrain (file:///tmp/pkg/index.js:5150:13)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "feiyu_init",
+      "feiyu_status",
+      "feiyu_wake",
+      "feiyu_observe",
+      "feiyu_tick",
+      "feiyu_feel",
+      "feiyu_virtue",
+      "feiyu_fantasy",
+      "feiyu_calendar",
+      "feiyu_capability",
+      "feiyu_intent",
+      "feiyu_plan",
+      "feiyu_emotion",
+      "feiyu_act",
+      "feiyu_pulse",
+      "feiyu_mind",
+      "feiyu_coldstart",
+      "feiyu_think",
+      "feiyu_learn",
+      "feiyu_migrate",
+      "feiyu_starmap",
+      "feiyu_lint",
+      "feiyu_snapshot",
+      "feiyu_diary"
+    ],
+    "events_registered": [
+      "agent/inbox/inserted",
+      "agent/assistant-stream",
+      "agent/turn-stopping"
+    ],
+    "invoke": {
+      "attempted_tools": 24,
+      "succeeded_tools": 24,
+      "attempted_events": 3,
+      "succeeded_events": 3,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "feiyu_init",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_wake",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_observe",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_tick",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_feel",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_virtue",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_fantasy",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_calendar",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_capability",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_intent",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_plan",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_emotion",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_act",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_pulse",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_mind",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_coldstart",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_think",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_learn",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_migrate",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_starmap",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_lint",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_snapshot",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "feiyu_diary",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/inbox/inserted",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/assistant-stream",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/turn-stopping",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 157,
+      "attributed": 157,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/state/brains",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at defaultDataRoot (file:///tmp/pkg/store.js:39:12)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/capabilities-default.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCaps (file:///tmp/pkg/lib/capabilities.mjs:24:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/capabilities.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCaps (file:///tmp/pkg/lib/capabilities.mjs:24:43)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/capabilities-default.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadCaps (file:///tmp/pkg/lib/capabilities.mjs:32:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/update-notice.mjs:15:33"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/index.js:119:20"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/brains/default/brain.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Module.hasBrain (file:///tmp/pkg/index.js:5150:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/brains/default/brain.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Module.hasBrain (file:///tmp/pkg/index.js:5150:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/brains",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Module.listBrains (file:///tmp/pkg/store.js:475:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/brains/default/brain.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadBrainInner (file:///tmp/pkg/store.js:500:25)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/brains/default/brain.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/store.js:255:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/brains/default/brain.json.bak",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/store.js:255:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/brains/default/brain.json.bak",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadBrainInner (file:///tmp/pkg/store.js:541:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/brains/default/years",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/store.js:542:35"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/current-role.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at resolveRoleCard (file:///tmp/pkg/index.js:314:22)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/roles",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at resolveRoleCard (file:///tmp/pkg/index.js:324:21)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/roles/小鲸鱼.traits.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at birth (file:///tmp/pkg/index.js:409:12)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/brains/default",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at withLock (file:///tmp/pkg/store.js:635:11)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/brains/default/.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at withLock (file:///tmp/pkg/store.js:641:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.feiyu-brain/state/brains/default/brain.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/store.js:255:13)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 6,
+    "attributed": 6,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/state/brains",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at defaultDataRoot (file:///tmp/pkg/store.js:39:12)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/home/.feiyu-brain/state/capabilities-default.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadCaps (file:///tmp/pkg/lib/capabilities.mjs:24:14)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/home/.feiyu-brain/state/capabilities.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadCaps (file:///tmp/pkg/lib/capabilities.mjs:24:43)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/home/.feiyu-brain/state/capabilities-default.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadCaps (file:///tmp/pkg/lib/capabilities.mjs:32:13)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/lib/update-notice.mjs:15:33"
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/index.js:119:20"
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 3,
+      "tools": 24,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 6,
+      "attributed": 6,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 8,
+      "attributed": 8
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 169
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 6,
+      "attributed": 6
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 24,
+      "tools_succeeded": 24,
+      "events_attempted": 3,
+      "events_succeeded": 3
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/roles",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/profiles",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/profiles",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.feiyu-brain/state/.write-probe",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/.write-probe",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/brains",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/brains/default/.lock",
+      "count": 11,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/brains/default/audit",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/brains/default/audit/2026-12-26.jsonl",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/brains/default/brain.json",
+      "count": 17,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/brains/default/brain.json.5.tmp",
+      "count": 9,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/brains/default/brain.json.bak",
+      "count": 8,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/brains/default/snapshots",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/brains/default/snapshots/2026-12-26T01-30-05.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/brains/default/thinking.json",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/brains/default/thinking.json.5.tmp",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/brains/default/thinking.json.bak",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/brains/default/years",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/current-role.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/starmap/star-map-default.html",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/starmap/uses",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.feiyu-brain/state/starmap/uses/default-1.token",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan feiyu-brain@3.4.3 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:30:03.341Z"
+  }
+}

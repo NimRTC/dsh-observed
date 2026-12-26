@@ -1,0 +1,581 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:52:40.195Z",
+  "package": "dsh-memory-domains",
+  "version": "0.11.5",
+  "spec": "dsh-memory-domains@0.11.5",
+  "tarball_sha256": "c263bbad437d4c948ec30f424cee37c6ab80c9319fcad2d92f5fa77fe50485f0",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-llm"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "workflowBus",
+      "commands",
+      "connection",
+      "connection.authentication"
+    ],
+    "events": [
+      "dispose",
+      "dispose"
+    ],
+    "tools": [
+      "memory_search",
+      "search"
+    ],
+    "registrations": [
+      "tools.register:memory_search",
+      "commands.register:search"
+    ],
+    "service_calls": [
+      "workflowBus.register",
+      "ctx.systemPrompt()",
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 13,
+      "attributed": 13,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/index.js:27:54",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-domains/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadLocalSettings (file:///tmp/pkg/index.js:66:12)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-domains/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadLocalSettings (file:///tmp/pkg/index.js:66:12)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/_local/memory-domains.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at log (file:///tmp/pkg/index.js:104:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-domains/sessions/.migrated",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Module.migrateLegacy (file:///tmp/pkg/lib/store.js:403:10)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-domains/sessions",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Module.migrateLegacy (file:///tmp/pkg/lib/store.js:406:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-domains/session-meta.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at primeMeta (file:///tmp/pkg/index.js:114:59)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/sessions",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at listSessionFiles (file:///tmp/pkg/lib/session-log.js:96:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/_local/memory-domains.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at log (file:///tmp/pkg/index.js:104:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/_local/memory-domains.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at log (file:///tmp/pkg/index.js:104:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/_local/memory-domains.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at log (file:///tmp/pkg/index.js:104:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/_local/memory-domains.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at log (file:///tmp/pkg/index.js:104:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/_local/memory-domains.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at log (file:///tmp/pkg/index.js:104:18)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "memory_search",
+      "search"
+    ],
+    "events_registered": [
+      "dispose",
+      "dispose"
+    ],
+    "invoke": {
+      "attempted_tools": 2,
+      "succeeded_tools": 2,
+      "attempted_events": 2,
+      "succeeded_events": 2,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "memory_search",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "search",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 18,
+      "attributed": 18,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/index.js:27:54",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-domains/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadLocalSettings (file:///tmp/pkg/index.js:66:12)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-domains/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadLocalSettings (file:///tmp/pkg/index.js:66:12)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/_local/memory-domains.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at log (file:///tmp/pkg/index.js:104:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-domains/sessions/.migrated",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Module.migrateLegacy (file:///tmp/pkg/lib/store.js:403:10)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-domains/sessions",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Module.migrateLegacy (file:///tmp/pkg/lib/store.js:406:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-domains/session-meta.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at primeMeta (file:///tmp/pkg/index.js:114:59)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/sessions",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at listSessionFiles (file:///tmp/pkg/lib/session-log.js:96:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/_local/memory-domains.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at log (file:///tmp/pkg/index.js:104:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/_local/memory-domains.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at log (file:///tmp/pkg/index.js:104:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/_local/memory-domains.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at log (file:///tmp/pkg/index.js:104:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/_local/memory-domains.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at log (file:///tmp/pkg/index.js:104:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/_local/memory-domains.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at log (file:///tmp/pkg/index.js:104:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-domains/domains.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/lib/store.js:66:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-domains/global.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJsonl (file:///tmp/pkg/lib/store.js:46:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-domains/domains.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/lib/store.js:66:30)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/_local/memory-domains.log",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at log (file:///tmp/pkg/index.js:104:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memory-domains/domains.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/lib/store.js:66:30)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 2,
+    "attributed": 2,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at file:///tmp/pkg/index.js:27:54",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/home/.dsh/memory-domains/settings.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at loadLocalSettings (file:///tmp/pkg/index.js:66:12)"
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 4,
+      "events": 2,
+      "tools": 2,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 2,
+      "attributed": 2,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 13,
+      "attributed": 13
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 93
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 2,
+      "attributed": 2
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 2,
+      "tools_succeeded": 2,
+      "events_attempted": 2,
+      "events_succeeded": 2
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/_local/memory-domains.log",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/_local/memory-domains.log",
+      "count": 7,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-domains/domains.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-domains/global.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-domains/session-meta.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-domains/session-meta.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-domains/sessions",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-domains/sessions",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memory-domains/sessions/.migrated",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memory-domains/sessions/.migrated",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/sessions",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/sessions",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-memory-domains@0.11.5 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:52:38.384Z"
+  }
+}

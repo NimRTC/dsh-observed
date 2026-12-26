@@ -1,0 +1,263 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:33:11.075Z",
+  "package": "@aiwayds/dsh-tui-pi",
+  "version": "3.5.0",
+  "spec": "@aiwayds/dsh-tui-pi@3.5.0",
+  "tarball_sha256": "a3942945d8edb59f88baffb3f70e15cacff6bc85951d53a036e8502d811ea22c",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@aiwayds/dsh-ask-router",
+      "@aiwayds/dsh-dcp",
+      "@aiwayds/dsh-jev-core",
+      "@aiwayds/dsh-llm-proxy",
+      "@aiwayds/dsh-llm-stats",
+      "@aiwayds/dsh-mcp-adapter",
+      "@aiwayds/dsh-model-sync",
+      "@aiwayds/dsh-profile-switch",
+      "@aiwayds/dsh-subagent-registry",
+      "@aiwayds/dsh-web-search-anysearch",
+      "@earendil-works/pi-tui"
+    ],
+    "host_packages": [
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-user-questions"
+    ],
+    "discovered": [
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-attachment-local",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-permission-presets",
+      "@deepseek-ai/dsh-session-projection-cache",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-user-questions",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {},
+    "extra_specs": []
+  },
+  "l1": {
+    "import_ok": false,
+    "apply_found": false,
+    "completed": false,
+    "injects": [],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-commands' imported from /tmp/pkg/lib/commands.js"
+    ]
+  },
+  "l2": {
+    "import_ok": false,
+    "apply_found": false,
+    "completed": false,
+    "tools_registered": [],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-commands' imported from /tmp/pkg/lib/commands.js"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 1,
+    "completed": false,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": false,
+      "import_ok": false,
+      "apply_found": false,
+      "injects": 0,
+      "events": 0,
+      "tools": 0,
+      "errors": 1
+    },
+    "preload": {
+      "completed": false,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 1,
+      "duration_ms": 654,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-commands' imported from /tmp/pkg/lib/commands.js"
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 1,
+      "level": "L1",
+      "apply_found": false,
+      "completed": false,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-commands' imported from /tmp/pkg/lib/commands.js"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 1,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 1,
+      "level": "L2",
+      "apply_found": false,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-commands' imported from /tmp/pkg/lib/commands.js"
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": false,
+    "levels_reached": [],
+    "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-commands' imported from /tmp/pkg/lib/commands.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-commands' imported from /tmp/pkg/lib/commands.js",
+    "not_covered_cause": "undeclared_host_dep",
+    "missing_packages": [
+      "@deepseek-ai/dsh-commands"
+    ]
+  },
+  "reproduce": "dsh-observed scan @aiwayds/dsh-tui-pi@3.5.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:32:52.963Z"
+  }
+}

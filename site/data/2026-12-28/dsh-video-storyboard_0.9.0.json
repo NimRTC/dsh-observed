@@ -1,0 +1,380 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:24:29.674Z",
+  "package": "dsh-video-storyboard",
+  "version": "0.9.0",
+  "spec": "dsh-video-storyboard@0.9.0",
+  "tarball_sha256": "573c5ad0868d9592417f6cae6331456a922d5d14a5e5efa475838879d2b45d0a",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-tools",
+      "dsh-video-storyboard"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-typert-protocol"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "dsh-video-storyboard": true
+    },
+    "extra_specs": [
+      "react",
+      "dsh-video-storyboard"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer"
+    ],
+    "events": [
+      "session/event",
+      "webserver/index-inject"
+    ],
+    "tools": [
+      "video_storyboard",
+      "video_zoom",
+      "video_probe",
+      "video_locate",
+      "video_subtitles",
+      "video_index",
+      "video_danmaku",
+      "video_help",
+      "video_storyboard_settings"
+    ],
+    "registrations": [
+      "tools.register:video_storyboard",
+      "tools.register:video_zoom",
+      "tools.register:video_probe",
+      "tools.register:video_locate",
+      "tools.register:video_subtitles",
+      "tools.register:video_index",
+      "tools.register:video_danmaku",
+      "tools.register:video_help",
+      "tools.register:video_storyboard_settings"
+    ],
+    "service_calls": [
+      "webServer.register",
+      "webServer.getOrigin"
+    ],
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async loadDefineTool (file:///tmp/pkg/src/index.js:55:17)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/video-settings-token",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at settingsToken (file:///tmp/pkg/src/settings/token.js:30:5)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "video_storyboard",
+      "video_zoom",
+      "video_probe",
+      "video_locate",
+      "video_subtitles",
+      "video_index",
+      "video_danmaku",
+      "video_help",
+      "video_storyboard_settings"
+    ],
+    "events_registered": [
+      "session/event",
+      "webserver/index-inject"
+    ],
+    "invoke": {
+      "attempted_tools": 9,
+      "succeeded_tools": 2,
+      "attempted_events": 2,
+      "succeeded_events": 1,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "video_storyboard",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"input\""
+        },
+        {
+          "kind": "tool",
+          "name": "video_zoom",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"input\""
+        },
+        {
+          "kind": "tool",
+          "name": "video_probe",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"input\""
+        },
+        {
+          "kind": "tool",
+          "name": "video_locate",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"input\"; missing required property \"query\""
+        },
+        {
+          "kind": "tool",
+          "name": "video_subtitles",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"input\""
+        },
+        {
+          "kind": "tool",
+          "name": "video_index",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"input\""
+        },
+        {
+          "kind": "tool",
+          "name": "video_danmaku",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"input\""
+        },
+        {
+          "kind": "tool",
+          "name": "video_help",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "video_storyboard_settings",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "webserver/index-inject",
+          "ok": false,
+          "error": "table.push is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async loadDefineTool (file:///tmp/pkg/src/index.js:55:17)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 2,
+      "tools": 9,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 2,
+      "attributed": 2
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 239
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 9,
+      "tools_succeeded": 2,
+      "events_attempted": 2,
+      "events_succeeded": 1
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/video-settings-token",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/video-settings-token",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-video-storyboard@0.9.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:24:18.809Z"
+  }
+}

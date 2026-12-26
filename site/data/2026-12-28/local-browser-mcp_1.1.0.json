@@ -1,0 +1,265 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:45:50.545Z",
+  "package": "local-browser-mcp",
+  "version": "1.1.0",
+  "spec": "local-browser-mcp@1.1.0",
+  "tarball_sha256": "5244eb14058b1abda4f12dc2898ad2715a500ef37f4b25810b4fa27c3e1cdedd",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@modelcontextprotocol/sdk",
+      "ws",
+      "zod"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "sidecar_sdk",
+      "react"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "sidecar_sdk": false,
+      "react": true
+    },
+    "extra_specs": [
+      "sidecar_sdk",
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer",
+      "skills",
+      "tools"
+    ],
+    "events": [],
+    "tools": [
+      "browser_status",
+      "browser_tabs",
+      "browser_navigate",
+      "browser_snapshot",
+      "browser_extract_text",
+      "browser_click",
+      "browser_type",
+      "browser_press",
+      "browser_scroll",
+      "browser_screenshot",
+      "browser_download",
+      "browser_wait_for_human",
+      "browser_evaluate",
+      "browser_console",
+      "browser_network",
+      "browser_discover",
+      "browser_select",
+      "browser_launch_research",
+      "browser_extract_links",
+      "browser_gemini_ask",
+      "browser_close_tab"
+    ],
+    "registrations": [
+      "tools.register:browser_status",
+      "tools.register:browser_tabs",
+      "tools.register:browser_navigate",
+      "tools.register:browser_snapshot",
+      "tools.register:browser_extract_text",
+      "tools.register:browser_click",
+      "tools.register:browser_type",
+      "tools.register:browser_press",
+      "tools.register:browser_scroll",
+      "tools.register:browser_screenshot",
+      "tools.register:browser_download",
+      "tools.register:browser_wait_for_human",
+      "tools.register:browser_evaluate",
+      "tools.register:browser_console",
+      "tools.register:browser_network",
+      "tools.register:browser_discover",
+      "tools.register:browser_select",
+      "tools.register:browser_launch_research",
+      "tools.register:browser_extract_links",
+      "tools.register:browser_gemini_ask",
+      "tools.register:browser_close_tab"
+    ],
+    "service_calls": [
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "skills.registerProvider"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": null,
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 3,
+      "events": 0,
+      "tools": 21,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 564
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 1,
+      "level": "L2",
+      "apply_found": false,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.1:9222",
+      "count": 14,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [
+      "127.0.0.1:9222"
+    ],
+    "execs": [],
+    "target_classes": {
+      "localhost": [
+        "127.0.0.1:9222"
+      ]
+    }
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan local-browser-mcp@1.1.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:45:42.671Z"
+  }
+}

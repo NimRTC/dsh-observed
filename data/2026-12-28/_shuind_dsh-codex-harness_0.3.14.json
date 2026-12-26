@@ -1,0 +1,615 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:59:06.971Z",
+  "package": "@shuind/dsh-codex-harness",
+  "version": "0.3.14",
+  "spec": "@shuind/dsh-codex-harness@0.3.14",
+  "tarball_sha256": "c2d65f19bba0d13a35678dc4f091a8b72ab14315cc3df4adb639089af0cb07e4",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery",
+      "yaml",
+      "zod"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-agent-preset",
+      "@deepseek-ai/dsh-agent-preset-registry",
+      "@deepseek-ai/dsh-api-remotes",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-commands",
+      "@deepseek-ai/dsh-client-ui-conversation",
+      "@deepseek-ai/dsh-client-ui-plugin-manager",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-compaction",
+      "@deepseek-ai/dsh-compaction-basic",
+      "@deepseek-ai/dsh-compaction-tool-result-pruner",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-jobs",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-persona",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-session-store",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-shell",
+      "@deepseek-ai/dsh-shell-env",
+      "@deepseek-ai/dsh-subagent",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-time-context",
+      "@deepseek-ai/dsh-token-meter",
+      "@deepseek-ai/dsh-tool-bash",
+      "@deepseek-ai/dsh-tool-document",
+      "@deepseek-ai/dsh-tool-fs",
+      "@deepseek-ai/dsh-tool-jobs",
+      "@deepseek-ai/dsh-tool-present",
+      "@deepseek-ai/dsh-tool-pwsh",
+      "@deepseek-ai/dsh-tool-registry-native",
+      "@deepseek-ai/dsh-tool-registry-ptc",
+      "@deepseek-ai/dsh-tool-schedule",
+      "@deepseek-ai/dsh-tool-todo",
+      "@deepseek-ai/dsh-tool-web",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-typert-protocol"
+    ],
+    "discovered": [
+      "react",
+      "react-dom",
+      "@deepseek-ai/dsh-compaction",
+      "@deepseek-ai/dsh-compaction-basic",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-shell",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-session-data-persisted",
+      "@deepseek-ai/dsh-session-store",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-tool-registry-native",
+      "@deepseek-ai/dsh-tool-fs",
+      "@deepseek-ai/dsh-tool-fs-search",
+      "@deepseek-ai/dsh-tool-pwsh",
+      "@deepseek-ai/dsh-tool-todo",
+      "js-tiktoken"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-agent-preset",
+      "@deepseek-ai/dsh-agent-preset-registry",
+      "@deepseek-ai/dsh-api-remotes",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-commands",
+      "@deepseek-ai/dsh-client-ui-conversation",
+      "@deepseek-ai/dsh-client-ui-plugin-manager",
+      "@deepseek-ai/dsh-client-ui-settings",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-compaction",
+      "@deepseek-ai/dsh-compaction-basic",
+      "@deepseek-ai/dsh-compaction-tool-result-pruner",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-jobs",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-persona",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-session-store",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-shell",
+      "@deepseek-ai/dsh-shell-env",
+      "@deepseek-ai/dsh-subagent",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-time-context",
+      "@deepseek-ai/dsh-token-meter",
+      "@deepseek-ai/dsh-tool-bash",
+      "@deepseek-ai/dsh-tool-document",
+      "@deepseek-ai/dsh-tool-fs",
+      "@deepseek-ai/dsh-tool-jobs",
+      "@deepseek-ai/dsh-tool-present",
+      "@deepseek-ai/dsh-tool-pwsh",
+      "@deepseek-ai/dsh-tool-registry-native",
+      "@deepseek-ai/dsh-tool-registry-ptc",
+      "@deepseek-ai/dsh-tool-schedule",
+      "@deepseek-ai/dsh-tool-todo",
+      "@deepseek-ai/dsh-tool-web",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-launch-environment",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-subprocess",
+      "@deepseek-ai/dsh-app-boot",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/dsh-util-time",
+      "@deepseek-ai/dsh-session-query",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/dsh-permission-presets",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-llm-retry",
+      "@deepseek-ai/dsh-compaction-image-offload",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-office-kit",
+      "@deepseek-ai/dsh-output-retention",
+      "@deepseek-ai/dsh-schedule",
+      "@deepseek-ai/dsh-web",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-http-proxy",
+      "@deepseek-ai/cordis-plugin-group",
+      "@deepseek-ai/dsh-session-title",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-api-session-controller",
+      "@deepseek-ai/dsh-api-gateway",
+      "@deepseek-ai/dsh-typert-registry",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-file-upload",
+      "@deepseek-ai/dsh-agent-default-model",
+      "@deepseek-ai/dsh-util-workspace-path"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true,
+      "js-tiktoken": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom",
+      "js-tiktoken"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": false,
+    "injects": [
+      "agentPresets",
+      "commands",
+      "subagents",
+      "tools",
+      "codexPreferences",
+      "sessionProjections"
+    ],
+    "events": [
+      "subagent/provider-added",
+      "subagent/provider-removed",
+      "llm/adapters-updated",
+      "settings/document-updated",
+      "settings/document-updated",
+      "session/event",
+      "session/created",
+      "settings/document-updated"
+    ],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [
+      "ctx.plugin()",
+      "agents.list",
+      "agents.list()",
+      "codexPreferences.subscribe",
+      "codexPreferences.current",
+      "systemPrompt.getContextOrder",
+      "systemPrompt.context",
+      "codexPreferences.current",
+      "sessionProjections.register",
+      "codexPreferences.current",
+      "sessions.list",
+      "sessions.list()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "inject: undefined is not a function",
+      "TypeError: undefined is not a function"
+    ]
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": false,
+    "tools_registered": [],
+    "events_registered": [
+      "subagent/provider-added",
+      "subagent/provider-removed",
+      "llm/adapters-updated",
+      "settings/document-updated",
+      "settings/document-updated",
+      "session/event",
+      "session/created",
+      "settings/document-updated"
+    ],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 34,
+      "attributed": 34,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/compose/composer.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/directives.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/identity.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/visit.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/Document.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Alias.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/anchors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Node.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Collection.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/createNode.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Pair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/stringify/stringifyPair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/addPairToJSMap.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/Schema.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/map.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/seq.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/string.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/tags.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/stringify/stringifyDocument.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": [
+      "inject: undefined is not a function",
+      "TypeError: undefined is not a function"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": false,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 6,
+      "events": 8,
+      "tools": 0,
+      "errors": 2
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 2,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 389
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": false,
+      "reason": "inject: undefined is not a function"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "inject: undefined is not a function"
+    }
+  ],
+  "observations": [
+    {
+      "kind": "exec",
+      "phase": "install",
+      "path": "/usr/local/bin/tsc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "exec",
+      "phase": "install",
+      "path": "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "install",
+      "path": "/usr/share/locale/locale.alias",
+      "count": 2,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [
+      "/tmp/home/.npmrc"
+    ],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [
+      "/usr/local/bin/tsc",
+      "/usr/local/lib/node_modules/typescript/node_modules/@typescript/typescript-linux-x64/lib/tsc"
+    ],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan @shuind/dsh-codex-harness@0.3.14 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:57:51.348Z"
+  }
+}

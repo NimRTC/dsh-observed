@@ -1,0 +1,625 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:52:06.299Z",
+  "package": "@stardustlc/dsh-dream",
+  "version": "0.20.2",
+  "spec": "@stardustlc/dsh-dream@0.20.2",
+  "tarball_sha256": "0b4222bc715a7c7d0363c5855e495e8bd7d0cb3bd1dface47a628b5167b32fad",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@stardustlc/dsh-updates"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "profileContext",
+      "connection",
+      "pluginManager",
+      "agents",
+      "loader",
+      "connection",
+      "webServer",
+      "connection",
+      "connection",
+      "sessionQuery",
+      "commands",
+      "sessions",
+      "agents",
+      "llm",
+      "systemPrompt",
+      "workingDirectory",
+      "workspaceRegistry",
+      "workspaceChanges",
+      "messageFeedback",
+      "sessionLogDeepSeek",
+      "tools"
+    ],
+    "events": [
+      "dispose",
+      "session/event",
+      "session/disposed",
+      "workspace/session-stop",
+      "workspace/session-archived",
+      "agent/created",
+      "agent/inbox/claimed",
+      "agent/inbox/inserted",
+      "agent/disposed",
+      "agent/turn-stopping",
+      "feedback/committed",
+      "tools/result",
+      "dispose"
+    ],
+    "tools": [
+      "dream_digest",
+      "dream_save",
+      "dream_journal",
+      "dream_recall",
+      "dream_bridge",
+      "dream_health",
+      "dream_learn",
+      "dream_context",
+      "dream_review",
+      "dream",
+      "dream-learn",
+      "dream-status"
+    ],
+    "registrations": [
+      "tools.register:dream_digest",
+      "tools.register:dream_save",
+      "tools.register:dream_journal",
+      "tools.register:dream_recall",
+      "tools.register:dream_bridge",
+      "tools.register:dream_health",
+      "tools.register:dream_learn",
+      "tools.register:dream_context",
+      "tools.register:dream_review",
+      "commands.register:dream",
+      "commands.register:dream-learn",
+      "commands.register:dream-status"
+    ],
+    "service_calls": [
+      "ctx.root()",
+      "ctx.skills()",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "systemPrompt.context",
+      "sessionLogDeepSeek.registerExclusion"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "dream_digest",
+      "dream_save",
+      "dream_journal",
+      "dream_recall",
+      "dream_bridge",
+      "dream_health",
+      "dream_learn",
+      "dream_context",
+      "dream_review",
+      "dream",
+      "dream-learn",
+      "dream-status"
+    ],
+    "events_registered": [
+      "dispose",
+      "session/event",
+      "session/disposed",
+      "workspace/session-stop",
+      "workspace/session-archived",
+      "agent/created",
+      "agent/inbox/claimed",
+      "agent/inbox/inserted",
+      "agent/disposed",
+      "agent/turn-stopping",
+      "feedback/committed",
+      "tools/result",
+      "dispose"
+    ],
+    "invoke": {
+      "attempted_tools": 12,
+      "succeeded_tools": 6,
+      "attempted_events": 13,
+      "succeeded_events": 13,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "dream_digest",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dream_save",
+          "ok": false,
+          "error": "梦境反思（参数 reflection）为必填，请提供非空字符串。"
+        },
+        {
+          "kind": "tool",
+          "name": "dream_journal",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dream_recall",
+          "ok": false,
+          "error": "搜索关键词（参数 query）为必填，请提供非空字符串。"
+        },
+        {
+          "kind": "tool",
+          "name": "dream_bridge",
+          "ok": false,
+          "error": "未提供 path 且无法从执行上下文取得 cwd：无法定位项目内 AGENTS.md，请显式传 path。"
+        },
+        {
+          "kind": "tool",
+          "name": "dream_health",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dream_learn",
+          "ok": false,
+          "error": "kind 必须是 preference / procedure / pitfall / fact。"
+        },
+        {
+          "kind": "tool",
+          "name": "dream_context",
+          "ok": false,
+          "error": "检索关键词（参数 query）为必填，请提供非空字符串。"
+        },
+        {
+          "kind": "tool",
+          "name": "dream_review",
+          "ok": false,
+          "error": "action 必须是 accept / reject / reopen / mark-stale / mark-disputed / resolve-conflict / attach-evidence。"
+        },
+        {
+          "kind": "tool",
+          "name": "dream",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dream-learn",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "dream-status",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "dispose",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "workspace/session-stop",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "workspace/session-archived",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/inbox/claimed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/inbox/inserted",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/turn-stopping",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "feedback/committed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/result",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 57,
+      "attributed": 57,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/re.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/debug.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/classes/semver.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/parse-options.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/internal/identifiers.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/parse.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/valid.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/clean.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/inc.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/diff.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/major.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/minor.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/patch.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/prerelease.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/compare.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/rcompare.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/compare-loose.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/compare-build.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/semver/functions/sort.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 21,
+      "events": 13,
+      "tools": 12,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 211
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 12,
+      "tools_succeeded": 6,
+      "events_attempted": 13,
+      "events_succeeded": 13
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/.dsh-dream/knowledge/events.jsonl",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/.dsh-dream/knowledge/evidence.jsonl",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/.dsh-dream/knowledge/index.json",
+      "count": 3,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan @stardustlc/dsh-dream@0.20.2 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:52:03.180Z"
+  }
+}

@@ -1,0 +1,520 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:43:08.416Z",
+  "package": "dsh-english-gym",
+  "version": "0.9.15",
+  "spec": "dsh-english-gym@0.9.15",
+  "tarball_sha256": "283ab55b4d150c9dce74b26d35daf1ef88d8a36857171614fbd1d9f690a7b033",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "#host",
+      "#shared",
+      "#client",
+      "#core",
+      "#features"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true,
+      "#host": false,
+      "#shared": false,
+      "#client": false,
+      "#core": false,
+      "#features": false
+    },
+    "extra_specs": [
+      "react",
+      "#host",
+      "#shared",
+      "#client",
+      "#core",
+      "#features"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "session/event"
+    ],
+    "tools": [
+      "english_drill",
+      "english_grade",
+      "english_weekly_report"
+    ],
+    "registrations": [
+      "tools.register:english_drill",
+      "tools.register:english_grade",
+      "tools.register:english_weekly_report"
+    ],
+    "service_calls": [
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 4,
+      "attributed": 4,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at migrateLegacyJsonIfNeeded (file:///tmp/pkg/src/core/db/dbMigrate.js:52:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/reports",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at migrateLegacyJsonIfNeeded (file:///tmp/pkg/src/core/db/dbMigrate.js:57:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/wordbanks",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at migrateLegacyJsonIfNeeded (file:///tmp/pkg/src/core/db/dbMigrate.js:72:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/english-gym.db",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getDb (file:///tmp/pkg/src/core/db/dbConnection.js:46:19)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "english_drill",
+      "english_grade",
+      "english_weekly_report"
+    ],
+    "events_registered": [
+      "session/event"
+    ],
+    "invoke": {
+      "attempted_tools": 3,
+      "succeeded_tools": 3,
+      "attempted_events": 1,
+      "succeeded_events": 1,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "english_drill",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "english_grade",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "english_weekly_report",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 25,
+      "attributed": 25,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/english-gym.db",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getDb (file:///tmp/pkg/src/core/db/dbConnection.js:46:19)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/english-gym.db",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getDb (file:///tmp/pkg/src/core/db/dbConnection.js:20:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/english-gym.db",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getDb (file:///tmp/pkg/src/core/db/dbConnection.js:20:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/english-gym.db",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getDb (file:///tmp/pkg/src/core/db/dbConnection.js:20:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/english-gym.db",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getDb (file:///tmp/pkg/src/core/db/dbConnection.js:20:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/english-gym.db",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getDb (file:///tmp/pkg/src/core/db/dbConnection.js:20:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/english-gym.db",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getDb (file:///tmp/pkg/src/core/db/dbConnection.js:20:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/english-gym.db",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getDb (file:///tmp/pkg/src/core/db/dbConnection.js:20:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/features/word/data/cet4.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/src/core/store.js:21:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/features/word/data/cet6.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/src/core/store.js:21:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/features/word/data/ielts.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/src/core/store.js:21:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/features/word/data/toefl.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/src/core/store.js:21:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/english-gym.db",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getDb (file:///tmp/pkg/src/core/db/dbConnection.js:20:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/features/word/data/affixes.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/src/core/store.js:21:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/src/features/word/data/morphemes.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJson (file:///tmp/pkg/src/core/store.js:21:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/english-gym.db",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getDb (file:///tmp/pkg/src/core/db/dbConnection.js:20:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/english-gym.db",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getDb (file:///tmp/pkg/src/core/db/dbConnection.js:20:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/english-gym.db",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getDb (file:///tmp/pkg/src/core/db/dbConnection.js:20:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/english-gym.db",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getDb (file:///tmp/pkg/src/core/db/dbConnection.js:20:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/english-gym/english-gym.db",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at getDb (file:///tmp/pkg/src/core/db/dbConnection.js:20:23)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 1,
+      "tools": 3,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 4,
+      "attributed": 4
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 275
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 3,
+      "tools_succeeded": 3,
+      "events_attempted": 1,
+      "events_succeeded": 1
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/english-gym",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/english-gym",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/english-gym/english-gym.db",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/english-gym/english-gym.db",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/english-gym/english-gym.db-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/english-gym/english-gym.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/english-gym/english-gym.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/english-gym/english-gym.db-wal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/english-gym/english-gym.db-wal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/english-gym/reports",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/english-gym/wordbanks",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-english-gym@0.9.15 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:43:02.699Z"
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:55:52.707Z",
+  "package": "dsh-plugin-litsearch",
+  "version": "0.9.1",
+  "spec": "dsh-plugin-litsearch@0.9.1",
+  "tarball_sha256": "43c30ccd2b5ed92d97d98847491b962279ddb200f3757c26973ae6b3ad8d97a0",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/schemastery"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "sessionPersistence",
+      "tools",
+      "webServer"
+    ],
+    "events": [],
+    "tools": [
+      "literature_search",
+      "literature_sources",
+      "literature_plan",
+      "literature_task",
+      "literature_export",
+      "literature_scope",
+      "literature_download",
+      "literature_zotero",
+      "literature_rank",
+      "literature_import",
+      "literature_report",
+      "literature_submission",
+      "literature_round",
+      "literature_paper",
+      "literature_panel",
+      "literature_transfer",
+      "literature_settings"
+    ],
+    "registrations": [
+      "tools.register:literature_search",
+      "tools.register:literature_sources",
+      "tools.register:literature_plan",
+      "tools.register:literature_task",
+      "tools.register:literature_export",
+      "tools.register:literature_scope",
+      "tools.register:literature_download",
+      "tools.register:literature_zotero",
+      "tools.register:literature_rank",
+      "tools.register:literature_import",
+      "tools.register:literature_report",
+      "tools.register:literature_submission",
+      "tools.register:literature_round",
+      "tools.register:literature_paper",
+      "tools.register:literature_panel",
+      "tools.register:literature_transfer",
+      "tools.register:literature_settings"
+    ],
+    "service_calls": [
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "literature_search",
+      "literature_sources",
+      "literature_plan",
+      "literature_task",
+      "literature_export",
+      "literature_scope",
+      "literature_download",
+      "literature_zotero",
+      "literature_rank",
+      "literature_import",
+      "literature_report",
+      "literature_submission",
+      "literature_round",
+      "literature_paper",
+      "literature_panel",
+      "literature_transfer",
+      "literature_settings"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 17,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "literature_search",
+          "ok": false,
+          "error": "query 与 queries 至少提供一项"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_sources",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'get')"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_plan",
+          "ok": false,
+          "error": "request 必须是非空字符串"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_task",
+          "ok": false,
+          "error": "action 只能是 current / list / activate / get / update / run / collect / searchReport / rounds / annotate / supplement / compare / stats"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_export",
+          "ok": false,
+          "error": "缺少 taskId"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_scope",
+          "ok": false,
+          "error": "scope 只能是 ids / currentPage / selected / pages / currentView / all / group / filters"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_download",
+          "ok": false,
+          "error": "scope 只能是 ids / currentPage / selected / pages / currentView / all / group / filters"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_zotero",
+          "ok": false,
+          "error": "scope 只能是 ids / currentPage / selected / pages / currentView / all / group / filters"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_rank",
+          "ok": false,
+          "error": "action 只能是 start / status / cancel / explain / recommend / feedback / list"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_import",
+          "ok": false,
+          "error": "action 需要 1 到 4096 字符的文本"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_report",
+          "ok": false,
+          "error": "action 需要 1 到 4096 字符的文本"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_submission",
+          "ok": false,
+          "error": "action 需要 1 到 4096 字符的文本"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_round",
+          "ok": false,
+          "error": "action 需要有效文本"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_paper",
+          "ok": false,
+          "error": "action 需要有效文本"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_panel",
+          "ok": false,
+          "error": "action 需要有效文本"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_transfer",
+          "ok": false,
+          "error": "action 需要有效文本"
+        },
+        {
+          "kind": "tool",
+          "name": "literature_settings",
+          "ok": false,
+          "error": "action 需要有效文本"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 3,
+      "events": 0,
+      "tools": 17,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 418
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 17,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-plugin-litsearch@0.9.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:55:48.085Z"
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T02:10:30.575Z",
+  "package": "dsh-plugin-space",
+  "version": "0.4.0",
+  "spec": "dsh-plugin-space@0.4.0",
+  "tarball_sha256": "020b60566d3cd07d3496608e78781820ea7bd8a9b3e282cea7a04721953e1c59",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery",
+      "zod"
+    ],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "systemPrompt",
+      "webServer",
+      "actionCards",
+      "skills"
+    ],
+    "events": [],
+    "tools": [
+      "space_document_create",
+      "space_document_read",
+      "space_document_find",
+      "space_folder_list",
+      "space_comment_list",
+      "space_suggest",
+      "space_suggestion_list",
+      "space_suggest_batch"
+    ],
+    "registrations": [
+      "tools.register:space_document_create",
+      "tools.register:space_document_read",
+      "tools.register:space_document_find",
+      "tools.register:space_folder_list",
+      "tools.register:space_comment_list",
+      "tools.register:space_suggest",
+      "tools.register:space_suggestion_list",
+      "tools.register:space_suggest_batch"
+    ],
+    "service_calls": [
+      "systemPrompt.getSectionOrder",
+      "systemPrompt.section",
+      "webServer.register",
+      "webServer.register",
+      "actionCards.register",
+      "actionCards.skillProvider",
+      "skills.registerProvider"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "space_document_create",
+      "space_document_read",
+      "space_document_find",
+      "space_folder_list",
+      "space_comment_list",
+      "space_suggest",
+      "space_suggestion_list",
+      "space_suggest_batch"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 8,
+      "succeeded_tools": 1,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "space_document_create",
+          "ok": false,
+          "error": "INVALID_INPUT: Input validation error: Invalid arguments for tool space_document_create: text: Invalid input: expected string, received undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "space_document_read",
+          "ok": false,
+          "error": "INVALID_INPUT: Input validation error: Invalid arguments for tool space_document_read: id: Invalid input: expected string, received undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "space_document_find",
+          "ok": false,
+          "error": "INVALID_INPUT: Input validation error: Invalid arguments for tool space_document_find: docId: Invalid input: expected string, received undefined, version: Invalid input: expected number, received undefined, query: Invalid input: expected string, received undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "space_folder_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "space_comment_list",
+          "ok": false,
+          "error": "INVALID_INPUT: Input validation error: Invalid arguments for tool space_comment_list: docId: Invalid input: expected string, received undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "space_suggest",
+          "ok": false,
+          "error": "INVALID_INPUT: Input validation error: Invalid arguments for tool space_suggest: docId: Invalid input: expected string, received undefined, baseVersion: Invalid input: expected number, received undefined, from: Invalid input: expected number, received undefined, to: Invalid input: expected number, r"
+        },
+        {
+          "kind": "tool",
+          "name": "space_suggestion_list",
+          "ok": false,
+          "error": "INVALID_INPUT: Input validation error: Invalid arguments for tool space_suggestion_list: docId: Invalid input: expected string, received undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "space_suggest_batch",
+          "ok": false,
+          "error": "INVALID_INPUT: Input validation error: Invalid arguments for tool space_suggest_batch: docId: Invalid input: expected string, received undefined, baseVersion: Invalid input: expected number, received undefined, suggestions: Invalid input: expected array, received undefined"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 4,
+      "events": 0,
+      "tools": 8,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 185
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 8,
+      "tools_succeeded": 1,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.cospace/agents/dsh",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.cospace/agents/dsh/.cospace-service-lock.sqlite",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.cospace/agents/dsh/.cospace-service-lock.sqlite-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.cospace/agents/dsh/review.sqlite",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.cospace/agents/dsh/review.sqlite-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.cospace/agents/dsh/review.sqlite-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.cospace/agents/dsh/review.sqlite-wal",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-plugin-space@0.4.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T02:10:27.684Z"
+  }
+}

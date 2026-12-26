@@ -1,0 +1,930 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T02:29:01.929Z",
+  "package": "dsh-science-plugin",
+  "version": "0.15.1",
+  "spec": "dsh-science-plugin@0.15.1",
+  "tarball_sha256": "e233916b5734393a08d8eacd6ccb8f0dca515ad3f5d3856c7769c2462bc27eb0",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "mysql2",
+      "postgres",
+      "zod"
+    ],
+    "host_packages": [
+      "@deepseek-ai/dsh-action-cards",
+      "@deepseek-ai/dsh-client-ui-action-cards"
+    ],
+    "discovered": [
+      "react",
+      "buffer",
+      "assert",
+      "crypto",
+      "cpu-features",
+      "path",
+      "fs"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-action-cards",
+      "@deepseek-ai/dsh-client-ui-action-cards",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-store",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "buffer": true,
+      "assert": true,
+      "crypto": true,
+      "cpu-features": true,
+      "path": true,
+      "fs": true
+    },
+    "extra_specs": [
+      "react",
+      "buffer",
+      "assert",
+      "crypto",
+      "cpu-features",
+      "path",
+      "fs"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "tools/pre-execute",
+      "tools/pre-execute",
+      "internal/service",
+      "internal/service",
+      "tools/pre-execute",
+      "tools/pre-execute",
+      "agent/disposed",
+      "agent/created"
+    ],
+    "tools": [
+      "sci_ping",
+      "sci_team_spawn",
+      "sci_team_spawn_all",
+      "sci_team_dispatch",
+      "sci_team_status",
+      "sci_review_send",
+      "sci_team_update_task",
+      "sci_team_delete_task",
+      "sci_team_send",
+      "sci_blueprint_set",
+      "sci_result_add",
+      "sci_result_update",
+      "sci_blueprint_confirm",
+      "sci_claim_add",
+      "sci_claim_retire",
+      "sci_evidence_add",
+      "sci_blueprint_stage",
+      "sci_submission_check",
+      "sci_result_reference_add",
+      "sci_result_reference_verify",
+      "sci_result_reference_remove",
+      "sci_result_screening",
+      "sci_blueprint_export",
+      "sci_blueprint_align",
+      "sci_blueprint_link_figure",
+      "sci_context_pack",
+      "sci_structure_propose",
+      "sci_blueprint_overview",
+      "sci_blueprint_import_legacy",
+      "sci_doi_verify",
+      "sci_skill_menu",
+      "sci_skill_install",
+      "sci_skill_remove",
+      "sci_skill_installed",
+      "sci_db_profiles",
+      "sci_db_tables",
+      "sci_db_query",
+      "sci_db_execute",
+      "sci_ssh_profiles",
+      "sci_ssh_probe",
+      "sci_ssh_exec",
+      "sci_job_submit",
+      "sci_job_status",
+      "sci_job_logs",
+      "sci_job_harvest",
+      "sci_file_push",
+      "sci_file_fetch",
+      "sci_figure_plan",
+      "sci_figure_register",
+      "sci_figure_audit",
+      "sci_figure_list",
+      "sci-review",
+      "sci-status"
+    ],
+    "registrations": [
+      "tools.register:sci_ping",
+      "tools.register:sci_team_spawn",
+      "tools.register:sci_team_spawn_all",
+      "tools.register:sci_team_dispatch",
+      "tools.register:sci_team_status",
+      "tools.register:sci_review_send",
+      "tools.register:sci_team_update_task",
+      "tools.register:sci_team_delete_task",
+      "tools.register:sci_team_send",
+      "tools.register:sci_blueprint_set",
+      "tools.register:sci_result_add",
+      "tools.register:sci_result_update",
+      "tools.register:sci_blueprint_confirm",
+      "tools.register:sci_claim_add",
+      "tools.register:sci_claim_retire",
+      "tools.register:sci_evidence_add",
+      "tools.register:sci_blueprint_stage",
+      "tools.register:sci_submission_check",
+      "tools.register:sci_result_reference_add",
+      "tools.register:sci_result_reference_verify",
+      "tools.register:sci_result_reference_remove",
+      "tools.register:sci_result_screening",
+      "tools.register:sci_blueprint_export",
+      "tools.register:sci_blueprint_align",
+      "tools.register:sci_blueprint_link_figure",
+      "tools.register:sci_context_pack",
+      "tools.register:sci_structure_propose",
+      "tools.register:sci_blueprint_overview",
+      "tools.register:sci_blueprint_import_legacy",
+      "tools.register:sci_doi_verify",
+      "tools.register:sci_skill_menu",
+      "tools.register:sci_skill_install",
+      "tools.register:sci_skill_remove",
+      "tools.register:sci_skill_installed",
+      "tools.register:sci_db_profiles",
+      "tools.register:sci_db_tables",
+      "tools.register:sci_db_query",
+      "tools.register:sci_db_execute",
+      "tools.register:sci_ssh_profiles",
+      "tools.register:sci_ssh_probe",
+      "tools.register:sci_ssh_exec",
+      "tools.register:sci_job_submit",
+      "tools.register:sci_job_status",
+      "tools.register:sci_job_logs",
+      "tools.register:sci_job_harvest",
+      "tools.register:sci_file_push",
+      "tools.register:sci_file_fetch",
+      "tools.register:sci_figure_plan",
+      "tools.register:sci_figure_register",
+      "tools.register:sci_figure_audit",
+      "tools.register:sci_figure_list",
+      "commands.register:sci-review",
+      "commands.register:sci-status"
+    ],
+    "service_calls": [
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "actionCards.register",
+      "ctx.skills()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "sci_ping",
+      "sci_team_spawn",
+      "sci_team_spawn_all",
+      "sci_team_dispatch",
+      "sci_team_status",
+      "sci_review_send",
+      "sci_team_update_task",
+      "sci_team_delete_task",
+      "sci_team_send",
+      "sci_blueprint_set",
+      "sci_result_add",
+      "sci_result_update",
+      "sci_blueprint_confirm",
+      "sci_claim_add",
+      "sci_claim_retire",
+      "sci_evidence_add",
+      "sci_blueprint_stage",
+      "sci_submission_check",
+      "sci_result_reference_add",
+      "sci_result_reference_verify",
+      "sci_result_reference_remove",
+      "sci_result_screening",
+      "sci_blueprint_export",
+      "sci_blueprint_align",
+      "sci_blueprint_link_figure",
+      "sci_context_pack",
+      "sci_structure_propose",
+      "sci_blueprint_overview",
+      "sci_blueprint_import_legacy",
+      "sci_doi_verify",
+      "sci_skill_menu",
+      "sci_skill_install",
+      "sci_skill_remove",
+      "sci_skill_installed",
+      "sci_db_profiles",
+      "sci_db_tables",
+      "sci_db_query",
+      "sci_db_execute",
+      "sci_ssh_profiles",
+      "sci_ssh_probe",
+      "sci_ssh_exec",
+      "sci_job_submit",
+      "sci_job_status",
+      "sci_job_logs",
+      "sci_job_harvest",
+      "sci_file_push",
+      "sci_file_fetch",
+      "sci_figure_plan",
+      "sci_figure_register",
+      "sci_figure_audit",
+      "sci_figure_list",
+      "sci-review",
+      "sci-status"
+    ],
+    "events_registered": [
+      "tools/pre-execute",
+      "tools/pre-execute",
+      "internal/service",
+      "internal/service",
+      "tools/pre-execute",
+      "tools/pre-execute",
+      "agent/disposed",
+      "agent/created"
+    ],
+    "invoke": {
+      "attempted_tools": 53,
+      "succeeded_tools": 9,
+      "attempted_events": 8,
+      "succeeded_events": 4,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "sci_ping",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "sci_team_spawn",
+          "ok": false,
+          "error": "未知角色 undefined。可用：literature-scout | topic-designer | simulator | trainer | figure-expert | writer | reviewer | analyst | presentation"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_team_spawn_all",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "sci_team_dispatch",
+          "ok": false,
+          "error": "result_id 或 result_ids 为必填项——每个执行任务必须归属至少一个已确认的 Result。先用 sci_blueprint_overview 查看蓝图；缺少结果时用 sci_result_add 创建并确认。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_team_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "sci_review_send",
+          "ok": false,
+          "error": "scope 非法：（空）（可选：turn | computation | evidence | journal）"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_team_update_task",
+          "ok": false,
+          "error": "任务 undefined 不存在"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_team_delete_task",
+          "ok": false,
+          "error": "任务 undefined 不存在"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_team_send",
+          "ok": false,
+          "error": "成员 undefined 不在当前项目或不可达：成员 undefined 不在当前项目（或未记录 childId）。先在本项目 sci_team_spawn，不要跨项目唤醒。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_blueprint_set",
+          "ok": false,
+          "error": "至少提供一个字段（core_title/claim/innovation/venue/narrative/question/scope/source_summary）"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_result_add",
+          "ok": false,
+          "error": "claim 必填：一句话说清该 result 论证什么（可检验的子主张）"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_result_update",
+          "ok": false,
+          "error": "result  不存在（现有：（空））。先用 sci_result_add 创建，或用 sci_blueprint_overview 查看。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_blueprint_confirm",
+          "ok": false,
+          "error": "非法 kind \"\"（可用：core | result）"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_claim_add",
+          "ok": false,
+          "error": "claim 必填：写成可以被证据支持、反驳或判为不确定的科学主张。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_claim_retire",
+          "ok": false,
+          "error": "result  不存在（现有：（空））。先用 sci_result_add 创建，或用 sci_blueprint_overview 查看。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_evidence_add",
+          "ok": false,
+          "error": "result  不存在（现有：（空））。先用 sci_result_add 创建，或用 sci_blueprint_overview 查看。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_blueprint_stage",
+          "ok": false,
+          "error": "stage 必须是：explore | frame | execute | synthesize | draft | audit"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_submission_check",
+          "ok": false,
+          "error": "item 必须是：dataCode | ethics | reporting | limitations"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_result_reference_add",
+          "ok": false,
+          "error": "result  不存在（现有：（空））。先用 sci_result_add 创建，或用 sci_blueprint_overview 查看。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_result_reference_verify",
+          "ok": false,
+          "error": "result  不存在（现有：（空））。先用 sci_result_add 创建，或用 sci_blueprint_overview 查看。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_result_reference_remove",
+          "ok": false,
+          "error": "result  不存在（现有：（空））。先用 sci_result_add 创建，或用 sci_blueprint_overview 查看。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_result_screening",
+          "ok": false,
+          "error": "result  不存在（现有：（空））。先用 sci_result_add 创建，或用 sci_blueprint_overview 查看。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_blueprint_export",
+          "ok": false,
+          "error": "The \"path\" argument must be of type string. Received function stub"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_blueprint_align",
+          "ok": false,
+          "error": "当前会话尚未绑定科研项目——先建立研究问题再对齐任务"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_blueprint_link_figure",
+          "ok": false,
+          "error": "当前会话尚未绑定科研项目——先建立研究问题再挂接图表"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_context_pack",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "sci_structure_propose",
+          "ok": false,
+          "error": "结构提案必须带来源，不能把任意 Markdown 或聊天全文直接覆盖项目状态。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_blueprint_overview",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "sci_blueprint_import_legacy",
+          "ok": false,
+          "error": "legacy_json 不是合法 JSON：Unexpected end of JSON input"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_doi_verify",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "sci_skill_menu",
+          "ok": false,
+          "error": "请在已绑定的科研项目中配置专家"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_skill_install",
+          "ok": false,
+          "error": "请在已绑定的科研项目中配置专家"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_skill_remove",
+          "ok": false,
+          "error": "请在已绑定的科研项目中配置专家"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_skill_installed",
+          "ok": false,
+          "error": "请在已绑定的科研项目中配置专家"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_db_profiles",
+          "ok": false,
+          "error": "未知 action: undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_db_tables",
+          "ok": false,
+          "error": "数据库 profile \"undefined\" 不存在。先用 sci_db_profiles 的 add 动作创建。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_db_query",
+          "ok": false,
+          "error": "SQL 为空"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_db_execute",
+          "ok": false,
+          "error": "数据库 profile \"undefined\" 不存在。先用 sci_db_profiles 的 add 动作创建。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_ssh_profiles",
+          "ok": false,
+          "error": "未知 action: undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_ssh_probe",
+          "ok": false,
+          "error": "SSH profile \"undefined\" 不存在。先用 sci_ssh_profiles add 创建，或 sci_ssh_profiles action=list 查看现有。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_ssh_exec",
+          "ok": false,
+          "error": "SSH profile \"undefined\" 不存在。先用 sci_ssh_profiles add 创建，或 sci_ssh_profiles action=list 查看现有。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_job_submit",
+          "ok": false,
+          "error": "SSH profile \"undefined\" 不存在。先用 sci_ssh_profiles add 创建，或 sci_ssh_profiles action=list 查看现有。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_job_status",
+          "ok": false,
+          "error": "SSH profile \"undefined\" 不存在。先用 sci_ssh_profiles add 创建，或 sci_ssh_profiles action=list 查看现有。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_job_logs",
+          "ok": false,
+          "error": "作业 \"undefined\" 不存在"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_job_harvest",
+          "ok": false,
+          "error": "作业 \"undefined\" 不存在"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_file_push",
+          "ok": false,
+          "error": "SSH profile \"undefined\" 不存在。先用 sci_ssh_profiles add 创建，或 sci_ssh_profiles action=list 查看现有。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_file_fetch",
+          "ok": false,
+          "error": "SSH profile \"undefined\" 不存在。先用 sci_ssh_profiles add 创建，或 sci_ssh_profiles action=list 查看现有。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_figure_plan",
+          "ok": false,
+          "error": "figure_title 为必填项——先说明这张图要表达什么。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_figure_register",
+          "ok": false,
+          "error": "图片文件不存在: undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_figure_audit",
+          "ok": false,
+          "error": "图件不存在: (空)。先用 sci_figure_list 查看。"
+        },
+        {
+          "kind": "tool",
+          "name": "sci_figure_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "sci-review",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "sci-status",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "internal/service",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "internal/service",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 8,
+      "tools": 53,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 227
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 53,
+      "tools_succeeded": 9,
+      "events_attempted": 8,
+      "events_succeeded": 4
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-science",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-science/blueprint.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-science/config.json",
+      "count": 4,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-science/db-profiles.json",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-science/figure-plans.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-science/figures.json",
+      "count": 5,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-science/reviews.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-science/science-state.sqlite",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-science/science-state.sqlite",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-science/science-state.sqlite-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-science/science-state.sqlite-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-science/science-state.sqlite-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-science/science-state.sqlite-wal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-science/science-state.sqlite-wal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-science/ssh-jobs.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-science/ssh-profiles.json",
+      "count": 8,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-science/team.json",
+      "count": 13,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-science-plugin@0.15.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T02:28:23.382Z"
+  }
+}

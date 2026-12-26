@@ -1,0 +1,527 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:54:16.403Z",
+  "package": "@angelky7/dsh-browser-control",
+  "version": "1.8.8",
+  "spec": "@angelky7/dsh-browser-control@1.8.8",
+  "tarball_sha256": "8733089f1a887faa62f48e40b2c00b06072b16f2c15d7d1c8d0e62599136b66b",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@deepseek-ai/schemastery"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "@deepseek-ai/dsh-tools"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {},
+    "extra_specs": []
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "settings"
+    ],
+    "events": [],
+    "tools": [
+      "browser_navigate",
+      "browser_read",
+      "browser_snapshot",
+      "browser_click",
+      "browser_type",
+      "browser_press",
+      "browser_scroll",
+      "browser_wait",
+      "browser_find",
+      "browser_hold",
+      "browser_cookies",
+      "browser_dialog",
+      "browser_info",
+      "browser_tabs",
+      "browser_windows",
+      "browser_evaluate",
+      "browser_screenshot",
+      "browser_cleanup",
+      "browser_console_log",
+      "browser_network_log",
+      "browser_network_clear",
+      "browser_pdf",
+      "browser_archive",
+      "browser_emulate",
+      "browser_metrics",
+      "browser_drag",
+      "browser_upload",
+      "browser_audit",
+      "browser_journal",
+      "browser_sessions"
+    ],
+    "registrations": [
+      "settings.register:browser-bridge",
+      "tools.register:browser_navigate",
+      "tools.register:browser_read",
+      "tools.register:browser_snapshot",
+      "tools.register:browser_click",
+      "tools.register:browser_type",
+      "tools.register:browser_press",
+      "tools.register:browser_scroll",
+      "tools.register:browser_wait",
+      "tools.register:browser_find",
+      "tools.register:browser_hold",
+      "tools.register:browser_cookies",
+      "tools.register:browser_dialog",
+      "tools.register:browser_info",
+      "tools.register:browser_tabs",
+      "tools.register:browser_windows",
+      "tools.register:browser_evaluate",
+      "tools.register:browser_screenshot",
+      "tools.register:browser_cleanup",
+      "tools.register:browser_console_log",
+      "tools.register:browser_network_log",
+      "tools.register:browser_network_clear",
+      "tools.register:browser_pdf",
+      "tools.register:browser_archive",
+      "tools.register:browser_emulate",
+      "tools.register:browser_metrics",
+      "tools.register:browser_drag",
+      "tools.register:browser_upload",
+      "tools.register:browser_audit",
+      "tools.register:browser_journal",
+      "tools.register:browser_sessions"
+    ],
+    "service_calls": [
+      "ctx.systemPrompt()"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "browser_navigate",
+      "browser_read",
+      "browser_snapshot",
+      "browser_click",
+      "browser_type",
+      "browser_press",
+      "browser_scroll",
+      "browser_wait",
+      "browser_find",
+      "browser_hold",
+      "browser_cookies",
+      "browser_dialog",
+      "browser_info",
+      "browser_tabs",
+      "browser_windows",
+      "browser_evaluate",
+      "browser_screenshot",
+      "browser_cleanup",
+      "browser_console_log",
+      "browser_network_log",
+      "browser_network_clear",
+      "browser_pdf",
+      "browser_archive",
+      "browser_emulate",
+      "browser_metrics",
+      "browser_drag",
+      "browser_upload",
+      "browser_audit",
+      "browser_journal",
+      "browser_sessions"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 30,
+      "succeeded_tools": 2,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "browser_navigate",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"url\""
+        },
+        {
+          "kind": "tool",
+          "name": "browser_read",
+          "ok": false,
+          "error": "[bridge_disabled] 浏览器控制未启用 —— 在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true（dsh 0.1.7+ 的宿主也会在设置 → 插件 自动列出本插件开关；0.1.2 及更早的宿主没有这张卡片，只能改配置文件） — effectState=not_started：这次调用没有动到页面，重试安全。下一步：桥接未启用：在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true 后重启 dsh；不要重试本命令。"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_snapshot",
+          "ok": false,
+          "error": "[bridge_disabled] 浏览器控制未启用 —— 在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true（dsh 0.1.7+ 的宿主也会在设置 → 插件 自动列出本插件开关；0.1.2 及更早的宿主没有这张卡片，只能改配置文件） — effectState=not_started：这次调用没有动到页面，重试安全。下一步：桥接未启用：在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true 后重启 dsh；不要重试本命令。"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_click",
+          "ok": false,
+          "error": "provide exactly one of selector or ref (ref comes from browser_snapshot)"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_type",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"value\""
+        },
+        {
+          "kind": "tool",
+          "name": "browser_press",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"key\""
+        },
+        {
+          "kind": "tool",
+          "name": "browser_scroll",
+          "ok": false,
+          "error": "[bridge_disabled] 浏览器控制未启用 —— 在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true（dsh 0.1.7+ 的宿主也会在设置 → 插件 自动列出本插件开关；0.1.2 及更早的宿主没有这张卡片，只能改配置文件） — effectState=not_started：这次调用没有动到页面，重试安全。下一步：桥接未启用：在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true 后重启 dsh；不要重试本命令。"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_wait",
+          "ok": false,
+          "error": "browser_wait needs exactly one of selector, text, fn — otherwise there is nothing to wait for"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_find",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"selector\""
+        },
+        {
+          "kind": "tool",
+          "name": "browser_hold",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "browser_cookies",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "browser_dialog",
+          "ok": false,
+          "error": "[bridge_disabled] 浏览器控制未启用 —— 在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true（dsh 0.1.7+ 的宿主也会在设置 → 插件 自动列出本插件开关；0.1.2 及更早的宿主没有这张卡片，只能改配置文件） — effectState=not_started：这次调用没有动到页面，重试安全。下一步：桥接未启用：在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true 后重启 dsh；不要重试本命令。"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_info",
+          "ok": false,
+          "error": "[bridge_disabled] 浏览器控制未启用 —— 在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true（dsh 0.1.7+ 的宿主也会在设置 → 插件 自动列出本插件开关；0.1.2 及更早的宿主没有这张卡片，只能改配置文件） — effectState=not_started：这次调用没有动到页面，重试安全。下一步：桥接未启用：在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true 后重启 dsh；不要重试本命令。"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_tabs",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "browser_windows",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"action\""
+        },
+        {
+          "kind": "tool",
+          "name": "browser_evaluate",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"expression\""
+        },
+        {
+          "kind": "tool",
+          "name": "browser_screenshot",
+          "ok": false,
+          "error": "[bridge_disabled] 浏览器控制未启用 —— 在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true（dsh 0.1.7+ 的宿主也会在设置 → 插件 自动列出本插件开关；0.1.2 及更早的宿主没有这张卡片，只能改配置文件） — effectState=not_started：这次调用没有动到页面，重试安全。下一步：桥接未启用：在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true 后重启 dsh；不要重试本命令。"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_cleanup",
+          "ok": false,
+          "error": "The \"paths[0]\" argument must be of type string. Received undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_console_log",
+          "ok": false,
+          "error": "[bridge_disabled] 浏览器控制未启用 —— 在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true（dsh 0.1.7+ 的宿主也会在设置 → 插件 自动列出本插件开关；0.1.2 及更早的宿主没有这张卡片，只能改配置文件） — effectState=not_started：这次调用没有动到页面，重试安全。下一步：桥接未启用：在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true 后重启 dsh；不要重试本命令。"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_network_log",
+          "ok": false,
+          "error": "[bridge_disabled] 浏览器控制未启用 —— 在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true（dsh 0.1.7+ 的宿主也会在设置 → 插件 自动列出本插件开关；0.1.2 及更早的宿主没有这张卡片，只能改配置文件） — effectState=not_started：这次调用没有动到页面，重试安全。下一步：桥接未启用：在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true 后重启 dsh；不要重试本命令。"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_network_clear",
+          "ok": false,
+          "error": "[bridge_disabled] 浏览器控制未启用 —— 在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true（dsh 0.1.7+ 的宿主也会在设置 → 插件 自动列出本插件开关；0.1.2 及更早的宿主没有这张卡片，只能改配置文件） — effectState=not_started：这次调用没有动到页面，重试安全。下一步：桥接未启用：在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true 后重启 dsh；不要重试本命令。"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_pdf",
+          "ok": false,
+          "error": "[bridge_disabled] 浏览器控制未启用 —— 在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true（dsh 0.1.7+ 的宿主也会在设置 → 插件 自动列出本插件开关；0.1.2 及更早的宿主没有这张卡片，只能改配置文件） — effectState=not_started：这次调用没有动到页面，重试安全。下一步：桥接未启用：在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true 后重启 dsh；不要重试本命令。"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_archive",
+          "ok": false,
+          "error": "[bridge_disabled] 浏览器控制未启用 —— 在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true（dsh 0.1.7+ 的宿主也会在设置 → 插件 自动列出本插件开关；0.1.2 及更早的宿主没有这张卡片，只能改配置文件） — effectState=not_started：这次调用没有动到页面，重试安全。下一步：桥接未启用：在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true 后重启 dsh；不要重试本命令。"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_emulate",
+          "ok": false,
+          "error": "[bridge_disabled] 浏览器控制未启用 —— 在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true（dsh 0.1.7+ 的宿主也会在设置 → 插件 自动列出本插件开关；0.1.2 及更早的宿主没有这张卡片，只能改配置文件） — effectState=not_started：这次调用没有动到页面，重试安全。下一步：桥接未启用：在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true 后重启 dsh；不要重试本命令。"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_metrics",
+          "ok": false,
+          "error": "[bridge_disabled] 浏览器控制未启用 —— 在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true（dsh 0.1.7+ 的宿主也会在设置 → 插件 自动列出本插件开关；0.1.2 及更早的宿主没有这张卡片，只能改配置文件） — effectState=not_started：这次调用没有动到页面，重试安全。下一步：桥接未启用：在 profile 的 cordis.patch.yml 里给 browser-bridge 配 enabled: true 后重启 dsh；不要重试本命令。"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_drag",
+          "ok": false,
+          "error": "from: needs a CSS selector (\"from\") or both \"fromX\" and \"fromY\" coordinates"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_upload",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"selector\"; missing required property \"files\""
+        },
+        {
+          "kind": "tool",
+          "name": "browser_audit",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "browser_journal",
+          "ok": false,
+          "error": "The \"paths[0]\" argument must be of type string. Received undefined"
+        },
+        {
+          "kind": "tool",
+          "name": "browser_sessions",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 1,
+      "events": 0,
+      "tools": 30,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 474
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 30,
+      "tools_succeeded": 2,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan @angelky7/dsh-browser-control@1.8.8 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:53:58.842Z"
+  }
+}

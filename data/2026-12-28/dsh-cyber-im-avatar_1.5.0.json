@@ -1,0 +1,624 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:50:39.834Z",
+  "package": "dsh-cyber-im-avatar",
+  "version": "1.5.0",
+  "spec": "dsh-cyber-im-avatar@1.5.0",
+  "tarball_sha256": "6160ebf61d5856fd4682c189f32fc1bb6c7589df60093626970044b4fe2f36a0",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "sessions",
+      "workspaceRegistry",
+      "sessionController",
+      "sessions",
+      "attachments",
+      "llm",
+      "permissionPresets",
+      "connection",
+      "tools",
+      "webServer"
+    ],
+    "events": [
+      "session/created",
+      "agent/created",
+      "agent/disposed",
+      "session/event",
+      "webserver/index-inject"
+    ],
+    "tools": [
+      "im_watch",
+      "session_list",
+      "session_send",
+      "im_memory",
+      "workspace_list",
+      "workspace_open"
+    ],
+    "registrations": [
+      "tools.register:im_watch",
+      "tools.register:session_list",
+      "tools.register:session_send",
+      "tools.register:im_memory",
+      "tools.register:workspace_list",
+      "tools.register:workspace_open"
+    ],
+    "service_calls": [
+      "sessions.list",
+      "sessions.list()",
+      "agents.list",
+      "agents.list()",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "im_watch",
+      "session_list",
+      "session_send",
+      "im_memory",
+      "workspace_list",
+      "workspace_open"
+    ],
+    "events_registered": [
+      "session/created",
+      "agent/created",
+      "agent/disposed",
+      "session/event",
+      "webserver/index-inject",
+      "session/event",
+      "agent/pre-step",
+      "subagent/start",
+      "subagent/end",
+      "agent/inbox/claimed"
+    ],
+    "invoke": {
+      "attempted_tools": 6,
+      "succeeded_tools": 6,
+      "attempted_events": 10,
+      "succeeded_events": 8,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "im_watch",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "session_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "session_send",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "im_memory",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspace_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspace_open",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "webserver/index-inject",
+          "ok": false,
+          "error": "table.push is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "subagent/start",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "subagent/end",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/inbox/claimed",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 19,
+      "attributed": 19,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/references/cross-workspace.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at contentHash (file:///tmp/pkg/lib/skill-install.js:80:50)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/references/digest.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at contentHash (file:///tmp/pkg/lib/skill-install.js:80:50)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/references/dingtalk.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at contentHash (file:///tmp/pkg/lib/skill-install.js:80:50)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/references/feishu.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at contentHash (file:///tmp/pkg/lib/skill-install.js:80:50)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/references/media.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at contentHash (file:///tmp/pkg/lib/skill-install.js:80:50)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/references/memory.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at contentHash (file:///tmp/pkg/lib/skill-install.js:80:50)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/references/shell.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at contentHash (file:///tmp/pkg/lib/skill-install.js:80:50)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/references/speech.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at contentHash (file:///tmp/pkg/lib/skill-install.js:80:50)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/references/troubleshooting.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at contentHash (file:///tmp/pkg/lib/skill-install.js:80:50)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/references/wecom.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at contentHash (file:///tmp/pkg/lib/skill-install.js:80:50)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/skill/SKILL.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at contentHash (file:///tmp/pkg/lib/skill-install.js:80:50)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.im-standin/state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at safeReadJson (file:///tmp/pkg/lib/state.js:349:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.im-standin/state.json.bak",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at safeReadJson (file:///tmp/pkg/lib/state.js:349:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.im-standin/duty/policy.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at ensureDutyDir (file:///tmp/pkg/lib/duty.js:75:10)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.im-standin/env.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/im.js:1933:34"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.im-standin/media",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MediaStore.cleanup (file:///tmp/pkg/lib/media.js:119:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/workspace.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadStorage (file:///tmp/pkg/lib/workspaces.js:23:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/storages/workspace.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadStorage (file:///tmp/pkg/lib/workspaces.js:23:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.im-standin/logs/workspace.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at audit (file:///tmp/pkg/lib/workspace-tool.js:73:8)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 10,
+      "events": 5,
+      "tools": 6,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 102
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 6,
+      "tools_succeeded": 6,
+      "events_attempted": 10,
+      "events_succeeded": 8
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/cyber-im-avatar.tmp-5/.installed-by-dsh-cyber-im-avatar.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/cyber-im-avatar.tmp-5/references/cross-workspace.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/cyber-im-avatar.tmp-5/references/digest.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/cyber-im-avatar.tmp-5/references/dingtalk.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/cyber-im-avatar.tmp-5/references/feishu.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/cyber-im-avatar.tmp-5/references/media.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/cyber-im-avatar.tmp-5/references/memory.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/cyber-im-avatar.tmp-5/references/shell.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/cyber-im-avatar.tmp-5/references/speech.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/cyber-im-avatar.tmp-5/references/troubleshooting.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/cyber-im-avatar.tmp-5/references/wecom.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.agents/skills/cyber-im-avatar.tmp-5/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/workspace.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.im-standin/duty/policy.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.im-standin/env.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.im-standin/logs/boot-inject.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.im-standin/logs/boot-inject.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.im-standin/logs/workspace.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.im-standin/state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.im-standin/state.json.bak",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-cyber-im-avatar@1.5.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:50:38.322Z"
+  }
+}

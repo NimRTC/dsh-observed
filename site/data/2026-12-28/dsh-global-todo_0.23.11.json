@@ -1,0 +1,602 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:54:27.603Z",
+  "package": "dsh-global-todo",
+  "version": "0.23.11",
+  "spec": "dsh-global-todo@0.23.11",
+  "tarball_sha256": "7184c7398b7e53064a9ba12133eb19b70430412fb9ace93438e5f5e01ff4197f",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "it is broken",
+      "failed to register",
+      "failed",
+      "the file did not load"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true,
+      "it is broken": false,
+      "failed to register": false,
+      "failed": true,
+      "the file did not load": false
+    },
+    "extra_specs": [
+      "react",
+      "it is broken",
+      "failed to register",
+      "failed",
+      "the file did not load"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "tools",
+      "webServer",
+      "systemPrompt",
+      "systemPrompt",
+      "mnemonMemory"
+    ],
+    "events": [
+      "session/event",
+      "session/event",
+      "session/event"
+    ],
+    "tools": [
+      "global_todo_add",
+      "global_todo_capture",
+      "global_todo_list",
+      "global_todo_get",
+      "global_todo_update",
+      "global_todo_link",
+      "global_todo_note",
+      "global_todo_done",
+      "global_todo_reopen",
+      "global_todo_remove",
+      "global_todo_sync"
+    ],
+    "registrations": [
+      "tools.register:global_todo_add",
+      "tools.register:global_todo_capture",
+      "tools.register:global_todo_list",
+      "tools.register:global_todo_get",
+      "tools.register:global_todo_update",
+      "tools.register:global_todo_link",
+      "tools.register:global_todo_note",
+      "tools.register:global_todo_done",
+      "tools.register:global_todo_reopen",
+      "tools.register:global_todo_remove",
+      "tools.register:global_todo_sync"
+    ],
+    "service_calls": [
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "systemPrompt.section",
+      "systemPrompt.section"
+    ],
+    "preload_attribution": {
+      "actions": 4,
+      "attributed": 4,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at read (file:///tmp/pkg/lib/store.js:157:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/recent-session.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:248:10"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/settings.js:357:24"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at read (file:///tmp/pkg/lib/store.js:157:20)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "global_todo_add",
+      "global_todo_capture",
+      "global_todo_list",
+      "global_todo_get",
+      "global_todo_update",
+      "global_todo_link",
+      "global_todo_note",
+      "global_todo_done",
+      "global_todo_reopen",
+      "global_todo_remove",
+      "global_todo_sync"
+    ],
+    "events_registered": [
+      "session/event",
+      "session/event",
+      "session/event"
+    ],
+    "invoke": {
+      "attempted_tools": 11,
+      "succeeded_tools": 11,
+      "attempted_events": 3,
+      "succeeded_events": 3,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "global_todo_add",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "global_todo_capture",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "global_todo_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "global_todo_get",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "global_todo_update",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "global_todo_link",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "global_todo_note",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "global_todo_done",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "global_todo_reopen",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "global_todo_remove",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "global_todo_sync",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 31,
+      "attributed": 31,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at read (file:///tmp/pkg/lib/store.js:157:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/recent-session.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/index.js:248:10"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at file:///tmp/pkg/lib/settings.js:357:24"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at read (file:///tmp/pkg/lib/store.js:157:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at read (file:///tmp/pkg/lib/store.js:157:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at take (file:///tmp/pkg/lib/lockfile.js:86:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at read (file:///tmp/pkg/lib/store.js:157:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readHolder (file:///tmp/pkg/lib/lockfile.js:75:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at read (file:///tmp/pkg/lib/store.js:157:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at read (file:///tmp/pkg/lib/store.js:157:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at take (file:///tmp/pkg/lib/lockfile.js:86:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at read (file:///tmp/pkg/lib/store.js:157:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at read (file:///tmp/pkg/lib/store.js:157:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readHolder (file:///tmp/pkg/lib/lockfile.js:75:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/settings.json.5.1798250067491.tmp",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at atomicWrite (file:///tmp/pkg/lib/atomic.js:61:23)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at take (file:///tmp/pkg/lib/lockfile.js:86:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at read (file:///tmp/pkg/lib/store.js:157:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readHolder (file:///tmp/pkg/lib/lockfile.js:75:26)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at read (file:///tmp/pkg/lib/store.js:157:20)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/global-todo/todos.json.lock",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at take (file:///tmp/pkg/lib/lockfile.js:86:26)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 5,
+      "events": 3,
+      "tools": 11,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 4,
+      "attributed": 4
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 218
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 11,
+      "tools_succeeded": 11,
+      "events_attempted": 3,
+      "events_succeeded": 3
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/global-todo/recent-session.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/global-todo/recent-session.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/global-todo/settings.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/global-todo/settings.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/global-todo/settings.json.5.1798250067491.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/global-todo/todos.json",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/global-todo/todos.json",
+      "count": 14,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/global-todo/todos.json.lock",
+      "count": 14,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan dsh-global-todo@0.23.11 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:54:23.381Z"
+  }
+}

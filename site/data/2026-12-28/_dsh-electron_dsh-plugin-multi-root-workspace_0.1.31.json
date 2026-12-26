@@ -1,0 +1,853 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-26T01:56:04.114Z",
+  "package": "@dsh-electron/dsh-plugin-multi-root-workspace",
+  "version": "0.1.31",
+  "spec": "@dsh-electron/dsh-plugin-multi-root-workspace@0.1.31",
+  "tarball_sha256": "2f9c54fe47370d50a7dbd312830b2cf55a9ebbdd22f4c3da7ad6993170d08a01",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "ignore",
+      "zod"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-agent-instructions",
+      "@deepseek-ai/dsh-api-session-controller",
+      "@deepseek-ai/dsh-api-workspace-files",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-fs-local",
+      "@deepseek-ai/dsh-fs-ssh",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-lsp",
+      "@deepseek-ai/dsh-lsp-stdio",
+      "@deepseek-ai/dsh-permission-presets",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-sandbox-local",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-sandbox-ssh",
+      "@deepseek-ai/dsh-sandbox-windows-acl",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-session-query",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-skill-filesystem",
+      "@deepseek-ai/dsh-ssh",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-storage-json",
+      "@deepseek-ai/dsh-subprocess",
+      "@deepseek-ai/dsh-subprocess-ssh",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/node-addon-system",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "the optional peer\n* is installed but its evaluation fails",
+      "@deepseek-ai/dsh-agent-instructions",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-permission-presets",
+      "@deepseek-ai/dsh-tools",
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-store",
+      "@deepseek-ai/cordis",
+      "react-dom",
+      "undefined",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-fs-local",
+      "this file could not be read",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-storage-json",
+      "another DSH process owns the store",
+      "@deepseek-ai/dsh-sandbox-local",
+      "a home was supplied and rejected",
+      "@deepseek-ai/dsh-skill-filesystem",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/node-addon-system",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "environment",
+      "@deepseek-ai/dsh-typert-protocol"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-agent-instructions",
+      "@deepseek-ai/dsh-api-session-controller",
+      "@deepseek-ai/dsh-api-workspace-files",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-fs-local",
+      "@deepseek-ai/dsh-fs-ssh",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-lsp",
+      "@deepseek-ai/dsh-lsp-stdio",
+      "@deepseek-ai/dsh-permission-presets",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-sandbox-local",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-sandbox-ssh",
+      "@deepseek-ai/dsh-sandbox-windows-acl",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-session-query",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-skill-filesystem",
+      "@deepseek-ai/dsh-ssh",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-storage-json",
+      "@deepseek-ai/dsh-subprocess",
+      "@deepseek-ai/dsh-subprocess-ssh",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/node-addon-system",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/dsh-subagent",
+      "@deepseek-ai/dsh-util-time",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-api-gateway",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-session-title",
+      "@deepseek-ai/dsh-file-reference",
+      "@deepseek-ai/dsh-native-command",
+      "@deepseek-ai/dsh-typert-registry",
+      "@deepseek-ai/dsh-client-file-upload",
+      "@deepseek-ai/dsh-agent-default-model",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-util-workspace-path",
+      "@deepseek-ai/dsh-agent-preset-registry",
+      "@deepseek-ai/dsh-session-projection-cache",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-shell",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-tool-todo",
+      "@deepseek-ai/dsh-session-store",
+      "@deepseek-ai/dsh-fs-sandbox",
+      "@deepseek-ai/dsh-subprocess-local",
+      "@deepseek-ai/dsh-session-data-persisted",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-http-proxy",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-launch-environment"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "the optional peer\n* is installed but its evaluation fails": false,
+      "react": true,
+      "react-dom": true,
+      "undefined": true,
+      "this file could not be read": false,
+      "another DSH process owns the store": false,
+      "a home was supplied and rejected": false,
+      "environment": true
+    },
+    "extra_specs": [
+      "the optional peer\n* is installed but its evaluation fails",
+      "react",
+      "react-dom",
+      "undefined",
+      "this file could not be read",
+      "another DSH process owns the store",
+      "a home was supplied and rejected",
+      "environment"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 92,
+      "attributed": 92,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/index.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/classic/external.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/index.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/core.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/util.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/parse.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/errors.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/schemas.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/checks.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/doc.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/versions.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/memoizer.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/index.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/ar.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/az.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/be.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/bg.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/bn.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/ca.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/ckb.cjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 125,
+      "attributed": 125,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/compose/composer.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/directives.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/identity.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/visit.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/Document.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Alias.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/anchors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Node.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Collection.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/createNode.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Pair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/stringify/stringifyPair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/addPairToJSMap.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/Schema.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/map.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/seq.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/string.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/tags.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/stringify/stringifyDocument.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/errors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 92,
+    "attributed": 92,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/index.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/classic/external.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/index.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/core.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/util.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/parse.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/errors.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/schemas.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/checks.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/doc.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/versions.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/core/memoizer.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/index.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/ar.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/az.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/be.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/bg.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/bn.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/ca.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-storage-domain/node_modules/zod/v4/locales/ckb.cjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at domainZod (file:///tmp/pkg/lib/registry-D2EUIde1.js:102:87)",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 92,
+      "attributed": 92,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 92,
+      "attributed": 92
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 778
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 92,
+      "attributed": 92
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file. Install-phase touches occur inside the declared lifecycle script process tree and are not, by themselves, proof that plugin code intended to read credentials; toolchain CLI self-reads (e.g. npm opening ~/.npmrc for its own config) are recorded separately under toolchain_touched_paths."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": []
+  },
+  "reproduce": "dsh-observed scan @dsh-electron/dsh-plugin-multi-root-workspace@0.1.31 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "29030e2753f85ee247b9e684ff4584ec103ea7f1",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-26T01:54:16.765Z"
+  }
+}
