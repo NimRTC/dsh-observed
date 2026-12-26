@@ -143,6 +143,13 @@ test('isToolchainCliImage / classifyNetworkTarget', () => {
   assert.equal(classifyNetworkTarget('[::1]:443'), 'localhost');
   assert.equal(classifyNetworkTarget('10.255.255.254:53'), 'sandbox_dns');
   assert.equal(classifyNetworkTarget('93.184.216.34:80'), 'other');
+  // Port 53 is name resolution: the resolver belongs to the sandbox host, not
+  // to the plugin. 168.63.129.16 is the Azure runner's resolver; on 2026-12-28
+  // all 46 'other' attempts were that address, i.e. DNS misread as egress.
+  assert.equal(classifyNetworkTarget('168.63.129.16:53'), 'dns_resolver');
+  assert.equal(classifyNetworkTarget('9.9.9.9:53'), 'dns_resolver');
+  // A non-53 connection to the same address stays 'other'.
+  assert.equal(classifyNetworkTarget('168.63.129.16:443'), 'other');
 });
 
 test('evidence schema shape (scanTarget stub via fixtures on disk)', () => {
