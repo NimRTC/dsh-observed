@@ -20,7 +20,7 @@ which provenance fields are still missing before a row is fully self-describing.
 | `observations[]` | array | syscall-level facts: `kind`, `path`, `phase`, `verdict`, `count` (only `plugin`-attributed rows are kept; see below) |
 | `canary` | object | `injected`, `touched`, `touched_paths[]`, `touched_by_phase`, `toolchain_touched_paths[]` (toolchain self-reads, excluded from `touched`); since 2026-12-29 also `plugin_code_touched`, `plugin_code_touched_paths[]`, `cli_self_read_paths[]`, `cli_self_read_openers{}` (opener split, see below) |
 | `network` | object | `attempts[]` (connect/sendto), `execs[]` (spawned binaries), `target_classes` (`localhost`/`sandbox_dns`/`other`) |
-| `coverage` | object | `judgeable`, `levels_reached[]`, `unjudgeable_reason`, `not_covered_cause`, `missing_packages[]` |
+| `coverage` | object | `judgeable`, `levels_reached[]`, `unjudgeable_reason`, `not_covered_cause`, `missing_packages[]`, `host_dep_declaration{}` (2026-12-29+, peer/dev/optional/dependency/none per unresolved host package) |
 | `reproduce` | string | command that produced this file |
 | `provenance` | object | scanner name/version/git commit, Node/npm, OS/distro/kernel/arch, `bwrap`/`strace` versions, traced syscalls, scan options/timeouts/concurrency, `started_at` (rows scanned before this field existed omit it) |
 
@@ -107,15 +107,26 @@ fourth state, and a cause is never a verdict. One of:
 | Cause | Meaning |
 |---|---|
 | `load_not_run` | the load phase never ran (no entry point, or the sandbox was unavailable) |
-| `undeclared_host_dep` | the entry imports `@deepseek-ai/*` host packages the manifest never declared in `peerDependencies`; the host cannot resolve them, so nothing loads |
+| `undeclared_host_dep` | the entry imports `@deepseek-ai/*` host packages that did not resolve in the scan copy, so nothing loads. The cause name is historical: `host_dep_declaration` (below) says whether the plugin actually declared them |
 | `missing_package` | an import failed on a package outside `@deepseek-ai/*` |
 | `entry_import_failed` | the entry import failed for another reason (syntax, throw at module scope, …) |
 
-`missing_packages[]` lists the unresolved package names for the two `missing_*` causes. The
-distinction matters for how a row should be read: `undeclared_host_dep` is a declaration bug in
-the plugin, not a missing npm release and not an observation about its behavior. A run recorded
-before 2026-12-26 has no `not_covered_cause` (the field is additive; readers must tolerate its
-absence and fall back to `unjudgeable_reason`).
+`missing_packages[]` lists the unresolved package names for the two `missing_*` causes.
+
+`host_dep_declaration` (2026-12-29+) maps each unresolved host package to its slot in the
+plugin manifest, because the same cause hides three different stories and one scan gap:
+
+| Status | Meaning | How to read it |
+|---|---|---|
+| `peer` | listed in `peerDependencies` | normal in this ecosystem — the host provides it; the isolated scan copy is not a host |
+| `dev` | listed only in `devDependencies` | the author expects the host to provide it; common, not a runtime bug |
+| `optional` | listed in `optionalDependencies` | same, declared weaker |
+| `dependency` | listed in `dependencies` but did not install | a **scan-side** install gap (measured 2026-12-26: `dsh-remote@2.1.2` ships a partial bundled `node_modules` and skips the rest), not a declaration bug |
+| `none` | not declared anywhere | relies on the host's global module resolution; this is the only status that matches the historical "undeclared" wording |
+
+A run recorded before 2026-12-26 has no `not_covered_cause`, and one before 2026-12-29 has no
+`host_dep_declaration` (both are additive; readers must tolerate absence and fall back to
+`unjudgeable_reason` / "not recorded for this dataset").
 
 ## Provenance: recorded vs missing
 

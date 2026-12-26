@@ -3,7 +3,7 @@
 // packages it never declared, which is why nothing loaded. Runs on any platform.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { classifyNotCovered, NOT_COVERED_CAUSES } from '../lib/scan.mjs';
+import { classifyHostDepDeclaration, classifyNotCovered, NOT_COVERED_CAUSES } from '../lib/scan.mjs';
 
 const hostErr = {
   reason: "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/index.js",
@@ -63,4 +63,33 @@ test('an import failure that is not a missing package is entry_import_failed', (
 
 test('the cause list is closed', () => {
   assert.deepEqual(NOT_COVERED_CAUSES, ['load_not_run', 'undeclared_host_dep', 'missing_package', 'entry_import_failed']);
+});
+
+// The same cause covers three very different declaration stories, plus one scan gap.
+test('host dep declaration: peer / dev / dependency / none are told apart', () => {
+  const manifest = {
+    peerDependencies: { '@deepseek-ai/schemastery': '^1' },
+    devDependencies: { '@deepseek-ai/dsh-settings': '^1' },
+    dependencies: { '@deepseek-ai/dsh-tools': '^1' },
+    optionalDependencies: { '@deepseek-ai/dsh-web': '^1' },
+  };
+  const got = classifyHostDepDeclaration([
+    '@deepseek-ai/schemastery',
+    '@deepseek-ai/dsh-settings',
+    '@deepseek-ai/dsh-tools',
+    '@deepseek-ai/dsh-web',
+    '@deepseek-ai/dsh-commands',
+  ], manifest);
+  assert.deepEqual(got, {
+    '@deepseek-ai/schemastery': 'peer',
+    '@deepseek-ai/dsh-settings': 'dev',
+    '@deepseek-ai/dsh-tools': 'dependency',
+    '@deepseek-ai/dsh-web': 'optional',
+    '@deepseek-ai/dsh-commands': 'none',
+  });
+});
+
+test('host dep declaration tolerates a missing manifest and empty list', () => {
+  assert.deepEqual(classifyHostDepDeclaration([], {}), {});
+  assert.deepEqual(classifyHostDepDeclaration(['@deepseek-ai/x'], undefined), { '@deepseek-ai/x': 'none' });
 });
