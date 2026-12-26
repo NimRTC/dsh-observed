@@ -111,6 +111,8 @@ fourth state, and a cause is never a verdict. One of:
 | `host_contract_mismatch` | the import failed on the host's *shape*, not on a missing file: a named export (`does not provide an export named`) or a subpath (`is not defined by "exports"`) the installed `@deepseek-ai` version does not have. The plugin was built against a different host API; this says nothing about its behavior |
 | `undeclared_host_dep` | the entry imports `@deepseek-ai/*` host packages that did not resolve in the scan copy, so nothing loads. The cause name is historical: `host_dep_declaration` (below) says whether the plugin actually declared them |
 | `missing_package` | an import failed on a package outside `@deepseek-ai/*` |
+| `runtime_unsupported` | the published code uses syntax the scan runtime cannot parse. Measured: `@lukstei/dsh-client-kanban@0.3.0-rc.4.2` ships `using observation = await …` (explicit resource management), which Node 22 rejects and Node 24 accepts — a newer runtime may load it fine, so this is not a plugin defect |
+| `platform_unsupported` | the plugin refuses this OS (`Unsupported FinShield DSH Unix platform`), so there is nothing to observe here |
 | `entry_import_failed` | the entry import failed for another reason (syntax, throw at module scope, …) |
 
 `missing_packages[]` lists the unresolved package names for the two `missing_*` causes.

@@ -62,7 +62,7 @@ test('an import failure that is not a missing package is entry_import_failed', (
 });
 
 test('the cause list is closed', () => {
-  assert.deepEqual(NOT_COVERED_CAUSES, ['load_not_run', 'patch_only_bundle', 'undeclared_host_dep', 'missing_package', 'host_contract_mismatch', 'entry_import_failed']);
+  assert.deepEqual(NOT_COVERED_CAUSES, ['load_not_run', 'patch_only_bundle', 'undeclared_host_dep', 'missing_package', 'host_contract_mismatch', 'runtime_unsupported', 'platform_unsupported', 'entry_import_failed']);
 });
 
 // The same cause covers three very different declaration stories, plus one scan gap.
@@ -127,4 +127,29 @@ test('host API shape mismatch is told apart from a real entry failure', () => {
   assert.equal(subpath.cause, 'host_contract_mismatch');
   const real = classifyNotCovered({ loadRan: true, loadPhase: { reason: 'SyntaxError: Unexpected identifier' }, regPhase: null });
   assert.equal(real.cause, 'entry_import_failed');
+});
+
+// Remaining two classes from the same sweep: newer-language syntax, and an OS the
+// plugin does not support. Both are environment facts, not plugin behavior.
+test('newer syntax and unsupported platform get their own causes', () => {
+  const using = classifyNotCovered({
+    loadRan: true,
+    loadPhase: { reason: "SyntaxError: Unexpected identifier 'observation'" },
+    regPhase: null,
+    usesNewSyntax: true,
+  });
+  assert.equal(using.cause, 'runtime_unsupported');
+  const plainSyntax = classifyNotCovered({
+    loadRan: true,
+    loadPhase: { reason: 'SyntaxError: Unexpected identifier' },
+    regPhase: null,
+    usesNewSyntax: false,
+  });
+  assert.equal(plainSyntax.cause, 'entry_import_failed');
+  const linux = classifyNotCovered({
+    loadRan: true,
+    loadPhase: { reason: 'exit 1; L1: Error: Unsupported FinShield DSH Unix platform: linux' },
+    regPhase: null,
+  });
+  assert.equal(linux.cause, 'platform_unsupported');
 });
