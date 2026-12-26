@@ -118,11 +118,13 @@ plugin manifest, because the same cause hides three different stories and one sc
 
 | Status | Meaning | How to read it |
 |---|---|---|
-| `peer` | listed in `peerDependencies` | normal in this ecosystem — the host provides it; the isolated scan copy is not a host |
-| `dev` | listed only in `devDependencies` | the author expects the host to provide it; common, not a runtime bug |
+| `peer` | listed in `peerDependencies` | historically read as "the host provides it". Host probe 2026-12-26 on dsh 0.3.0-rc.4: `dsh plugin add` **refuses** the package when its peer range excludes the running dsh version, and after an explicit `allow-version` the module still fails to import (`Cannot find package '@deepseek-ai/cordis'`) because pnpm does not install peers and the host does not inject its own copies |
+| `dev` | listed only in `devDependencies` | same outcome as `peer`: present in the author's repo, absent from an installed profile |
 | `optional` | listed in `optionalDependencies` | same, declared weaker |
-| `dependency` | listed in `dependencies` but did not install | a **scan-side** install gap (measured 2026-12-26: `dsh-remote@2.1.2` ships a partial bundled `node_modules` and skips the rest), not a declaration bug |
-| `none` | not declared anywhere | relies on the host's global module resolution; this is the only status that matches the historical "undeclared" wording |
+| `dependency` | listed in `dependencies` but did not install | a **scan-side** install gap (measured 2026-12-26: `dsh-remote@2.1.2` ships a partial bundled `node_modules` and the scan then skipped the rest). In a real host `dsh plugin add dsh-remote@2.1.2` installs `@deepseek-ai/schemastery` and the plugin loads with no import error — the only status here that a real host fixes on its own |
+| `none` | not declared anywhere | relies on the host's global module resolution; host probe: fails at import (`Cannot find package '@deepseek-ai/dsh-session'`) |
+
+**Host probe method (repeatable).** Install the CLI to a scratch prefix (`npm i @deepseek-ai/dsh@0.3.0-rc.4`), point `DSH_HOME` at a directory **outside** that prefix (otherwise Node's walk-up finds the CLI's own `node_modules` and hand-installed plugins appear to work), then for each spec: `dsh --profile p --from-default-profile headless --dump-config`, `dsh plugin --profile p add <spec>`, `dsh --profile p headless "…"`, and grep the boot log for `failed to import`. Control on 2026-12-26: `@240xu/dsh-websearch@2.45.12` (judgeable L2) installs and boots clean with the same procedure.
 
 A run recorded before 2026-12-26 has no `not_covered_cause`, and one before 2026-12-29 has no
 `host_dep_declaration` (both are additive; readers must tolerate absence and fall back to
