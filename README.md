@@ -110,13 +110,21 @@ The rule: **if a claim cannot be checked by a stranger, it does not get publishe
 | Was the tarball on npm built from this commit? | `.github/workflows/release.yml` — a `v*` tag publishes from CI with npm provenance (Trusted Publishing over OIDC, no long-lived token), so the tarball carries a signed attestation naming the commit and the workflow |
 | How do I report a sandbox escape or a leaked secret? | `SECURITY.md` |
 
-Three things worth stating in the README itself, because they are the ones most often misread:
+Four things worth stating in the README itself, because they are the ones most often misread:
 
 1. `Not observed` is not `No`, and `Not covered` is not `No`. Only `Observed` carries a positive fact.
 2. A number is only meaningful with its subset, dataset date and scanner commit. Quoting a rate
    without them is not a citation of this project.
 3. `allowlist.json` is a mechanical filter over observed facts (`judgeable` + `≥L1` + `canary=0` +
    `network=0`). It is not a trusted-plugin list and must not be consumed as one.
+4. The largest `Not covered` group is rows whose entry imports `@deepseek-ai/*` host packages it
+   never declared, so nothing loads in the scan copy. Both halves are measured: `not_covered_cause`
+   says the scan could not proceed, and `host_dep_declaration` says which slot (peer / dev /
+   optional / dependency / none) each unresolved package occupies in the plugin's own
+   `package.json`. Read them together — a plugin that declares the host as a `peerDependency` is
+   behaving correctly for a host-provided package; the missing declaration is what stops it, and
+   it is a packaging fact, not a suspicion. Current counts per dataset date, never pooled:
+   `data/<date>/index.json` → `summary.not_covered_by_cause`.
 
 ## Use
 
