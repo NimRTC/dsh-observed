@@ -12,7 +12,7 @@ which provenance fields are still missing before a row is fully self-describing.
 | `package`, `version`, `spec` | string | exact target, `spec` = `name@version` |
 | `tarball_sha256` | hex | SHA-256 of the tarball bytes that were actually unpacked and run |
 | `host_profile` | string | which fake-host surface was used, e.g. `dsh@0.2.x` |
-| `dependencies` | object | declared / discovered / host packages, install outcome |
+| `dependencies` | object | declared / peer_packages / discovered / host packages, install outcome. Every declared peer is installed (not only `@deepseek-ai/*`); ranges npm cannot fetch from a staging dir (`file:`, `link:`, `workspace:`, git) are skipped and listed in `skipped_non_registry` instead of sinking the batch install |
 | `l1` | object | registration surface recorded by the fake host |
 | `preload` | object | in-process API-level actions with stack attribution |
 | `route_compare` | object | agreement between syscall route and preload route |
