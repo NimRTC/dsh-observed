@@ -56,6 +56,7 @@ Every row, without exception:
 | scanner commit | `dsh-observed` commit that produced the rows |
 | `levels_reached` | `L0` / `L1` / `L2`, shown as reached, not as a score |
 | `judgeable` | `true` / `false`; `false` rows stay visible, greyed, with reason |
+| `not_covered_cause` | only for `judgeable: false`: a short label (`imports undeclared @deepseek-ai deps`, `missing package`, `entry import failed`, `load phase did not run`) so Not covered rows can be grouped without reading npm error text. Sits beside the raw `unjudgeable_reason`, never replaces it, and is not a state of its own |
 | `canary_touched` | count + `touched_paths` on the row page |
 | `network_attempts` | count; label it "attempts", never "connections" or "exfiltration" |
 | `observations` | count, with `plugin`-attributed count separated from noise |
@@ -90,6 +91,8 @@ Before any row, the page must show:
 - `judgeable` count and rate with Wilson 95% interval;
 - `L1` / `L2` reached counts;
 - `Failed to scan` / `Not covered` counts and the top skip reasons;
+- the same Not covered count split by `not_covered_cause` (a count per cause, not a rate), so
+  "900 of 1000 judgeable" cannot be misread as "100 plugins did something";
 - dataset date, subset name, scanner commit, schema version.
 
 Publishing only the successful rows is a survivorship bias bug, not an editorial choice.

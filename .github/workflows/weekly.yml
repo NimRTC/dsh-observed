@@ -17,6 +17,11 @@ on:
     # not the cron expression.
     - cron: '0 12 * * 0'
   workflow_dispatch:
+    inputs:
+      date:
+        description: 'Dataset date YYYY-MM-DD. Leave empty to use the run UTC date; required to rehearse on a date that is already published.'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -47,7 +52,8 @@ jobs:
           node -e 'const c=require("/tmp/catalog/package/plugins.json");console.log("catalog",c.name,"updated",c.updated,"count",c.count)'
       - name: Weekly rescan (controls gate, scan, dataset, auto-supersede, derived views)
         run: |
-          DATE="$(date -u +%F)"
+          DATE="${{ inputs.date }}"
+          if [ -z "$DATE" ]; then DATE="$(date -u +%F)"; fi
           echo "DATE=$DATE" >> "$GITHUB_ENV"
           # Invoke through bash: the script's executable bit is not guaranteed by
           # every checkout (git on Windows cannot set it), and a 126 here would

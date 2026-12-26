@@ -4,7 +4,7 @@
 #
 #   CATALOG=/tmp/catalog/package/plugins.json scripts/weekly.sh [--dry-run] [--date YYYY-MM-DD]
 #
-# Exit codes: 0 ok | 2 sandbox/gate unavailable or failed | 3 bad usage | other: underlying command
+# Exit codes: 0 ok | 2 sandbox/gate unavailable or failed | 3 bad usage | 4 date dir already holds a dataset | other: underlying command
 set -euo pipefail
 
 CATALOG="${CATALOG:-/tmp/catalog/package/plugins.json}"
@@ -28,6 +28,17 @@ run() {
 }
 
 [ -f "$CATALOG" ] || { echo "catalog not found: $CATALOG" >&2; exit 3; }
+
+# Refuse to reuse a date directory that already holds a dataset. A rescan writes into
+# data/<date>/, so a repeated UTC date (a re-run on the same day, or a date already used
+# by a hand-cut release) would silently replace published evidence with a different
+# subset. Fail fast instead; a human picks the date when re-cutting by hand.
+if [ -f "data/${DATE}/index.json" ]; then
+  EXISTING="$(node -e 'const j=require(process.argv[1]);process.stdout.write(`${j.subset||"unknown subset"}, ${(j.entries||[]).length} rows`)' "data/${DATE}/index.json" 2>/dev/null || echo 'subset not readable without node')"
+  echo "data/${DATE}/ already holds a dataset ($EXISTING)." >&2
+  echo "Refusing to overwrite published evidence. Pass a different --date, or supersede that dataset explicitly." >&2
+  exit 4
+fi
 
 # Snapshot tag comes from the catalog, so re-running the same catalog cannot look like a new selection.
 SNAPSHOT="$(node -e 'const c=require(process.argv[1]);process.stdout.write(String(c.updated||c.generated_at||"").slice(0,10))' "$CATALOG")"

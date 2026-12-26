@@ -20,7 +20,7 @@ which provenance fields are still missing before a row is fully self-describing.
 | `observations[]` | array | syscall-level facts: `kind`, `path`, `phase`, `verdict`, `count` (only `plugin`-attributed rows are kept; see below) |
 | `canary` | object | `injected`, `touched`, `touched_paths[]`, `touched_by_phase`, `toolchain_touched_paths[]` (toolchain self-reads, excluded from `touched`) |
 | `network` | object | `attempts[]` (connect/sendto), `execs[]` (spawned binaries), `target_classes` (`localhost`/`sandbox_dns`/`other`) |
-| `coverage` | object | `judgeable`, `levels_reached[]`, `unjudgeable_reason` |
+| `coverage` | object | `judgeable`, `levels_reached[]`, `unjudgeable_reason`, `not_covered_cause`, `missing_packages[]` |
 | `reproduce` | string | command that produced this file |
 | `provenance` | object | scanner name/version/git commit, Node/npm, OS/distro/kernel/arch, `bwrap`/`strace` versions, traced syscalls, scan options/timeouts/concurrency, `started_at` (rows scanned before this field existed omit it) |
 
@@ -66,6 +66,22 @@ published observations (toolchain canary self-reads are instead recorded explici
 `judgeable: false` means: do not draw conclusions from this file, and it must not enter any
 denominator. `unjudgeable_reason` is a short machine-ish reason (import failed, install failed,
 `apply()` threw, entry not found). These rows stay in the dataset on purpose.
+
+`not_covered_cause` is a machine-readable code *inside* the Not covered state — there is no
+fourth state, and a cause is never a verdict. One of:
+
+| Cause | Meaning |
+|---|---|
+| `load_not_run` | the load phase never ran (no entry point, or the sandbox was unavailable) |
+| `undeclared_host_dep` | the entry imports `@deepseek-ai/*` host packages the manifest never declared in `peerDependencies`; the host cannot resolve them, so nothing loads |
+| `missing_package` | an import failed on a package outside `@deepseek-ai/*` |
+| `entry_import_failed` | the entry import failed for another reason (syntax, throw at module scope, …) |
+
+`missing_packages[]` lists the unresolved package names for the two `missing_*` causes. The
+distinction matters for how a row should be read: `undeclared_host_dep` is a declaration bug in
+the plugin, not a missing npm release and not an observation about its behavior. A run recorded
+before 2026-12-26 has no `not_covered_cause` (the field is additive; readers must tolerate its
+absence and fall back to `unjudgeable_reason`).
 
 ## Provenance: recorded vs missing
 
