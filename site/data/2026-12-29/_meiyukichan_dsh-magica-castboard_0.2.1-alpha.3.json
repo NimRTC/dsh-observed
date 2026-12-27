@@ -1,0 +1,1004 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-27T07:39:50.501Z",
+  "package": "@meiyukichan/dsh-magica-castboard",
+  "version": "0.2.1-alpha.3",
+  "spec": "@meiyukichan/dsh-magica-castboard@0.2.1-alpha.3",
+  "tarball_sha256": "91225d0cecc4d5e3c9f1410237daf563b6a2e0b74031a5c23997c096c9c1b8f8",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@meiyukichan/dsh-magica-agent-dsh",
+      "@meiyukichan/dsh-magica-imp",
+      "@meiyukichan/dsh-magica-spellbook",
+      "@meiyukichan/dsh-magica-teamwork",
+      "ajv",
+      "cron-schedule"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-api-session-controller",
+      "@deepseek-ai/dsh-api-workspace-controller",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-conversation",
+      "@deepseek-ai/dsh-client-ui-session",
+      "@deepseek-ai/dsh-client-ui-workspace",
+      "@deepseek-ai/dsh-client-store",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "react-dom"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-api-session-controller",
+      "@deepseek-ai/dsh-api-workspace-controller",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-conversation",
+      "@deepseek-ai/dsh-client-ui-session",
+      "@deepseek-ai/dsh-client-ui-workspace",
+      "@deepseek-ai/dsh-client-store",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/schemastery"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-api-session-controller",
+      "@deepseek-ai/dsh-api-workspace-controller",
+      "@deepseek-ai/dsh-client-locale",
+      "@deepseek-ai/dsh-client-ui-conversation",
+      "@deepseek-ai/dsh-client-ui-session",
+      "@deepseek-ai/dsh-client-ui-workspace",
+      "@deepseek-ai/dsh-client-store",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-commands",
+      "@deepseek-ai/dsh-settings",
+      "@deepseek-ai/dsh-subagent",
+      "@deepseek-ai/dsh-util-time",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-api-gateway",
+      "@deepseek-ai/dsh-credentials",
+      "@deepseek-ai/dsh-session-query",
+      "@deepseek-ai/dsh-session-title",
+      "@deepseek-ai/dsh-file-reference",
+      "@deepseek-ai/dsh-native-command",
+      "@deepseek-ai/dsh-typert-registry",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-client-file-upload",
+      "@deepseek-ai/dsh-agent-default-model",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-util-workspace-path",
+      "@deepseek-ai/dsh-agent-preset-registry",
+      "@deepseek-ai/dsh-session-projection-cache",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-host-directory-picker",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-permission-presets",
+      "@deepseek-ai/dsh-tool-todo",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-shell",
+      "@deepseek-ai/dsh-subprocess",
+      "@deepseek-ai/dsh-http-proxy"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "workspaceRegistry",
+      "workspaceRegistry",
+      "tools",
+      "systemPrompt",
+      "webServer",
+      "connection"
+    ],
+    "events": [
+      "user-questions/request",
+      "approval/request",
+      "session/event",
+      "agent/created"
+    ],
+    "tools": [
+      "imp_response",
+      "imp_note"
+    ],
+    "registrations": [
+      "tools.register:imp_response",
+      "tools.register:imp_note",
+      "ctx.provide:imp"
+    ],
+    "service_calls": [
+      "workspaceRegistry.list",
+      "workspaceRegistry.list",
+      "systemPrompt.getSectionOrder",
+      "systemPrompt.section",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "imp_response",
+      "imp_note"
+    ],
+    "events_registered": [
+      "user-questions/request",
+      "approval/request",
+      "session/event",
+      "agent/created"
+    ],
+    "invoke": {
+      "attempted_tools": 2,
+      "succeeded_tools": 0,
+      "attempted_events": 4,
+      "succeeded_events": 2,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "imp_response",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"text\""
+        },
+        {
+          "kind": "tool",
+          "name": "imp_note",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"channel\"; missing required property \"kind\""
+        },
+        {
+          "kind": "event",
+          "name": "user-questions/request",
+          "ok": false,
+          "error": "a is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "approval/request",
+          "ok": false,
+          "error": "a is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/created",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 117,
+      "attributed": 117,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/avvio/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/fastq/queue.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/reusify/reusify.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/avvio/lib/errors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@fastify/error/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/avvio/lib/symbols.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/avvio/lib/time-tree.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/avvio/lib/plugin.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/avvio/lib/debug.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/avvio/lib/create-promise.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/avvio/lib/get-plugin-name.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/avvio/lib/is-promise-like.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/avvio/lib/validate-plugin.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/avvio/lib/is-bundled-or-typescript-plugin.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/avvio/lib/thenify.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/avvio/lib/execute-with-thenable.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/fastify/lib/symbols.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/fastify/lib/server.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/fastify/lib/warnings.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 6,
+      "events": 4,
+      "tools": 2,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": true,
+      "exit": 0,
+      "scripts": [
+        "prepare"
+      ]
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 487
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 2,
+      "tools_succeeded": 0,
+      "events_attempted": 4,
+      "events_succeeded": 2
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/logs/dsh-magica-castboard",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/logs/dsh-magica-castboard",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/logs/dsh-magica-imp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/logs/dsh-magica-imp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/logs/dsh-magica-teamwork",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/logs/dsh-magica-teamwork",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/curator.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/curator.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/imp-apps.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/imp-apps.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/imp-tracks.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/imp-tracks.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/_skills.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/_skills.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/_skills.md.tmp-5-062ceaaf-ad7a-498a-9fd6-dbf993273ca2",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/.version",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/.version",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/.version.tmp-5-7c574ee6-0f3f-4843-8773-e90b870ed4a1",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/index.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/index.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/index.md.tmp-5-85abff83-e512-43bc-8513-40a87a498a57",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/memory/errors.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/memory/errors.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/memory/errors.md.tmp-5-fe823e9c-0b0a-4e2f-b257-088183a99fe2",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/memory/events/_template.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/memory/events/_template.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/memory/events/_template.md.tmp-5-a267fe19-98dc-40d4-b480-268f2285c651",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/memory/lessons.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/memory/lessons.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/memory/lessons.md.tmp-5-8e04bdd0-9af9-4907-ae1b-dc8006a60b4b",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/memory/projects/_template.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/memory/projects/_template.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/memory/projects/_template.md.tmp-5-6b9aa454-bd76-4dd6-aa99-db51e9311750",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/memory/topics/_template.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/memory/topics/_template.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/memory/topics/_template.md.tmp-5-48ae3845-fe94-4066-af5a-f7e2e63e1c1a",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/character.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/character.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/character.md.tmp-5-66a18416-721c-4728-96a6-2d1ddd07db2c",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/discipline.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/discipline.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/discipline.md.tmp-5-af9e9dc1-da37-400b-ab77-b58bf7508f66",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/goals.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/goals.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/goals.md.tmp-5-81eea0c9-8369-4918-9a8f-29df1f187df4",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/person.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/person.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/person.md.tmp-5-b786ca47-ab7a-48da-b8b7-4bf895c8baf5",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/places.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/places.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/places.md.tmp-5-deb6032f-e262-44d4-9825-12221afc60cb",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/relationships/_template.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/relationships/_template.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/persona/relationships/_template.md.tmp-5-913cbbbb-6203-4ef1-bedd-d21e2c8b41a9",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/skills.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/skills.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/scaffold/skills.json.tmp-5-f46c775b-c487-4fef-87c6-6a4de16dd5c2",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/imp/templates",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/imp/templates",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/storages/teamwork/config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/storages/teamwork/config.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "undetermined_paths": [],
+    "touched_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @meiyukichan/dsh-magica-castboard@0.2.1-alpha.3 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "17ea5c99d515c3643ad9d4d21ff36068033a83bc",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-27T07:39:15.254Z"
+  }
+}
