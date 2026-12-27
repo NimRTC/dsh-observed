@@ -239,6 +239,20 @@ if (strata) {
   check('by_stratum present', false, 'selection.json did not travel with the dataset');
 }
 
+// Axis 2 is an ordering claim, so it must not mix populations: every row in the
+// evidence-density axis has to be judgeable (2026-12-28 shipped 10 unjudgeable rows in
+// it), and the axis size must equal the judgeable count plus the stated exclusions.
+// Version-gated on summary.evidence_density_excluded_unjudgeable: leaderboards written
+// before 2026-12-27 do not have it, and re-flagging an old published file as broken
+// would say nothing about today's scanner.
+const density = leaderboard.axes?.evidence_density;
+const densityExcluded = ls.evidence_density_excluded_unjudgeable;
+if (Array.isArray(density) && typeof densityExcluded === 'number') {
+  const bad = density.filter((r) => r.judgeable === false).map((r) => r.spec);
+  check('evidence-density axis holds judgeable rows only', bad.length === 0, bad.slice(0, 5).join(', '));
+  check('evidence-density axis size = judgeable + excluded', density.length + densityExcluded === index.total, `${density.length}+${densityExcluded} vs ${index.total}`);
+}
+
 // ---- Report ----------------------------------------------------------------------
 const report = {
   dataset: dir,

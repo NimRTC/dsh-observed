@@ -120,12 +120,15 @@ Four things worth stating in the README itself, because they are the ones most o
    `network=0`). It is not a trusted-plugin list and must not be consumed as one.
 4. The largest `Not covered` group is rows whose entry imports `@deepseek-ai/*` host packages it
    never declared, so nothing loads in the scan copy. Both halves are measured: `not_covered_cause`
-   says the scan could not proceed, and `host_dep_declaration` says which slot (peer / dev /
-   optional / dependency / none) each unresolved package occupies in the plugin's own
-   `package.json`. Read them together — a plugin that declares the host as a `peerDependency` is
+   says the scan could not proceed, and — **from the 2026-12-29 dataset on** —
+   `host_dep_declaration` says which slot (peer / dev / optional / dependency / none) each
+   unresolved package occupies in the plugin's own `package.json`. Rows published before that date
+   carry `not_covered_cause` only; the field is absent, not `none`. Read the two together — a
+   plugin that declares the host as a `peerDependency` is
    behaving correctly for a host-provided package; the missing declaration is what stops it, and
    it is a packaging fact, not a suspicion. Current counts per dataset date, never pooled:
-   `data/<date>/index.json` → `summary.not_covered_by_cause`.
+   `data/<date>/index.json` → `summary.not_covered_by_cause` (and `host_dep_declarations` where
+   the date has it).
 
 ## Use
 

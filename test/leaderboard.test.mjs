@@ -45,7 +45,11 @@ test('buildLeaderboard: three axes separate, no composite score/rank field',()=>
   assert.equal(lb.summary.total,4);
   assert.equal(lb.summary.packages,3);
   assert.equal(lb.axes.coverage.length,4);
-  assert.equal(lb.axes.evidence_density.length,4);
+  // dsh-b is not judgeable, so it is counted out of the density axis instead of being
+  // sorted among the rows that did load (the 2026-12-28 defect).
+  assert.equal(lb.axes.evidence_density.length,3);
+  assert.equal(lb.summary.evidence_density_excluded_unjudgeable,1);
+  assert.ok(!lb.axes.evidence_density.some((r)=>r.judgeable===false));
   assert.equal(lb.axes.version_history.length,3);
   // coverage: L2 first, unjudgeable last among?
   assert.equal(lb.axes.coverage[0].max_level,'L2');
