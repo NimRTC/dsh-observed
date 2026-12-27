@@ -16,6 +16,11 @@ on:
     # schedules can slip under load; the dataset date comes from the run,
     # not the cron expression.
     - cron: '0 12 * * 0'
+    # Fallback slot: GitHub does drop schedule events (on 2026-12-27 the 12:00Z
+    # occurrence never fired at all — the repo has no schedule-event run in its
+    # history). A second slot two hours later costs nothing when the first one
+    # lands, because the guard job below skips any duplicate.
+    - cron: '0 14 * * 0'
   workflow_dispatch:
     inputs:
       date:
@@ -32,7 +37,37 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # A schedule event can be dropped or delayed, and two cron slots must not both
+  # scan 1000 specs and open two PRs for the same night. For a scheduled run, skip
+  # when any weekly rescan run was created in the last 8 hours; a manual dispatch
+  # is always honoured (that is how a human re-runs deliberately).
+  guard:
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.guard.outputs.skip }}
+    steps:
+      - id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "manual dispatch: running"
+            echo "skip=no" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # Fail open: if the API call fails we scan rather than silently skip.
+          recent=$(gh api "repos/${{ github.repository }}/actions/runs?per_page=100" \
+            --jq '[.workflow_runs[] | select(.name=="weekly rescan") | select((now - (.created_at|fromdate)) < 28800)] | length' 2>/dev/null || echo 0)
+          echo "rescan runs created in the last 8h: $recent"
+          if [ "${recent:-0}" -gt 0 ]; then
+            echo "skip=yes" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=no" >> "$GITHUB_OUTPUT"
+          fi
   rescan:
+    needs: guard
+    if: needs.guard.outputs.skip != 'yes'
     runs-on: ubuntu-22.04
     timeout-minutes: 360
     steps:
