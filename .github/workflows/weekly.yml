@@ -66,6 +66,15 @@ jobs:
             echo "== this run wrote data/$EFFECTIVE/ (nominal date $DATE was occupied)"
             echo "DATE=$EFFECTIVE" >> "$GITHUB_ENV"
           fi
+      - name: Audit the dataset against itself (summary vs rows vs evidence)
+        run: |
+          # Every defect found on 2026-12-27 that survived a scan was a dataset disagreeing
+          # with itself, not a wrong measurement: a summary count no row supported, a per-row
+          # list empty beside a non-zero classification, a leaderboard whose strata did not
+          # add up. A reader spots those in thirty seconds and discounts the other 900 rows,
+          # so they fail the run here rather than arriving in a PR.
+          node scripts/audit.mjs --data data --date "$DATE"
+
       - name: Gate spot-checks that are mechanical (stratified rates present, rate not collapsed)
         run: |
           node -e '

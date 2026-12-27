@@ -1,0 +1,222 @@
+#!/usr/bin/env node
+// Dataset self-audit: check a published `data/<date>/` against itself.
+//
+// Why this exists: several of the defects found on 2026-12-27 were not wrong scans,
+// they were a dataset disagreeing with itself — a count in the summary that no row
+// supports, a per-row list that contradicts the per-row classification next to it,
+// a leaderboard whose strata do not add up to its total. A reader finds those in
+// thirty seconds and stops trusting the other 900 rows. So they are checked here,
+// mechanically, before anything is published.
+//
+// Usage: node scripts/audit.mjs [--data data] [--date 2026-12-28] [--max-row-checks 0]
+//   --max-row-checks N  deep-check only the first N evidence files (0 = all)
+// Exit: 0 all checks pass; 1 violations; 2 usage/IO error.
+
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+
+const args = process.argv.slice(2);
+const opt = { data: 'data', date: null, maxRowChecks: 0 };
+for (let i = 0; i < args.length; i++) {
+  const a = args[i];
+  if (a === '--data') opt.data = args[++i];
+  else if (a === '--date') opt.date = args[++i];
+  else if (a === '--max-row-checks') opt.maxRowChecks = Number(args[++i]) || 0;
+  else { console.error(`unknown argument: ${a}`); process.exit(2); }
+}
+const dir = path.join(opt.data, opt.date || '');
+if (!opt.date) {
+  console.error('--date is required');
+  process.exit(2);
+}
+
+const sha256 = (text) => crypto.createHash('sha256').update(text, 'utf8').digest('hex');
+const fails = [];
+const passes = [];
+const check = (name, ok, detail) => (ok ? passes : fails).push(detail === undefined ? name : `${name}: ${detail}`);
+const near = (a, b, eps = 1e-9) => Math.abs(a - b) <= eps;
+
+let index, leaderboard;
+try {
+  index = JSON.parse(fs.readFileSync(path.join(dir, 'index.json'), 'utf8'));
+  leaderboard = JSON.parse(fs.readFileSync(path.join(dir, 'leaderboard.json'), 'utf8'));
+} catch (e) {
+  console.error(`cannot read dataset in ${dir}: ${e.message}`);
+  process.exit(2);
+}
+
+const entries = Array.isArray(index.entries) ? index.entries : [];
+const n = entries.length;
+const count = (f) => entries.filter(f).length;
+const sum = (f) => entries.reduce((s, e) => s + (f(e) || 0), 0);
+
+// ---- 1. Shape -------------------------------------------------------------------
+check('entries is an array', Array.isArray(index.entries));
+check('total equals entries.length', index.total === n, `total=${index.total} entries=${n}`);
+const specs = new Set(entries.map((e) => e.spec));
+check('entries are unique by spec', specs.size === n, `${specs.size} unique of ${n}`);
+check('every entry has a file name', entries.every((e) => typeof e.file === 'string' && e.file.endsWith('.json')));
+
+// ---- 2. Headline rates must follow from the rows ---------------------------------
+const judgeable = count((e) => e.judgeable);
+const atL1 = count((e) => (e.levels_reached || []).includes('L1'));
+const atL2 = count((e) => (e.levels_reached || []).includes('L2'));
+check('judgeable matches rows', index.judgeable === judgeable, `summary=${index.judgeable} rows=${judgeable}`);
+check('judgeable_rate matches rows', near(index.judgeable_rate, judgeable / n), `${index.judgeable_rate} vs ${judgeable / n}`);
+check('reached_L1 matches rows', index.reached_L1 === atL1, `summary=${index.reached_L1} rows=${atL1}`);
+check('reached_L2 matches rows', index.reached_L2 === atL2, `summary=${index.reached_L2} rows=${atL2}`);
+check('L2 implies L1', entries.every((e) => !(e.levels_reached || []).includes('L2') || (e.levels_reached || []).includes('L1')));
+check('L1 implies judgeable', entries.every((e) => !(e.levels_reached || []).includes('L1') || e.judgeable));
+
+// ---- 3. Not covered is a state inside the data, not a gap in it ------------------
+const notCovered = count((e) => !e.judgeable);
+check('not-covered rows have a cause', entries.filter((e) => !e.judgeable).every((e) => e.not_covered_cause || e.unjudgeable_reason), `rows=${notCovered}`);
+check('judgeable rows carry no not_covered_cause', entries.filter((e) => e.judgeable).every((e) => !e.not_covered_cause));
+const lbCause = leaderboard.summary?.not_covered_by_cause;
+if (Array.isArray(lbCause)) {
+  const totalCause = lbCause.reduce((s, c) => s + (c.count || 0), 0);
+  check('leaderboard not_covered_by_cause sums to the not-covered rows', totalCause === notCovered, `sum=${totalCause} rows=${notCovered}`);
+}
+
+// ---- 4. Canary counts, three ways -------------------------------------------------
+const canaryRows = count((e) => (e.canary_touched || 0) > 0);
+check('packages_with_canary_touch_count matches rows', index.packages_with_canary_touch_count === canaryRows, `${index.packages_with_canary_touch_count} vs ${canaryRows}`);
+check('specs_with_canary_touch_count matches rows', index.specs_with_canary_touch_count === canaryRows, `${index.specs_with_canary_touch_count} vs ${canaryRows}`);
+const pluginCode = count((e) => (e.canary_plugin_code_touched || 0) > 0);
+if (Array.isArray(index.specs_with_canary_plugin_code_touch)) {
+  const listed = index.specs_with_canary_plugin_code_touch.length;
+  check('specs_with_canary_plugin_code_touch matches rows', listed === pluginCode, `listed=${listed} rows=${pluginCode}`);
+}
+const cliSelfRead = count((e) => (e.canary_cli_self_read_paths || []).length > 0);
+if (Array.isArray(index.specs_with_canary_cli_self_read)) {
+  const listed = index.specs_with_canary_cli_self_read.length;
+  check('specs_with_canary_cli_self_read matches rows', listed === cliSelfRead, `listed=${listed} rows=${cliSelfRead}`);
+}
+check('plugin-code canary touch implies a canary touch', entries.every((e) => !(e.canary_plugin_code_touched > 0) || e.canary_touched > 0));
+
+// ---- 5. Network: the classes must partition the attempts, and dns must agree -----
+const netRows = count((e) => (e.network_attempts || 0) > 0);
+check('packages_with_network_count matches rows', index.packages_with_network_count === netRows, `${index.packages_with_network_count} vs ${netRows}`);
+check('specs_with_network_count matches rows', index.specs_with_network_count === netRows, `${index.specs_with_network_count} vs ${netRows}`);
+const rowClasses = {
+  localhost: sum((e) => e.network_localhost),
+  sandbox_dns: sum((e) => e.network_sandbox_dns),
+  dns_resolver: sum((e) => e.network_dns_resolver),
+  other: sum((e) => e.network_other),
+};
+const cls = index.network_attempt_target_classes || {};
+for (const k of Object.keys(rowClasses)) {
+  check(`target_classes.${k} matches rows`, (cls[k] ?? 0) === rowClasses[k], `summary=${cls[k]} rows=${rowClasses[k]}`);
+}
+const classSum = Object.values(rowClasses).reduce((a, b) => a + b, 0);
+const attemptsSum = sum((e) => e.network_attempts);
+check('classes sum equals attempts', classSum === attemptsSum, `classes=${classSum} attempts=${attemptsSum}`);
+const withResolver = count((e) => (e.network_dns_resolver || 0) + (e.network_sandbox_dns || 0) > 0);
+const withDnsList = count((e) => (e.dns_lookups || []).length > 0);
+// specs_with_dns_lookup is the marker for the dataset generation that carries dns_lookups.
+// Datasets published before 2026-12-30 do not have it, and their rows must not be read as
+// contradicting themselves over a field that did not exist yet.
+const hasDnsSummary = Object.prototype.hasOwnProperty.call(cls, 'specs_with_dns_lookup');
+if (hasDnsSummary) {
+  check('dns_lookups is non-empty exactly when a resolver was contacted', withDnsList === withResolver, `withList=${withDnsList} withResolver=${withResolver}`);
+  check('specs_with_dns_lookup matches dns_lookups', (cls.specs_with_dns_lookup ?? 0) === withDnsList, `summary=${cls.specs_with_dns_lookup} rows=${withDnsList}`);
+} else {
+  check('dns_lookups check skipped (dataset predates the field)', true, `withResolver=${withResolver}`);
+}
+
+// ---- 6. Host-dependency declaration accounting -----------------------------------
+const decls = {};
+for (const e of entries) for (const v of Object.values(e.host_dep_declaration || {})) decls[v] = (decls[v] || 0) + 1;
+const declSum = Object.values(decls).reduce((a, b) => a + b, 0);
+const hd = index.host_dep_declarations || {};
+check('host_dep_declarations matches rows', Object.keys(decls).every((k) => (hd[k] || 0) === decls[k]) && Object.keys(hd).every((k) => (decls[k] || 0) === hd[k]), `summary=${JSON.stringify(hd)} rows=${JSON.stringify(decls)}`);
+check('declared host packages equal missing packages', declSum === sum((e) => (e.missing_packages || []).length) || entries.every((e) => e.host_dep_declaration == null), `decls=${declSum}`);
+
+// ---- 7. Manifest and per-row hashes ---------------------------------------------
+const manifest = index.evidence_manifest || {};
+if (Array.isArray(manifest.files)) {
+  check('manifest count equals rows', manifest.files.length === n, `${manifest.files.length} vs ${n}`);
+  const byFile = new Map(manifest.files.map((m) => [m.file, m]));
+  check('every row has a manifest entry', entries.every((e) => byFile.has(e.file)));
+} else if (index.evidence_manifest && !Array.isArray(index.evidence_manifest)) {
+  // Older datasets keep the manifest in evidence-manifest.txt only.
+  const p = path.join(dir, 'evidence-manifest.txt');
+  const lines = fs.existsSync(p) ? fs.readFileSync(p, 'utf8').trim().split(/\r?\n/).filter(Boolean) : [];
+  check('evidence-manifest.txt has one line per row', lines.length === n, `${lines.length} vs ${n}`);
+}
+
+// ---- 8. Deep row checks against the evidence files -------------------------------
+const deep = opt.maxRowChecks > 0 ? entries.slice(0, opt.maxRowChecks) : entries;
+let deepChecked = 0;
+const deepFails = [];
+for (const e of deep) {
+  const fp = path.join(dir, e.file);
+  if (!fs.existsSync(fp)) { deepFails.push(`${e.file}: missing on disk`); continue; }
+  const raw = fs.readFileSync(fp, 'utf8');
+  if (e.evidence_sha256) {
+    const h = sha256(raw);
+    const hLf = sha256(raw.replace(/\r\n/g, '\n'));
+    if (h !== e.evidence_sha256 && hLf !== e.evidence_sha256) deepFails.push(`${e.file}: sha256 mismatch`);
+  }
+  let ev;
+  try { ev = JSON.parse(raw); } catch { deepFails.push(`${e.file}: not JSON`); continue; }
+  deepChecked++;
+  if (ev.spec !== e.spec) deepFails.push(`${e.file}: spec ${ev.spec} != entry ${e.spec}`);
+  if (!!ev.coverage?.judgeable !== !!e.judgeable) deepFails.push(`${e.file}: judgeable disagrees`);
+  if ((ev.canary?.touched ?? 0) !== (e.canary_touched ?? 0)) deepFails.push(`${e.file}: canary_touched disagrees`);
+  if ((ev.canary?.touched ?? 0) !== (ev.canary?.touched_paths || []).length) deepFails.push(`${e.file}: canary.touched != touched_paths.length`);
+  const attempts = ev.network?.attempts || [];
+  if (attempts.length !== (e.network_attempts || 0)) deepFails.push(`${e.file}: network attempts ${attempts.length} != entry ${e.network_attempts}`);
+  if (new Set(attempts).size !== attempts.length) deepFails.push(`${e.file}: duplicate network attempts`);
+  const tc = ev.network?.target_classes || {};
+  const tcCount = Object.values(tc).reduce((s, v) => s + (Array.isArray(v) ? v.length : 0), 0);
+  if (tcCount !== attempts.length) deepFails.push(`${e.file}: target_classes covers ${tcCount} of ${attempts.length} attempts`);
+  const resolvers = attempts.filter((t) => /:53$/.test(String(t)));
+  const dnsList = (e.dns_lookups || []);
+  // Field-versioned: a dataset recorded before 2026-12-30 has no dns_lookups at all, and
+  // "absent" must not be reported as "contradiction". Once the field is present, it must
+  // agree with the attempts beside it.
+  const hasDnsField = Object.prototype.hasOwnProperty.call(ev.network || {}, 'dns_lookups');
+  if (hasDnsField) {
+    if (resolvers.length && !dnsList.length) deepFails.push(`${e.file}: resolver attempts but empty dns_lookups`);
+    if (!resolvers.length && dnsList.length) deepFails.push(`${e.file}: dns_lookups without resolver attempts`);
+  }
+  const kinds = new Set((ev.observations || []).map((o) => o.kind));
+  const known = new Set(['file_read', 'network_attempt', 'exec', 'write', 'env']);
+  for (const k of kinds) if (!known.has(k)) deepFails.push(`${e.file}: unknown observation kind ${k}`);
+}
+check(`deep row checks (${deepChecked} files)`, deepFails.length === 0, deepFails.slice(0, 8).join('; '));
+
+// ---- 9. Leaderboard agrees with the index ---------------------------------------
+const ls = leaderboard.summary || {};
+check('leaderboard total matches index', ls.total === index.total, `${ls.total} vs ${index.total}`);
+check('leaderboard judgeable matches index', ls.judgeable === index.judgeable, `${ls.judgeable} vs ${index.judgeable}`);
+const strata = leaderboard.by_stratum?.by_stratum;
+if (strata) {
+  const keys = Object.keys(strata);
+  const rowsOf = (v) => v.rows ?? v.total ?? 0;
+  const st = keys.reduce((s, k) => s + rowsOf(strata[k]), 0);
+  const sj = keys.reduce((s, k) => s + (strata[k].judgeable || 0), 0);
+  check('strata totals add up', st === index.total, `${st} vs ${index.total}`);
+  check('strata judgeable adds up', sj === index.judgeable, `${sj} vs ${index.judgeable}`);
+  for (const k of keys) {
+    const v = strata[k];
+    if (typeof v.judgeable_rate === 'number' && rowsOf(v)) check(`stratum ${k} rate`, near(v.judgeable_rate, v.judgeable / rowsOf(v)));
+  }
+} else {
+  check('by_stratum present', false, 'selection.json did not travel with the dataset');
+}
+
+// ---- Report ----------------------------------------------------------------------
+const report = {
+  dataset: dir,
+  date: index.date,
+  rows: n,
+  deep_checked: deepChecked,
+  checks_passed: passes.length,
+  checks_failed: fails.length,
+  failures: fails,
+};
+console.log(JSON.stringify(report, null, 2));
+process.exit(fails.length ? 1 : 0);
