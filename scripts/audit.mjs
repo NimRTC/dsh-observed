@@ -109,7 +109,11 @@ if (Array.isArray(lbCause)) {
 
 // ---- 4. Canary counts, three ways -------------------------------------------------
 const canaryRows = count((e) => (e.canary_touched || 0) > 0);
-check('packages_with_canary_touch_count matches rows', index.packages_with_canary_touch_count === canaryRows, `${index.packages_with_canary_touch_count} vs ${canaryRows}`);
+// packages_* counts distinct package names, specs_* counts rows. Comparing both to the row
+// count only worked while no package had two touched versions; a package with v1 and v2 both
+// touched is a legitimate dataset that would have failed this check.
+const canaryPackages = new Set(entries.filter((e) => (e.canary_touched || 0) > 0).map((e) => e.package)).size;
+check('packages_with_canary_touch_count matches distinct packages', index.packages_with_canary_touch_count === canaryPackages, `${index.packages_with_canary_touch_count} vs ${canaryPackages}`);
 check('specs_with_canary_touch_count matches rows', index.specs_with_canary_touch_count === canaryRows, `${index.specs_with_canary_touch_count} vs ${canaryRows}`);
 const pluginCode = count((e) => (e.canary_plugin_code_touched || 0) > 0);
 if (Array.isArray(index.specs_with_canary_plugin_code_touch)) {
@@ -156,7 +160,8 @@ if (typeof index.specs_with_canary_undetermined === 'number') {
 
 // ---- 5. Network: the classes must partition the attempts, and dns must agree -----
 const netRows = count((e) => (e.network_attempts || 0) > 0);
-check('packages_with_network_count matches rows', index.packages_with_network_count === netRows, `${index.packages_with_network_count} vs ${netRows}`);
+const netPackages = new Set(entries.filter((e) => (e.network_attempts || 0) > 0).map((e) => e.package)).size;
+check('packages_with_network_count matches distinct packages', index.packages_with_network_count === netPackages, `${index.packages_with_network_count} vs ${netPackages}`);
 check('specs_with_network_count matches rows', index.specs_with_network_count === netRows, `${index.specs_with_network_count} vs ${netRows}`);
 const rowClasses = {
   localhost: sum((e) => e.network_localhost),
