@@ -195,7 +195,12 @@ for (const e of entries) for (const v of Object.values(e.host_dep_declaration ||
 const declSum = Object.values(decls).reduce((a, b) => a + b, 0);
 const hd = index.host_dep_declarations || {};
 check('host_dep_declarations matches rows', Object.keys(decls).every((k) => (hd[k] || 0) === decls[k]) && Object.keys(hd).every((k) => (decls[k] || 0) === hd[k]), `summary=${JSON.stringify(hd)} rows=${JSON.stringify(decls)}`);
-check('declared host packages equal missing packages', declSum === sum((e) => (e.missing_packages || []).length) || entries.every((e) => e.host_dep_declaration == null), `decls=${declSum}`);
+// Host declarations cover only @deepseek-ai/* packages: a row may also be missing a
+// third-party dep, which is not the host's to provide. Comparing against every missing
+// package compared two different universes — the same mistake as the packages_* counts.
+const hostMissingSum = sum((e) => (e.missing_packages || []).filter((n) => n.startsWith('@deepseek-ai/')).length);
+check('every missing host package is declared', declSum === hostMissingSum || entries.every((e) => e.host_dep_declaration == null), `decls=${declSum} host_missing=${hostMissingSum}`);
+check('declarations name only host packages', entries.every((e) => Object.keys(e.host_dep_declaration || {}).every((n) => n.startsWith('@deepseek-ai/'))));
 
 // ---- 6b. Composition of the unattributable bucket -------------------------------
 // entry_import_failed is the one cause that says only "it failed". From 2026-12-29 each

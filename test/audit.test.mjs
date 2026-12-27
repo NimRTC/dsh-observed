@@ -226,3 +226,17 @@ test('audit: import_error_kind totals that rows do not support fail', () => {
   assert.ok(r.report.failures.some((f) => f.startsWith('entry_import_failed_by_kind matches rows')), r.report.failures.join('; '));
   fs.rmSync(root, { recursive: true, force: true });
 });
+
+test('audit: a host package missing without a declaration fails', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'dsh-audit-hostgap-'));
+  const dateDir = fixture(root, (index) => {
+    index.entries[0].not_covered_cause = 'undeclared_host_dep';
+    index.entries[0].missing_packages = ['@deepseek-ai/dsh-tools', '@deepseek-ai/cordis'];
+    index.entries[0].host_dep_declaration = { '@deepseek-ai/dsh-tools': 'peer' };
+    index.host_dep_declarations = { peer: 1 };
+  });
+  const r = run(dateDir);
+  assert.equal(r.code, 1);
+  assert.ok(r.report.failures.some((f) => f.startsWith('every missing host package is declared')), r.report.failures.join('; '));
+  fs.rmSync(root, { recursive: true, force: true });
+});

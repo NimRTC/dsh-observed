@@ -3,7 +3,7 @@
 // packages it never declared, which is why nothing loaded. Runs on any platform.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { bareSpecifier, classifyHostDepDeclaration, classifyNotCovered, NOT_COVERED_CAUSES } from '../lib/scan.mjs';
+import { bareSpecifier, classifyHostDepDeclaration, classifyNotCovered, hostPackagesPending, NOT_COVERED_CAUSES } from '../lib/scan.mjs';
 
 const hostErr = {
   reason: "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/schemastery' imported from /tmp/pkg/lib/index.js",

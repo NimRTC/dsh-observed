@@ -133,7 +133,9 @@ package: the same error text against a third-party dependency is the plugin's ow
 filing it against the host would be the same mistake pointing the other way.
 
 `host_dep_declaration` (2026-12-29+) maps each unresolved host package to its slot in the
-plugin manifest, because the same cause hides three different stories and one scan gap:
+plugin manifest, because the same cause hides three different stories and one scan gap. It
+covers only `@deepseek-ai/*` names: a row can be missing a third-party dependency at the same
+time, and that one is not the host's to provide.
 
 | Status | Meaning | How to read it |
 |---|---|---|
