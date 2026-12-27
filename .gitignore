@@ -7,3 +7,10 @@ node_modules/
 *.log
 
 .tmp-*
+
+# Scratch files used while checking a published dataset by hand (index pulls, single
+# evidence files, throwaway probes). They are big and meaningless to a reader.
+.idx*.json
+.lb*.json
+.ev*.json
+.peek*.cjs
