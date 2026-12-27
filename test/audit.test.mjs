@@ -192,3 +192,37 @@ test('audit: undetermined is counted apart, never folded into plugin code', () =
   assert.equal(r.code, 0, JSON.stringify(r.report?.failures));
   fs.rmSync(root, { recursive: true, force: true });
 });
+
+test('audit: an unattributable row without import_error_kind fails', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'dsh-audit-kind-'));
+  const dateDir = fixture(root, (index, lb, ev) => {
+    index.entries[0].judgeable = false;
+    index.entries[0].not_covered_cause = 'entry_import_failed';
+    index.judgeable = 0;
+    index.judgeable_rate = 0;
+    delete index.entries[0].import_error_kind;
+    index.entry_import_failed_by_kind = {};
+    ev.coverage = { judgeable: false, levels_reached: [] };
+  });
+  const r = run(dateDir);
+  assert.equal(r.code, 1);
+  assert.ok(r.report.failures.some((f) => f.startsWith('every entry_import_failed row carries import_error_kind')), r.report.failures.join('; '));
+  fs.rmSync(root, { recursive: true, force: true });
+});
+
+test('audit: import_error_kind totals that rows do not support fail', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'dsh-audit-kind2-'));
+  const dateDir = fixture(root, (index, lb, ev) => {
+    index.entries[0].judgeable = false;
+    index.entries[0].not_covered_cause = 'entry_import_failed';
+    index.entries[0].import_error_kind = 'syntax_error';
+    index.judgeable = 0;
+    index.judgeable_rate = 0;
+    index.entry_import_failed_by_kind = { syntax_error: 3 };
+    ev.coverage = { judgeable: false, levels_reached: [] };
+  });
+  const r = run(dateDir);
+  assert.equal(r.code, 1);
+  assert.ok(r.report.failures.some((f) => f.startsWith('entry_import_failed_by_kind matches rows')), r.report.failures.join('; '));
+  fs.rmSync(root, { recursive: true, force: true });
+});

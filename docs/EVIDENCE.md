@@ -125,9 +125,12 @@ fourth state, and a cause is never a verdict. One of:
 | `missing_package` | an import failed on a package outside `@deepseek-ai/*` |
 | `runtime_unsupported` | the published code uses syntax the scan runtime cannot parse. Measured: `@lukstei/dsh-client-kanban@0.3.0-rc.4.2` ships `using observation = await …` (explicit resource management), which Node 22 rejects and Node 24 accepts — a newer runtime may load it fine, so this is not a plugin defect |
 | `platform_unsupported` | the plugin refuses this OS (`Unsupported FinShield DSH Unix platform`), so there is nothing to observe here |
-| `entry_import_failed` | the entry import failed for another reason (syntax, throw at module scope, …) |
+| `entry_import_failed` | the entry import failed for another reason (syntax, throw at module scope, …). From 2026-12-29 on the row also carries `import_error_kind` — `syntax_error`, `subpath_not_exported`, `directory_import`, `module_resolution`, `environment`, `timeout`, `runtime_throw`, `other` — which says what the failure looked like, not whose fault it is. On 2026-12-28 this was 39 of the 100 not-covered rows and a black box |
 
-`missing_packages[]` lists the unresolved package names for the two `missing_*` causes.
+`missing_packages[]` lists the unresolved package names for the two `missing_*` causes. A subpath or
+named-export error only counts as `host_contract_mismatch` when the error names a `@deepseek-ai/*`
+package: the same error text against a third-party dependency is the plugin's own import, and
+filing it against the host would be the same mistake pointing the other way.
 
 `host_dep_declaration` (2026-12-29+) maps each unresolved host package to its slot in the
 plugin manifest, because the same cause hides three different stories and one scan gap:

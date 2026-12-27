@@ -197,6 +197,21 @@ const hd = index.host_dep_declarations || {};
 check('host_dep_declarations matches rows', Object.keys(decls).every((k) => (hd[k] || 0) === decls[k]) && Object.keys(hd).every((k) => (decls[k] || 0) === hd[k]), `summary=${JSON.stringify(hd)} rows=${JSON.stringify(decls)}`);
 check('declared host packages equal missing packages', declSum === sum((e) => (e.missing_packages || []).length) || entries.every((e) => e.host_dep_declaration == null), `decls=${declSum}`);
 
+// ---- 6b. Composition of the unattributable bucket -------------------------------
+// entry_import_failed is the one cause that says only "it failed". From 2026-12-29 each
+// such row must say what the error looked like, and the summary must add up.
+const byKind = index.entry_import_failed_by_kind;
+if (byKind !== undefined && byKind !== null) {
+  const eif = entries.filter((e) => e.not_covered_cause === 'entry_import_failed');
+  const recomputed = {};
+  for (const e of eif) if (e.import_error_kind) recomputed[e.import_error_kind] = (recomputed[e.import_error_kind] || 0) + 1;
+  check('every entry_import_failed row carries import_error_kind', eif.every((e) => !!e.import_error_kind), `${eif.filter((e) => !e.import_error_kind).length} without kind`);
+  check('entry_import_failed_by_kind matches rows', Object.keys(recomputed).every((k) => (byKind[k] || 0) === recomputed[k]) && Object.keys(byKind).every((k) => (recomputed[k] || 0) === byKind[k]), `summary=${JSON.stringify(byKind)} rows=${JSON.stringify(recomputed)}`);
+  check('import_error_kind only on entry_import_failed rows', entries.every((e) => !e.import_error_kind || e.not_covered_cause === 'entry_import_failed'));
+} else {
+  check('entry_import_failed_by_kind not enforced (dataset predates 2026-12-29)', true, 'not enforced');
+}
+
 // ---- 7. Manifest and per-row hashes ---------------------------------------------
 const manifest = index.evidence_manifest || {};
 if (Array.isArray(manifest.files)) {

@@ -153,3 +153,46 @@ test('newer syntax and unsupported platform get their own causes', () => {
   });
   assert.equal(linux.cause, 'platform_unsupported');
 });
+// The generic bucket used to be a black box: 39 of the 100 not-covered rows on 2026-12-28.
+// Each such row now carries what the error looked like, so the composition is readable
+// without claiming whose fault it is.
+test('an unattributable import failure records what it looked like', () => {
+  const syntax = classifyNotCovered({ loadRan: true, loadPhase: { reason: 'SyntaxError: Unexpected identifier' }, regPhase: null });
+  assert.equal(syntax.cause, 'entry_import_failed');
+  assert.equal(syntax.import_error_kind, 'syntax_error');
+  const subpath = classifyNotCovered({ loadRan: true, loadPhase: { reason: "Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './pipeline' is not defined by \"exports\"" }, regPhase: null });
+  assert.equal(subpath.import_error_kind, 'subpath_not_exported');
+  const timeout = classifyNotCovered({ loadRan: true, loadPhase: { reason: 'run timed out after 20000ms' }, regPhase: null });
+  assert.equal(timeout.import_error_kind, 'timeout');
+  const other = classifyNotCovered({ loadRan: true, loadPhase: { reason: 'exit 1 with no detail' }, regPhase: null });
+  assert.equal(other.import_error_kind, 'other');
+  // A cause that is attributed carries no kind, so the field never sits on a claim.
+  const host = classifyNotCovered({ loadRan: true, loadPhase: hostErr, regPhase: null });
+  assert.equal(host.import_error_kind, undefined);
+});
+
+// Measured 2026-12-28: one row failed on "Cannot find module
+// '/tmp/home/.dsh/profiles/desktop/node_modules/@deepseek-ai/schemastery/lib/index.mjs'"
+// and landed in the generic bucket. A host package missing its own file is the host's
+// shape, exactly like a missing export.
+test('a host package file missing from the profile is host_contract_mismatch', () => {
+  const r = classifyNotCovered({
+    loadRan: true,
+    loadPhase: { reason: "Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/tmp/home/.dsh/profiles/desktop/node_modules/@deepseek-ai/schemastery/lib/index.mjs' imported from /tmp/pkg/lib/index.js" },
+    regPhase: null,
+  });
+  assert.equal(r.cause, 'host_contract_mismatch');
+  assert.deepEqual(r.missing_packages, []);
+});
+
+// The other direction of the same error: a subpath the plugin asked for wrongly on a
+// non-host dependency is not the host's shape, and must not be filed as one.
+test('a third-party subpath error is not filed against the host', () => {
+  const r = classifyNotCovered({
+    loadRan: true,
+    loadPhase: { reason: "Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './deep/thing' is not defined by \"exports\" in /tmp/pkg/node_modules/zod/package.json imported from /tmp/pkg/lib/index.js" },
+    regPhase: null,
+  });
+  assert.equal(r.cause, 'entry_import_failed');
+  assert.equal(r.import_error_kind, 'subpath_not_exported');
+});
