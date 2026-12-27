@@ -182,3 +182,19 @@ is recorded in `docs/ERRATA.md`.
 4. `network.attempts` — inside a network namespace these are attempts, never successful transfers.
 5. `observations[]` filtered to `verdict: "plugin"` — that is the behaviour actually attributed to the package.
 6. `reproduce` — run it. If it disagrees with the file, the file is wrong until explained.
+
+## Intervals: how a rate is quoted
+
+Every rate in `index.json` / `leaderboard.json` travels with a Wilson 95% interval
+(`judgeable_wilson95`, `L1_wilson95`, `L2_wilson95`, and the same fields per stratum). One
+number, one denominator, one interval — a bare percentage is not a citation of this project.
+
+The interval is the Wilson score interval with denominator `1 + z²/n`. Until 2026-12-27
+`lib/dataset.mjs` divided by `1 + z²/(2n)`, which made every published interval slightly too
+narrow: `2026-12-28` printed 88.15–91.89 where the sample supports 87.98–91.71 for 900 of
+1000. The error grows as the denominator shrinks, so small strata were the most affected.
+An interval that is too narrow overstates precision, which is the one direction a dataset
+like this cannot be wrong in, so the formula is now checked against reference values in
+`test/leaderboard.test.mjs` and recomputed independently by `scripts/audit.mjs` (enforced for
+datasets dated 2026-12-29 and later; earlier dates are reported as not enforced rather than
+retro-edited).

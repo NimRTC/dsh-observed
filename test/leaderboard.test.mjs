@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { buildDataset } from '../lib/dataset.mjs';
+import { wilson } from '../lib/dataset.mjs';
 import { buildLeaderboard, writeLeaderboard, maxLevel, cmpVersion } from '../lib/leaderboard.mjs';
 
 function ev(pkg, version, over={}) {
@@ -113,4 +114,21 @@ test('writeLeaderboard writes parseable file',()=>{
   const parsed=JSON.parse(fs.readFileSync(out,'utf8'));
   assert.equal(parsed.schema,lb.schema);
   assert.equal(parsed.summary.total,1);
+});
+
+
+// Wilson 95% interval, checked against values computed outside this codebase.
+// 900/1000 -> 87.98-91.71, 270/300 -> 86.08-92.91, 9/10 -> 59.58-98.21.
+// The pre-2026-12-27 formula divided by 1+z^2/(2n) instead of 1+z^2/n and printed
+// 88.15-91.89 for 900/1000: too narrow, i.e. more certainty than the sample supports.
+test('wilson: reference values, and never narrower than the reference', () => {
+  const cases = [[900, 1000, [0.87985, 0.91709]], [270, 300, [0.86081, 0.92907]], [9, 10, [0.59585, 0.98212]]];
+  for (const [k, n, want] of cases) {
+    const got = wilson(k, n);
+    assert.ok(Math.abs(got[0] - want[0]) < 1e-4, k + "/" + n + " low " + got[0]);
+    assert.ok(Math.abs(got[1] - want[1]) < 1e-4, k + "/" + n + " high " + got[1]);
+    // Sanity: the interval brackets the point estimate and is wide enough to contain it.
+    assert.ok(got[0] <= k / n && k / n <= got[1]);
+  }
+  assert.deepEqual(wilson(0, 0), [0, 0]);
 });

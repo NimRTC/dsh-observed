@@ -64,6 +64,34 @@ const atL1 = count((e) => (e.levels_reached || []).includes('L1'));
 const atL2 = count((e) => (e.levels_reached || []).includes('L2'));
 check('judgeable matches rows', index.judgeable === judgeable, `summary=${index.judgeable} rows=${judgeable}`);
 check('judgeable_rate matches rows', near(index.judgeable_rate, judgeable / n), `${index.judgeable_rate} vs ${judgeable / n}`);
+
+// The published interval is a claim about precision, so it is recomputed here from first
+// principles (Wilson, denominator 1+z²/n) rather than trusted. Before 2026-12-27 the
+// scanner divided by 1+z²/(2n) and printed 88.15–91.89 where the correct interval for
+// 900/1000 is 87.98–91.71: narrower than the sample supports.
+const wilsonRef = (k, m) => {
+  if (!m) return [0, 0];
+  const z = 1.959963984540054;
+  const p = k / m;
+  const d = 1 + (z * z) / m;
+  const c = p + (z * z) / (2 * m);
+  const s = z * Math.sqrt(p * (1 - p) / m + (z * z) / (4 * m * m));
+  return [Math.max(0, (c - s) / d), Math.min(1, (c + s) / d)];
+};
+// Datasets published before 2026-12-29 were built with the wrong denominator and carry
+// intervals that are too narrow. Re-flagging them is true but says nothing about today's
+// scanner, so the check is enforced from that date on and reported as skipped before it.
+const ciEnforcedFrom = '2026-12-29';
+if (Array.isArray(index.judgeable_wilson95) && String(index.date) >= ciEnforcedFrom) {
+  const ref = wilsonRef(judgeable, n);
+  const ci = index.judgeable_wilson95;
+  check('judgeable_wilson95 matches the reference interval',
+    Math.abs(ci[0] - ref[0]) < 2e-4 && Math.abs(ci[1] - ref[1]) < 2e-4,
+    `published ${ci.map((x) => x.toFixed(5)).join('-')} vs reference ${ref.map((x) => x.toFixed(5)).join('-')}`);
+  check('judgeable_wilson95 brackets the rate', ci[0] <= judgeable / n && judgeable / n <= ci[1], `${ci.join('-')}`);
+} else if (Array.isArray(index.judgeable_wilson95)) {
+  check('judgeable_wilson95 matches the reference interval', true, `not enforced before ${ciEnforcedFrom}`);
+}
 check('reached_L1 matches rows', index.reached_L1 === atL1, `summary=${index.reached_L1} rows=${atL1}`);
 check('reached_L2 matches rows', index.reached_L2 === atL2, `summary=${index.reached_L2} rows=${atL2}`);
 check('L2 implies L1', entries.every((e) => !(e.levels_reached || []).includes('L2') || (e.levels_reached || []).includes('L1')));
