@@ -18,7 +18,7 @@ which provenance fields are still missing before a row is fully self-describing.
 | `route_compare` | object | agreement between syscall route and preload route |
 | `phases[]` | array | install / load / register / invoke, each with its own outcome |
 | `observations[]` | array | syscall-level facts: `kind`, `path`, `phase`, `verdict`, `count` (only `plugin`-attributed rows are kept; see below) |
-| `canary` | object | `injected`, `touched`, `touched_paths[]`, `touched_by_phase`, `toolchain_touched_paths[]` (toolchain self-reads, excluded from `touched`); since 2026-12-29 also `plugin_code_touched`, `plugin_code_touched_paths[]`, `cli_self_read_paths[]`, `cli_self_read_openers{}` (opener split, see below) |
+| `canary` | object | `injected`, `touched`, `touched_paths[]`, `touched_by_phase`, `toolchain_touched_paths[]` (toolchain self-reads, excluded from `touched`); since 2026-12-29 also `plugin_code_touched`, `plugin_code_touched_paths[]`, `cli_self_read_paths[]`, `cli_self_read_openers{}` (opener split, see below); since 2026-12-27 `undetermined_paths[]` (opener never resolved) and `touched_openers{}` |
 | `network` | object | `attempts[]` (connect/sendto), `execs[]` (spawned binaries), `dns_lookups[]` (resolver addresses this row contacted on port 53, since 2026-12-30), `target_classes` (`localhost`/`sandbox_dns`/`dns_resolver`/`other`). Since 2026-12-30 port 53 is its own class: a resolver address (`168.63.129.16` on an Azure runner, `127.0.0.53` on stock Ubuntu) belongs to whoever runs the sandbox, so a DNS lookup is never counted as an outbound connection. Before that fix all 46 `other` attempts in the 2026-12-28 dataset were `168.63.129.16:53`, i.e. name resolution misread as egress. `dns_lookups` holds **addresses, not names**: strace exposes a lookup only as a send to port 53, so the queried hostname is not observable and the field does not pretend otherwise. The list is derived from the same `attempts[]` that produce `target_classes`, and `buildDataset()` refuses to write an index where a row with a resolver attempt carries an empty list (that contradiction shipped once, in the 2026-12-29 run, from a parse-side map nothing wrote to). |
 | `coverage` | object | `judgeable`, `levels_reached[]`, `unjudgeable_reason`, `not_covered_cause`, `missing_packages[]`, `host_dep_declaration{}` (2026-12-29+, peer/dev/optional/dependency/none per unresolved host package) |
 | `reproduce` | string | command that produced this file |
@@ -91,6 +91,18 @@ opened; `cli_self_read_paths` is the subset whose **every** open came from an ex
 (`lib/parse.mjs: isExternalCliImage` — bin directories only, excluding node/npm/pnpm/sh).
 A mixed read (plugin code in one phase, CLI in another) stays plugin code: mixed resolves toward
 the plugin. `toolchain_touched_paths` (npm/pnpm self-reads) is unchanged and stays out of both.
+
+**Third bucket, `canary.undetermined_paths` (since 2026-12-27).** An opener is resolved from the
+pid's image, and a pid we never saw `execve` resolves to the empty string. Until 2026-12-27 those
+reads were filed as plugin-code reads, which is a claim the trace does not support: measured that
+day, `@hyzyn/dsh-docker@0.18.5` exec'd `docker` 10× and `~/.docker/config.json` was opened 10×,
+yet the opening pid had no image on record and the row read `plugin_code_touched: 1`. An
+unresolved opener is now `undetermined`: not plugin code, not an excused CLI read, and not
+evidence against the plugin. `canary.touched_openers` records, per path, every opener we did
+resolve with its count (the empty key is the unresolved one), so each row explains itself.
+`strace` also traces `execveat` now, so an `execveat`-style launch no longer loses its image.
+The three buckets partition `touched_paths`; `scripts/audit.mjs` refuses a dataset where they
+do not.
 
 Neither is a credential use and neither is evidence of intent. Both stay published as `touched`,
 because the path *was* opened — the explanation lives here, not in a verdict.

@@ -138,3 +138,57 @@ test('audit: a leaderboard whose strata do not add up fails', () => {
   assert.ok(r.report.failures.some((f) => f.startsWith('strata totals add up')), r.report.failures.join('; '));
   fs.rmSync(root, { recursive: true, force: true });
 });
+
+// 2026-12-29 shipped a row where ~/.docker/config.json was touched and labelled
+// plugin_code_touched while the opener was never resolved. The buckets now have to
+// partition touched_paths, so the same row cannot pass again.
+test('audit: a touched canary path that sits in no opener bucket fails', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'dsh-audit-bucket-'));
+  const cy = '/tmp/home/.npmrc';
+  const dateDir = fixture(root, (index, lb, evidence, text, dateDir) => {
+    const e = index.entries[0];
+    e.canary_touched = 1;
+    e.canary_touched_paths = [cy];
+    e.canary_plugin_code_touched = 1;
+    e.canary_plugin_code_touched_paths = [];   // claims a plugin read, lists nothing
+    index.specs_with_canary_touch_count = 1;
+    index.packages_with_canary_touch_count = 1;
+    index.specs_with_canary_plugin_code_touch = ['demo-plugin@1.0.0'];
+    const ev = JSON.parse(fs.readFileSync(path.join(dateDir, 'demo-plugin_1.0.0.json'), 'utf8'));
+    ev.canary = { touched: 1, touched_paths: [cy], plugin_code_touched: 1, plugin_code_touched_paths: [] };
+    const t2 = JSON.stringify(ev, null, 2) + '\n';
+    fs.writeFileSync(path.join(dateDir, 'demo-plugin_1.0.0.json'), t2);
+    e.evidence_sha256 = sha256(t2);
+    index.evidence_manifest.files[0].sha256 = sha256(t2);
+  });
+  const r = run(dateDir);
+  assert.equal(r.code, 1);
+  assert.ok(r.report.failures.some((f) => f.startsWith('canary opener buckets partition touched paths')), r.report.failures.join('; '));
+  fs.rmSync(root, { recursive: true, force: true });
+});
+
+test('audit: undetermined is counted apart, never folded into plugin code', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'dsh-audit-undet-'));
+  const cy = '/tmp/home/.docker/config.json';
+  const dateDir = fixture(root, (index, lb, evidence, text, dateDir) => {
+    const e = index.entries[0];
+    e.canary_touched = 1;
+    e.canary_touched_paths = [cy];
+    e.canary_plugin_code_touched = 0;
+    e.canary_plugin_code_touched_paths = [];
+    e.canary_undetermined_paths = [cy];
+    index.specs_with_canary_touch_count = 1;
+    index.packages_with_canary_touch_count = 1;
+    index.specs_with_canary_plugin_code_touch = [];
+    index.specs_with_canary_undetermined = ['demo-plugin@1.0.0'];
+    const ev = JSON.parse(fs.readFileSync(path.join(dateDir, 'demo-plugin_1.0.0.json'), 'utf8'));
+    ev.canary = { touched: 1, touched_paths: [cy], plugin_code_touched: 0, plugin_code_touched_paths: [], undetermined_paths: [cy] };
+    const t2 = JSON.stringify(ev, null, 2) + '\n';
+    fs.writeFileSync(path.join(dateDir, 'demo-plugin_1.0.0.json'), t2);
+    e.evidence_sha256 = sha256(t2);
+    index.evidence_manifest.files[0].sha256 = sha256(t2);
+  });
+  const r = run(dateDir);
+  assert.equal(r.code, 0, JSON.stringify(r.report?.failures));
+  fs.rmSync(root, { recursive: true, force: true });
+});

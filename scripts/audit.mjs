@@ -95,6 +95,37 @@ if (Array.isArray(index.specs_with_canary_cli_self_read)) {
 }
 check('plugin-code canary touch implies a canary touch', entries.every((e) => !(e.canary_plugin_code_touched > 0) || e.canary_touched > 0));
 
+// The three opener buckets (cli_self_read / plugin_code / undetermined) must partition
+// the touched paths of every row, and every bucket must sit inside the touched list.
+// This is the check that would have caught 2026-12-29 labelling an unresolved opener
+// as plugin code.
+let partitionBad = [];
+for (const e of entries) {
+  const touched = new Set(e.canary_touched_paths || []);
+  const cli = e.canary_cli_self_read_paths || [];
+  const undet = e.canary_undetermined_paths || [];
+  const pluginListed = e.canary_plugin_code_touched_paths || [];
+  const all = [...cli, ...undet, ...pluginListed];
+  if (all.some((p) => !touched.has(p))) partitionBad.push(`${e.spec}: bucket path not in touched_paths`);
+  const dup = all.filter((p, i) => all.indexOf(p) !== i);
+  if (dup.length) partitionBad.push(`${e.spec}: path in two buckets (${[...new Set(dup)].join(',')})`);
+  const covered = new Set(all);
+  const uncovered = [...touched].filter((p) => !covered.has(p));
+  // plugin_code_touched_paths is absent on rows that predate the split: only enforce
+  // the partition when the row carries the field at all.
+  if (pluginListed.length || (e.canary_plugin_code_touched ?? null) !== null) {
+    if (uncovered.length) partitionBad.push(`${e.spec}: touched path in no bucket (${uncovered.join(',')})`);
+  }
+}
+check('canary opener buckets partition touched paths', partitionBad.length === 0, partitionBad.slice(0, 3).join(' | '));
+const undeterminedRows = count((e) => (e.canary_undetermined_paths || []).length > 0);
+if (Array.isArray(index.specs_with_canary_undetermined)) {
+  check('specs_with_canary_undetermined matches rows', index.specs_with_canary_undetermined.length === undeterminedRows, `listed=${index.specs_with_canary_undetermined.length} rows=${undeterminedRows}`);
+}
+if (typeof index.specs_with_canary_undetermined === 'number') {
+  check('specs_with_canary_undetermined count matches rows', index.specs_with_canary_undetermined === undeterminedRows, `${index.specs_with_canary_undetermined} vs ${undeterminedRows}`);
+}
+
 // ---- 5. Network: the classes must partition the attempts, and dns must agree -----
 const netRows = count((e) => (e.network_attempts || 0) > 0);
 check('packages_with_network_count matches rows', index.packages_with_network_count === netRows, `${index.packages_with_network_count} vs ${netRows}`);
