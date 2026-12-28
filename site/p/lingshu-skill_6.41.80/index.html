@@ -20,8 +20,8 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 </head><body>
 <nav><a href="/dsh-observed/">dsh-observed</a> · <a href="/dsh-observed/leaderboard/">coverage index</a> · <a href="/dsh-observed/diff/">version diffs</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">trust model</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">reproduce a row</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/issues/new?template=evidence-dispute.yml">dispute a row</a></nav>
 <h1>lingshu-skill@6.41.80</h1>
-<p>Evidence generated 2026-12-27T07:42:38.868Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>8cf50a59f938e0a8d920b36b9b96bac1716a7b3a0ea91a37056536d4a5fd5caa</code></p>
-<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>17ea5c99d515c3643ad9d4d21ff36068033a83bc</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-27T07:42:36.600Z</code></p>
+<p>Evidence generated 2026-12-28T02:54:40.630Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>8cf50a59f938e0a8d920b36b9b96bac1716a7b3a0ea91a37056536d4a5fd5caa</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>034cd4725afb5c8c7e750bfafcbf6223e9509a48</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-28T02:54:38.822Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>load</td><td>file_read</td><td><code>/tmp/home/.brain-memory/.home</code></td><td>3</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.brain-memory/.home</code></td><td>4</td><td>plugin</td></tr>
@@ -32,9 +32,9 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/lingshu-cron-state.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/lingshu-cron-state.json</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/lingshu-cron-state.json.6556479d-09f7-41ab-a899-0d8bb192acdc.tmp</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/lingshu-cron-state.json.e993ce00-5229-4a4a-a581-3bd4761a3fa5.tmp</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/lingshu-cron-state.json.ff86a76a-5bce-4f8a-9ddb-accbc04a2d49.tmp</code></td><td>1</td><td>plugin</td></tr></table>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/lingshu-cron-state.json.5f8028e1-f05e-419d-a22a-7de78e7ea80a.tmp</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/lingshu-cron-state.json.ccbc8e6b-75e1-41c0-9c25-1a81a03086b2.tmp</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/lingshu-cron-state.json.f11cf391-a737-4196-85d0-c0bbf99e08e1.tmp</code></td><td>1</td><td>plugin</td></tr></table>
 <p>Canary files opened by the sandbox process tree: 0 of 7 injected; of those, opened by plugin code: 0.
 Network attempts observed: 0.</p>
 <p>Registered tools: none captured · events: <code>agent/created</code> <code>agent/pre-step</code> <code>agent/turn-stopping</code> <code>agent/dispose</code> <code>dsh-im/session-pre-bind</code> <code>dsh-im/session-unbind</code> <code>agent/disposed</code></p></section>
@@ -50,6 +50,6 @@ Network attempts observed: 0.</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan lingshu-skill@6.41.80 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/dsh-observed/data/2026-12-29/lingshu-skill_6.41.80.json"><code>lingshu-skill_6.41.80.json</code></a></p></section>
+<p>Raw evidence: <a href="/dsh-observed/data/2026-12-30/lingshu-skill_6.41.80.json"><code>lingshu-skill_6.41.80.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT. · <a href="https://github.com/NimRTC/dsh-observed">GitHub</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">Trust</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">Reproducibility</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">Disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/ERRATA.md">Errata</a></p></footer>
 </body></html>

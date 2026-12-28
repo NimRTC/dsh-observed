@@ -20,8 +20,8 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 </head><body>
 <nav><a href="/dsh-observed/">dsh-observed</a> · <a href="/dsh-observed/leaderboard/">coverage index</a> · <a href="/dsh-observed/diff/">version diffs</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">trust model</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">reproduce a row</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/issues/new?template=evidence-dispute.yml">dispute a row</a></nav>
 <h1>dsh-device-fleet@1.20.9</h1>
-<p>Evidence generated 2026-12-27T08:28:26.153Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>38a26476423c70c67523e4daaad89889e2c16c64f1fb1b30a95e177438f4fc90</code></p>
-<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>17ea5c99d515c3643ad9d4d21ff36068033a83bc</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-27T08:28:15.142Z</code></p>
+<p>Evidence generated 2026-12-28T03:28:58.301Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>38a26476423c70c67523e4daaad89889e2c16c64f1fb1b30a95e177438f4fc90</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>034cd4725afb5c8c7e750bfafcbf6223e9509a48</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-28T03:28:46.766Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/account.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/account.json</code></td><td>1</td><td>plugin</td></tr>
@@ -35,12 +35,12 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/enrollment.pending.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/fleet.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/fleet.json</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/fleet.json.tmp-5-1798360105720</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/fleet.json.tmp-5-1798428537964</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/identity-rotations.json</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/identity-rotations.json</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/identity.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/identity.json</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/identity.json.tmp-5-1798360105719</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/identity.json.tmp-5-1798428537964</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/peer-hints.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/peer-hints.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/device-fleet/peer-rotations.json</code></td><td>1</td><td>plugin</td></tr>
@@ -66,6 +66,6 @@ Network attempts observed: 0.</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td>TypeError: account.getDeviceIdentity(...).then is not a function</td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-device-fleet@1.20.9 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/dsh-observed/data/2026-12-29/dsh-device-fleet_1.20.9.json"><code>dsh-device-fleet_1.20.9.json</code></a></p></section>
+<p>Raw evidence: <a href="/dsh-observed/data/2026-12-30/dsh-device-fleet_1.20.9.json"><code>dsh-device-fleet_1.20.9.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT. · <a href="https://github.com/NimRTC/dsh-observed">GitHub</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">Trust</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">Reproducibility</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">Disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/ERRATA.md">Errata</a></p></footer>
 </body></html>

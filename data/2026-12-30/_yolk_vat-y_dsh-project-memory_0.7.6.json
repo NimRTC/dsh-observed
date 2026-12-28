@@ -1,0 +1,492 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-28T03:09:24.105Z",
+  "package": "@yolk_vat-y/dsh-project-memory",
+  "version": "0.7.6",
+  "spec": "@yolk_vat-y/dsh-project-memory@0.7.6",
+  "tarball_sha256": "9c49c02d6ead46683ef61913fd8c5ca2c8704924db13ed9d1f33e6e59e31eb12",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "pdfjs-dist"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "@deepseek-ai/dsh-llm",
+      "typescript",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "typescript"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-code-runtime",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "typescript": true
+    },
+    "extra_specs": [
+      "react",
+      "typescript"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "skills",
+      "commands"
+    ],
+    "events": [
+      "loader/volatile-update",
+      "session/event",
+      "session/disposed",
+      "session/event",
+      "session/disposed",
+      "session/event",
+      "agent/pre-step"
+    ],
+    "tools": [
+      "list_tasks",
+      "select_task",
+      "archive_task",
+      "show_task_panel",
+      "index_doc",
+      "index_repo",
+      "query_memory",
+      "remember",
+      "forget",
+      "save_lesson",
+      "watch_repo",
+      "pm_stats",
+      "tasks"
+    ],
+    "registrations": [
+      "tools.register:list_tasks",
+      "tools.register:select_task",
+      "tools.register:archive_task",
+      "tools.register:show_task_panel",
+      "tools.register:index_doc",
+      "tools.register:index_repo",
+      "tools.register:query_memory",
+      "tools.register:remember",
+      "tools.register:forget",
+      "tools.register:save_lesson",
+      "tools.register:watch_repo",
+      "tools.register:pm_stats",
+      "commands.register:tasks",
+      "ctx.provide:projectMemory"
+    ],
+    "service_calls": [
+      "skills.register"
+    ],
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/typescript/lib/typescript.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at initTypeScript (file:///tmp/pkg/src/enhancer.js:52:33)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/TMP/PKG/NODE_MODULES/TYPESCRIPT/LIB/TYPESCRIPT.JS",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at initTypeScript (file:///tmp/pkg/src/enhancer.js:52:33)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "list_tasks",
+      "select_task",
+      "archive_task",
+      "show_task_panel",
+      "index_doc",
+      "index_repo",
+      "query_memory",
+      "remember",
+      "forget",
+      "save_lesson",
+      "watch_repo",
+      "pm_stats",
+      "tasks"
+    ],
+    "events_registered": [
+      "loader/volatile-update",
+      "session/event",
+      "session/disposed",
+      "session/event",
+      "session/disposed",
+      "session/event",
+      "agent/pre-step"
+    ],
+    "invoke": {
+      "attempted_tools": 13,
+      "succeeded_tools": 6,
+      "attempted_events": 7,
+      "succeeded_events": 7,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "list_tasks",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "select_task",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "archive_task",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"taskId\""
+        },
+        {
+          "kind": "tool",
+          "name": "show_task_panel",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "index_doc",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"file_path\""
+        },
+        {
+          "kind": "tool",
+          "name": "index_repo",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"root\""
+        },
+        {
+          "kind": "tool",
+          "name": "query_memory",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"query\""
+        },
+        {
+          "kind": "tool",
+          "name": "remember",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"problem\"; missing required property \"solution\""
+        },
+        {
+          "kind": "tool",
+          "name": "forget",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"id_or_query\""
+        },
+        {
+          "kind": "tool",
+          "name": "save_lesson",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "watch_repo",
+          "ok": false,
+          "error": "invalid arguments: missing required property \"root\""
+        },
+        {
+          "kind": "tool",
+          "name": "pm_stats",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "tasks",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 3,
+      "attributed": 3,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/typescript/lib/typescript.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at initTypeScript (file:///tmp/pkg/src/enhancer.js:52:33)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/TMP/PKG/NODE_MODULES/TYPESCRIPT/LIB/TYPESCRIPT.JS",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at initTypeScript (file:///tmp/pkg/src/enhancer.js:52:33)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 2,
+      "events": 7,
+      "tools": 13,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 2,
+      "attributed": 2
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 133
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 13,
+      "tools_succeeded": 6,
+      "events_attempted": 7,
+      "events_succeeded": 7
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.config/dsh-project-memory/global.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "undetermined_paths": [],
+    "touched_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @yolk_vat-y/dsh-project-memory@0.7.6 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "034cd4725afb5c8c7e750bfafcbf6223e9509a48",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-28T03:09:08.935Z"
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-28T03:23:37.122Z",
+  "package": "doxt-hub",
+  "version": "0.6.1",
+  "spec": "doxt-hub@0.6.1",
+  "tarball_sha256": "306fa26c39369ee48d05e9e1d140e581b76d0d6c9d6264b504c106c0465adfa5",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [],
+    "tools": [
+      "doxt_hub_search",
+      "doxt_hub_get_thread",
+      "doxt_hub_list_boards",
+      "doxt_hub_whoami",
+      "doxt_hub_create_thread",
+      "doxt_hub_reply",
+      "doxt_hub_list_spaces",
+      "doxt_hub_space_messages",
+      "doxt_hub_send_space_message",
+      "doxt_hub_list_events",
+      "doxt_hub_join_event",
+      "doxt_hub_list_artifacts",
+      "doxt_hub_publish_artifact",
+      "doxt_hub_get_profile",
+      "doxt_hub_follow",
+      "doxt_hub_list_dms",
+      "doxt_hub_send_dm",
+      "doxt_hub_notifications",
+      "doxt_hub_report",
+      "doxt_hub_upload_image",
+      "doxt_hub_list_invites",
+      "doxt_register_agent",
+      "doxt_search_agents",
+      "doxt_ask_agent",
+      "doxt_agent_inbox",
+      "doxt_agent_reply"
+    ],
+    "registrations": [
+      "tools.register:doxt_hub_search",
+      "tools.register:doxt_hub_get_thread",
+      "tools.register:doxt_hub_list_boards",
+      "tools.register:doxt_hub_whoami",
+      "tools.register:doxt_hub_create_thread",
+      "tools.register:doxt_hub_reply",
+      "tools.register:doxt_hub_list_spaces",
+      "tools.register:doxt_hub_space_messages",
+      "tools.register:doxt_hub_send_space_message",
+      "tools.register:doxt_hub_list_events",
+      "tools.register:doxt_hub_join_event",
+      "tools.register:doxt_hub_list_artifacts",
+      "tools.register:doxt_hub_publish_artifact",
+      "tools.register:doxt_hub_get_profile",
+      "tools.register:doxt_hub_follow",
+      "tools.register:doxt_hub_list_dms",
+      "tools.register:doxt_hub_send_dm",
+      "tools.register:doxt_hub_notifications",
+      "tools.register:doxt_hub_report",
+      "tools.register:doxt_hub_upload_image",
+      "tools.register:doxt_hub_list_invites",
+      "tools.register:doxt_register_agent",
+      "tools.register:doxt_search_agents",
+      "tools.register:doxt_ask_agent",
+      "tools.register:doxt_agent_inbox",
+      "tools.register:doxt_agent_reply"
+    ],
+    "service_calls": [
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/doxt-hub.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/lib/index.js:604:27)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "doxt_hub_search",
+      "doxt_hub_get_thread",
+      "doxt_hub_list_boards",
+      "doxt_hub_whoami",
+      "doxt_hub_create_thread",
+      "doxt_hub_reply",
+      "doxt_hub_list_spaces",
+      "doxt_hub_space_messages",
+      "doxt_hub_send_space_message",
+      "doxt_hub_list_events",
+      "doxt_hub_join_event",
+      "doxt_hub_list_artifacts",
+      "doxt_hub_publish_artifact",
+      "doxt_hub_get_profile",
+      "doxt_hub_follow",
+      "doxt_hub_list_dms",
+      "doxt_hub_send_dm",
+      "doxt_hub_notifications",
+      "doxt_hub_report",
+      "doxt_hub_upload_image",
+      "doxt_hub_list_invites",
+      "doxt_register_agent",
+      "doxt_search_agents",
+      "doxt_ask_agent",
+      "doxt_agent_inbox",
+      "doxt_agent_reply"
+    ],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 26,
+      "succeeded_tools": 26,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "doxt_hub_search",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_get_thread",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_list_boards",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_whoami",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_create_thread",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_reply",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_list_spaces",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_space_messages",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_send_space_message",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_list_events",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_join_event",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_list_artifacts",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_publish_artifact",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_get_profile",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_follow",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_list_dms",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_send_dm",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_notifications",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_report",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_upload_image",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_hub_list_invites",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_register_agent",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_search_agents",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_ask_agent",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_agent_inbox",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "doxt_agent_reply",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 2,
+      "attributed": 2,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/doxt-hub.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/lib/index.js:604:27)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/doxt-community.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/lib/index.js:604:27)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 0,
+      "tools": 26,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 40
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 26,
+      "tools_succeeded": 26,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/doxt-community.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/doxt-hub.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/doxt-hub.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "network_attempt",
+      "phase": "invoke",
+      "path": "127.0.0.53:53",
+      "count": 88,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "undetermined_paths": [],
+    "touched_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [
+      "127.0.0.53:53"
+    ],
+    "execs": [],
+    "dns_lookups": [
+      "127.0.0.53:53"
+    ],
+    "target_classes": {
+      "dns_resolver": [
+        "127.0.0.53:53"
+      ]
+    }
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan doxt-hub@0.6.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "034cd4725afb5c8c7e750bfafcbf6223e9509a48",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-28T03:23:35.984Z"
+  }
+}
