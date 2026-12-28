@@ -140,6 +140,16 @@ jobs:
         with:
           branch: weekly/${{ env.DATE }}
           title: 'Weekly rescan ${{ env.DATE }} (top1000 two-stratum)'
+          # Only the artefacts this job produces. On 2026-12-28 this step died with
+          # "refusing to allow a GitHub App to create or update workflow" because the
+          # action refreshes the worktree from main, and main had moved on to a commit
+          # that edited this very workflow file while the scan was running -- the
+          # dataset diff then carried a workflows/ change the bot token may not push.
+          # A data PR has no business touching the workflow that produced it.
+          add-paths: |
+            data/
+            site/
+            allowlist.json
           body: |
             Automated Stage-3 weekly rescan for `data/${{ env.DATE }}/`.
 
