@@ -59,18 +59,22 @@ done
 # quote the same date the rows were written under (bug: PR said 2026-12-26, data 2026-12-29).
 printf '%s\n' "$DATE" > .weekly-date
 
-# Host pin (lib/host-lock.mjs). The host half of a scan is the @deepseek-ai/*
-# packages npm resolves from each plugin's declared range — a floating target. On
-# 2026-12-28 thirteen rows changed verdict between two scans of byte-identical
-# tarballs because a new 0.2.x host was published in between, and the same drift
-# hard-failed that night's repro gate (two scans, two hosts). Resolving once per
-# run and reusing it for the rescan AND the repro sample makes "same host" a fact
-# about the run instead of an assumption about the clock.
-HOST_LOCK="data/${DATE}/host-lock.jsonl"
+# Host release (lib/host-release.mjs). The host half of a scan is the @deepseek-ai/*
+# packages a plugin imports; left to npm it floats (2026-12-28: 13 rows changed verdict
+# between two scans of identical tarballs, and the same drift hard-failed the double-run
+# repro). One host per run, taken from a real @deepseek-ai/dsh release, written down
+# before the scan so no row can be judged against a different one.
+#
+# Why a release and not a per-package pin: the first attempt pinned each package to
+# whatever range some plugin asked for first, which made the host depend on scan order
+# and pushed the first asker's vintage onto everyone (judgeable 90.8% -> 83.0% on
+# 2026-12-28). A release has one answer for all 95 packages, and a plugin outside it
+# lands in its own cause, host_out_of_range, instead of being called undeclared.
+HOST_JSON="data/${DATE}/host.json"
+HOST_SPEC="${HOST_SPEC:-@deepseek-ai/dsh@latest}"
 mkdir -p "data/${DATE}"
-: > "$HOST_LOCK"
-export DSH_OBSERVED_HOST_LOCK="$PWD/$HOST_LOCK"
-echo "== host lock: $HOST_LOCK (empty at start; every @deepseek-ai/* spec pins on first use)"
+run node scripts/host-release.mjs --out "$HOST_JSON" --spec "$HOST_SPEC"
+export DSH_OBSERVED_HOST_MAP="$PWD/$HOST_JSON"
 
 # Snapshot tag comes from the catalog, so re-running the same catalog cannot look like a new selection.
 SNAPSHOT="$(node -e 'const c=require(process.argv[1]);process.stdout.write(String(c.updated||c.generated_at||"").slice(0,10))' "$CATALOG")"
@@ -101,11 +105,6 @@ fi
 
 # 3. scan every pinned spec
 run node scripts/batch.mjs --list "$SPECS" --out "$BATCH" --concurrency "$CONCURRENCY"
-
-# 3b. freeze the host the rows were measured against (before the dataset is built,
-#     so index.host can carry it). Kept even when a run pinned nothing: an empty
-#     record says "floating host" out loud instead of leaving the reader to guess.
-run node scripts/host-lock-to-json.mjs "$HOST_LOCK" "data/${DATE}/host.json" "dsh@0.2.x"
 
 # 4. the sample record travels with the data and must exist BEFORE derived views are built:
 #    the coverage index reads data/<date>/selection.json to report per-stratum rates

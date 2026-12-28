@@ -62,7 +62,7 @@ test('an import failure that is not a missing package is entry_import_failed', (
 });
 
 test('the cause list is closed', () => {
-  assert.deepEqual(NOT_COVERED_CAUSES, ['load_not_run', 'patch_only_bundle', 'undeclared_host_dep', 'missing_package', 'host_contract_mismatch', 'runtime_unsupported', 'platform_unsupported', 'entry_import_failed']);
+  assert.deepEqual(NOT_COVERED_CAUSES, ['load_not_run', 'patch_only_bundle', 'host_out_of_range', 'undeclared_host_dep', 'missing_package', 'host_contract_mismatch', 'runtime_unsupported', 'platform_unsupported', 'entry_import_failed']);
 });
 
 // The same cause covers three very different declaration stories, plus one scan gap.

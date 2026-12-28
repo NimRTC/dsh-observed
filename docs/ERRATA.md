@@ -23,7 +23,15 @@ Newest first. Every dataset-affecting correction gets an entry, including "no ch
 - Trigger: self-review of the 12-30 rescan (opened 2026-12-28, PR #7, not merged)
 - Before → After: per-row only — 12 rows `judgeable:false → true` (`@lukstei/dsh-session-handoff@0.3.0-rc.4.2` and `dsh-ppt-maker@2.3.0` went from `host_contract_mismatch` to `L0+L1+L2`), 1 row `true → false` (`dsh-web-search-zhipu@0.1.0`); `tarball_sha256` identical in every case. Pooled judgeable 90.8% → 91.9% is entirely this drift.
 - Reason: `host_profile` is the floating range `dsh@0.2.x`, and each scan process resolved `@deepseek-ai/*` from npm independently; a new 0.2.x host published between the two scans added/removed host exports. The same drift hard-failed the 2026-12-30 double-run repro (two hosts, half an hour apart) — the gate was right.
-- Follow-up: host is now pinned once per run (`lib/host-lock.mjs`, `data/<date>/host.json`, `index.host`, per-row `provenance.host_pin`, gate item 13). The 12-30 rescan was re-run on the pinned scanner; its dataset is the first one carrying a host digest, so the two are never compared as if they shared an environment.
+- Follow-up: host is now pinned once per run to a single `@deepseek-ai/dsh` **release** (`lib/host-release.mjs`, `data/<date>/host.json`, `index.host.host_version`, per-row `provenance.host_pin`, gate item 13). The 12-30 rescan was re-run on the pinned scanner; its dataset is the first one carrying a host digest, so the two are never compared as if they shared an environment.
+
+### 2026-12-28 — the first host pin was withdrawn before publication (never online)
+- Artifact: nothing published; scanner `lib/host-lock.mjs` (now only the hand-scan fallback)
+- Kind: retracted (internal run only)
+- Trigger: self-review of workflow run 52243966379
+- Before → After: that run measured `judgeable` 829/999 = 83.0% with `undeclared_host_dep` 109 and `host_contract_mismatch` 35, against 908/1000 = 90.8% / 44 / 11 on 2026-12-29. No dataset was published from it and no PR was opened on it.
+- Reason: the pin froze the *first* version any plugin asked for, so the host depended on scan order and a 0.2.x-era host was forced onto 0.4.x-era plugins; "host too old to have this export" was then booked as "plugin did not declare a host dependency". The label was ours, the behaviour was the pin's.
+- Follow-up: the pin now resolves one whole release (`lib/host-release.mjs`) and a plugin outside it is recorded as `host_out_of_range`, not `undeclared_host_dep`. The 83.0% figure is not a baseline for any week and must not be quoted as one.
 
 ### 2026-12-27 — Dataset 2026-12-27 top200 two-stratum supersedes 2026-12-26 as current board
 - Artifact: `data/2026-12-27/` (200 rows, subset `top200-two-stratum`), `data/2026-12-27/selection.json`, `data/2026-12-27/evidence-manifest.txt`, `data/2026-12-27/leaderboard.json`, `allowlist.json`, `site/`

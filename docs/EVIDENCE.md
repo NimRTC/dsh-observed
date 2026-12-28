@@ -180,11 +180,32 @@ between the 12-29 and 12-30 scans with `tarball_sha256` unchanged — `@lukstei/
 went from "no export named `SessionLogOffset`" (host_contract_mismatch) to loading `L0+L1+L2`, and
 `dsh-web-search-zhipu@0.1.0` moved the other way — because a new 0.2.x host was published in
 between. The same drift hard-failed that night's repro gate: two scans half an hour apart, two
-different hosts. Now `scripts/weekly.sh` opens one lock (`data/<date>/host-lock.jsonl`), the first
-scan process to need a host package resolves it once, and every later process — including the
-double-run repro — reuses that exact version. `index.host.digest` is sha256 over the sorted
-`name@version` lines, so two datasets sharing a digest were measured against the same host, and a
-row that flips between them is the plugin's business, not the calendar's.
+different hosts.
+
+From that, `scripts/weekly.sh` resolves **one host release** before any plugin is scanned
+(`node scripts/host-release.mjs --out data/<date>/host.json --spec @deepseek-ai/dsh@latest`) and
+exports it as `DSH_OBSERVED_HOST_MAP`; every scan process and the double-run repro read the same
+file. `index.host.host_version` names the release it came from (`@deepseek-ai/dsh@0.4.0-rc.1`),
+`index.host.packages` the exact version of each of its 90-odd `@deepseek-ai/*` packages, and
+`index.host.digest` is sha256 over the sorted `name@version` lines, so two datasets sharing a
+digest were measured against the same host, and a row that flips between them is the plugin's
+business, not the calendar's.
+
+**Why a release and not a per-package pin.** The first attempt (2026-12-28, `85a8f63`) let the
+first scan process that needed a package resolve it and froze that answer for everyone. It made the
+host stable and the repro pass, but it made the host depend on scan order, and it pushed the first
+asker's vintage onto every later plugin: `judgeable` fell 90.8% → 83.0% and
+`undeclared_host_dep` jumped 42 → 109, because plugins written against 0.4.x were being measured
+against a 0.2.x host and then blamed for not declaring it. A release has one answer for all its
+packages and no order. A plugin that declares a host range this release does not satisfy is not
+called undeclared — it gets its own cause, `host_out_of_range`, with `host_out_of_range:
+[{name, range, pinned}]` in `provenance.host_pin`.
+
+One deliberate leniency: when a declared range carries no prerelease tag, a prerelease host is
+compared by its release triple (`0.4.0-rc.1` as `0.4.0`). Under strict semver `^0.4.0` excludes
+the prerelease, and the only host installable today *is* a prerelease; judging on that rule would
+file plugins as out of range for a rule nobody meant to write. Ranges that do name a prerelease
+(`^0.4.0-rc.1`) are compared as written.
 
 Rows in `data/2026-12-25/` predate per-row provenance: they honestly omit `provenance`, and the board
 header says so instead of inventing a commit. Dataset `data/2026-12-26/` is the first fully

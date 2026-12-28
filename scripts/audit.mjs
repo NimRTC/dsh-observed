@@ -231,6 +231,10 @@ if ((index.date || '') >= hostPinEnforcedFrom) {
     const digest = crypto.createHash('sha256').update(sorted).digest('hex');
     check('host digest matches its package list', digest === h.digest, `${h.digest} vs ${digest}`);
     check('host pin names at least one package', Object.keys(h.packages).length > 0, `${Object.keys(h.packages).length} package(s)`);
+    // A pinned package map without the release it came from cannot be compared
+    // week over week ("same host" would mean "same 95 versions" with nothing to
+    // quote), so the release is part of the record, not decoration.
+    check('host pin names the release it came from', !!h.host_version, `host_version=${h.host_version ?? 'missing'}`);
   }
 } else {
   check('host pin not enforced (dataset predates 2026-12-30)', true, 'not enforced');
