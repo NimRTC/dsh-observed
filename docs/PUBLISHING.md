@@ -18,12 +18,16 @@ The gate. Nothing goes public until every line below is true. These are checkabl
 | 10 | No verdict language | grep the site for `safe|unsafe|trusted|malicious|recommend` before deploy |
 | 11 | Stratified sample reported per stratum | `leaderboard.json` has `by_stratum` when `data/<date>/selection.json` exists; if it is `null` while a stratified `specs-*.txt` produced the batch, stop the release |
 | 12 | No rank column, no composite | header page has no `#`/position column and no `score`/`rank`/`composite` field (`test/publishing-gate.test.mjs`, `test/leaderboard.test.mjs`) |
+| 13 | Host pinned and recorded | `index.host.digest` present and equal to the digest of `index.host.packages`; every row's `provenance.host_pin.packages` is a subset of it. `node scripts/audit.mjs --data <dir> --date <date>` enforces this from dataset 2026-12-30 |
 
 Items 1–5 are mechanical and belong in CI. Items 6–9 are human and belong in the release checklist.
 Item 10 is mechanical: treat a hit as a build failure, not a style nit. Item 11 exists because a
 stratified batch summarized with one pooled rate silently changes meaning whenever the mix changes.
 Item 12 is already enforced by the two named tests; it is listed here so a manual reviewer does not
-have to re-derive it.
+have to re-derive it. Item 13 is mechanical (item 6 of the audit) and exists because the host half of
+a scan used to float: on 2026-12-28 thirteen rows changed verdict on byte-identical tarballs when a
+new `0.2.x` host was published mid-week, which also hard-failed that night's double-run repro. A
+dataset without `index.host` cannot tell a plugin change from a host change, so it is not publishable.
 
 ## Release naming
 

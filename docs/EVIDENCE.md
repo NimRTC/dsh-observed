@@ -171,6 +171,20 @@ A row is only as strong as its environment record. Current state:
 | `--concurrency`, timeouts, batch flags | ✅ `provenance.options` (concurrency via `DSH_OBSERVED_CONCURRENCY` from `scripts/batch.mjs`) |
 | run start time, host CPU arch | ✅ `provenance.started_at` / `runtime.arch` (end time is `generated_at`) |
 | dataset manifest hash (list of rows + hashes) | ✅ `index.json evidence_manifest` + `evidence-manifest.txt` (per-file `evidence_sha256`) |
+| exact host builds (`@deepseek-ai/*` versions) | ✅ from `2026-12-30`: `index.host` + `data/<date>/host.json` (run digest, pinned package versions, requested ranges), per row `provenance.host_pin` |
+
+**Why the host pin exists.** `host_profile` only names a floating range (`dsh@0.2.x`). Until
+2026-12-30 every scan process resolved each `@deepseek-ai/*` package from npm on its own, so the
+host could change between two scans of the same tarball. Measured 2026-12-28: thirteen rows moved
+between the 12-29 and 12-30 scans with `tarball_sha256` unchanged — `@lukstei/dsh-session-handoff@0.3.0-rc.4.2`
+went from "no export named `SessionLogOffset`" (host_contract_mismatch) to loading `L0+L1+L2`, and
+`dsh-web-search-zhipu@0.1.0` moved the other way — because a new 0.2.x host was published in
+between. The same drift hard-failed that night's repro gate: two scans half an hour apart, two
+different hosts. Now `scripts/weekly.sh` opens one lock (`data/<date>/host-lock.jsonl`), the first
+scan process to need a host package resolves it once, and every later process — including the
+double-run repro — reuses that exact version. `index.host.digest` is sha256 over the sorted
+`name@version` lines, so two datasets sharing a digest were measured against the same host, and a
+row that flips between them is the plugin's business, not the calendar's.
 
 Rows in `data/2026-12-25/` predate per-row provenance: they honestly omit `provenance`, and the board
 header says so instead of inventing a commit. Dataset `data/2026-12-26/` is the first fully

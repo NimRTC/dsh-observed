@@ -217,6 +217,25 @@ if (byKind !== undefined && byKind !== null) {
   check('entry_import_failed_by_kind not enforced (dataset predates 2026-12-29)', true, 'not enforced');
 }
 
+// ---- 6c. Host pin -----------------------------------------------------------------
+// From 2026-12-30 every dataset must state which exact @deepseek-ai/* builds it was
+// measured against, and every row's evidence must agree with it. Without that, a
+// verdict that moves between weeks is unattributable: on 2026-12-28 thirteen rows
+// changed on byte-identical tarballs because the host floated under a 0.2.x range.
+const hostPinEnforcedFrom = '2026-12-30';
+if ((index.date || '') >= hostPinEnforcedFrom) {
+  const h = index.host;
+  check('host pin recorded', !!h && !!h.digest, h ? '' : 'index.host is missing');
+  if (h && h.packages) {
+    const sorted = Object.keys(h.packages).sort().map((k) => `${k}@${h.packages[k]}`).join('\n');
+    const digest = crypto.createHash('sha256').update(sorted).digest('hex');
+    check('host digest matches its package list', digest === h.digest, `${h.digest} vs ${digest}`);
+    check('host pin names at least one package', Object.keys(h.packages).length > 0, `${Object.keys(h.packages).length} package(s)`);
+  }
+} else {
+  check('host pin not enforced (dataset predates 2026-12-30)', true, 'not enforced');
+}
+
 // ---- 7. Manifest and per-row hashes ---------------------------------------------
 const manifest = index.evidence_manifest || {};
 if (Array.isArray(manifest.files)) {
@@ -269,6 +288,12 @@ for (const e of deep) {
   const kinds = new Set((ev.observations || []).map((o) => o.kind));
   const known = new Set(['file_read', 'network_attempt', 'exec', 'write', 'env']);
   for (const k of kinds) if (!known.has(k)) deepFails.push(`${e.file}: unknown observation kind ${k}`);
+  // A row may only claim host builds the run actually pinned.
+  if (index.host?.packages) {
+    for (const [hn, hv] of Object.entries(ev.provenance?.host_pin?.packages || {})) {
+      if (index.host.packages[hn] !== hv) deepFails.push(`${e.file}: host ${hn}@${hv} is not in the run host pin (${index.host.packages[hn] ?? 'absent'})`);
+    }
+  }
 }
 check(`deep row checks (${deepChecked} files)`, deepFails.length === 0, deepFails.slice(0, 8).join('; '));
 
