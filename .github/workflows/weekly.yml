@@ -142,13 +142,35 @@ jobs:
           title: 'Weekly rescan ${{ env.DATE }} (top1000 two-stratum)'
           body: |
             Automated Stage-3 weekly rescan for `data/${{ env.DATE }}/`.
-            Not published: merge only after the gate in docs/PUBLISHING.md passes
-            (all 12 items; spot-checks 6-9 by hand. Quote the subset and the date
-            for every rate; keep the stage label honest).
 
-            - Controls passed (scripts/weekly.sh refuses to scan otherwise)
-            - Double-run repro sample passed (data/${{ env.DATE }}/repro-report.json, ok=true on hard fields)
-            - Previous date auto-superseded at the index level (lib/lifecycle.mjs)
-            - Announce per docs/DISTRIBUTION.md only after merge
+            **Not published.** Merge only after every box below is ticked on this PR —
+            that is the whole of `docs/PUBLISHING.md` (13 items), and ticking is the
+            signature. If a box cannot be verified, the dataset does not ship.
+
+            Mechanical (CI ran these on this commit; a red X means the row is not true):
+            - [x] 1 Control fixtures passed (`scripts/weekly.sh` refuses to scan otherwise)
+            - [x] 2 Full test suite passed
+            - [x] 3 Every row has raw evidence in this date dir (`entries[].file`)
+            - [x] 4 Counts reconcile (total / judgeable / per stratum)
+            - [x] 5 Allowlist recomputes identically
+            - [x] 9a Double-run repro `ok=true` on hard fields (`data/${{ env.DATE }}/repro-report.json`)
+            - [x] 13 Host pinned: `index.host.digest` matches `data/${{ env.DATE }}/host.json`
+
+            Needs a human:
+            - [ ] 6 Spot-check 3–5 rows — run `node scripts/gate-check.mjs --data data --date ${{ env.DATE }}`,
+                  eyeball each row against its evidence file, paste the record block at the bottom
+            - [ ] 7 Scanner commit recorded in the dataset header (`index.scanner_commits`)
+            - [ ] 8 Disclaimer box present, verbatim, on every board page
+            - [ ] 9b `reproduce` runs on the documented stack (item 9's manual half)
+            - [ ] 10 No verdict language (`grep -E 'safe|unsafe|trusted|malicious|recommend' site/`)
+            - [ ] 11 Stratified sample reported per stratum (`by_stratum` is not null)
+            - [ ] 12 No rank column, no composite
+
+            ```
+            spot-check record (from scripts/gate-check.mjs):
+            <paste here>
+            ```
+
+            Announce per docs/DISTRIBUTION.md only after merge.
           commit-message: 'Weekly rescan ${{ env.DATE }}: top1000 two-stratum dataset'
           delete-branch: true

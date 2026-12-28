@@ -11,7 +11,7 @@ The gate. Nothing goes public until every line below is true. These are checkabl
 | 3 | Every row has raw evidence in the same date dir | `index.json` `entries[].file` all exist |
 | 4 | Counts reconcile | `total === entries.length`, `judgeable === count(entries[].judgeable)` |
 | 5 | Allowlist recomputes identically | `export allowlist` → diff against committed file |
-| 6 | Spot-check 3–5 rows by hand | open the JSON, confirm the claim on the page matches `observations[]` |
+| 6 | Spot-check 3–5 rows by hand | `node scripts/gate-check.mjs --data data --date <date>` prints a deterministic pack (a canary row, a network+dns row, a Not covered row, then a seeded sample): open each evidence file, confirm the header claim is what `observations[]` says, paste the record block into the PR |
 | 7 | Scanner commit recorded | dataset/board header names the commit |
 | 8 | Disclaimer present | `docs/LEADERBOARD.md` box, verbatim, on every board page |
 | 9 | Paths reproducible from the row | `reproduce` runs on the documented stack; first run of a new selection/scale, and every weekly run, is double-run: `repro sample` picks forced canary/network rows + an unjudgeable slice + a per-stratum proportional slice, the sample is re-scanned, and `repro compare` must show `ok=true` on hard fields (`tarball_sha256`, `judgeable`, `levels_reached`, canary, network classes). Byte-identical JSON is not required (`generated_at` moves); observations-count diffs are soft and reported in `data/<date>/repro-report.json`, never hidden |
