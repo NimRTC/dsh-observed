@@ -93,14 +93,25 @@ BATCH="/tmp/batch-${TAG}"
 # already has; changing the cohort is a deliberate act (RESELECT=1) and gets an
 # ERRATA entry, because it breaks every series in the boards at once.
 if [ "${RESELECT:-0}" != "1" ]; then
-  EXISTING_SPECS="$(ls -1t scripts/specs-top${TOTAL}-*.txt 2>/dev/null | head -1 || true)"
-  if [ -n "$EXISTING_SPECS" ]; then
-    TAG="$(basename "$EXISTING_SPECS" .txt)"; TAG="${TAG#specs-}"
-    SPECS="scripts/specs-${TAG}.txt"
-    META="scripts/select-${TAG}.json"
+  # The cohort lives with the dataset that measured it (data/<date>/selection.json), so a
+  # fresh CI checkout still finds it. A scripts/specs-*.txt file is not enough: those are
+  # written per run and not committed, so "reuse the newest file on disk" would quietly
+  # fall back to whatever happens to be in git.
+  PREV_DATE="$(ls -1d data/2???-??-?? 2>/dev/null | sort | tail -1 | xargs -r basename)"
+  if [ -n "$PREV_DATE" ] && [ -f "data/${PREV_DATE}/selection.json" ]; then
+    PREV_SPECS="/tmp/cohort-${PREV_DATE}.txt"
+    node -e '
+      const s = require(process.argv[1]);
+      const specs = s.specs || [];
+      if (!specs.length) { console.error("cohort has no specs"); process.exit(1); }
+      require("fs").writeFileSync(process.argv[2], specs.join("\n") + "\n");
+      console.error(`cohort from ${process.argv[1]}: ${specs.length} specs`);
+    ' "$PWD/data/${PREV_DATE}/selection.json" "$PREV_SPECS" || exit 3
+    TAG="top${TOTAL}-cohort-${PREV_DATE}"
+    SPECS="$PREV_SPECS"
+    META="data/${PREV_DATE}/selection.json"
     BATCH="/tmp/batch-${TAG}"
-    [ -f "$META" ] || { echo "selection metadata missing: $META" >&2; exit 3; }
-    echo "== cohort fixed to ${TAG} (${SPECS}); set RESELECT=1 for a new selection"
+    echo "== cohort fixed to data/${PREV_DATE}/selection.json (set RESELECT=1 to pick a new one, and add an ERRATA entry)"
   fi
 fi
 
@@ -135,6 +146,16 @@ if [ "$DRY_RUN" = "1" ]; then
   echo "[dry-run] cp $META data/${DATE}/selection.json"
 else
   cp "$META" "data/${DATE}/selection.json"
+  # Record that this week re-measured an existing cohort instead of selecting one, so a
+  # reader can tell two identical selection files apart from two similar-looking ones.
+  if [ -n "${PREV_DATE:-}" ] && [ "${RESELECT:-0}" != "1" ]; then
+    node -e '
+      const fs = require("fs"), p = process.argv[1];
+      const s = JSON.parse(fs.readFileSync(p, "utf8"));
+      s.reused_from = process.argv[2];
+      fs.writeFileSync(p, JSON.stringify(s, null, 2) + "\n");
+    ' "data/${DATE}/selection.json" "$PREV_DATE"
+  fi
 fi
 
 # 4b. point the previous date at its replacements (lib/lifecycle.mjs).

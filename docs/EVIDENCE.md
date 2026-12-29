@@ -253,8 +253,8 @@ retro-edited).
 
 ## Which rows a weekly number is actually about
 
-A weekly run re-measures a **fixed cohort**: the spec strings in the newest
-`scripts/specs-top1000-*.txt` (`RESELECT=1` is the only way to pick a new one, and that
+A weekly run re-measures a **fixed cohort**: the spec strings recorded in the previous dataset's
+`data/<date>/selection.json` (`RESELECT=1` is the only way to pick a new one, and that
 gets an ERRATA entry because it breaks every series at once). Before 2026-12-30 the
 selection was re-derived from a fresh catalog on every run, and the effect was not
 subtle: two runs of the same commit on the same host (`52299730445`, `52429820449`)

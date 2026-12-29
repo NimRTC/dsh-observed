@@ -19,7 +19,7 @@ The gate. Nothing goes public until every line below is true. These are checkabl
 | 11 | Stratified sample reported per stratum | `leaderboard.json` has `by_stratum` when `data/<date>/selection.json` exists; if it is `null` while a stratified `specs-*.txt` produced the batch, stop the release |
 | 12 | No rank column, no composite | header page has no `#`/position column and no `score`/`rank`/`composite` field (`test/publishing-gate.test.mjs`, `test/leaderboard.test.mjs`) |
 | 13 | Host pinned and recorded | `index.host.host_version` names the release (`@deepseek-ai/dsh@x.y.z`), `index.host.digest` is present and equal to the digest of `index.host.packages`, and every row's `provenance.host_pin.packages` is a subset of it. `node scripts/audit.mjs --data <dir> --date <date>` enforces this from dataset 2026-12-30 |
-| 14 | Cohort unchanged, churn stated | the run reused the newest `scripts/specs-top1000-*.txt` (no silent re-selection), and `index.churn` reconciles (`common + added === total`, `common + removed === previous_total`) with `judgeable_rate_on_common` computed over that overlap. Enforced by `scripts/audit.mjs` from dataset 2026-12-30 |
+| 14 | Cohort unchanged, churn stated | the run reused the previous dataset's `selection.json` cohort (no silent re-selection; `data/<date>/selection.json` carries `reused_from` when it did), and `index.churn` reconciles (`common + added === total`, `common + removed === previous_total`) with `judgeable_rate_on_common` computed over that overlap. Enforced by `scripts/audit.mjs` from dataset 2026-12-30 |
 
 Items 1–5 are mechanical and belong in CI. Items 6–9 are human and belong in the release checklist.
 Item 10 is mechanical: treat a hit as a build failure, not a style nit. Item 11 exists because a
@@ -38,12 +38,14 @@ plugin that declares a host range the pinned release does not satisfy is recorde
 `host_out_of_range`, not as `undeclared_host_dep`.
 
 A publishable dataset also has to be about the same rows as last week's. The selection is a
-fixed cohort (newest `scripts/specs-top1000-*.txt`; `RESELECT=1` starts a new one and needs an
-ERRATA entry). Two runs of the same commit had already produced 912 and 899 judgeable out of
-1000 purely because 129 specs had been re-picked at newer versions — on the 871 common specs
-the verdicts were identical. So `index.json` carries `churn`, and the number quoted for
-week-over-week movement is `churn.judgeable_rate_on_common`, not the pooled rate. Item 14
-below checks it.
+fixed cohort, read from the previous dataset's `data/<date>/selection.json` (not from a
+`scripts/specs-*.txt` on disk — those are written per run and not committed, so a fresh
+checkout would silently fall back to whatever happens to be in git). `RESELECT=1` starts a new
+cohort and needs an ERRATA entry. Two runs of the same commit had already produced 912 and 899
+judgeable out of 1000 purely because 129 specs had been re-picked at newer versions — on the
+871 common specs the verdicts were identical. So `index.json` carries `churn`, and the number
+quoted for week-over-week movement is `churn.judgeable_rate_on_common`, not the pooled rate.
+Item 14 below checks it.
 
 ## Release naming
 
