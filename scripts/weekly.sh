@@ -43,7 +43,7 @@ run() {
 # subset. With --next-free-date (what the scheduled workflow uses) the date advances to
 # the next day that is free, and says so out loud; a hand run without the flag stops.
 while [ -f "data/${DATE}/index.json" ]; do
-  EXISTING="$(node -e 'const j=require(process.argv[1]);process.stdout.write(`${j.subset||"unknown subset"}, ${(j.entries||[]).length} rows`)' "data/${DATE}/index.json" 2>/dev/null || echo 'subset not readable without node')"
+  EXISTING="$(node -e 'const j=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));process.stdout.write(`${j.subset||"unknown subset"}, ${(j.entries||[]).length} rows`)' "data/${DATE}/index.json" 2>/dev/null || echo 'subset not readable without node')"
   if [ "$NEXT_FREE" = "1" ]; then
     NEXT="$(date -u -d "${DATE} +1 day" +%F)"
     echo "== data/${DATE}/ is occupied ($EXISTING); moving this run to ${NEXT}. The dataset date is the cycle the rows were written, not a promise about the calendar."
@@ -194,7 +194,7 @@ if [ "$DRY_RUN" = "1" ]; then
   echo "[dry-run] node bin/dsh-observed.mjs dataset build --batch $BATCH --out data --date $DATE --subset ${TOTAL}-two-stratum  (after repro, to apply withheld claims)"
 else
   node bin/dsh-observed.mjs dataset build --batch "$BATCH" --out data --date "$DATE" --subset "${TOTAL}-two-stratum"
-  node -e 'const i=require(process.argv[1]);const w=i.claims_withheld||{count:0,specs:[]};console.log(`== claims withheld: ${w.count}${w.count?` (${w.specs.join(", ")})`:""}`)' "data/${DATE}/index.json"
+  node -e 'const i=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));const w=i.claims_withheld||{count:0,specs:[]};console.log(`== claims withheld: ${w.count}${w.count?` (${w.specs.join(", ")})`:""}`)' "data/${DATE}/index.json" || echo "== claims withheld: not readable (informational only)"
 fi
 
 # 5. derived views
