@@ -317,6 +317,10 @@ couple of days" the thing to do is open an issue from that page — so this is n
 not a waiting game. The page is served by `dshai-org/dshai.org` (issues enabled, 0 open).
 There is **no email address** on the site.
 
+**Filed 2026-12-29:** <https://github.com/dshai-org/dshai.org/issues/1> — asks which filter the
+repo fails (stars, downloads, a required `dsh` field shape, allowlist) rather than asking to be
+excepted, and offers to change `dsh.bundle.patch` if that is the shape they cannot read.
+
 **plugin.dshx.dev** (the dshx.dev plugin directory) lists a repo when **any** of these holds:
 `package.json` declares `dsh.bundle` / `dsh.plugin` / `dsh.profile`, the README carries a runnable
 `dsh plugin` install line, or it is a monorepo sub-package. We satisfy the first two. Its own page
