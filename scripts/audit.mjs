@@ -266,7 +266,8 @@ if (byKind !== undefined && byKind !== null) {
   for (const e of eif) if (e.import_error_kind) recomputed[e.import_error_kind] = (recomputed[e.import_error_kind] || 0) + 1;
   check('every entry_import_failed row carries import_error_kind', eif.every((e) => !!e.import_error_kind), `${eif.filter((e) => !e.import_error_kind).length} without kind`);
   check('entry_import_failed_by_kind matches rows', Object.keys(recomputed).every((k) => (byKind[k] || 0) === recomputed[k]) && Object.keys(byKind).every((k) => (recomputed[k] || 0) === byKind[k]), `summary=${JSON.stringify(byKind)} rows=${JSON.stringify(recomputed)}`);
-  check('import_error_kind only on entry_import_failed rows', entries.every((e) => !e.import_error_kind || e.not_covered_cause === 'entry_import_failed'));
+  const strayKind = entries.filter((e) => e.import_error_kind && e.not_covered_cause !== 'entry_import_failed');
+  check('import_error_kind only on entry_import_failed rows', strayKind.length === 0, strayKind.slice(0, 5).map((e) => `${e.spec}(${e.not_covered_cause})`).join(', '));
 } else {
   check('entry_import_failed_by_kind not enforced (dataset predates 2026-12-29)', true, 'not enforced');
 }
