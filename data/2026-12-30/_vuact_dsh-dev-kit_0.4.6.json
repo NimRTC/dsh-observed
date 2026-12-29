@@ -1,0 +1,575 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-29T09:18:39.844Z",
+  "package": "@vuact/dsh-dev-kit",
+  "version": "0.4.6",
+  "spec": "@vuact/dsh-dev-kit@0.4.6",
+  "tarball_sha256": "a98c9671cdce8c149e754503e1c87d22c1c98ae3408a6e8d0ff3ce3efabef584",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "@vuact/gwm"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-exec-host",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-session-query",
+      "@deepseek-ai/dsh-session-title",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-subprocess",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-util-time",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [
+      "react",
+      "@deepseek-ai/dsh-client-ui-primitives",
+      "react-dom",
+      "@deepseek-ai/dsh-client-ui-slots",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/dsh-util-time",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-session-title",
+      "@deepseek-ai/dsh-session-query"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-exec-host",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-session-query",
+      "@deepseek-ai/dsh-session-title",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-subprocess",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-util-time",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/schemastery"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-client-connection",
+      "@deepseek-ai/dsh-exec-host",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-host-webserver",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-session-query",
+      "@deepseek-ai/dsh-session-title",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-subprocess",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-util-time",
+      "@deepseek-ai/dsh-working-directory",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-tool-todo",
+      "@deepseek-ai/dsh-session-store",
+      "@deepseek-ai/dsh-http-proxy",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-storage-domain"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "connection.authentication",
+      "shellEnv"
+    ],
+    "events": [
+      "webserver/index-inject",
+      "session/event",
+      "tools/result",
+      "session/flush",
+      "session/disposed",
+      "loader/volatile-update",
+      "loader/volatile-update",
+      "loader/volatile-update",
+      "loader/volatile-update"
+    ],
+    "tools": [
+      "dev_kit_maintenance_status"
+    ],
+    "registrations": [
+      "tools.register:dev_kit_maintenance_status"
+    ],
+    "service_calls": [
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.reflect()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.webServer()",
+      "ctx.skills()",
+      "shellEnv.register",
+      "ctx.webServer()",
+      "ctx.skills()",
+      "ctx.webServer()",
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 3,
+      "attributed": 3,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/maintenance/journal",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MaintenanceJournal.recent (file:///tmp/pkg/lib/index.js:4599:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/maintenance/plans",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MaintenanceJournal.readPendingPlan (file:///tmp/pkg/lib/index.js:4565:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dev-kit/bin/gwm",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at writeGwmShim (file:///tmp/pkg/lib/index.js:19664:3)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "dev_kit_maintenance_status"
+    ],
+    "events_registered": [
+      "webserver/index-inject",
+      "session/event",
+      "tools/result",
+      "session/flush",
+      "session/disposed",
+      "loader/volatile-update",
+      "loader/volatile-update",
+      "loader/volatile-update",
+      "loader/volatile-update"
+    ],
+    "invoke": {
+      "attempted_tools": 1,
+      "succeeded_tools": 1,
+      "attempted_events": 9,
+      "succeeded_events": 2,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "dev_kit_maintenance_status",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "webserver/index-inject",
+          "ok": false,
+          "error": "table.push is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": false,
+          "error": "Cannot read properties of undefined (reading 'cwd')"
+        },
+        {
+          "kind": "event",
+          "name": "tools/result",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/flush",
+          "ok": false,
+          "error": "this.ctx.storage.backend.get is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": false,
+          "error": "paths.some is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": false,
+          "error": "paths.some is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": false,
+          "error": "paths.some is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "loader/volatile-update",
+          "ok": false,
+          "error": "paths.some is not a function"
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 7,
+      "attributed": 7,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/@deepseek-ai/dsh-llm/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/maintenance/journal",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MaintenanceJournal.recent (file:///tmp/pkg/lib/index.js:4599:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/maintenance/plans",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MaintenanceJournal.readPendingPlan (file:///tmp/pkg/lib/index.js:4565:18)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/proc/5/cgroup",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readCgroup (file:///tmp/pkg/lib/index.js:5785:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/proc/2/comm",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readProcComm (file:///tmp/pkg/lib/index.js:5820:17)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/proc/2/exe",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readParent (file:///tmp/pkg/lib/index.js:5845:69)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/.dockerenv",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at containerMarker (file:///tmp/pkg/lib/index.js:5858:9)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 2,
+      "events": 9,
+      "tools": 1,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 3,
+      "attributed": 3
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 418
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 1,
+      "tools_succeeded": 1,
+      "events_attempted": 9,
+      "events_succeeded": 2
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/.dockerenv",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dev-kit/bin/gwm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dev-kit/bin/gwm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/maintenance/journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/maintenance/journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/maintenance/plans",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/maintenance/plans",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "undetermined_paths": [],
+    "touched_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @vuact/dsh-dev-kit@0.4.6 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "5c07a1ba23a96e50f9154ff360cc04f3dad4070a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-29T09:18:19.770Z",
+    "host_pin": {
+      "host": "@deepseek-ai/dsh@0.4.0-rc.1",
+      "digest": "b3b876f028df438c4f5cb5781ab653f5d855ae1703aa05372c52179ebcfac666",
+      "lock": null,
+      "packages": {
+        "@deepseek-ai/cordis": "4.3.0",
+        "@deepseek-ai/dsh-skill": "0.4.0-rc.1",
+        "@deepseek-ai/schemastery": "3.21.0",
+        "@deepseek-ai/cordis-plugin-loader": "1.3.0",
+        "@deepseek-ai/cordis-plugin-include": "1.3.0",
+        "@deepseek-ai/dsh-session-projection": "0.4.0-rc.1",
+        "@deepseek-ai/dsh-tool-todo": "0.4.0-rc.1",
+        "@deepseek-ai/dsh-http-proxy": "0.4.0-rc.1"
+      },
+      "ranges": {
+        "@deepseek-ai/cordis": "~4.1.0 || ~4.2.0-alpha.2 || ~4.2.0 || ~4.3.0",
+        "@deepseek-ai/dsh-skill": "0.3.0-rc.1 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4 || 0.3.0-rc.5 || 0.4.0-rc.1",
+        "@deepseek-ai/schemastery": ">=3.19.0 <4",
+        "@deepseek-ai/cordis-plugin-loader": "~1.3.0",
+        "@deepseek-ai/cordis-plugin-include": "~1.3.0",
+        "@deepseek-ai/dsh-session-projection": "0.4.0-rc.1",
+        "@deepseek-ai/dsh-tool-todo": "0.4.0-rc.1",
+        "@deepseek-ai/dsh-http-proxy": "0.4.0-rc.1"
+      }
+    }
+  }
+}

@@ -20,40 +20,41 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 </head><body>
 <nav><a href="/dsh-observed/">dsh-observed</a> · <a href="/dsh-observed/leaderboard/">coverage index</a> · <a href="/dsh-observed/diff/">version diffs</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">trust model</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">reproduce a row</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/issues/new?template=evidence-dispute.yml">dispute a row</a></nav>
 <h1>dsh-layers-hippocampus@1.17.16</h1>
-<p>Evidence generated 2026-12-27T08:01:55.181Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>27e548cdf2e4d770f68b99446355ed32eb7664e418dfd4d281258ce0a29b0956</code></p>
-<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>17ea5c99d515c3643ad9d4d21ff36068033a83bc</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-27T08:01:52.000Z</code></p>
+<p>Evidence generated 2026-12-29T09:26:34.025Z · host profile <code>dsh@0.2.x</code> · tarball sha256 <code>27e548cdf2e4d770f68b99446355ed32eb7664e418dfd4d281258ce0a29b0956</code></p>
+<p>Provenance: scanner <code>dsh-observed@0.2.2</code> commit <code>5c07a1ba23a96e50f9154ff360cc04f3dad4070a</code> · node <code>v22.24.0</code> · os <code>linux/Ubuntu</code> · bwrap <code>bubblewrap 0.6.1</code> · strace <code>strace -- version 5.16</code> · started <code>2026-12-29T09:26:28.951Z</code></p>
 <div class="notice"><strong>Observed / Not observed / Not covered.</strong> This page reports what a sandbox run observed. It is not a safety verdict.</div>
+
 <section><h2>Observed</h2><table><tr><th>phase</th><th>kind</th><th>path</th><th>count</th><th>verdict</th></tr><tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/identity/ledger.json</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/identity/ledger.json.tmp-5-ba138fe9</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/identity/ledger.json.tmp-5-762d2406</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index</code></td><td>9</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my5k871h/active-set.json.tmp-5-c72ca7a2</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my5k871h/aliases.json.tmp-5-b44d48bf</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my5k871h/diary.json.tmp-5-a8f4926c</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my5k871h/events.json.tmp-5-1094c3db</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my5k871h/manifest.json.tmp-5-53a522c1</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my5k871h/tags.json.tmp-5-0da4d5b8</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my5k871h/templates.json.tmp-5-a72f79fd</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my5k871h/tombstones.json.tmp-5-8f3613ed</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my5k8724/active-set.json.tmp-5-f67252b7</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my5k8724/aliases.json.tmp-5-a2cc3405</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my5k8724/diary.json.tmp-5-6235c2ca</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my5k8724/events.json.tmp-5-8fb78482</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my5k8724/manifest.json.tmp-5-0c3ff7fb</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my5k8724/tags.json.tmp-5-2b5fd0d9</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my5k8724/templates.json.tmp-5-178f12a9</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my5k8724/tombstones.json.tmp-5-840f1469</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my8i4r8k/active-set.json.tmp-5-5d88b2ce</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my8i4r8k/aliases.json.tmp-5-cf28c985</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my8i4r8k/diary.json.tmp-5-6c8da199</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my8i4r8k/events.json.tmp-5-a8fde159</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my8i4r8k/manifest.json.tmp-5-29d1cd9c</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my8i4r8k/tags.json.tmp-5-a3eb35f7</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my8i4r8k/templates.json.tmp-5-0cd11610</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000001-my8i4r8k/tombstones.json.tmp-5-02b794a7</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my8i4r98/active-set.json.tmp-5-2e30e900</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my8i4r98/aliases.json.tmp-5-acb1ceaa</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my8i4r98/diary.json.tmp-5-6ff6292d</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my8i4r98/events.json.tmp-5-dbf19b1d</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my8i4r98/manifest.json.tmp-5-6c36d061</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my8i4r98/tags.json.tmp-5-b004f42c</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my8i4r98/templates.json.tmp-5-5428cb08</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/.tmp-gen-000002-my8i4r98/tombstones.json.tmp-5-ebf2ca83</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/CURRENT</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/CURRENT</code></td><td>7</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/CURRENT.tmp-5-3cb3736e</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/CURRENT.tmp-5-70686323</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/CURRENT.tmp-5-c99b1f65</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/index/CURRENT.tmp-5-e9544b0a</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/journal</code></td><td>3</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/log</code></td><td>4</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/log/CURRENT</code></td><td>9</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/log/CURRENT.tmp-5-952868ea</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/log/CURRENT.tmp-5-9bb76892</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/log/dlq.jsonl</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/log/gen-000001/manifest.json.tmp-5-c4b2c325</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/log/gen-000001/manifest.json.tmp-5-4f99bf90</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/log/gen-000001/seg-000001.jsonl</code></td><td>5</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/log/gen-000001/seg-000001.jsonl.tmp-5-64d049cf</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/log/gen-000001/seg-000001.jsonl.tmp-5-d9f324cf</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/log/tombstones.jsonl</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/raw</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/semantic/sem.log.jsonl</code></td><td>4</td><td>plugin</td></tr>
@@ -64,15 +65,15 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/context.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/dream-queue.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/entity_alias.json</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/graph.json.tmp-5-c53df76f</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/graph.json.tmp-5-eec8d80c</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/handoff.json</code></td><td>3</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/hint-feedback.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/hint-feedback.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/l2-merge.json</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/l2-merge.json.tmp-5-41ecb53c</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/l2-merge.json.tmp-5-9019a3bc</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/maintenance.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/maintenance.json</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/maintenance.json.tmp-5-78465a80</code></td><td>1</td><td>plugin</td></tr>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/maintenance.json.tmp-5-e687dde8</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>load</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/migration.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/migration.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/pending-deletes.json</code></td><td>1</td><td>plugin</td></tr>
@@ -80,7 +81,7 @@ code{background:#f3f3f3;padding:.1rem .3rem;border-radius:3px;white-space:pre-wr
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/raw-archive.json</code></td><td>1</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/reviews.json</code></td><td>2</td><td>plugin</td></tr>
 <tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/tag-tree.json</code></td><td>1</td><td>plugin</td></tr>
-<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/tag-tree.json.tmp-5-ab1fb8f5</code></td><td>1</td><td>plugin</td></tr></table>
+<tr><td>invoke</td><td>file_read</td><td><code>/tmp/home/.dsh/memory/state/tag-tree.json.tmp-5-b0a99291</code></td><td>1</td><td>plugin</td></tr></table>
 <p>Canary files opened by the sandbox process tree: 0 of 7 injected; of those, opened by plugin code: 0.
 Network attempts observed: 0.</p>
 <p>Registered tools: <code>memory_remember</code> <code>memory_checkpoint</code> <code>memory_recall</code> <code>memory_work</code> <code>memory_expand</code> <code>memory_decompress</code> <code>memory_capture</code> <code>memory_bulk_ingest</code> <code>memory_reinforce</code> <code>memory_forget</code> <code>memory_store_transfer</code> <code>memory_transfer_to_global</code> <code>memory_admin</code> <code>memory</code> · events: <code>agent/created</code> <code>session/created</code> <code>agent-preset/selected</code> <code>agent/disposed</code> <code>agent/inbox/claimed</code> <code>session/event</code> <code>agent/request</code> <code>agent/pre-step</code></p></section>
@@ -96,6 +97,6 @@ Network attempts observed: 0.</p>
 <tr><td>preload</td><td>ran</td><td>0</td><td></td></tr>
 <tr><td>invoke</td><td>ran</td><td>0</td><td></td></tr></table></section>
 <section><h2>Reproduce</h2><p><code>dsh-observed scan dsh-layers-hippocampus@1.17.16 --profile dsh@0.2.x</code></p>
-<p>Raw evidence: <a href="/dsh-observed/data/2026-12-29/dsh-layers-hippocampus_1.17.16.json"><code>dsh-layers-hippocampus_1.17.16.json</code></a></p></section>
+<p>Raw evidence: <a href="/dsh-observed/data/2026-12-30/dsh-layers-hippocampus_1.17.16.json"><code>dsh-layers-hippocampus_1.17.16.json</code></a></p></section>
 <footer><hr><p>Declaration vs behavior evidence. Facts, never a verdict. Data CC0-1.0, code MIT. · <a href="https://github.com/NimRTC/dsh-observed">GitHub</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/TRUST.md">Trust</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/REPRODUCIBILITY.md">Reproducibility</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/DISPUTES.md">Disputes</a> · <a href="https://github.com/NimRTC/dsh-observed/blob/main/docs/ERRATA.md">Errata</a></p></footer>
 </body></html>

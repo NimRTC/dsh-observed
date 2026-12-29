@@ -1,0 +1,1005 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-29T09:56:36.635Z",
+  "package": "@shiqyka/dsh-ssh-workspace",
+  "version": "0.4.9",
+  "spec": "@shiqyka/dsh-ssh-workspace@0.4.9",
+  "tarball_sha256": "7252c3fc8c57a8e54123af44604d8181041a191e60f60d25f4b0a65e3ab5fcb4",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "ssh2"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "discovered": [
+      "react",
+      "@shiqyka/dsh-ssh-workspace",
+      "react-dom",
+      "empty"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-tools"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-error",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-session-data",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence",
+      "@deepseek-ai/dsh-timeout"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "@shiqyka/dsh-ssh-workspace": true,
+      "react-dom": true,
+      "empty": true
+    },
+    "extra_specs": [
+      "react",
+      "@shiqyka/dsh-ssh-workspace",
+      "react-dom",
+      "empty"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "fs",
+      "skills",
+      "sessionProjections",
+      "sandbox",
+      "fs",
+      "workspaceFiles",
+      "shell",
+      "subprocess",
+      "ptcRuntime",
+      "subprocess",
+      "terminalController",
+      "workingDirectory",
+      "fs",
+      "workspaceRegistry",
+      "fs",
+      "webServer"
+    ],
+    "events": [
+      "session/created",
+      "session/event",
+      "domain/changed"
+    ],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [
+      "ctx.sessions()",
+      "tools.include",
+      "skills.registerProvider",
+      "systemPrompt.getContextOrder",
+      "systemPrompt.context",
+      "workspaceRegistry.list",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register"
+    ],
+    "preload_attribution": {
+      "actions": 53,
+      "attributed": 53,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/agent.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/keyParser.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/asn1/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/asn1/lib/ber/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/bcrypt-pbkdf/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/tweetnacl/nacl-fast.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/crypto.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/utils.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/crypto/poly1305.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/cpu-features/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/http-agents.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/SFTP.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/node-fs-compat.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/client.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/Protocol.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/kex.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/zlib.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/handlers.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [],
+    "events_registered": [
+      "session/created",
+      "session/event",
+      "domain/changed"
+    ],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 3,
+      "succeeded_events": 3,
+      "details": [
+        {
+          "kind": "event",
+          "name": "session/created",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "domain/changed",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 53,
+      "attributed": 53,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/agent.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/keyParser.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/asn1/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/asn1/lib/ber/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/bcrypt-pbkdf/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/tweetnacl/nacl-fast.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/crypto.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/utils.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/crypto/poly1305.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/constants.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/cpu-features/lib/index.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/http-agents.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/SFTP.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/node-fs-compat.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/client.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/Protocol.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/kex.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/zlib.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/handlers.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 53,
+    "attributed": 53,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/ssh2/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/ssh2/lib/agent.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/keyParser.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/asn1/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/asn1/lib/ber/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/bcrypt-pbkdf/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/tweetnacl/nacl-fast.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/crypto.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/utils.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/crypto/poly1305.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/constants.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/cpu-features/lib/index.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/ssh2/lib/http-agents.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/SFTP.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/node-fs-compat.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/ssh2/lib/client.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/Protocol.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/kex.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/zlib.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/node_modules/ssh2/lib/protocol/handlers.js",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at requirePeer (file:///tmp/pkg/lib/core/peers.js:58:20)",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 16,
+      "events": 3,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 53,
+      "attributed": 53,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 53,
+      "attributed": 53
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 482
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 53,
+      "attributed": 53
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 3,
+      "events_succeeded": 3
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh-commands.1.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh-commands.1.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh-commands.2.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh-commands.2.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh-commands.3.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh-commands.3.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh-commands.index.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh-commands.index.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh-commands.index.json.tmp-39805a39207b",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh-commands.index.json.tmp-9d0946d64ea9",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh-commands.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh-commands.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh-commands.jsonl.lock",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh-commands.jsonl.lock",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh.json.lock",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/dsh-ssh.json.lock",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/operations",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/dsh-ssh-workspace/operations",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "undetermined_paths": [],
+    "touched_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan @shiqyka/dsh-ssh-workspace@0.4.9 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "5c07a1ba23a96e50f9154ff360cc04f3dad4070a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-29T09:55:10.445Z",
+    "host_pin": {
+      "host": "@deepseek-ai/dsh@0.4.0-rc.1",
+      "digest": "b3b876f028df438c4f5cb5781ab653f5d855ae1703aa05372c52179ebcfac666",
+      "lock": null,
+      "packages": {
+        "@deepseek-ai/cordis": "4.3.0",
+        "@deepseek-ai/cordis-plugin-loader": "1.3.0",
+        "@deepseek-ai/cordis-plugin-include": "1.3.0",
+        "@deepseek-ai/dsh-session-projection": "0.4.0-rc.1"
+      },
+      "ranges": {
+        "@deepseek-ai/cordis": "*",
+        "@deepseek-ai/cordis-plugin-loader": "~1.3.0",
+        "@deepseek-ai/cordis-plugin-include": "~1.3.0",
+        "@deepseek-ai/dsh-session-projection": "0.4.0-rc.1"
+      }
+    }
+  }
+}

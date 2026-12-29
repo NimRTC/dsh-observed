@@ -1,0 +1,732 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-29T09:22:17.408Z",
+  "package": "quotemem",
+  "version": "0.7.1",
+  "spec": "quotemem@0.7.1",
+  "tarball_sha256": "d71134ce47565e9875cd78d36eabac6c3f574ca2c2e4650bafc2ded35a9babc3",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/schemastery"
+    ],
+    "discovered": [],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/schemastery"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/schemastery",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-invariants"
+    ],
+    "host_installed": true,
+    "extra_results": {},
+    "extra_specs": []
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": false,
+    "completed": false,
+    "injects": [],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 31,
+      "attributed": 31,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/integrations/core/entry.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/release.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/release.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/autostart.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/autostart.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/schedule.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/schedule.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/lock.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/lock.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/files.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/files.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/proc.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/proc.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/lifecycle.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/lifecycle.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/folders.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/folders.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/format.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/format.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/config.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": false,
+    "completed": false,
+    "tools_registered": [],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 31,
+      "attributed": 31,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/integrations/core/entry.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/release.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/release.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/autostart.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/autostart.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/schedule.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/schedule.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/lock.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/lock.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/files.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/files.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/proc.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/proc.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/lifecycle.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/lifecycle.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/folders.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/folders.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/format.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/format.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "file:///tmp/pkg/integrations/core/config.mjs",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 31,
+    "attributed": 31,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/integrations/core/entry.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/release.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/release.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/autostart.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/autostart.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/schedule.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/schedule.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/lock.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/lock.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/files.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/files.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/proc.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/proc.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/lifecycle.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/lifecycle.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/folders.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/folders.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/format.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/format.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      },
+      {
+        "kind": "file_read",
+        "detail": "file:///tmp/pkg/integrations/core/config.mjs",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at Object.<anonymous> (/tmp/pkg/integrations/dsh/index.cjs:15:12)",
+        "loader": true
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": false,
+      "import_ok": true,
+      "apply_found": false,
+      "injects": 0,
+      "events": 0,
+      "tools": 0,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 31,
+      "attributed": 31,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 31,
+      "attributed": 31
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 212
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": false,
+      "completed": false
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 31,
+      "attributed": 31
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": false,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "undetermined_paths": [],
+    "touched_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan quotemem@0.7.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "5c07a1ba23a96e50f9154ff360cc04f3dad4070a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-29T09:22:11.968Z",
+    "host_pin": {
+      "host": "@deepseek-ai/dsh@0.4.0-rc.1",
+      "digest": "b3b876f028df438c4f5cb5781ab653f5d855ae1703aa05372c52179ebcfac666",
+      "lock": null,
+      "packages": {
+        "@deepseek-ai/schemastery": "3.21.0",
+        "@deepseek-ai/cordis": "4.3.0",
+        "@deepseek-ai/cordis-plugin-loader": "1.3.0",
+        "@deepseek-ai/cordis-plugin-include": "1.3.0"
+      },
+      "ranges": {
+        "@deepseek-ai/schemastery": ">=3.18.1",
+        "@deepseek-ai/cordis": "^4.0.2",
+        "@deepseek-ai/cordis-plugin-loader": "~1.3.0",
+        "@deepseek-ai/cordis-plugin-include": "~1.3.0"
+      }
+    }
+  }
+}
