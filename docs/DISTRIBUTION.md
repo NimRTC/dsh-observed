@@ -310,20 +310,30 @@ No submission is blocked on us. The two gaps we controlled are both closed: `ass
 | dshai.org / dshx.dev | both still unlisted, but neither has a form to submit | dshx: note emailed 2026-12-26 (below); dshai: re-check the crawl at 72 h |
 
 **dshai.org** crawls the GitHub `dsh-plugin` topic plus the matching npm keyword, daily, and its
-search returns nothing for `dsh-observed` or `NimRTC` as of 2026-12-26 (the repo has had
-`dsh-plugin` in `topics` and in npm `keywords` since 2026-12-25). No submission form, so the only
-lever is the crawl itself; re-check at 72 h and treat a second miss as a crawler gap worth
-reporting.
+search returns nothing for `dsh-observed` or `NimRTC` as of 2026-12-29 (the repo has had
+`dsh-plugin` in `topics` and in npm `keywords` since 2026-12-25). Their own `/submit` page says a
+tagged repo appears "within about twenty four hours" and that if it has not appeared "after a
+couple of days" the thing to do is open an issue from that page — so this is now a crawl gap,
+not a waiting game. The page is served by `dshai-org/dshai.org` (issues enabled, 0 open).
+There is **no email address** on the site.
 
 **plugin.dshx.dev** (the dshx.dev plugin directory) lists a repo when **any** of these holds:
 `package.json` declares `dsh.bundle` / `dsh.plugin` / `dsh.profile`, the README carries a runnable
 `dsh plugin` install line, or it is a monorepo sub-package. We satisfy the first two. Its own page
-states the data was last synced **2026-11-18**, so a repo published in December cannot be in that
-snapshot yet; the only human channel they offer is `ai@dshx.dev`.
+states the data was last synced **2026-11-18** — still the newest date on `/about/` when
+re-checked 2026-12-29, so the whole directory has been frozen for six weeks, not just slow.
 
-**Sent 2026-12-26** from `realdesktop@163.com` to `ai@dshx.dev` — awaiting reply. If dshai.org's
-crawl still misses the repo at 72 h, the same note goes to the dshx address as a cross-check, since
-neither site exposes a form.
+**The dshx.dev email channel does not exist.** The note sent 2026-12-26 from `realdesktop@163.com`
+bounced: *"连接对方邮件服务器失败或超时"*. `dig`/`Resolve-DnsName` for `dshx.dev` returns A records
+(Cloudflare) and **no MX at all**, `dsh.pub` likewise, while `dshai.org` has two Spaceship MX hosts.
+A domain with no MX has no mailbox, so `ai@dshx.dev` was never deliverable and retrying cannot
+work; the address had been inferred from site copy rather than tested. Recorded here so nobody
+spends another round on it.
+
+**dsh.pub is archived.** `dsh-pub/dsh-pub` reports `archived: true` with the description
+"Archived DeepSeek Harness plugin registry. The website is offline and plugin submissions are
+closed." PR #263 is therefore still `OPEN` with 0 reviews and will stay that way; its only comment
+is a Cloudflare deploy bot. Nothing to wait for.
 
 ```text
 主题：收录请求：NimRTC/dsh-observed（DSH 插件导航）
