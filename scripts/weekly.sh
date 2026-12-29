@@ -43,7 +43,7 @@ run() {
 # subset. With --next-free-date (what the scheduled workflow uses) the date advances to
 # the next day that is free, and says so out loud; a hand run without the flag stops.
 while [ -f "data/${DATE}/index.json" ]; do
-  EXISTING="$(node -e 'const j=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));process.stdout.write(`${j.subset||"unknown subset"}, ${(j.entries||[]).length} rows`)' "data/${DATE}/index.json" 2>/dev/null || echo 'subset not readable without node')"
+  EXISTING="$(node bin/dsh-observed.mjs dataset status --data data --date "$DATE" 2>/dev/null | head -1 || echo 'dataset not readable')"
   if [ "$NEXT_FREE" = "1" ]; then
     NEXT="$(date -u -d "${DATE} +1 day" +%F)"
     echo "== data/${DATE}/ is occupied ($EXISTING); moving this run to ${NEXT}. The dataset date is the cycle the rows were written, not a promise about the calendar."
@@ -77,7 +77,7 @@ run node scripts/host-release.mjs --out "$HOST_JSON" --spec "$HOST_SPEC"
 export DSH_OBSERVED_HOST_MAP="$PWD/$HOST_JSON"
 
 # Snapshot tag comes from the catalog, so re-running the same catalog cannot look like a new selection.
-SNAPSHOT="$(node -e 'const c=require(process.argv[1]);process.stdout.write(String(c.updated||c.generated_at||"").slice(0,10))' "$CATALOG")"
+SNAPSHOT="$(node bin/dsh-observed.mjs catalog snapshot --catalog "$CATALOG" 2>/dev/null)"
 [ -n "$SNAPSHOT" ] || SNAPSHOT="$DATE"
 TAG="top${TOTAL}-${SNAPSHOT}"
 SPECS="scripts/specs-${TAG}.txt"
@@ -100,13 +100,7 @@ if [ "${RESELECT:-0}" != "1" ]; then
   PREV_DATE="$(ls -1d data/2???-??-?? 2>/dev/null | sort | tail -1 | xargs -r basename)"
   if [ -n "$PREV_DATE" ] && [ -f "data/${PREV_DATE}/selection.json" ]; then
     PREV_SPECS="/tmp/cohort-${PREV_DATE}.txt"
-    node -e '
-      const s = require(process.argv[1]);
-      const specs = s.specs || [];
-      if (!specs.length) { console.error("cohort has no specs"); process.exit(1); }
-      require("fs").writeFileSync(process.argv[2], specs.join("\n") + "\n");
-      console.error(`cohort from ${process.argv[1]}: ${specs.length} specs`);
-    ' "$PWD/data/${PREV_DATE}/selection.json" "$PREV_SPECS" || exit 3
+    node bin/dsh-observed.mjs cohort export --selection "$PWD/data/${PREV_DATE}/selection.json" --out "$PREV_SPECS" || exit 3
     TAG="top${TOTAL}-cohort-${PREV_DATE}"
     SPECS="$PREV_SPECS"
     META="data/${PREV_DATE}/selection.json"
@@ -149,12 +143,7 @@ else
   # Record that this week re-measured an existing cohort instead of selecting one, so a
   # reader can tell two identical selection files apart from two similar-looking ones.
   if [ -n "${PREV_DATE:-}" ] && [ "${RESELECT:-0}" != "1" ]; then
-    node -e '
-      const fs = require("fs"), p = process.argv[1];
-      const s = JSON.parse(fs.readFileSync(p, "utf8"));
-      s.reused_from = process.argv[2];
-      fs.writeFileSync(p, JSON.stringify(s, null, 2) + "\n");
-    ' "data/${DATE}/selection.json" "$PREV_DATE"
+    node bin/dsh-observed.mjs dataset mark-reused --data data --date "$DATE" --from "$PREV_DATE"
   fi
 fi
 
@@ -194,7 +183,7 @@ if [ "$DRY_RUN" = "1" ]; then
   echo "[dry-run] node bin/dsh-observed.mjs dataset build --batch $BATCH --out data --date $DATE --subset ${TOTAL}-two-stratum  (after repro, to apply withheld claims)"
 else
   node bin/dsh-observed.mjs dataset build --batch "$BATCH" --out data --date "$DATE" --subset "${TOTAL}-two-stratum"
-  node -e 'const i=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));const w=i.claims_withheld||{count:0,specs:[]};console.log(`== claims withheld: ${w.count}${w.count?` (${w.specs.join(", ")})`:""}`)' "data/${DATE}/index.json" || echo "== claims withheld: not readable (informational only)"
+  node bin/dsh-observed.mjs dataset status --data data --date "$DATE" || echo "== dataset status: not readable (informational only)"
 fi
 
 # 5. derived views

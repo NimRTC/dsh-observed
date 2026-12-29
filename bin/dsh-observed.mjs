@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 import fs from 'node:fs';
+import path from 'node:path';
 import { scanTarget } from '../lib/scan.mjs';
-import { buildDataset } from '../lib/dataset.mjs';
+import { buildDataset, datasetStatus, formatDatasetStatus, markSelectionReused, cohortSpecs, catalogSnapshotDate } from '../lib/dataset.mjs';
 import { loadEvidence, diffEvidence, formatDiff } from '../lib/diff.mjs';
 import { buildSite } from '../lib/site.mjs';
 import { buildAllowlist, writeAllowlist } from '../lib/allowlist.mjs';
@@ -40,7 +41,36 @@ if (args.includes('-h') || args.includes('--help')) { usage(); process.exit(0); 
 // --- dataset / diff subcommands (no sandbox needed) ---
 if (args[0] === 'dataset') {
   try {
-    if (args[1] !== 'build') { console.error('usage: dsh-observed dataset build --batch <dir> --out <data-dir> [--date YYYY-MM-DD] [--subset name] [--json]'); process.exit(3); }
+    if (args[1] === 'status') {
+      const opt = {};
+      for (let i = 2; i < args.length; i++) {
+        const a = args[i];
+        if (a === '--data') opt.dataDir = args[++i];
+        else if (a === '--date') opt.date = args[++i];
+        else if (a === '--json') opt.json = true;
+        else { console.error(`unknown option: ${a}`); process.exit(3); }
+      }
+      if (!opt.dataDir || !opt.date) { console.error('usage: dsh-observed dataset status --data <data-dir> --date YYYY-MM-DD [--json]'); process.exit(3); }
+      const index = readDatasetIndex(opt.dataDir, opt.date);
+      const status = datasetStatus(index);
+      console.log(opt.json ? JSON.stringify(status, null, 2) : formatDatasetStatus(status));
+      process.exit(0);
+    }
+    if (args[1] === 'mark-reused') {
+      const opt = {};
+      for (let i = 2; i < args.length; i++) {
+        const a = args[i];
+        if (a === '--data') opt.dataDir = args[++i];
+        else if (a === '--date') opt.date = args[++i];
+        else if (a === '--from') opt.from = args[++i];
+        else { console.error(`unknown option: ${a}`); process.exit(3); }
+      }
+      if (!opt.dataDir || !opt.date || !opt.from) { console.error('usage: dsh-observed dataset mark-reused --data <data-dir> --date YYYY-MM-DD --from YYYY-MM-DD'); process.exit(3); }
+      markSelectionReused(path.join(opt.dataDir, opt.date, 'selection.json'), opt.from);
+      console.log(`selection ${opt.date}: reused_from ${opt.from}`);
+      process.exit(0);
+    }
+    if (args[1] !== 'build') { console.error('usage: dsh-observed dataset build --batch <dir> --out <data-dir> [--date YYYY-MM-DD] [--subset name] [--json]\n       dsh-observed dataset status --data <data-dir> --date YYYY-MM-DD [--json]\n       dsh-observed dataset mark-reused --data <data-dir> --date YYYY-MM-DD --from YYYY-MM-DD'); process.exit(3); }
     const opt = {};
     for (let i = 2; i < args.length; i++) {
       const a = args[i];
@@ -57,6 +87,33 @@ if (args[0] === 'dataset') {
     if (opt.json) console.log(JSON.stringify(brief, null, 2));
     else console.log(`dataset ${r.date}: ${r.index.total} entries (judgeable ${r.index.judgeable}, L1 ${r.index.reached_L1}, L2 ${r.index.reached_L2}) skipped=${r.skipped.length} -> ${r.dateDir}/index.json`);
     for (const s of r.skipped) console.log(`  skipped ${s.file}: ${s.reason}`);
+    process.exit(0);
+  } catch (e) { console.error(`error: ${e.message}`); process.exit(3); }
+}
+if (args[0] === 'catalog') {
+  if (args[1] !== 'snapshot') { console.error('usage: dsh-observed catalog snapshot --catalog <plugins.json>'); process.exit(3); }
+  let file = null;
+  for (let i = 2; i < args.length; i++) if (args[i] === '--catalog') file = args[++i];
+  if (!file) { console.error('missing --catalog'); process.exit(3); }
+  try {
+    const d = catalogSnapshotDate(JSON.parse(fs.readFileSync(file, 'utf8')));
+    process.stdout.write(d);
+    process.exit(0);
+  } catch (e) { console.error(`error: ${e.message}`); process.exit(3); }
+}
+if (args[0] === 'cohort') {
+  if (args[1] !== 'export') { console.error('usage: dsh-observed cohort export --selection <selection.json> --out <specs.txt>'); process.exit(3); }
+  let sel = null, out = null;
+  for (let i = 2; i < args.length; i++) {
+    if (args[i] === '--selection') sel = args[++i];
+    else if (args[i] === '--out') out = args[++i];
+    else { console.error(`unknown option: ${args[i]}`); process.exit(3); }
+  }
+  if (!sel || !out) { console.error('missing --selection or --out'); process.exit(3); }
+  try {
+    const specs = cohortSpecs(JSON.parse(fs.readFileSync(sel, 'utf8')));
+    fs.writeFileSync(out, `${specs.join('\n')}\n`);
+    console.error(`cohort from ${sel}: ${specs.length} specs`);
     process.exit(0);
   } catch (e) { console.error(`error: ${e.message}`); process.exit(3); }
 }
