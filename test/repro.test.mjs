@@ -41,7 +41,7 @@ test('compareEvidenceDirs: identical hard fields pass even when observations dif
   assert.equal(r.ok, true);
 });
 
-test('compareEvidenceDirs: hard-field flips are caught (levels, canary, network, tarball)', () => {
+test('compareEvidenceDirs: verdict flips block (levels, tarball, host, judgeable)', () => {
   const a = writeBatch([
     ev('dsh-a', '1.0.0'),
     ev('dsh-b', '1.0.0'),
@@ -50,17 +50,42 @@ test('compareEvidenceDirs: hard-field flips are caught (levels, canary, network,
   ]);
   const b = writeBatch([
     ev('dsh-a', '1.0.0', { coverage: { judgeable: true, levels_reached: ['L0'], unjudgeable_reason: null } }),
-    ev('dsh-b', '1.0.0', { canary: { injected: 7, touched: 1, touched_paths: ['/tmp/home/.npmrc'], toolchain_touched_paths: [] } }),
-    ev('dsh-c', '1.0.0', { network: { attempts: ['10.255.255.254:443'], execs: [] } }),
+    ev('dsh-b', '1.0.0', { provenance: { host_pin: { host: '@deepseek-ai/dsh@0.4.0-rc.1' } } }),
+    ev('dsh-c', '1.0.0', { coverage: { judgeable: false, levels_reached: [], unjudgeable_reason: 'x' } }),
     ev('dsh-d', '1.0.0', { tarball_sha256: 'different' }),
   ]);
   const r = compareEvidenceDirs(a, b);
   assert.equal(r.ok, false);
   const bySpecField = new Set(r.hard_mismatches.map((m) => `${m.spec}:${m.field}`));
   assert.ok(bySpecField.has('dsh-a@1.0.0:levels_reached'));
-  assert.ok(bySpecField.has('dsh-b@1.0.0:canary_touched'));
-  assert.ok(bySpecField.has('dsh-c@1.0.0:network_attempts'));
+  assert.ok(bySpecField.has('dsh-b@1.0.0:host_pin'));
+  assert.ok(bySpecField.has('dsh-c@1.0.0:judgeable'));
   assert.ok(bySpecField.has('dsh-d@1.0.0:tarball_sha256'));
+  assert.equal(r.unstable.length, 0, 'verdict flips are not behaviour noise');
+});
+
+test('compareEvidenceDirs: behaviour flips withdraw the row instead of blocking, within budget', () => {
+  // dshmarket@1.89.1 on 2026-12-30: canary read in one run, nothing in the other,
+  // because its index fetch only worked once. The verdict was identical both times.
+  const touched = { canary: { injected: 7, touched: 1, touched_paths: ['/tmp/home/.npmrc'], toolchain_touched_paths: [] } };
+  const a = writeBatch([ev('dsh-a', '1.0.0', touched), ev('dsh-b', '1.0.0'), ev('dsh-c', '1.0.0'), ev('dsh-d', '1.0.0')]);
+  const b = writeBatch([ev('dsh-a', '1.0.0'), ev('dsh-b', '1.0.0'), ev('dsh-c', '1.0.0'), ev('dsh-d', '1.0.0')]);
+  const r = compareEvidenceDirs(a, b);
+  assert.equal(r.hard_mismatches.length, 0, 'same verdict');
+  assert.equal(r.unstable.length, 1);
+  assert.deepEqual(r.unstable[0].fields.sort(), ['canary_touched', 'canary_touched_paths']);
+  assert.equal(r.max_unstable, 2, '5% of 4 rows, floor of 2');
+  assert.equal(r.ok, true, 'one withdrawn claim in a sample of four does not fail the run');
+});
+
+test('compareEvidenceDirs: too many unreproducible rows is an environment failure', () => {
+  const rows = Array.from({ length: 8 }, (_, i) => `dsh-p${i}`);
+  const touched = { canary: { injected: 7, touched: 1, touched_paths: ['/tmp/home/.npmrc'], toolchain_touched_paths: [] } };
+  const a = writeBatch(rows.map((p) => ev(p, '1.0.0', touched)));
+  const b = writeBatch(rows.map((p) => ev(p, '1.0.0')));
+  const r = compareEvidenceDirs(a, b);
+  assert.equal(r.unstable.length, 8);
+  assert.equal(r.ok, false, 'if half the sample will not reproduce, the run is broken, not the plugins');
 });
 
 test('compareEvidenceDirs: subset mode tolerates rows only in A, full mode does not', () => {
@@ -73,6 +98,46 @@ test('compareEvidenceDirs: subset mode tolerates rows only in A, full mode does 
   // a spec present only in the re-run sample is still a failure
   const b2 = writeBatch([ev('dsh-a', '1.0.0'), ev('dsh-z', '9.9.9')]);
   assert.equal(compareEvidenceDirs(a, b2, { subset: true }).ok, false);
+});
+
+test('dataset build: a row the double-run could not reproduce loses its claims but keeps the observation', () => {
+  const batch = tmpdir(), data = tmpdir();
+  const touched = { canary: { injected: 7, touched: 1, touched_paths: ['/tmp/home/.npmrc'], toolchain_touched_paths: [] } };
+  const rows = [ev('dsh-stable', '1.0.0'), ev('dsh-flaky', '1.0.0', touched)];
+  rows.forEach((e, i) => fs.writeFileSync(path.join(batch, `f${i}.json`), JSON.stringify(e)));
+
+  // First build: the run does not know yet.
+  const first = buildDataset({ batchDir: batch, outDir: data, date: '2026-12-30', subset: 'test' });
+  assert.equal(first.index.claims_withheld.count, 0);
+  assert.equal(first.index.judgeable, 2);
+
+  // repro compare writes the report into the date dir; rebuild applies it.
+  fs.writeFileSync(path.join(data, '2026-12-30', 'repro-report.json'), JSON.stringify({
+    ok: true,
+    unstable: [{
+      spec: 'dsh-flaky@1.0.0',
+      fields: ['canary_touched', 'canary_touched_paths'],
+      diffs: [
+        { field: 'canary_touched', a: 1, b: 0 },
+        { field: 'canary_touched_paths', a: ['/tmp/home/.npmrc'], b: [] },
+      ],
+    }],
+  }, null, 2));
+  const second = buildDataset({ batchDir: batch, outDir: data, date: '2026-12-30', subset: 'test' });
+  const flaky = second.index.entries.find((e) => e.spec === 'dsh-flaky@1.0.0');
+  assert.equal(flaky.claim_withheld, true);
+  assert.equal(flaky.judgeable, false);
+  assert.deepEqual(flaky.levels_reached, []);
+  assert.equal(flaky.canary_touched, null, 'null, not 0: not established is not "did not"');
+  assert.equal(flaky.not_covered_cause, 'unstable_between_runs');
+  assert.equal(flaky.reproducibility.observed_on_first_run.canary_touched, 1, 'the withdrawn observation is kept');
+  assert.equal(second.index.claims_withheld.count, 1);
+  assert.deepEqual(second.index.claims_withheld.specs, ['dsh-flaky@1.0.0']);
+  assert.equal(second.index.judgeable, 1, 'withheld rows do not count as judged');
+  assert.deepEqual(second.index.packages_with_canary_touch, [], 'and their canary hit is not asserted');
+  // The evidence file itself is untouched: raw observation preserved on disk.
+  const raw = JSON.parse(fs.readFileSync(path.join(data, '2026-12-30', 'dsh-flaky_1.0.0.json'), 'utf8'));
+  assert.equal(raw.canary.touched, 1);
 });
 
 test('pickReproSample: forced canary/network rows, unjudgeable slice, deterministic', () => {

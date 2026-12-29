@@ -25,6 +25,14 @@ Newest first. Every dataset-affecting correction gets an entry, including "no ch
 - Reason: `host_profile` is the floating range `dsh@0.2.x`, and each scan process resolved `@deepseek-ai/*` from npm independently; a new 0.2.x host published between the two scans added/removed host exports. The same drift hard-failed the 2026-12-30 double-run repro (two hosts, half an hour apart) — the gate was right.
 - Follow-up: host is now pinned once per run to a single `@deepseek-ai/dsh` **release** (`lib/host-release.mjs`, `data/<date>/host.json`, `index.host.host_version`, per-row `provenance.host_pin`, gate item 13). The 12-30 rescan was re-run on the pinned scanner; its dataset is the first one carrying a host digest, so the two are never compared as if they shared an environment.
 
+### 2026-12-29 — 2026-12-30 dataset held back: one canary hit would not reproduce (dshmarket)
+- Artifact: `data/2026-12-30/` (not published, no PR opened)
+- Kind: clarification + fix
+- Trigger: CI failure of run 52299730445, gate item 9 (`repro hard mismatch`, canary on one row)
+- Before → After: the run measured `judgeable` 912/1000 = 91.2% (Wilson 89.3–92.8%) and three canary rows. `dshmarket@1.89.1` touched `/tmp/home/.npmrc` in the first scan (136 observations) and did not in the second (3 observations); same `tarball_sha256`, same host `@deepseek-ai/dsh@0.4.0-rc.1`, same verdict and levels both times.
+- Reason: the plugin's behaviour depended on whether its index fetch succeeded, so the canary hit described that run, not the package. A single-run canary claim that will not reproduce is not publishable as a fact about the plugin.
+- Follow-up: `repro compare` now separates verdict fields (must match; still blocks) from behaviour fields (canary/network; a mismatch withdraws the row instead of blocking the run, budgeted at 5% of the sample). Withdrawn rows publish as Not covered / `unstable_between_runs` with `claim_withheld: true`, no level or canary claim, and the observed numbers kept in `reproducibility`. Gate item 9 updated. The 91.2% figure is not published and must not be quoted; the next run supersedes it.
+
 ### 2026-12-28 — the first host pin was withdrawn before publication (never online)
 - Artifact: nothing published; scanner `lib/host-lock.mjs` (now only the hand-scan fallback)
 - Kind: retracted (internal run only)

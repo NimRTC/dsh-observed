@@ -145,6 +145,17 @@ else
   fi
 fi
 
+# 4d. rebuild the dataset now that repro-report.json exists, so a row the double-run
+#     could not reproduce lands as Not covered / unstable_between_runs with its claims
+#     withheld, instead of shipping the first run's canary hit as fact. The evidence
+#     files are unchanged; only the index is recomputed from them plus the report.
+if [ "$DRY_RUN" = "1" ]; then
+  echo "[dry-run] node bin/dsh-observed.mjs dataset build --batch $BATCH --out data --date $DATE --subset ${TOTAL}-two-stratum  (after repro, to apply withheld claims)"
+else
+  node bin/dsh-observed.mjs dataset build --batch "$BATCH" --out data --date "$DATE" --subset "${TOTAL}-two-stratum"
+  node -e 'const i=require(process.argv[1]);const w=i.claims_withheld||{count:0,specs:[]};console.log(`== claims withheld: ${w.count}${w.count?` (${w.specs.join(", ")})`:""}`)' "data/${DATE}/index.json"
+fi
+
 # 5. derived views
 run node bin/dsh-observed.mjs site build --data data --out site
 run node bin/dsh-observed.mjs export allowlist --data data --date "$DATE" --min-level L1 --out allowlist.json

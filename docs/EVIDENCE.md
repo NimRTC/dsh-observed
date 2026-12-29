@@ -207,6 +207,18 @@ the prerelease, and the only host installable today *is* a prerelease; judging o
 file plugins as out of range for a rule nobody meant to write. Ranges that do name a prerelease
 (`^0.4.0-rc.1`) are compared as written.
 
+**When the double-run disagrees about behaviour, the row is withheld.** 2026-12-30:
+`dshmarket@1.89.1` read the fake `~/.npmrc` in one run (136 observations) and did almost nothing in the
+other (3). Same tarball, same host, same verdict — different behaviour, because its index fetch
+worked once. A canary hit we cannot reproduce is not evidence about the plugin; it is evidence about
+the run. So the row is published unjudged: `coverage.judgeable=false`,
+`not_covered_cause=unstable_between_runs`, no level and no canary claim, with both runs' numbers kept
+in `reproducibility` and the raw observation left untouched in the evidence file. There is still no
+fourth state — an unstable row is Not covered, and Not covered is not a finding.
+
+Verdict fields (`tarball_sha256`, `host_pin`, `judgeable`, `levels_reached`) must match exactly; a
+difference there blocks the release instead of withdrawing the row.
+
 Rows in `data/2026-12-25/` predate per-row provenance: they honestly omit `provenance`, and the board
 header says so instead of inventing a commit. Dataset `data/2026-12-26/` is the first fully
 Stage-2 dataset (`docs/PUBLISHING.md`): every row carries `provenance` and the manifest hash

@@ -107,6 +107,31 @@ if (Array.isArray(lbCause)) {
   check('leaderboard not_covered_by_cause sums to the not-covered rows', totalCause === notCovered, `sum=${totalCause} rows=${notCovered}`);
 }
 
+// ---- 3b. Withheld claims (2026-12-30+) -------------------------------------------
+// A row the double-run could not reproduce must say so consistently: unjudged, the
+// right cause, no level or canary claim, and present in repro-report.json. A copy of
+// the observation kept in `reproducibility` is the only place the numbers may live.
+const withheld = entries.filter((e) => e.claim_withheld);
+const reproPath = path.join(dir, 'repro-report.json');
+let reproUnstable = [];
+if (fs.existsSync(reproPath)) {
+  try { reproUnstable = JSON.parse(fs.readFileSync(reproPath, 'utf8'))?.unstable || []; } catch { reproUnstable = []; }
+}
+const reproUnstableSpecs = new Set(reproUnstable.map((u) => u.spec));
+check('withheld claims appear in repro-report.json', withheld.every((e) => reproUnstableSpecs.has(e.spec)),
+  `withheld=${withheld.length} in report=${reproUnstableSpecs.size}`);
+check('every unstable repro row is withheld in the dataset', [...reproUnstableSpecs].every((s) => withheld.some((e) => e.spec === s)),
+  `report=${reproUnstableSpecs.size} withheld=${withheld.length}`);
+check('withheld rows are not judgeable and say why',
+  withheld.every((e) => e.judgeable === false && e.not_covered_cause === 'unstable_between_runs' && e.unjudgeable_reason));
+check('withheld rows carry no level claim', withheld.every((e) => (e.levels_reached || []).length === 0));
+check('withheld rows carry no canary claim',
+  withheld.every((e) => e.canary_touched === null && (e.canary_touched_paths || []).length === 0));
+check('withheld rows keep the observation they withdrew', withheld.every((e) => e.reproducibility?.observed_on_first_run));
+check('index.claims_withheld matches the rows', (index.claims_withheld?.count ?? 0) === withheld.length,
+  `index=${index.claims_withheld?.count} rows=${withheld.length}`);
+check('unstable_between_runs is a closed cause', withheld.every((e) => e.not_covered_cause === 'unstable_between_runs'));
+
 // ---- 4. Canary counts, three ways -------------------------------------------------
 const canaryRows = count((e) => (e.canary_touched || 0) > 0);
 // packages_* counts distinct package names, specs_* counts rows. Comparing both to the row
@@ -270,8 +295,20 @@ for (const e of deep) {
   try { ev = JSON.parse(raw); } catch { deepFails.push(`${e.file}: not JSON`); continue; }
   deepChecked++;
   if (ev.spec !== e.spec) deepFails.push(`${e.file}: spec ${ev.spec} != entry ${e.spec}`);
-  if (!!ev.coverage?.judgeable !== !!e.judgeable) deepFails.push(`${e.file}: judgeable disagrees`);
-  if ((ev.canary?.touched ?? 0) !== (e.canary_touched ?? 0)) deepFails.push(`${e.file}: canary_touched disagrees`);
+  // A withheld claim is checked against what it withdrew, not against the row, which
+  // deliberately no longer carries the evidence's judgeable/canary values.
+  if (e.claim_withheld) {
+    const seen = e.reproducibility?.observed_on_first_run;
+    if (!seen) deepFails.push(`${e.file}: withheld without the observation it withdrew`);
+    else {
+      if (!!ev.coverage?.judgeable !== !!seen.judgeable) deepFails.push(`${e.file}: withheld observation judgeable disagrees with the evidence`);
+      if ((ev.canary?.touched ?? 0) !== (seen.canary_touched ?? 0)) deepFails.push(`${e.file}: withheld observation canary_touched disagrees with the evidence`);
+      if (JSON.stringify(ev.coverage?.levels_reached || []) !== JSON.stringify(seen.levels_reached || [])) deepFails.push(`${e.file}: withheld observation levels disagree with the evidence`);
+    }
+  } else {
+    if (!!ev.coverage?.judgeable !== !!e.judgeable) deepFails.push(`${e.file}: judgeable disagrees`);
+    if ((ev.canary?.touched ?? 0) !== (e.canary_touched ?? 0)) deepFails.push(`${e.file}: canary_touched disagrees`);
+  }
   if ((ev.canary?.touched ?? 0) !== (ev.canary?.touched_paths || []).length) deepFails.push(`${e.file}: canary.touched != touched_paths.length`);
   const attempts = ev.network?.attempts || [];
   if (attempts.length !== (e.network_attempts || 0)) deepFails.push(`${e.file}: network attempts ${attempts.length} != entry ${e.network_attempts}`);
