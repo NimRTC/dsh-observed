@@ -250,3 +250,22 @@ like this cannot be wrong in, so the formula is now checked against reference va
 `test/leaderboard.test.mjs` and recomputed independently by `scripts/audit.mjs` (enforced for
 datasets dated 2026-12-29 and later; earlier dates are reported as not enforced rather than
 retro-edited).
+
+## Which rows a weekly number is actually about
+
+A weekly run re-measures a **fixed cohort**: the spec strings in the newest
+`scripts/specs-top1000-*.txt` (`RESELECT=1` is the only way to pick a new one, and that
+gets an ERRATA entry because it breaks every series at once). Before 2026-12-30 the
+selection was re-derived from a fresh catalog on every run, and the effect was not
+subtle: two runs of the same commit on the same host (`52299730445`, `52429820449`)
+produced `judgeable` 912/1000 and 899/1000, and **129 of the 1000 specs differed**
+between them — mostly the same package at a newer version. On the 871 spec strings
+common to both runs the verdicts were byte-identical: 792/871 judgeable in each, zero
+judgeable flips, zero level flips. The scan did not move; the population did.
+
+So `index.json` carries a `churn` block: `common` / `added` / `removed` /
+`same_package_new_version` against the previous dated dataset, plus
+`judgeable_rate_on_common` for that overlap. **Quote the overlap rate for week-over-week
+movement.** The pooled `judgeable_rate` describes this week's set of plugins, not a change
+in the ecosystem, and the coverage board prints both with that distinction spelled out.
+`churn` is `null` for the first dataset of a series — there is no baseline to invent.

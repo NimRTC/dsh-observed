@@ -225,9 +225,10 @@ if (args[0] === 'repro') {
       if (opt.out) fs.writeFileSync(opt.out, JSON.stringify(report, null, 2) + '\n');
       if (opt.json || opt.out) console.log(JSON.stringify(report, null, 2));
       else {
-        console.log(`repro compare: common=${report.common} only_a=${report.only_a.length} only_b=${report.only_b.length} hard_mismatches=${report.hard_mismatches.length} unstable=${report.unstable.length}/${report.max_unstable} soft_diffs=${report.soft_diffs.length} ok=${report.ok}`);
+        console.log(`repro compare: common=${report.common} only_a=${report.only_a.length} only_b=${report.only_b.length} hard_mismatches=${report.hard_mismatches.length} unstable=${report.unstable.length}/${report.max_unstable} level_variance=${report.level_variance.length}/${report.max_unstable} soft_diffs=${report.soft_diffs.length} ok=${report.ok}`);
         for (const m of report.hard_mismatches.slice(0, 20)) console.log(`  HARD ${m.spec} ${m.field}: ${JSON.stringify(m.a)} -> ${JSON.stringify(m.b)}`);
         for (const u of report.unstable.slice(0, 20)) console.log(`  UNSTABLE ${u.spec} ${u.fields.join(',')} — claim withdrawn for this row (cause unstable_between_runs)`);
+        for (const v of report.level_variance.slice(0, 20)) console.log(`  LEVEL ${v.spec} ${JSON.stringify(v.a)} vs ${JSON.stringify(v.b)} — asserting ${JSON.stringify(v.asserted)}`);
         for (const s of report.soft_diffs.slice(0, 20)) console.log(`  soft ${s.spec} ${s.field}: ${s.a} -> ${s.b}`);
       }
       process.exit(report.ok ? 0 : 1);

@@ -132,6 +132,35 @@ check('index.claims_withheld matches the rows', (index.claims_withheld?.count ??
   `index=${index.claims_withheld?.count} rows=${withheld.length}`);
 check('unstable_between_runs is a closed cause', withheld.every((e) => e.not_covered_cause === 'unstable_between_runs'));
 
+// ---- 3c. Level variance is cut, not credited -------------------------------------
+// A row whose two runs reached different levels must assert only the intersection,
+// and must name both runs. Anything else is either a silent credit or a lost claim.
+const varied = entries.filter((e) => e.level_variance);
+const reproVar = (() => {
+  try { return JSON.parse(fs.readFileSync(reproPath, 'utf8'))?.level_variance || []; } catch { return []; }
+})();
+check('level_variance rows match the repro report', varied.length === reproVar.length, `dataset=${varied.length} report=${reproVar.length}`);
+
+// ---- 3d. Churn: the pooled rate is only comparable on the overlap ----------------
+const churn = index.churn;
+if (churn) {
+  check('churn counts reconcile', churn.common + churn.added === churn.total && churn.common + churn.removed === churn.previous_total,
+    `common=${churn.common} added=${churn.added} removed=${churn.removed} total=${churn.total} prev=${churn.previous_total}`);
+  if (churn.judgeable_rate_on_common) {
+    const r = churn.judgeable_rate_on_common;
+    check('judgeable_rate_on_common is computed over the overlap',
+      r.count === churn.common && r.now >= 0 && r.now <= 1 && r.previous >= 0 && r.previous <= 1,
+      `count=${r.count} common=${churn.common} now=${r.now}`);
+  }
+}
+for (const e of varied) {
+  const v = e.level_variance;
+  const both = (v.run_a || []).filter((l) => (v.run_b || []).includes(l));
+  check(`${e.spec}: asserted levels are the intersection of both runs`,
+    JSON.stringify([...(e.levels_reached || [])].sort()) === JSON.stringify([...both].sort()),
+    `asserted=${JSON.stringify(e.levels_reached)} intersection=${JSON.stringify(both)}`);
+}
+
 // ---- 4. Canary counts, three ways -------------------------------------------------
 const canaryRows = count((e) => (e.canary_touched || 0) > 0);
 // packages_* counts distinct package names, specs_* counts rows. Comparing both to the row

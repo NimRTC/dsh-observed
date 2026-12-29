@@ -57,10 +57,14 @@ test('compareEvidenceDirs: verdict flips block (levels, tarball, host, judgeable
   const r = compareEvidenceDirs(a, b);
   assert.equal(r.ok, false);
   const bySpecField = new Set(r.hard_mismatches.map((m) => `${m.spec}:${m.field}`));
-  assert.ok(bySpecField.has('dsh-a@1.0.0:levels_reached'));
   assert.ok(bySpecField.has('dsh-b@1.0.0:host_pin'));
   assert.ok(bySpecField.has('dsh-c@1.0.0:judgeable'));
   assert.ok(bySpecField.has('dsh-d@1.0.0:tarball_sha256'));
+  // A level shift is graded, not blocking: it lands in level_variance (test below).
+  // (dsh-c also shows up there — its judgeable flip drops its levels too — but the
+  // judgeable mismatch above is what blocks the run.)
+  assert.ok(!bySpecField.has('dsh-a@1.0.0:levels_reached'));
+  assert.ok(r.level_variance.some((v) => v.spec === 'dsh-a@1.0.0'));
   assert.equal(r.unstable.length, 0, 'verdict flips are not behaviour noise');
 });
 
@@ -138,6 +142,42 @@ test('dataset build: a row the double-run could not reproduce loses its claims b
   // The evidence file itself is untouched: raw observation preserved on disk.
   const raw = JSON.parse(fs.readFileSync(path.join(data, '2026-12-30', 'dsh-flaky_1.0.0.json'), 'utf8'));
   assert.equal(raw.canary.touched, 1);
+});
+
+test('compareEvidenceDirs: a level seen in only one run is cut back, not credited and not fatal', () => {
+  // dsh-astro-plan@0.4.37 on 2026-12-30: L1 in one run, L1+L2 in the other. L2 is the
+  // invoke phase, so this is the phase being flaky, not the package.
+  const a = writeBatch([ev('dsh-a', '1.0.0'), ev('dsh-b', '1.0.0'), ev('dsh-c', '1.0.0')]);
+  const b = writeBatch([
+    ev('dsh-a', '1.0.0', { coverage: { judgeable: true, levels_reached: ['L0', 'L1'], unjudgeable_reason: null } }),
+    ev('dsh-b', '1.0.0'),
+    ev('dsh-c', '1.0.0'),
+  ]);
+  const r = compareEvidenceDirs(a, b);
+  assert.equal(r.hard_mismatches.length, 0, 'a level shift is not a verdict flip');
+  assert.equal(r.level_variance.length, 1);
+  assert.deepEqual(r.level_variance[0].asserted, ['L0', 'L1']);
+  assert.equal(r.ok, true);
+});
+
+test('dataset build: level variance is applied as the intersection, with both runs recorded', () => {
+  const batch = tmpdir(), data = tmpdir();
+  [ev('dsh-astro-plan', '0.4.37'), ev('dsh-steady', '1.0.0')].forEach((e, i) =>
+    fs.writeFileSync(path.join(batch, `f${i}.json`), JSON.stringify(e)));
+  buildDataset({ batchDir: batch, outDir: data, date: '2026-12-30', subset: 'test' });
+  fs.writeFileSync(path.join(data, '2026-12-30', 'repro-report.json'), JSON.stringify({
+    ok: true,
+    unstable: [],
+    level_variance: [{ spec: 'dsh-astro-plan@0.4.37', a: ['L0', 'L1', 'L2'], b: ['L0', 'L1'], asserted: ['L0', 'L1'] }],
+  }, null, 2));
+  const built = buildDataset({ batchDir: batch, outDir: data, date: '2026-12-30', subset: 'test' });
+  const row = built.index.entries.find((e) => e.spec === 'dsh-astro-plan@0.4.37');
+  assert.deepEqual(row.levels_reached, ['L0', 'L1'], 'the L2 seen once is not credited');
+  assert.deepEqual(row.level_variance.run_a, ['L0', 'L1', 'L2']);
+  assert.equal(row.claim_withheld, undefined, 'the row is still judged — the import worked both times');
+  assert.equal(row.judgeable, true);
+  assert.deepEqual(built.index.levels_cut_to_intersection.specs, ['dsh-astro-plan@0.4.37']);
+  assert.equal(built.index.reached_L2, 1, 'only the row whose L2 both runs saw');
 });
 
 test('pickReproSample: forced canary/network rows, unjudgeable slice, deterministic', () => {

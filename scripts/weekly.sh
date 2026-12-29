@@ -84,6 +84,26 @@ SPECS="scripts/specs-${TAG}.txt"
 META="scripts/select-${TAG}.json"
 BATCH="/tmp/batch-${TAG}"
 
+# Keep the cohort fixed (2026-12-29). Two runs of the same code and host produced
+# judgeable 912/1000 and 899/1000 — not because the scan moved (871 spec strings
+# common to both runs had byte-identical verdicts, 792/871 judgeable in each) but
+# because re-selecting from a fresh catalog swapped 129 of 1000 specs, mostly the
+# same package at a newer version. A weekly number that changes its population every
+# week cannot be compared to last week's. So a weekly run re-measures the cohort it
+# already has; changing the cohort is a deliberate act (RESELECT=1) and gets an
+# ERRATA entry, because it breaks every series in the boards at once.
+if [ "${RESELECT:-0}" != "1" ]; then
+  EXISTING_SPECS="$(ls -1t scripts/specs-top${TOTAL}-*.txt 2>/dev/null | head -1 || true)"
+  if [ -n "$EXISTING_SPECS" ]; then
+    TAG="$(basename "$EXISTING_SPECS" .txt)"; TAG="${TAG#specs-}"
+    SPECS="scripts/specs-${TAG}.txt"
+    META="scripts/select-${TAG}.json"
+    BATCH="/tmp/batch-${TAG}"
+    [ -f "$META" ] || { echo "selection metadata missing: $META" >&2; exit 3; }
+    echo "== cohort fixed to ${TAG} (${SPECS}); set RESELECT=1 for a new selection"
+  fi
+fi
+
 echo "== selection $TAG (catalog snapshot $SNAPSHOT, total $TOTAL, redline $REDLINE)"
 
 # 1. quality red line: a broken scanner must not produce a publishable dataset

@@ -17,6 +17,14 @@ Newest first. Every dataset-affecting correction gets an entry, including "no ch
 
 ## Entries
 
+### 2026-12-29 — weekly runs re-picked the population every week, so the headline rate was never comparable
+- Artifact: `scripts/weekly.sh` selection step, `index.json` (`churn` block), coverage board header
+- Kind: clarification + fix
+- Trigger: self-review of run 52429820449 vs 52299730445 (same commit except the repro change, same host)
+- Before → After: `judgeable` 912/1000 on one run and 899/1000 on the next, read as instability. Row-by-row over both logs: 129 of 1000 spec strings differed (mostly the same package at a newer version, e.g. `@beacon-ai-labs/dsh-explore@0.6.20 → 0.6.21`), and on the 871 spec strings common to both runs the verdicts were identical — 792/871 judgeable in each, zero judgeable flips, zero level flips. The 13-row difference lives entirely in the 129 re-picked rows (120/129 judgeable in one, 107/129 in the other).
+- Reason: the selection was re-derived from a fresh catalog on every run and the specs embed the version of that moment, so each week measured a partially different set of plugins while the page presented the result as week-over-week movement.
+- Follow-up: a weekly run now reuses the newest `scripts/specs-top1000-*.txt` (`RESELECT=1` is the only way to pick a new cohort, and it requires an entry here). `index.churn` reports `common`/`added`/`removed`/`same_package_new_version` against the previous dated dataset with `judgeable_rate_on_common`, the board prints the overlap rate as the week-over-week number, and gate item 14 plus `scripts/audit.mjs` enforce it from 2026-12-30. Neither 91.2% nor 89.9% is published.
+
 ### 2026-12-28 — 13 rows in the 12-29 / 12-30 scans moved because the host floated, not because the plugins changed
 - Artifact: `data/2026-12-29/` (published) vs the 2026-12-30 rescan; scanner `lib/scan.mjs` host resolution
 - Kind: clarification + fix
