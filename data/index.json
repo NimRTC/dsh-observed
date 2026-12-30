@@ -1,15 +1,16 @@
 {
   "schema": "dsh-observed/dataset-manifest@1",
-  "generated_at": "2026-12-27T08:56:12.611Z",
+  "generated_at": "2026-12-29T10:29:07.089Z",
   "license": "CC0-1.0",
   "dates": [
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
-  "latest": "2026-12-29",
+  "latest": "2026-12-30",
   "latest_total": 1000,
-  "latest_index": "2026-12-29/index.json"
+  "latest_index": "2026-12-30/index.json"
 }

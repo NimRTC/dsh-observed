@@ -1,0 +1,902 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-29T09:51:50.172Z",
+  "package": "dsh-muninn",
+  "version": "0.30.1",
+  "spec": "dsh-muninn@0.30.1",
+  "tarball_sha256": "5c012da906c2d3e051a67f1d7d8ed6abcd8914e5b4d47ccb6a5bbd7ff4f31faa",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true
+    },
+    "extra_specs": [
+      "react"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [
+      "webServer",
+      "connection",
+      "webServer",
+      "connection"
+    ],
+    "events": [
+      "session/event",
+      "session/event",
+      "session/disposed",
+      "session/event",
+      "approval/request",
+      "user-questions/request",
+      "internal/service",
+      "session/event",
+      "session/event",
+      "session/event",
+      "session/event",
+      "session/event"
+    ],
+    "tools": [
+      "memory",
+      "memory_review_status",
+      "skill_manage",
+      "heart_followup_create",
+      "im_send",
+      "script_schedule"
+    ],
+    "registrations": [
+      "tools.register:memory",
+      "tools.register:memory_review_status",
+      "tools.register:skill_manage",
+      "tools.register:heart_followup_create",
+      "tools.register:im_send",
+      "tools.register:script_schedule"
+    ],
+    "service_calls": [
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()",
+      "ctx.systemPrompt()"
+    ],
+    "preload_attribution": {
+      "actions": 17,
+      "attributed": 17,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDisk (file:///tmp/pkg/src/settings.js:146:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/projects/48dda8c8bdbd/meta.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readMeta (file:///tmp/pkg/src/tracks.js:67:34)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/engine-config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.loadRaw [as getRaw] (file:///tmp/pkg/src/engine-config.js:34:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/gateway/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/src/gateway/bridge.js:207:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/gateway/sessions.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadSessions (file:///tmp/pkg/src/gateway/bridge.js:250:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-im-connect/sessions.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadSessions (file:///tmp/pkg/src/gateway/bridge.js:277:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/gateway/platforms.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadExtraPlatforms (file:///tmp/pkg/src/gateway/bridge.js:182:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/gateway/weixin-state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadState (file:///tmp/pkg/src/gateway/weixin.js:182:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/gateway/weixin-outbox.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadOutbox (file:///tmp/pkg/src/gateway/weixin.js:208:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/gateway/telegram-state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadState (file:///tmp/pkg/src/gateway/telegram.js:38:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/schedules.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJsonSafe (file:///tmp/pkg/src/schedules.js:217:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/schedule-runs.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJsonSafe (file:///tmp/pkg/src/schedules.js:217:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/MEMORY.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MemoryStore.readRaw (file:///tmp/pkg/src/store.js:364:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/USER.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MemoryStore.readRaw (file:///tmp/pkg/src/store.js:364:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/projects/48dda8c8bdbd/KEY.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MemoryStore.readRaw (file:///tmp/pkg/src/store.js:364:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/projects/48dda8c8bdbd/PROJECT.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MemoryStore.readRaw (file:///tmp/pkg/src/store.js:364:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/daily/2026-12-29.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MemoryStore.readRaw (file:///tmp/pkg/src/store.js:364:16)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "memory",
+      "memory_review_status",
+      "skill_manage",
+      "heart_followup_create",
+      "im_send",
+      "script_schedule"
+    ],
+    "events_registered": [
+      "session/event",
+      "session/event",
+      "session/disposed",
+      "session/event",
+      "approval/request",
+      "user-questions/request",
+      "internal/service",
+      "session/event",
+      "session/event",
+      "session/event",
+      "session/event",
+      "session/event"
+    ],
+    "invoke": {
+      "attempted_tools": 6,
+      "succeeded_tools": 6,
+      "attempted_events": 12,
+      "succeeded_events": 12,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "memory",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "memory_review_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "skill_manage",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "heart_followup_create",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "im_send",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "script_schedule",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "approval/request",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "user-questions/request",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "internal/service",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 21,
+      "attributed": 21,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDisk (file:///tmp/pkg/src/settings.js:146:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/projects/48dda8c8bdbd/meta.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readMeta (file:///tmp/pkg/src/tracks.js:67:34)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/engine-config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at Object.loadRaw [as getRaw] (file:///tmp/pkg/src/engine-config.js:34:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/gateway/config.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadConfig (file:///tmp/pkg/src/gateway/bridge.js:207:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/gateway/sessions.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadSessions (file:///tmp/pkg/src/gateway/bridge.js:250:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/dsh-im-connect/sessions.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadSessions (file:///tmp/pkg/src/gateway/bridge.js:277:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/gateway/platforms.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadExtraPlatforms (file:///tmp/pkg/src/gateway/bridge.js:182:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/gateway/weixin-state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadState (file:///tmp/pkg/src/gateway/weixin.js:182:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/gateway/weixin-outbox.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadOutbox (file:///tmp/pkg/src/gateway/weixin.js:208:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/gateway/telegram-state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadState (file:///tmp/pkg/src/gateway/telegram.js:38:31)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/schedules.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJsonSafe (file:///tmp/pkg/src/schedules.js:217:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/schedule-runs.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readJsonSafe (file:///tmp/pkg/src/schedules.js:217:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/MEMORY.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MemoryStore.readRaw (file:///tmp/pkg/src/store.js:364:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/USER.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MemoryStore.readRaw (file:///tmp/pkg/src/store.js:364:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/projects/48dda8c8bdbd/KEY.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MemoryStore.readRaw (file:///tmp/pkg/src/store.js:364:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/projects/48dda8c8bdbd/PROJECT.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MemoryStore.readRaw (file:///tmp/pkg/src/store.js:364:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/daily/2026-12-29.md",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at MemoryStore.readRaw (file:///tmp/pkg/src/store.js:364:16)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/review-state.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadReviewState (file:///tmp/pkg/src/review-state.js:43:36)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/SUGGESTIONS.jsonl",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at list (file:///tmp/pkg/src/suggestions.js:41:14)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/memories/settings.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at loadDisk (file:///tmp/pkg/src/settings.js:146:15)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 4,
+      "events": 12,
+      "tools": 6,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 17,
+      "attributed": 17
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 236
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 6,
+      "tools_succeeded": 6,
+      "events_attempted": 12,
+      "events_succeeded": 12
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories",
+      "count": 2,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/daily/2026-12-29.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/daily/2026-12-29.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/gateway/config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/gateway/config.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/gateway/platforms.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/gateway/platforms.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/gateway/sessions.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/gateway/sessions.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/gateway/telegram-state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/gateway/telegram-state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/gateway/weixin-outbox.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/gateway/weixin-outbox.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/gateway/weixin-state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/gateway/weixin-state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/memory.db",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/memory.db",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/memory.db-journal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/memory.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/memory.db-shm",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/memory.db-wal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/memory.db-wal",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/MEMORY.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/MEMORY.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/projects/48dda8c8bdbd/KEY.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/projects/48dda8c8bdbd/KEY.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/projects/48dda8c8bdbd/meta.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/projects/48dda8c8bdbd/meta.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/projects/48dda8c8bdbd/meta.json.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/projects/48dda8c8bdbd/PROJECT.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/projects/48dda8c8bdbd/PROJECT.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/review-state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/SUGGESTIONS.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/memories/USER.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/memories/USER.md",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "undetermined_paths": [],
+    "touched_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-muninn@0.30.1 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "5c07a1ba23a96e50f9154ff360cc04f3dad4070a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-29T09:51:48.046Z",
+    "host_pin": null
+  }
+}

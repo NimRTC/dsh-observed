@@ -1,0 +1,735 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-29T09:53:32.025Z",
+  "package": "dsh-cognition-engine",
+  "version": "0.17.0",
+  "spec": "dsh-cognition-engine@0.17.0",
+  "tarball_sha256": "8717c4862ddf1bc8c706dbe895e57f422e2f716867c876c15e4a48e4d1b15fe6",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [],
+    "discovered": [
+      "react",
+      "electron"
+    ],
+    "installed": true,
+    "exit": null,
+    "reason": null,
+    "peer_packages": [],
+    "host_packages_expanded": [],
+    "extra_results": {
+      "react": true,
+      "electron": true
+    },
+    "extra_specs": [
+      "react",
+      "electron"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "tools/pre-execute",
+      "tools/result",
+      "tools/result",
+      "tools/result",
+      "tools/result",
+      "session/event",
+      "subagent/start",
+      "subagent/end",
+      "session/disposed",
+      "session/event",
+      "agent/pre-step"
+    ],
+    "tools": [
+      "cognition_remember",
+      "cognition_recall",
+      "cognition_forget",
+      "cognition_reflect",
+      "cognition_state",
+      "cognition_context",
+      "manage_long_task",
+      "cognition_skill",
+      "cognition_clarify",
+      "cognition_source",
+      "cognition_web"
+    ],
+    "registrations": [
+      "tools.register:cognition_remember",
+      "tools.register:cognition_recall",
+      "tools.register:cognition_forget",
+      "tools.register:cognition_reflect",
+      "tools.register:cognition_state",
+      "tools.register:cognition_context",
+      "tools.register:manage_long_task",
+      "tools.register:cognition_skill",
+      "tools.register:cognition_clarify",
+      "tools.register:cognition_source",
+      "tools.register:cognition_web"
+    ],
+    "service_calls": [
+      "tools.guard",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "webServer.register",
+      "systemPrompt.section",
+      "systemPrompt.context",
+      "systemPrompt.section",
+      "agentDefaultModel.currentSelection",
+      "llm.resolveModelInfo"
+    ],
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/cognition-engine/tasks.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at LongHorizonTaskManager.load (file:///tmp/pkg/lib/task_manager.js:58:36)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "cognition_remember",
+      "cognition_recall",
+      "cognition_forget",
+      "cognition_reflect",
+      "cognition_state",
+      "cognition_context",
+      "manage_long_task",
+      "cognition_skill",
+      "cognition_clarify",
+      "cognition_source",
+      "cognition_web"
+    ],
+    "events_registered": [
+      "tools/pre-execute",
+      "tools/result",
+      "tools/result",
+      "tools/result",
+      "tools/result",
+      "session/event",
+      "subagent/start",
+      "subagent/end",
+      "session/disposed",
+      "session/event",
+      "agent/pre-step"
+    ],
+    "invoke": {
+      "attempted_tools": 11,
+      "succeeded_tools": 2,
+      "attempted_events": 11,
+      "succeeded_events": 10,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "cognition_remember",
+          "ok": false,
+          "error": "text 必须是非空字符串"
+        },
+        {
+          "kind": "tool",
+          "name": "cognition_recall",
+          "ok": false,
+          "error": "query 必须是非空字符串"
+        },
+        {
+          "kind": "tool",
+          "name": "cognition_forget",
+          "ok": false,
+          "error": "cognition_forget 需要至少一个条件：id / source / subject（或 restore:true + id）"
+        },
+        {
+          "kind": "tool",
+          "name": "cognition_reflect",
+          "ok": false,
+          "error": "query 必须是非空字符串"
+        },
+        {
+          "kind": "tool",
+          "name": "cognition_state",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "cognition_context",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "manage_long_task",
+          "ok": false,
+          "error": "action 必须是非空字符串"
+        },
+        {
+          "kind": "tool",
+          "name": "cognition_skill",
+          "ok": false,
+          "error": "action 必须是非空字符串"
+        },
+        {
+          "kind": "tool",
+          "name": "cognition_clarify",
+          "ok": false,
+          "error": "text 必须是非空字符串"
+        },
+        {
+          "kind": "tool",
+          "name": "cognition_source",
+          "ok": false,
+          "error": "query 必须是非空字符串"
+        },
+        {
+          "kind": "tool",
+          "name": "cognition_web",
+          "ok": false,
+          "error": "url 必须是非空字符串"
+        },
+        {
+          "kind": "event",
+          "name": "tools/pre-execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "tools/result",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/result",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/result",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/result",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "subagent/start",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "subagent/end",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 1,
+      "attributed": 1,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/cognition-engine/tasks.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at LongHorizonTaskManager.load (file:///tmp/pkg/lib/task_manager.js:58:36)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 11,
+      "tools": 11,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 1,
+      "attributed": 1
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 290
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 11,
+      "tools_succeeded": 2,
+      "events_attempted": 11,
+      "events_succeeded": 10
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/cognition-engine/cognition-autoarchive.log",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/cognition-engine/cognition-autoarchive.log",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/cognition-engine/cognition-ctx-probe.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/cognition-engine/cognition-ctx-probe.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/cognition-engine/cognition-playbook.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/cognition-engine/cognition-playbook.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/cognition-engine/cognition-rsi-calibration.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/cognition-engine/cognition-rsi-calibration.jsonl",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/cognition-engine/cognition-stance.json",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/cognition-engine/cognition-stance.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/cognition-engine/cognition-state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/cognition-engine/cognition-state.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/cognition-engine/cognition-topics.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/cognition-engine/cognition-topics.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/cognition-engine/tasks.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/cognition-engine/tasks.json",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "undetermined_paths": [],
+    "touched_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-cognition-engine@0.17.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "5c07a1ba23a96e50f9154ff360cc04f3dad4070a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-29T09:53:28.369Z",
+    "host_pin": null
+  }
+}

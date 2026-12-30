@@ -1,0 +1,904 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-29T10:19:25.875Z",
+  "package": "dsh-isolated-workspaces",
+  "version": "2.0.0",
+  "spec": "dsh-isolated-workspaces@2.0.0",
+  "tarball_sha256": "a28cc6395d4d416006264e10259b8f56a3b6eace6f5715a68d881c92d6f9ae6a",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [
+      "acorn",
+      "yaml"
+    ],
+    "host_packages": [
+      "@deepseek-ai/cordis"
+    ],
+    "discovered": [
+      "react",
+      "react-dom",
+      "electron"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/cordis"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include"
+    ],
+    "host_installed": true,
+    "extra_results": {
+      "react": true,
+      "react-dom": true,
+      "electron": true
+    },
+    "extra_specs": [
+      "react",
+      "react-dom",
+      "electron"
+    ]
+  },
+  "l1": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "injects": [],
+    "events": [
+      "session/event",
+      "mcp-manager/status",
+      "system-prompt/assemble",
+      "agent/pre-step",
+      "agent/status",
+      "agent/disposed",
+      "session/event",
+      "agent/disposed",
+      "agent/status",
+      "tools/execute",
+      "workspace/changed",
+      "workspaces/local-tools-changed"
+    ],
+    "tools": [
+      "workspaces_lab",
+      "workspaces_pool_install",
+      "workspaces_resources",
+      "workspaces_list",
+      "workspaces_catalog",
+      "workspaces_create",
+      "workspaces_update",
+      "workspaces_lifecycle",
+      "workspaces_archive_delete",
+      "workspaces_templates",
+      "workspaces_events",
+      "workspaces_doctor",
+      "workspaces_sessions",
+      "workspaces_delegate",
+      "workspaces_delegate_status",
+      "workspaces_snapshots",
+      "workspaces_in_space_dirs",
+      "workspaces_context",
+      "workspaces_tool_gate",
+      "workspaces_ledger",
+      "workspaces_local_tools",
+      "workspaces_app_settings",
+      "workspaces_team_tasks",
+      "workspaces_secret_input"
+    ],
+    "registrations": [
+      "ctx.provide:sharedConsumer",
+      "tools.register:workspaces_lab",
+      "tools.register:workspaces_pool_install",
+      "tools.register:workspaces_resources",
+      "tools.register:workspaces_list",
+      "tools.register:workspaces_catalog",
+      "tools.register:workspaces_create",
+      "tools.register:workspaces_update",
+      "tools.register:workspaces_lifecycle",
+      "tools.register:workspaces_archive_delete",
+      "tools.register:workspaces_templates",
+      "tools.register:workspaces_events",
+      "tools.register:workspaces_doctor",
+      "tools.register:workspaces_sessions",
+      "tools.register:workspaces_delegate",
+      "tools.register:workspaces_delegate_status",
+      "tools.register:workspaces_snapshots",
+      "tools.register:workspaces_in_space_dirs",
+      "tools.register:workspaces_context",
+      "tools.register:workspaces_tool_gate",
+      "tools.register:workspaces_ledger",
+      "tools.register:workspaces_local_tools",
+      "tools.register:workspaces_app_settings",
+      "tools.register:workspaces_team_tasks",
+      "tools.register:workspaces_secret_input",
+      "ctx.provide:workspacesManager"
+    ],
+    "service_calls": [
+      "agents.list",
+      "agents.list()",
+      "sessionStatus.follow",
+      "sessionStatus.follow()",
+      "typertGateway.getPendingRemoteEvents",
+      "typertGateway.getPendingRemoteEvents()",
+      "webServer.register",
+      "systemPrompt.getSectionOrder",
+      "systemPrompt.section",
+      "ctx.webServer()"
+    ],
+    "preload_attribution": {
+      "actions": 13,
+      "attributed": 13,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at read (file:///tmp/pkg/lib/hall/updates.js:20:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/package.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at read (file:///tmp/pkg/lib/hall/updates.js:20:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/plugin-data/dsh-isolated-workspaces/registry.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at workspacesDataRoot (file:///tmp/pkg/lib/paths.js:89:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/plugin-data/dsh-workspaces/registry.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at workspacesDataRoot (file:///tmp/pkg/lib/paths.js:89:39)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/plugin-data/dsh-isolated-workspaces/registry.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at workspacesDataRoot (file:///tmp/pkg/lib/paths.js:89:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/plugin-data/dsh-workspaces/registry.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at workspacesDataRoot (file:///tmp/pkg/lib/paths.js:89:39)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/plugin-data/dsh-isolated-workspaces/registry.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at workspacesDataRoot (file:///tmp/pkg/lib/paths.js:89:13)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/plugin-data/dsh-workspaces/registry.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at workspacesDataRoot (file:///tmp/pkg/lib/paths.js:89:39)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/plugin-data/dsh-isolated-workspaces/main-instance.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readTextSafe (file:///tmp/pkg/lib/fs-utils.js:62:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/plugin-data/dsh-workspaces/session-contexts",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at installContextEngine (file:///tmp/pkg/lib/context-engine.js:241:28)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/plugin-data/dsh-isolated-workspaces/main-instance.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readTextSafe (file:///tmp/pkg/lib/fs-utils.js:62:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/plugin-data/dsh-isolated-workspaces/main-instance.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at readTextSafe (file:///tmp/pkg/lib/fs-utils.js:62:15)"
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/home/.dsh/plugin-data/dsh-int-tool-visibility-gate/catalog.json",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at syncMainOrchestratorAssets (file:///tmp/pkg/lib/main-orchestrator-tools.js:312:12)"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "l2": {
+    "import_ok": true,
+    "apply_found": true,
+    "completed": true,
+    "tools_registered": [
+      "workspaces_lab",
+      "workspaces_pool_install",
+      "workspaces_resources",
+      "workspaces_list",
+      "workspaces_catalog",
+      "workspaces_create",
+      "workspaces_update",
+      "workspaces_lifecycle",
+      "workspaces_archive_delete",
+      "workspaces_templates",
+      "workspaces_events",
+      "workspaces_doctor",
+      "workspaces_sessions",
+      "workspaces_delegate",
+      "workspaces_delegate_status",
+      "workspaces_snapshots",
+      "workspaces_in_space_dirs",
+      "workspaces_context",
+      "workspaces_tool_gate",
+      "workspaces_ledger",
+      "workspaces_local_tools",
+      "workspaces_app_settings",
+      "workspaces_team_tasks",
+      "workspaces_secret_input"
+    ],
+    "events_registered": [
+      "session/event",
+      "mcp-manager/status",
+      "system-prompt/assemble",
+      "agent/pre-step",
+      "agent/status",
+      "agent/disposed",
+      "session/event",
+      "agent/disposed",
+      "agent/status",
+      "tools/execute",
+      "workspace/changed",
+      "workspaces/local-tools-changed"
+    ],
+    "invoke": {
+      "attempted_tools": 24,
+      "succeeded_tools": 24,
+      "attempted_events": 12,
+      "succeeded_events": 11,
+      "details": [
+        {
+          "kind": "tool",
+          "name": "workspaces_lab",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_pool_install",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_resources",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_list",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_catalog",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_create",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_update",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_lifecycle",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_archive_delete",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_templates",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_events",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_doctor",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_sessions",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_delegate",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_delegate_status",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_snapshots",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_in_space_dirs",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_context",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_tool_gate",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_ledger",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_local_tools",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_app_settings",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_team_tasks",
+          "ok": true
+        },
+        {
+          "kind": "tool",
+          "name": "workspaces_secret_input",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "session/event",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "mcp-manager/status",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "system-prompt/assemble",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/pre-step",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/status",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/status",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "agent/disposed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "tools/execute",
+          "ok": false,
+          "error": "next is not a function"
+        },
+        {
+          "kind": "event",
+          "name": "workspace/changed",
+          "ok": true
+        },
+        {
+          "kind": "event",
+          "name": "workspaces/local-tools-changed",
+          "ok": true
+        }
+      ]
+    },
+    "preload_attribution": {
+      "actions": 58,
+      "attributed": 58,
+      "sample": [
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/compose/composer.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/directives.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/identity.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/visit.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/Document.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Alias.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/anchors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Node.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Collection.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/doc/createNode.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/Pair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/stringify/stringifyPair.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/nodes/addPairToJSMap.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/Schema.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/map.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/seq.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/common/string.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/schema/tags.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/stringify/stringifyDocument.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        },
+        {
+          "kind": "file_read",
+          "detail": "/tmp/pkg/node_modules/yaml/dist/errors.js",
+          "attributed": true,
+          "attributed_to": "plugin",
+          "frame": "at async file:///tmp/pkg/.dsh-observed-l2-runner.mjs:186:15",
+          "loader": true
+        }
+      ]
+    },
+    "errors": []
+  },
+  "preload": {
+    "ran": true,
+    "exit": 0,
+    "completed": true,
+    "actions": 2,
+    "attributed": 2,
+    "attribution_rate": 1,
+    "kinds": [
+      "file_read"
+    ],
+    "sample": [
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at read (file:///tmp/pkg/lib/hall/updates.js:20:13)"
+      },
+      {
+        "kind": "file_read",
+        "detail": "/tmp/pkg/package.json",
+        "attributed": true,
+        "attributed_to": "plugin",
+        "frame": "at read (file:///tmp/pkg/lib/hall/updates.js:20:13)"
+      }
+    ]
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": true,
+      "import_ok": true,
+      "apply_found": true,
+      "injects": 0,
+      "events": 12,
+      "tools": 24,
+      "errors": 0
+    },
+    "preload": {
+      "completed": true,
+      "actions": 2,
+      "attributed": 2,
+      "attribution_rate": 1
+    },
+    "preload_during_apply": {
+      "actions": 13,
+      "attributed": 13
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 0,
+      "duration_ms": 464
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 0,
+      "level": "L1",
+      "apply_found": true,
+      "completed": true
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 0,
+      "level": "L1-preload",
+      "actions": 2,
+      "attributed": 2
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 0,
+      "level": "L2",
+      "apply_found": true,
+      "completed": true,
+      "tools_attempted": 24,
+      "tools_succeeded": 24,
+      "events_attempted": 12,
+      "events_succeeded": 11
+    }
+  ],
+  "observations": [
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/.dshws-attention-v1.json",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/.dshws-module-health-v1/snapshot.json.b327186c-5cbf-49a2-8704-696b22e846a9",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/.dshws-monitor-v1/current",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/.workspace-runtime/v1",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/plugin-data/dsh-isolated-workspaces/main-instance.json",
+      "count": 3,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/plugin-data/dsh-isolated-workspaces/main-instance.json",
+      "count": 6,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/plugin-data/dsh-workspaces/session-contexts",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/plugin-data/dsh-workspaces/session-contexts",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dsh-workspace-architect/SKILL.md",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "invoke",
+      "path": "/tmp/home/.dsh/skills/dsh-workspace-architect/SKILL.md.34d9d92f9c1d.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    },
+    {
+      "kind": "file_read",
+      "phase": "load",
+      "path": "/tmp/home/.dsh/skills/dsh-workspace-architect/SKILL.md.db3599906572.tmp",
+      "count": 1,
+      "verdict": "plugin"
+    }
+  ],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "undetermined_paths": [],
+    "touched_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": true,
+    "levels_reached": [
+      "L0",
+      "L1",
+      "L2"
+    ],
+    "unjudgeable_reason": null,
+    "not_covered_cause": null,
+    "missing_packages": [],
+    "host_dep_declaration": {}
+  },
+  "reproduce": "dsh-observed scan dsh-isolated-workspaces@2.0.0 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "5c07a1ba23a96e50f9154ff360cc04f3dad4070a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-29T10:19:18.286Z",
+    "host_pin": {
+      "host": "@deepseek-ai/dsh@0.4.0-rc.1",
+      "digest": "b3b876f028df438c4f5cb5781ab653f5d855ae1703aa05372c52179ebcfac666",
+      "lock": null,
+      "packages": {
+        "@deepseek-ai/cordis": "4.3.0",
+        "@deepseek-ai/cordis-plugin-loader": "1.3.0",
+        "@deepseek-ai/cordis-plugin-include": "1.3.0"
+      },
+      "ranges": {
+        "@deepseek-ai/cordis": "^4.0.1",
+        "@deepseek-ai/cordis-plugin-loader": "~1.3.0",
+        "@deepseek-ai/cordis-plugin-include": "~1.3.0"
+      }
+    }
+  }
+}

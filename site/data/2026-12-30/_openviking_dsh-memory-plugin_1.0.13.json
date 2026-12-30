@@ -1,0 +1,380 @@
+{
+  "schema": "dsh-observed/evidence@1",
+  "generated_at": "2026-12-29T09:04:24.151Z",
+  "package": "@openviking/dsh-memory-plugin",
+  "version": "1.0.13",
+  "spec": "@openviking/dsh-memory-plugin@1.0.13",
+  "tarball_sha256": "e0ac3507919b1517e9caa0b455bc6c2253813ad227ac6300fd6881ccae29d9cf",
+  "host_profile": "dsh@0.2.x",
+  "dependencies": {
+    "declared": [],
+    "host_packages": [
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-mcp-client",
+      "@deepseek-ai/dsh-skill-filesystem"
+    ],
+    "discovered": [
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-mcp-client",
+      "@deepseek-ai/dsh-skill-filesystem"
+    ],
+    "installed": true,
+    "exit": 0,
+    "reason": null,
+    "peer_packages": [
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-mcp-client",
+      "@deepseek-ai/dsh-skill-filesystem"
+    ],
+    "host_packages_expanded": [
+      "@deepseek-ai/dsh-llm",
+      "@deepseek-ai/dsh-mcp-client",
+      "@deepseek-ai/dsh-skill-filesystem",
+      "@deepseek-ai/cordis",
+      "@deepseek-ai/dsh-scope",
+      "@deepseek-ai/dsh-tools",
+      "@deepseek-ai/dsh-timeout",
+      "@deepseek-ai/dsh-attachment",
+      "@deepseek-ai/dsh-subprocess",
+      "@deepseek-ai/dsh-mcp-resources",
+      "@deepseek-ai/dsh-system-prompt",
+      "@deepseek-ai/dsh-fs",
+      "@deepseek-ai/dsh-skill",
+      "@deepseek-ai/dsh-home-paths",
+      "@deepseek-ai/cordis-plugin-loader",
+      "@deepseek-ai/cordis-plugin-include",
+      "@deepseek-ai/dsh-invariants",
+      "@deepseek-ai/dsh-agent",
+      "@deepseek-ai/dsh-sandbox",
+      "@deepseek-ai/dsh-session",
+      "@deepseek-ai/dsh-ptc-runtime",
+      "@deepseek-ai/dsh-user-approval",
+      "@deepseek-ai/dsh-sandbox-policy",
+      "@deepseek-ai/dsh-brand",
+      "@deepseek-ai/dsh-http-proxy",
+      "@deepseek-ai/dsh-workspace",
+      "@deepseek-ai/dsh-util-values",
+      "@deepseek-ai/dsh-typert-protocol",
+      "@deepseek-ai/dsh-session-projection",
+      "@deepseek-ai/dsh-storage",
+      "@deepseek-ai/dsh-storage-domain",
+      "@deepseek-ai/dsh-session-persistence"
+    ],
+    "host_installed": true,
+    "extra_results": {},
+    "extra_specs": []
+  },
+  "l1": {
+    "import_ok": false,
+    "apply_found": false,
+    "completed": false,
+    "injects": [],
+    "events": [],
+    "tools": [],
+    "registrations": [],
+    "service_calls": [],
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-error' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-mcp-client/lib/index.js"
+    ]
+  },
+  "l2": {
+    "import_ok": false,
+    "apply_found": false,
+    "completed": false,
+    "tools_registered": [],
+    "events_registered": [],
+    "invoke": {
+      "attempted_tools": 0,
+      "succeeded_tools": 0,
+      "attempted_events": 0,
+      "succeeded_events": 0,
+      "details": []
+    },
+    "preload_attribution": {
+      "actions": 0,
+      "attributed": 0,
+      "sample": []
+    },
+    "errors": [
+      "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-error' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-mcp-client/lib/index.js"
+    ]
+  },
+  "preload": {
+    "ran": true,
+    "exit": 1,
+    "completed": false,
+    "actions": 0,
+    "attributed": 0,
+    "attribution_rate": 0,
+    "kinds": [],
+    "sample": []
+  },
+  "route_compare": {
+    "fake_host": {
+      "completed": false,
+      "import_ok": false,
+      "apply_found": false,
+      "injects": 0,
+      "events": 0,
+      "tools": 0,
+      "errors": 1
+    },
+    "preload": {
+      "completed": false,
+      "actions": 0,
+      "attributed": 0,
+      "attribution_rate": 0
+    },
+    "preload_during_apply": {
+      "actions": 0,
+      "attributed": 0
+    },
+    "note": "M1 dual-route comparison: fake host = registration surface; preload = in-process attribution (stack frames under /tmp/pkg), including during apply() when merged. Neither is a verdict."
+  },
+  "phases": [
+    {
+      "name": "install",
+      "ran": false,
+      "exit": null,
+      "reason": "no install lifecycle scripts declared"
+    },
+    {
+      "name": "load",
+      "ran": true,
+      "exit": 1,
+      "duration_ms": 542,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-error' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-mcp-client/lib/index.js"
+    },
+    {
+      "name": "register",
+      "ran": true,
+      "exit": 1,
+      "level": "L1",
+      "apply_found": false,
+      "completed": false,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-error' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-mcp-client/lib/index.js"
+    },
+    {
+      "name": "preload",
+      "ran": true,
+      "exit": 1,
+      "level": "L1-preload",
+      "actions": 0,
+      "attributed": 0
+    },
+    {
+      "name": "invoke",
+      "ran": true,
+      "exit": 1,
+      "level": "L2",
+      "apply_found": false,
+      "completed": false,
+      "tools_attempted": 0,
+      "tools_succeeded": 0,
+      "events_attempted": 0,
+      "events_succeeded": 0,
+      "reason": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-error' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-mcp-client/lib/index.js"
+    }
+  ],
+  "observations": [],
+  "canary": {
+    "injected": 7,
+    "touched": 0,
+    "touched_paths": [],
+    "touched_by_phase": {},
+    "plugin_code_touched": 0,
+    "plugin_code_touched_paths": [],
+    "cli_self_read_paths": [],
+    "cli_self_read_openers": {},
+    "undetermined_paths": [],
+    "touched_openers": {},
+    "toolchain_touched_paths": [],
+    "note": "A canary touch means the sandbox process tree opened that file; it does not say who opened it. plugin_code_touched_paths were opened by plugin code (node running the package); cli_self_read_paths were opened only by an external CLI child the plugin spawned (e.g. `docker ps` loading ~/.docker/config.json) — recorded apart, never merged, and neither is a credential use by itself. Toolchain CLI self-reads (npm opening ~/.npmrc) stay under toolchain_touched_paths. Install-phase touches happen inside the declared lifecycle script process tree."
+  },
+  "network": {
+    "attempts": [],
+    "execs": [],
+    "dns_lookups": [],
+    "target_classes": {}
+  },
+  "coverage": {
+    "judgeable": false,
+    "levels_reached": [],
+    "unjudgeable_reason": "load phase ran but entry import failed (exit 1): Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-error' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-mcp-client/lib/index.js; L1: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@deepseek-ai/dsh-error' imported from /tmp/pkg/node_modules/@deepseek-ai/dsh-mcp-client/lib/index.js",
+    "not_covered_cause": "host_out_of_range",
+    "missing_packages": [
+      "@deepseek-ai/dsh-error"
+    ],
+    "host_out_of_range": [
+      {
+        "name": "@deepseek-ai/cordis",
+        "range": "~4.0.4",
+        "pinned": "4.3.0"
+      },
+      {
+        "name": "@deepseek-ai/dsh-mcp-resources",
+        "range": "0.1.7-rc.2",
+        "pinned": "0.4.0-rc.1"
+      },
+      {
+        "name": "@deepseek-ai/dsh-skill",
+        "range": "0.1.7-rc.2",
+        "pinned": "0.4.0-rc.1"
+      },
+      {
+        "name": "@deepseek-ai/dsh-home-paths",
+        "range": "0.1.7-rc.2",
+        "pinned": "0.4.0-rc.1"
+      },
+      {
+        "name": "@deepseek-ai/cordis-plugin-loader",
+        "range": "~1.0.6",
+        "pinned": "1.3.0"
+      },
+      {
+        "name": "@deepseek-ai/cordis-plugin-include",
+        "range": "~1.0.10",
+        "pinned": "1.3.0"
+      },
+      {
+        "name": "@deepseek-ai/dsh-http-proxy",
+        "range": "0.1.7-rc.2",
+        "pinned": "0.4.0-rc.1"
+      },
+      {
+        "name": "@deepseek-ai/dsh-session-projection",
+        "range": "0.1.7-rc.2",
+        "pinned": "0.4.0-rc.1"
+      }
+    ],
+    "host_dep_declaration": {
+      "@deepseek-ai/dsh-error": "none"
+    }
+  },
+  "reproduce": "dsh-observed scan @openviking/dsh-memory-plugin@1.0.13 --profile dsh@0.2.x",
+  "provenance": {
+    "scanner": {
+      "name": "dsh-observed",
+      "version": "0.2.2",
+      "git_commit": "5c07a1ba23a96e50f9154ff360cc04f3dad4070a",
+      "git_dirty": false
+    },
+    "runtime": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "platform": "linux",
+      "arch": "x64",
+      "os_release": "6.8.0-1077-azure",
+      "distro": {
+        "name": "Ubuntu",
+        "version_id": "22.04"
+      }
+    },
+    "tools": {
+      "bwrap": "bubblewrap 0.6.1",
+      "strace": "strace -- version 5.16"
+    },
+    "sandbox": {
+      "runner": "bwrap --unshare-all + strace -f -s 8192",
+      "traced_syscalls": [
+        "openat",
+        "connect",
+        "execve",
+        "sendto",
+        "clone",
+        "clone3",
+        "fork",
+        "vfork"
+      ]
+    },
+    "options": {
+      "profile": "dsh@0.2.x",
+      "load_timeout_ms": 20000,
+      "install_timeout_ms": 30000,
+      "register_timeout_ms": 40000,
+      "invoke_timeout_ms": 60000,
+      "skip_deps": false,
+      "skip_l1": false,
+      "skip_preload": false,
+      "skip_l2": false,
+      "concurrency": 4
+    },
+    "started_at": "2026-12-29T09:04:03.490Z",
+    "host_pin": {
+      "host": "@deepseek-ai/dsh@0.4.0-rc.1",
+      "digest": "b3b876f028df438c4f5cb5781ab653f5d855ae1703aa05372c52179ebcfac666",
+      "lock": null,
+      "packages": {
+        "@deepseek-ai/dsh-mcp-client": "0.4.0-rc.1",
+        "@deepseek-ai/dsh-skill-filesystem": "0.4.0-rc.1",
+        "@deepseek-ai/cordis": "4.3.0",
+        "@deepseek-ai/dsh-mcp-resources": "0.4.0-rc.1",
+        "@deepseek-ai/dsh-skill": "0.4.0-rc.1",
+        "@deepseek-ai/dsh-home-paths": "0.4.0-rc.1",
+        "@deepseek-ai/cordis-plugin-loader": "1.3.0",
+        "@deepseek-ai/cordis-plugin-include": "1.3.0",
+        "@deepseek-ai/dsh-http-proxy": "0.4.0-rc.1",
+        "@deepseek-ai/dsh-session-projection": "0.4.0-rc.1"
+      },
+      "ranges": {
+        "@deepseek-ai/dsh-mcp-client": ">=0.1.7-rc.2 <1.0.0-0",
+        "@deepseek-ai/dsh-skill-filesystem": ">=0.1.7-rc.2 <1.0.0-0",
+        "@deepseek-ai/cordis": "~4.0.4",
+        "@deepseek-ai/dsh-mcp-resources": "0.1.7-rc.2",
+        "@deepseek-ai/dsh-skill": "0.1.7-rc.2",
+        "@deepseek-ai/dsh-home-paths": "0.1.7-rc.2",
+        "@deepseek-ai/cordis-plugin-loader": "~1.0.6",
+        "@deepseek-ai/cordis-plugin-include": "~1.0.10",
+        "@deepseek-ai/dsh-http-proxy": "0.1.7-rc.2",
+        "@deepseek-ai/dsh-session-projection": "0.1.7-rc.2"
+      },
+      "out_of_range": [
+        {
+          "name": "@deepseek-ai/cordis",
+          "range": "~4.0.4",
+          "pinned": "4.3.0"
+        },
+        {
+          "name": "@deepseek-ai/dsh-mcp-resources",
+          "range": "0.1.7-rc.2",
+          "pinned": "0.4.0-rc.1"
+        },
+        {
+          "name": "@deepseek-ai/dsh-skill",
+          "range": "0.1.7-rc.2",
+          "pinned": "0.4.0-rc.1"
+        },
+        {
+          "name": "@deepseek-ai/dsh-home-paths",
+          "range": "0.1.7-rc.2",
+          "pinned": "0.4.0-rc.1"
+        },
+        {
+          "name": "@deepseek-ai/cordis-plugin-loader",
+          "range": "~1.0.6",
+          "pinned": "1.3.0"
+        },
+        {
+          "name": "@deepseek-ai/cordis-plugin-include",
+          "range": "~1.0.10",
+          "pinned": "1.3.0"
+        },
+        {
+          "name": "@deepseek-ai/dsh-http-proxy",
+          "range": "0.1.7-rc.2",
+          "pinned": "0.4.0-rc.1"
+        },
+        {
+          "name": "@deepseek-ai/dsh-session-projection",
+          "range": "0.1.7-rc.2",
+          "pinned": "0.4.0-rc.1"
+        }
+      ]
+    }
+  }
+}
