@@ -391,9 +391,25 @@ Status of that one-time setting:
   automation browser — the platform prompt is dismissed as a non-human gesture and npm reports
   "Device registration failed". It has to be done from a normal Chrome/Edge window (or a phone passkey).
   Editing the connection later still works from automation, because no WebAuthn step is involved.
+- **2027-01-01**: the security key `runshine-2f` was unreachable from either machine, so the account was
+  opened with recovery codes. npm then put it in read-only mode for 72 hours — the notice names the end of
+  the hold exactly: **2027-01-04 14:24 UTC**. During the hold logging in, installing and *adding a new 2FA
+  method* are allowed, but publishing, creating tokens and **changing package settings are not**, so
+  creating the connection fails silently (the form returns to `Select your publisher` with no error).
+  That is why the connection still does not exist. A second key, `runshine-laptop` (Windows Hello on the
+  workstation's TPM), was registered inside the window, so the hold can be left to expire instead of
+  burning another recovery code and restarting the clock.
+- **How the connection gets created**: with npm ≥ 12 the package settings page is not the only path.
+  `npm trust github dsh-observed --repo NimRTC/dsh-observed --file release.yml --allow-publish` creates the
+  same connection from the CLI (it authenticates through the browser, so the Windows Hello key covers it),
+  and `npm trust list dsh-observed` reads it back. Both were unavailable here only because the account was
+  suspended — neither is a missing capability.
 
-Nothing else is pending on our side; the workflow stays inert until the connection exists, and direct publishing
-keeps working through the existing bypass token until npm's January 2027 cutoff.
+Nothing else is pending on our side. The workflow stays inert until the connection exists, and the old
+bypass-token path is already gone — the granular token expired 2026-12-31 — so between now and the end of
+the hold nothing can be published by any route. That is the honest state: `0.3.0` is committed
+(`742f8700`, `package.json` = `0.3.0`) and deliberately **untagged**, because a `v0.3.0` tag pushed today
+would fail at the publish step. The tag is cut after the connection is read back with `npm trust list`.
 
 **Common fields (all directories):**
 
